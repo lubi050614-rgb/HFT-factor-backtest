@@ -1,0 +1,19 @@
+{
+ "by_family_dominant_mode": {
+  "R7B/panel_duplicate": [
+   "oir_level_vel_div_15s",
+   "microprice_dev_level_vel_div_15s"
+  ],
+  "R7C/oos_collapse": [
+   "ofi_30s_zjerk_extreme_15s",
+   "ofi_60s_zjerk_extreme_15s",
+   "fullbook_imb_zjerk_ts_agree",
+   "oir_zjerk_vel_agree_15s",
+   "fullbook_imb_zsnap_extreme_15s"
+  ],
+  "R7C/retention_or_sign": [
+   "depth5_imb_zjerk_extreme_15s"
+  ]
+ },
+ "notes": []
+}

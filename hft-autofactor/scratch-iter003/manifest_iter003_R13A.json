@@ -1,0 +1,100 @@
+[
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumvel_quad",
+    "family": "R13A",
+    "hypothesis": "NEW fourth leg replacing touchconc on the fbi_lead x oir x ofi base: the 15s deep-lead gap additionally requires z_300(iopv_velocity) to share the lead sign, weighted by its magnitude. A premium drifting WITH a lead ratified by regime and aggressor flow is demand-driven ETF displacement that AP creation absorbs only slowly, so the joint episode continues; tests whether the fourth-leg payoff comes from confirmation breadth or an independent arbitrage-side source. Predicted positive RankIC at 15-300s in the lead direction; conflict rows zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_x_ofi_x_premiumvel_quad",
+    "family": "R13A",
+    "hypothesis": "Premium-velocity fourth leg on the 30s-lag base: the half-minute deep-lead gap gated on oir, ofi_15s and z_300(iopv_velocity) all sharing the lead sign, weighted by all three magnitudes. Slow lead paired with the slow arbitrage-side axis (AP baskets take time), following the admitted slow-lag x slow-axis pairing of fbi_lead30 quad w_oir_abs (t 32.1). Predicted positive RankIC at 15-900s in the lead direction; conflict rows zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_x_premiumvel_quad",
+    "family": "R13A",
+    "hypothesis": "Premium-velocity fourth leg on the admitted term-structure quad base (R12 +0.1501 at 15s, t 25.7): the propagation-speed slope (lead30 minus lead15) additionally requires z_300(iopv_velocity) to share the slope sign, weighted by its magnitude. The arbitrage axis supplies a cross-market expression of the propagation no book-internal leg can; coverage differs from the touchconc quad, testing whether premium velocity confirms episodes the display leg misses. Predicted positive RankIC at 15-300s.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumlevel_quad",
+    "family": "R13A",
+    "hypothesis": "Premium LEVEL fourth leg: the champion-triple base with z_300(iopv_premium) as the fourth sign-and-weight leg -- the backed-extension cell where the stretched gap leans the SAME way the reserves lead (agree twin of the admitted fbi_lead_x_premium_zext_div restoration join, without the extremity selector). The deep book validates rather than restores the displacement, so AP creation must absorb real one-sided interest before closure. Predicted positive RankIC at 15-900s in the lead direction; conflict rows zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_rangeposvel_quad",
+    "family": "R13A",
+    "hypothesis": "Range_pos-family fourth leg: the champion-triple base with the z-scored 15s velocity of mid's position in the intraday high-low envelope as the fourth sign-and-weight leg. Reserves leading + regime + flow agreeing + price actively travelling through the anchored day range in the same direction marks a confirmed envelope breakout (stop-zone clearance with queued fuel), not mid-range churn; the anchor family has been independent of the book cluster since R1/R2. Predicted positive RankIC at 15-300s; conflict rows zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_x_rangeposvel_quad",
+    "family": "R13A",
+    "hypothesis": "Range_pos-family fourth leg on the admitted term-structure quad base: the propagation-speed slope additionally requires the z-scored 15s day-range-position velocity to share the slope sign, weighted by its magnitude. The slope says the reserve edge is gathering steam; the anchor leg says price is simultaneously clearing anchor zones in the same direction -- propagation that has already reached the traded print. Near-orthogonal anchor axis should shift coverage rather than nest inside the touchconc quad. Predicted positive RankIC at 15-300s.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_touchconc_zext_quad",
+    "family": "R13A",
+    "hypothesis": "Depth-extremity (zext) fourth leg: the admitted champion quad with its touch-concentration leg restricted to |z_300(touch-conc)| >= 1.5 -- four-layer agreement emitted only when the executable layer itself is extreme (committed, execution-bound piling per the touch_conc_zext_x_oir_agree real-vs-spoof split), else zero. Deliberately the extremity axis is the DISPLAY leg, not the oir regime gate whose extreme1p5/3sig forms died 2/2 on quad bases. Predicted positive RankIC at 15-60s; retention-vs-parent is the main death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_x_ofi_x_touchconc_quad_w_touchzvel_abs",
+    "family": "R13A",
+    "hypothesis": "Conviction-weighting beyond w_oir_abs (one weight per base): the admitted 30s-lag quad multiplied once more by the magnitude of the touch-concentration z-VELOCITY -- freshness conviction. A half-minute-old ratified program whose best-price thickness is actively migrating NOW is mid-propagation; the same agreement under static display may be exhausted. No discrete cutoff. Predicted positive RankIC at 15-300s; watchlist proximity to the parent quad (R12 weighted-vs-parent pattern) is the expected failure mode.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_x_touchconc_quad_w_fbi_abs",
+    "family": "R13A",
+    "hypothesis": "Conviction-weighting beyond w_oir_abs (one weight per base): the admitted term-structure quad multiplied once more by |z_300(full-book imbalance)| -- deep-layer tilt magnitude, no discrete cutoff. A steepening lead under a strongly skewed reserve book is backed by the largest committed inventory and should dominate continuation; neutral-deep-book slopes stay at reduced weight. Complements the regime-axis w_oir_abs recipe with the deep axis; fbi also enters the lead construction, so dedup proximity to the parent is the expected failure mode. Predicted positive RankIC at 15-300s.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_accel_x_oir_x_ofi_x_touchconc_quad_w_spreadz_abs",
+    "family": "R13A",
+    "hypothesis": "Conviction-weighting beyond w_oir_abs (one weight per base): the admitted accel quad (R12 t-champion 42.0) multiplied once more by |z_300(quoted_spread_ticks)|. Four-layer agreement under unusual spread states (wide = stressed quoting, tight = competitive urgency) carries extra information; constant-spread windows map to neutral zero, concentrating the signal in rare-spread episodes. Spread-z was the only live interaction dimension through R3/R4, here as a continuous conviction weight at quad level. Predicted positive RankIC at 15-60s; sparsity under the new |mean IC| >= 0.03 floor is the main death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_touchconc_zaccel_quad_w_agree_strength",
+    "family": "R13A",
+    "hypothesis": "Conviction-weighting beyond w_oir_abs (one weight per base): the admitted zaccel-confirmed quad multiplied once more by the MEAN of the three confirming-leg magnitudes (|zo|+|zof|+|za|)/3 -- total agreement mass rather than single-axis re-emphasis. Broadly corroborated curvature episodes (all layers jointly strong) are costliest to oppose and should dominate continuation. Champion-quad re-weighting avoided per the known rho 0.9999 clone death. Predicted positive RankIC at 15-60s; watchlist proximity to the parent is the expected failure mode.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_accel_hybrid_x_oir_x_ofi_x_touchconc_quad",
+    "family": "R13A",
+    "hypothesis": "Alternative composition: KINEMATIC HYBRID base -- the admitted term-structure slope (lead30 minus lead15) SUMMED with the admitted building acceleration (15s acceleration of the lead) as a single base, gated on oir, ofi_15s and touchconc sharing the hybrid sign, weighted by all three magnitudes. Slope across lags and curvature across time are different derivatives of the lag surface; their sum double-counts programs both steepening and accelerating while mixed readings cancel. Both parent quads admitted in R12 (t 25.7 / 42.0); tests whether the intersection beats either margin or dedup-dies against both. Predicted positive RankIC at 15-60s.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_accel_hybrid_x_oir_x_ofi_x_premiumvel_quad",
+    "family": "R13A",
+    "hypothesis": "Alternative composition x new fourth leg combined: the term+accel kinematic hybrid base with the premium-velocity fourth leg -- gated on oir, ofi_15s and z_300(iopv_velocity) sharing the hybrid sign, weighted by all three magnitudes. A program kinematically building on BOTH derivatives while the ETF-vs-NAV gap drifts the same way has book-side momentum and arbitrage-side expression at once; creation/redemption absorbs slowly so continuation follows. The maximally-differentiated cell of the R13A grid: low coverage, so per-row conviction must carry it under the new IC floor. Predicted positive RankIC at 15-300s.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead30_x_accel_x_oir_x_ofi_x_touchconc_quad",
+    "family": "R13A",
+    "hypothesis": "Alternative composition: CROSS-TIMESCALE base -- the 30s-lag deep-lead gap emitted ONLY when the 15s acceleration of the lead shares its sign (oldest lead verified by the newest derivative), then gated on oir, ofi_15s and touchconc as the quad legs, weighted by all three magnitudes. A half-minute-old program whose fastest kinematic reading still points the same way is not exhausted -- slow persistence plus fast urgency, a cell single-lag quads cannot isolate; lag-vs-acceleration conflict zeroes the row. Both parent bases admitted in R12. Predicted positive RankIC at 15-900s in the lead direction.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  }
+]

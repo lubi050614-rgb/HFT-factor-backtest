@@ -1,0 +1,100 @@
+[
+  {
+    "name": "fbi_lead_premiumlevel_quad_spell_w_lead_abs",
+    "family": "R16A",
+    "hypothesis": "SPELL AGE rebuild of the premiumlevel quad gate (the R15A spec died to the inline-over() polars trap, not economically): live length of the CURRENT unbroken four-layer premium-LEVEL agreement episode (15s deep-lead gap sign shared by oir, ofi_15s and z_300(iopv_premium)), signed by the lead and weighted by |lead15|, via the proven cum_max(ts_ms) recipe; zero outside an active spell, warm-up null. The gate fires intermittently (~7% of rows), the condition under which spell-vs-share increments diverge most; the premiumlevel dur lineage is NEGATIVE (entrenched backed-extension coherence exhausts into reversion against the lead sign). Predicted NEGATIVE RankIC at 15-900s; dedup rho against the admitted share-form parent is the primary death channel.",
+    "columns_used": ["ts_ms", "oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_premiumlevel_quad_spell_w_oir_abs",
+    "family": "R16A",
+    "hypothesis": "Conviction-weight variant of the premiumlevel quad spell age: live length of the current unbroken four-layer premium-LEVEL agreement episode weighted by |z_300(oir)| instead of |lead15|. Under the exact quad gate all four agreeing signs are equal, so sign-by-lead and sign-by-oir collapse into one sign axis -- the live degree of freedom is the belief weight: this variant clocks the spell by how extreme the resting touch regime is while the backed-extension persists. Predicted NEGATIVE RankIC at 15-900s (negative-sign premiumlevel dur lineage); zero outside an active spell, warm-up null. Dedup rho against the share-form parent and the |lead|-weighted spell sibling is the primary death channel.",
+    "columns_used": ["ts_ms", "oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_premiumlevel_quad_spell_x_spreadz_abs",
+    "family": "R16A",
+    "hypothesis": "Spell-age x spread-z composite on the premiumlevel quad base: live length of the current unbroken four-layer premium-LEVEL agreement episode, signed by the lead and weighted by |lead15| and by |z_300(quoted_spread_ticks)|. Composes the two LIVE axes on this lineage (spell duration substrate + the only weighting axis that keeps strengthening OOS; the share-form dur x spread-z composite was the R15 retention champion at ret 1.84). A minutes-long backed-extension regime actively lengthening under an UNUSUAL spread state is non-routine, so the exhaustion/reversion against the lead sign should sharpen. Predicted NEGATIVE RankIC at 15-900s; zero outside an active spell, warm-up null. Dedup rho against the spread-z share parent is the death channel.",
+    "columns_used": ["ts_ms", "oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_premiumlevel_quad_spell_w_oir_abs_x_spreadz",
+    "family": "R16A",
+    "hypothesis": "Second-generation composite of the premiumlevel quad spell age: live length of the current unbroken four-layer premium-LEVEL agreement episode, signed by the lead, weighted by the touch-leg conviction |z_300(oir)| and by the liquidity-state modulator |z_300(quoted_spread_ticks)|. The touch-leg conviction picks up a DIFFERENT magnitude from |lead15| (lead = deep-vs-touch velocity gap z; oir = stretch of the resting touch regime itself). An unbroken backed-extension spell under BOTH a strongly tilted touch regime AND an unusual spread state is the most entrenched form of the coherence that the negative-sign lineage says exhausts into reversion. Predicted NEGATIVE RankIC at 15-900s; zero outside an active spell, warm-up null. Dedup rho against the |lead|-weighted spell x spread-z sibling is the death channel.",
+    "columns_used": ["ts_ms", "oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "wdi_fbi_zvel_agree_spell_w_wdi_abs",
+    "family": "R16A",
+    "hypothesis": "Spell-age form port to the all-5-horizon wdi_fbi carrier: live length of the CURRENT unbroken wdi-vs-full-book z-velocity agreement episode, signed by the wdi velocity and weighted by |z_300(wdi)|; zero outside an active episode, warm-up null. The admitted meanrun parent averages episode lengths over the trailing 300s, mixing fresh spells with stale ones; the live spell age is the first-passage duration SINCE visible-depth-vs-reserve coherence began. R15 lesson: spell-vs-trailing increments are carrier-dependent and largest on bases with strong memory and intermittent gates; wdi_fbi passed all five horizons on the trailing form. Predicted POSITIVE RankIC at 15-60s; rho against the meanrun parent and the oir_fbi spell champion is the primary death channel.",
+    "columns_used": ["ts_ms", "wdi", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "wdi_fbi_zvel_agree_spell_w_spreadz_abs",
+    "family": "R16A",
+    "hypothesis": "Spell-age x liquidity-state on the all-5-horizon wdi_fbi carrier: live length of the current unbroken wdi-vs-full-book z-velocity agreement episode, signed by the wdi velocity and weighted by |z_300(quoted_spread_ticks)|. Composes the live spell-age substrate with the only weighting axis that keeps strengthening OOS. A visible-depth-vs-reserve coherence actively lengthening under an UNUSUAL spread state is non-routine: wide quotes mark a quoter holding the tilted book while paying adverse selection, tight quotes mark urgency, and each additional unbroken row carries amplified commitment. Predicted POSITIVE RankIC at 15-60s; zero outside an active spell, warm-up null. Dedup rho against the wdi-abs spell sibling and the meanrun parent is the primary death channel.",
+    "columns_used": ["ts_ms", "wdi", "total_bid_vol", "total_ask_vol", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "ofi_fbi_zvel_agree_spell_w_ofi_abs",
+    "family": "R16A",
+    "hypothesis": "Spell-age form port to the executed-flow pair: live length of the CURRENT unbroken ofi_15s-vs-full-book z-velocity agreement episode, signed by the flow velocity and weighted by |z_300(ofi_15s)|; zero outside an active episode, warm-up null. The admitted meanrun parent on this base is the most ORTHOGONAL member of the lineage (panel rho 0.073) because it couples the EXECUTED taker layer to the deep reserve; taker/reserve agreement is bursty by construction, exactly the intermittency where spell-vs-trailing increments diverge most. Predicted POSITIVE RankIC at 15-300s (parent best at 30s); rho against the meanrun parent is the primary death channel.",
+    "columns_used": ["ts_ms", "ofi_15s", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "ofi_fbi_zvel_agree_spell_w_spreadz_abs",
+    "family": "R16A",
+    "hypothesis": "Spell-age x liquidity-state on the executed-flow pair: live length of the current unbroken ofi_15s-vs-full-book z-velocity agreement episode, signed by the flow velocity and weighted by |z_300(quoted_spread_ticks)|. Taker/reserve coherence actively lengthening under an UNUSUAL spread state is non-routine: a wide quote while aggressors and reserve both lean one way marks someone paying the spread to keep pushing, a tight quote marks urgency to clear it. Predicted POSITIVE RankIC at 15-300s; zero outside an active spell, warm-up null. Dedup rho against the ofi-abs spell sibling and the meanrun parent is the death channel.",
+    "columns_used": ["ts_ms", "ofi_15s", "total_bid_vol", "total_ask_vol", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_fbi_zvel_agree_spell_w_spreadz_abs",
+    "family": "R16A",
+    "hypothesis": "Liquidity-state belief weight on the R15 champion spell-age carrier: live length of the current unbroken touch (oir) x deep (full-book) z-velocity agreement episode, signed by the touch velocity and weighted by |z_300(quoted_spread_ticks)| instead of |z_300(oir)|; zero outside an active episode, warm-up null. Composes the two live ends of the lineage: the champion spell (+0.1519@15s, t 33.75) and the admitted spread-z meanrun composite (ret 1.25). Two-layer coherence actively lengthening under an UNUSUAL spread state is non-routine conviction. Predicted POSITIVE RankIC at 15-900s; rho against the w_oir_abs spell champion and the spread-z meanrun parent is the primary death channel.",
+    "columns_used": ["ts_ms", "oir", "total_bid_vol", "total_ask_vol", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "quad_wdi_one_odd_consensus_spell_w_agree_max_abs",
+    "family": "R16A",
+    "hypothesis": "Spell-age form of the deep-book quartet dissent gate: live length of the CURRENT unbroken exact one-of-four dissent configuration {resting oir, live ofi_15s, executable touch-conc z-velocity, deep wdi z}, signed by the current three-layer consensus and weighted by the MAX |z_300| of the agreeing trio (touch measured by migration extremeness); zero outside an active episode, warm-up null. The admitted share-form parent averages one-odd rows over 300s; the live spell age is first-passage duration SINCE the lone dissenter went alone -- each unbroken row is another refresh at which the dissenter stayed isolated, resistance failing in real time. agree_max is the winning belief functional on every dissent-structure carrier (never consensus_mean there). Predicted POSITIVE RankIC at 15-900s; dedup rho against the share-form parent is the primary death channel.",
+    "columns_used": ["ts_ms", "oir", "ofi_15s", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "quad_wdi_one_odd_consensus_spell_w_agree_max_abs_x_spreadz_abs",
+    "family": "R16A",
+    "hypothesis": "Double composite of the dissent spell age: live length of the current unbroken exact one-of-four dissent configuration on the wdi quartet, signed by the three-layer consensus, weighted by the agreeing trio's MAX |z_300| and by |z_300(quoted_spread_ticks)|; zero outside an active episode, warm-up null. Composes the two live axes on this carrier (agree_max belief weighting + spread-z liquidity state; the share-form double composite was admitted at ret 1.68). A lone dissenter holding out against a committed trio while the spread state is UNUSUAL is the most charged form of the structure. Predicted POSITIVE RankIC at 15-900s; dedup rho against the agree_max spell sibling and the share-form double composite is the death channel.",
+    "columns_used": ["ts_ms", "oir", "ofi_15s", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_zext_fade_spell_150s",
+    "family": "R16A",
+    "hypothesis": "Fade-state spell age on the touch-concentration base: live length of the CURRENT unbroken fade episode (trailing-150s peak of |z_300(touch-conc asymmetry)| reached >=1.5sigma AND current magnitude still >=1.0sigma below that peak), signed OPPOSITE the current z-direction; zero outside an active fade spell, warm-up null. The extremity spell itself is already admitted (R13); the complementary FADE state is the contrarian lineage whose trailing-share form hit -0.1686@15s. A lengthening fade spell is sustained withdrawal -- refresh after refresh at which the quoter did NOT re-extend -- not a one-tick dip. Predicted NEGATIVE RankIC at 15-300s under the opposite-sign convention; dedup rho against the share-form fade parent and the extremity spell is the death channel.",
+    "columns_used": ["ts_ms", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_zext_fade_spell_150s_x_spreadz_abs",
+    "family": "R16A",
+    "hypothesis": "Fade-state spell age composed with the liquidity state: live length of the current unbroken touch-conc fade episode, signed OPPOSITE the current z-direction and weighted by |z_300(quoted_spread_ticks)|; zero outside an active fade spell, warm-up null. Composes the two live axes of the contrarian lineage: fade duration (share form -0.1686@15s) and spread-z conditioning (admitted at -0.1295, t -12.70). A sustained withdrawal of a stretched executable wall under an UNUSUAL spread state is doubly charged: wide, not re-extending is a deliberate costly decision; tight, urgency makes the retirement revealing. Predicted NEGATIVE RankIC at 15-300s; dedup rho against the fade spell sibling and the spread-z fade parent is the death channel.",
+    "columns_used": ["ts_ms", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "premiumlevel_rangeposvel_hybrid_quad_spell_w_lead_abs",
+    "family": "R16A",
+    "hypothesis": "EXPLORATORY spell-age form of the hybrid quad gate: live length of the current unbroken episode where the 15s deep-lead gap sign is shared by oir, ofi_15s AND the hybrid fourth leg (SUM of z_300(iopv_premium) and day-range-position velocity z), signed by the lead and weighted by |lead15|; zero outside an active spell, warm-up null. The instantaneous hybrid quad was admitted at t 21.08 (replaced the plain premiumlevel quad), but every duration member of the fbi_lead quad lineage runs NEGATIVE: instantaneous catches fresh displacement while a sustained backed-extension spell is entrenched coherence exhausting into reversion. The hybrid leg's fast travel axis makes episodes shorter and more intermittent -- the memory profile where spell-vs-share increments diverge most. Predicted NEGATIVE RankIC at 15-900s; dedup rho against the premiumlevel quad spell family is the primary death channel.",
+    "columns_used": ["ts_ms", "oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  }
+]

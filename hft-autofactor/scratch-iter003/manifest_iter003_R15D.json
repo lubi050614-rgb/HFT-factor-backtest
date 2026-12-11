@@ -1,0 +1,100 @@
+[
+  {
+    "name": "odd_wdi_quad_xwin_persist_dur",
+    "family": "R15D",
+    "hypothesis": "Cross-window persistence of the deep odd-man configuration: trailing-300s share of rows where oir, ofi_15s and touch-concentration z-velocity all agree while wdi ALONE dissents, simultaneously under a fast 60s and the slow 300s z-view (dissent direction included), signed by the slow odd depth direction. Ports the admitted quad_consensus/five_one xwin recipe (+0.1803 t 21.7, +0.1383 t 31.4) onto the carrier whose belief-weighted parent was R14's highest-IC factor (+0.2064). Lone deep dissent surviving both time scales is iceberg-like informed placement, not a stale wall; committed dissent continues in its own direction. Predicted POSITIVE RankIC at 15-900s; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_fbi_zvel_agree_xwin_persist_dur",
+    "family": "R15D",
+    "hypothesis": "Cross-window persistence of two-layer book coherence: trailing-300s share of rows where the touch (oir) z-velocity and full-book (fbi) z-velocity point the same way under BOTH a fast 60s and the slow 300s z-view (direction included), signed by the slow touch direction. The admitted single-window oir_fbi_zvel_agree_dur carrier xwin-ported per the consensus recipe. Coherence invariant across time scales is a fully committed book (tip and deep queue migrating together on every view); scale-flipping coherence is churn. Predicted POSITIVE RankIC in the touch direction at 15-900s; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_zaccel_oir_ofi_agree_xwin_persist_dur",
+    "family": "R15D",
+    "hypothesis": "Cross-window persistence of three-layer compounding alignment: trailing-300s share of rows where the touch-concentration z-acceleration sign agrees with both the oir z-sign and the ofi_15s z-sign under BOTH a fast 60s and the slow 300s z-view (direction included), signed by the slow acceleration direction. Xwin port of the admitted touchconc_zaccel_oir_ofi_agree_dur carrier. Curvature compounding while quoting intent and aggressor flow lean the same way on BOTH scales is a structural urgency regime re-posted on every horizon; single-scale agreement is a pulse. Predicted POSITIVE RankIC at 15-900s; warm-up null, never zero-filled.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "oir", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_rangeposvel_quad_xwin_persist_dur",
+    "family": "R15D",
+    "hypothesis": "Cross-window persistence of the anchor-confirmed reserve lead: trailing-300s share of rows where the 15s deep-lead gap sign is shared by oir, ofi_15s AND the day-range-position velocity under BOTH a fast 60s and the slow 300s z-view (lead direction included), signed and weighted by the slow lead. Xwin port onto the rangeposvel quad-agreement carrier (first xwin port to any fbi_lead carrier). Four-layer coherence invariant across scales is durable propagation commitment; scale-flipping coherence is churn. Predicted POSITIVE RankIC in the lead direction at 15-900s; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touch_conc_zaccel_x_range_pos_vel_agree",
+    "family": "R15D",
+    "hypothesis": "Velocity upgrade of the admitted range-position LEVEL lens on the zaccel axis: the touch-concentration z-acceleration weighted by |z_300 of the 15s day-range-position velocity| and emitted only when the travel shares the acceleration sign (conflict rows exactly zero). The parent (level lens, R13 t 11.3 ret 1.13) conditions on slow residency; this lens is the first derivative -- piling still steepening WHILE the print actively traverses the envelope in the same direction is commitment being executed now, not merely residing near a boundary. Level and velocity of the anchor are different information (R14A admitted both as separate quad legs). Predicted positive RankIC at 15-300s; warm-up null.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_persist_dur_x_rangeposvel_agree",
+    "family": "R15D",
+    "hypothesis": "Rangeposvel gating of the zext persist regime: trailing-300s share of rows where |z_300(touch-conc)| >= 1.5 AND the z-scored 15s envelope-travel velocity points with the stretched touch side, signed by the current z, emitted only while current travel keeps confirming (conflict rows exactly zero). A stretched executable queue that survived hundreds of refreshes is re-posted real interest; with the anchor ALSO pushing the print through the day range it is structure doing work (extremity plus motion), against a counter-travelling print it is a wall about to be tested. Dimension-change for a base superseded in the library by fade replacements. Predicted POSITIVE RankIC at 15-300s; warm-up null.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "oir_fbi_zvel_x_rangeposvel_agree_dur",
+    "family": "R15D",
+    "hypothesis": "Anchor-confirmed two-layer book coherence duration: trailing-300s share of rows where the touch z-velocity, the full-book z-velocity AND the day-range-position velocity z all point the same way, signed by the touch direction and emitted only while the triple coherence holds now (conflict rows exactly zero). The admitted oir_fbi_zvel_agree carrier measures two-layer book coherence; the near-orthogonal anchor lens adds the price expression -- coherence the print is simultaneously travelling toward is book commitment converting into displacement. Predicted POSITIVE RankIC in the touch direction at 15-300s; warm-up null.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_rangepremiumvel_hybrid_quad_dur",
+    "family": "R15D",
+    "hypothesis": "Duration form of the admitted hybrid quad (R14 t 22.0): trailing-300s SHARE of rows where the 15s deep-lead gap, oir, ofi_15s and the rangepremiumvel hybrid leg (range-pos vel z + premium vel z) share the lead sign, signed by the current lead and weighted by |lead|. Floor-law argument: the R14 floor killed term_structure-LEG bases (durified |IC| ~0.01); this base is NOT the term leg -- its leg carries the premium component, and the admitted premiumlevel/lead30 quad durations (|IC| 0.09-0.14) prove dur-ification of premium-augmented/lead-based quad bases preserves magnitude. Minutes of unbroken coherence with both a technical and a fundamental expression isolate the most crowded late-stage episodes; the whole dur-w-lead-abs lineage realizes NEGATIVE RankIC. Predicted NEGATIVE RankIC at 15-300s; warm-up null, never zero-filled. FLAGGED RISKY.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_x_ofi_x_rangeposvel30_quad_dur",
+    "family": "R15D",
+    "hypothesis": "Duration form of the admitted double-slow quad (R14 t 23.1): trailing-300s SHARE of rows where the 30s-lag deep-lead gap, oir, ofi_15s and the 30s day-range-position velocity share the lead sign, signed by the current lead and weighted by |lead30|. Floor-law argument: the floor killed term_structure bases only; this is the lead30 base whose touch-legged duration twin fbi_lead30_quad_dur_w_lead_abs kept |IC| 0.1412 (strongest magnitude in the negative-sign chain), proving dur-ification of the slow-lag base preserves magnitude. The rangeposvel30 leg shifts coverage away from the touch-legged pincer cluster: a half-minute-old program quad-confirmed for minutes is the most crowded propagation cell, exhausting into reversion against the lead. Predicted NEGATIVE RankIC at 15-900s; warm-up null, never zero-filled. FLAGGED RISKY.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_rangeposaccel_quad",
+    "family": "R15D",
+    "hypothesis": "Range-position ACCELERATION fourth leg: the single-lag deep-lead base gated on oir, ofi_15s and the z-scored velocity-of-velocity of the anchored envelope position (two successive 15s differences), weighted by all three magnitudes. The kinematic ladder (pos -> vel -> accel) worked for the term anchor (term_accel_hybrid was R14's family champion t 30.9); this tests it on the range anchor. A reserve lead whose confirming print is not merely traversing the day range but speeding up through it is propagation gaining momentum -- stop-zone clearance recruiting each next level. Coverage differs from the velocity-leg quads by derivative order. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exactly zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_rangeposvel_sfgap_quad",
+    "family": "R15D",
+    "hypothesis": "Slow-fast divergence fourth leg: the single-lag deep-lead base gated on oir, ofi_15s and the gap between the 15s and the 30s z-readings of the envelope-travel velocity (fast minus slow), weighted by all three magnitudes. The 30s difference spans the last two 15s steps, so a positive gap means the most recent step is pulling AWAY from the half-minute integrated travel -- anchored traversal freshly re-accelerating -- while a negative gap marks travel being spent. A two-scale divergence of the same anchor series, a different row set from both the single-scale velocity quads and the pure acceleration leg. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exactly zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_x_ofi_x_rangeposvel30_quad_w_spreadz_abs",
+    "family": "R15D",
+    "hypothesis": "Spread-z weighting of the admitted double-slow quad (R14 t 23.1, panel rho only 0.27): the quad multiplied once more by |z_300(quoted_spread_ticks)|. Slow-slow agreement formed under unusual spread states (wide = stressed quoting where sustained one-sided commitment is expensive; tight = competitive urgency) carries extra information; constant-spread windows map to neutral zero. Spread-z is the ONLY live weighting axis and keeps strengthening OOS (retention 1.24-1.82 on the R14 premium/rangepos ports, panel rho 0.12-0.20 vs parents). Predicted positive RankIC at 15-900s in the lead direction; conflict rows exactly zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead30_rangeposvel30_quad_xwin_persist_dur",
+    "family": "R15D",
+    "hypothesis": "Xwin persistence on the most orthogonal rangepos carrier: trailing-300s share of rows where the admitted double-slow quad agreement (lead30, oir, ofi_15s, rangeposvel30 sharing the lead sign; R14 t 23.1 at panel rho 0.27) holds under BOTH a fast 60s and the slow 300s z-view (lead direction included), signed and weighted by the slow lead. The xwin recipe lives only at the aggregate layer and has never been ported to fbi_lead carriers; a structural half-minute-integrated propagation whose coherence is invariant across time scales is placement-scale commitment re-posted through every refresh, while single-scale coherence is a stale-book artifact. Predicted POSITIVE RankIC at 15-900s; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_rangepremiumvel_hybrid_quad_w_spreadz_abs",
+    "family": "R15D",
+    "hypothesis": "Spread-z weighting of the watchlist-wall hybrid quad: the admitted fbi_lead_x_oir_x_ofi_x_rangepremiumvel_hybrid_quad (R14 t 22.0) multiplied once more by |z_300(quoted_spread_ticks)|. The parent sits at rho 0.848 against fbi_lead_x_oir_x_ofi_triple (record watchlist wall) -- plain rangepos variants nest into the wall, dimension-change is mandatory, and spread-z is the only live weighting axis: every R14 port moved to panel rho 0.12-0.20 vs its parent with retention 1.24-1.82 (OOS stronger than IS). Double-confirmed displacement under unusual spread states marks non-routine backdrops. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exactly zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px", "iopv_velocity", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  }
+]

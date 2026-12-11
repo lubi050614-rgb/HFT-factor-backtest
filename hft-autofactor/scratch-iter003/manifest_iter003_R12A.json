@@ -1,0 +1,100 @@
+[
+  {
+    "name": "triple_odd_oir_dur_w_odd_abs",
+    "family": "R12A",
+    "hypothesis": "Admitted odd-oir resting-dissent duration weighted by the odd layer's own |z_300|: more stretched stale resting book snaps back harder against the odd direction (negative RankIC).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "triple_odd_oir_dur_w_agree_max_abs",
+    "family": "R12A",
+    "hypothesis": "Odd-oir dissent duration weighted by the max |z_300| of the two agreeing flow/touch layers: dissent against a conviction-concentrated consensus breaks harder against the odd direction (negative RankIC).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "triple_odd_touchconc_dur_w_odd_ext",
+    "family": "R12A",
+    "hypothesis": "Admitted odd-touch dissent duration reweighted by the squared odd touch z-velocity magnitude: the most extreme lone executable migrations are the most informed and continue in their own direction (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "triple_odd_touchconc_dur_w_agree_max_abs",
+    "family": "R12A",
+    "hypothesis": "Odd-touch dissent duration weighted by the max |z_300| of the opposing resting+flow consensus: touch dissent surviving extreme opposing pressure is maximally committed and continues in the touch direction (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "odd_oir_resolved_with_dur",
+    "family": "R12A",
+    "hypothesis": "Share of rows all-agree now after an odd-oir episode within 30s whose consensus joined the former odd layer's direction: the resting book was leading, not stale, and continuation follows (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "odd_oir_resolved_against_dur",
+    "family": "R12A",
+    "hypothesis": "Share of rows all-agree now after an odd-oir episode within 30s whose consensus formed against the former odd direction, signed by the odd direction: dominant stale-fade path keeps underperforming (negative RankIC).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "odd_touchconc_resolved_dur",
+    "family": "R12A",
+    "hypothesis": "Net signed resolution share of odd-touch episodes within 30s, signed by the former odd touch direction: committed executable dissent anchors its own resolution and continues (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "odd_ofi_resolved_dur",
+    "family": "R12A",
+    "hypothesis": "Net signed resolution share of odd-ofi episodes within 30s, signed by the former odd flow direction: lone live-flow dissent is absorbed taker exhaustion resolving against itself (negative RankIC).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "odd_iopv_quad_dur",
+    "family": "R12A",
+    "hypothesis": "Four-layer odd man: iopv_velocity z-sign alone dissents against aligned oir/ofi/touchconc, signed by the premium-flow direction; cross-market arbitrage dissent leads the local consensus (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "odd_touchconc_quad_dur",
+    "family": "R12A",
+    "hypothesis": "Four-layer odd man: executable touchconc z-velocity alone dissents against aligned oir/ofi/iopv, signed by the touch direction; strongest loneliness test of the committed-touch premise (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "quad_one_odd_consensus_dur",
+    "family": "R12A",
+    "hypothesis": "Share of rows where exactly one of {oir, ofi_15s, touchconc zvel, iopv_velocity z} dissents from the other three, signed by the three-layer consensus direction: the lone dissenter concedes and the supermajority continues (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "odd_layer_migration_dur",
+    "family": "R12A",
+    "hypothesis": "Trailing share of rows where the odd-layer identity flipped between consecutive snapshots (resting->flow->touch handoffs), signed by the new odd direction: dissent migration marks unsettled churn, the current odd layer dissolves next (negative RankIC).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["30s", "60s", "300s"]
+  },
+  {
+    "name": "odd_oir_dur_short_contrast",
+    "family": "R12A",
+    "hypothesis": "Trailing-60s minus trailing-300s odd-oir share, signed by the odd direction: fresh intensification of stale resting dissent holds the most unfaded remainder (negative RankIC).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s"]
+  },
+  {
+    "name": "odd_touchconc_dur_short_contrast",
+    "family": "R12A",
+    "hypothesis": "Trailing-60s minus trailing-300s odd-touch share, signed by the odd direction: intensifying committed executable dissent strengthens continuation in the touch direction (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s"]
+  }
+]

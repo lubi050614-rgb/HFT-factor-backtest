@@ -1,0 +1,4502 @@
+[
+ {
+  "name": "five_one_consensus_xwin_persist_dur_w_ltns_abs",
+  "family": "R16B",
+  "mechanism": "Durable commitment under an extreme block-flow footprint: the admitted five_one_consensus_xwin_persist_dur (+0.1383, t 31.4 -- cross-window persistent five-layer supermajority duration) weighted by |z_300(large_trade_net_share_60s)|, a NEW trade-behavior lens axis. The belief-weighting lineage won by patricide in R15B (agree_max_abs killed its unweighted parent at rho 0.9989): the carrier's rows gain information when multiplied by an independent conviction magnitude. large_trade_net_share is the signed share of the largest ~10% of prints; its MAGNITUDE (this weight, direction-free) marks how strongly block-size flow is currently leaning either way -- the institutional-footprint intensity. A cross-scale-invariant supermajority persisting while block flow is stretched far out on its own tail is durable commitment WITH big players actively positioned, from both the time-scale and trade-behavior sides. Predicted POSITIVE RankIC at 15-300s; dedup vs the parent and the agree_max/spreadz weighted siblings is the primary death channel. Warm-up null, exact zero outside persist rows.",
+  "max_abs_corr_vs_panel": 0.373,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.17457673609620217,
+    "is_t": 24.983480804443918,
+    "oos_mean_ic": 0.13920791093426746,
+    "oos_t": 34.5537378771149,
+    "retention": 0.7974024148186366,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.5278936170212767,
+      "long_net_bps": -4.4721063829787235,
+      "short_gross_bps": 1.774808510638298,
+      "short_net_bps": -4.225191489361702,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.9626027397260277,
+      "long_net_bps": -4.0373972602739725,
+      "short_gross_bps": 2.2116609589041096,
+      "short_net_bps": -3.7883390410958904,
+      "n_long": 2336,
+      "n_short": 2336,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.1648371195885128,
+      "long_net_bps": -3.8351628804114872,
+      "short_gross_bps": 2.0617616802400343,
+      "short_net_bps": -3.9382383197599657,
+      "n_long": 4666,
+      "n_short": 4666,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.1584523147229546,
+    "is_t": 33.56265010343676,
+    "oos_mean_ic": 0.11419681850116128,
+    "oos_t": 25.331022476630512,
+    "retention": 0.7207014848651995,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.487531914893617,
+      "long_net_bps": -4.5124680851063825,
+      "short_gross_bps": 1.8392978723404254,
+      "short_net_bps": -4.160702127659574,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.3675665236051504,
+      "long_net_bps": -3.6324334763948496,
+      "short_gross_bps": 2.4795751072961374,
+      "short_net_bps": -3.5204248927038626,
+      "n_long": 2330,
+      "n_short": 2330,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.477603092783505,
+      "long_net_bps": -3.522396907216495,
+      "short_gross_bps": 2.217253006872852,
+      "short_net_bps": -3.782746993127148,
+      "n_long": 4656,
+      "n_short": 4656,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": 0.13527707237673772,
+    "is_t": 13.773584528386671,
+    "oos_mean_ic": 0.07274421403529438,
+    "oos_t": 9.939735396796499,
+    "retention": 0.5377423739087622,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.2772494669509598,
+      "long_net_bps": -4.72275053304904,
+      "short_gross_bps": 1.779402985074627,
+      "short_net_bps": -4.220597014925373,
+      "n_long": 469,
+      "n_short": 469,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.4883146551724136,
+      "long_net_bps": -3.5116853448275864,
+      "short_gross_bps": 2.286103448275862,
+      "short_net_bps": -3.713896551724138,
+      "n_long": 2320,
+      "n_short": 2320,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.501315789473684,
+      "long_net_bps": -3.498684210526316,
+      "short_gross_bps": 2.008789905090595,
+      "short_net_bps": -3.991210094909405,
+      "n_long": 4636,
+      "n_short": 4636,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.07542729524669498,
+    "is_t": 9.550291579559602,
+    "oos_mean_ic": 0.02982421793274853,
+    "oos_t": 5.77970214008089,
+    "retention": 0.3954035185167978,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.6466222222222223,
+      "long_net_bps": -5.353377777777777,
+      "short_gross_bps": 2.2422444444444447,
+      "short_net_bps": -3.7577555555555553,
+      "n_long": 450,
+      "n_short": 450,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.358455357142857,
+      "long_net_bps": -4.641544642857143,
+      "short_gross_bps": 2.152821428571429,
+      "short_net_bps": -3.847178571428571,
+      "n_long": 2240,
+      "n_short": 2240,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.365315013404826,
+      "long_net_bps": -3.634684986595174,
+      "short_gross_bps": 0.908981233243968,
+      "short_net_bps": -5.091018766756032,
+      "n_long": 4476,
+      "n_short": 4476,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.04799664328050665,
+    "is_t": 7.686398409384351,
+    "oos_mean_ic": 0.024757718455091483,
+    "oos_t": 4.291189550245846,
+    "retention": 0.5158218734256064,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -1.9951463414634145,
+      "long_net_bps": -7.995146341463414,
+      "short_gross_bps": 10.703707317073171,
+      "short_net_bps": 4.703707317073171,
+      "n_long": 410,
+      "n_short": 410,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.24150980392156735,
+      "long_net_bps": -5.758490196078433,
+      "short_gross_bps": 5.430661764705883,
+      "short_net_bps": -0.5693382352941168,
+      "n_long": 2040,
+      "n_short": 2040,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.5570240431795872,
+      "long_net_bps": -4.442975956820413,
+      "short_gross_bps": 3.15602551521099,
+      "short_net_bps": -2.84397448478901,
+      "n_long": 4076,
+      "n_short": 4076,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "wdi_fbi_zvel_agree_meanrun_w_agree_max_abs",
+  "family": "R16C",
+  "mechanism": "Agree-max belief weight on the all-5-horizon wdi x fbi port: the mean length of trailing-300s episodes where the 5-level depth-weighted z-velocity and the full-book z-velocity point the same way, signed by the wdi velocity, weighted by the MAX |z_300| of the two layers. The R15 law: wherever a carrier has a clear dissent structure, agree_max weighting wins (two patricides at rho 0.9989/0.9984). The wdi x fbi pair HAS dissent structure -- visible depth and whole-book reserve can migrate opposite ways, which is exactly the divergence this port's gate tracks -- and agree_max answers 'how HARD is the most stretched layer committed?' while the episode statistic answers how long both layers moved together. A long depth-vs-reserve coherence run while the dominant layer sits far out on its tail is maximal depth conviction; a run with both layers near neutral is directionless chop the weight suppresses. Predicted positive RankIC at 15-900s; rho against the admitted w_wdi_abs parent (agree_max lower-bounds it) is the primary death channel. Warm-up null, never zero-filled.",
+  "max_abs_corr_vs_panel": 0.289,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.18916962822538533,
+    "is_t": 16.00180909638631,
+    "oos_mean_ic": 0.15650700597109618,
+    "oos_t": 31.578306818570738,
+    "retention": 0.82733685866648,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.5857234042553192,
+      "long_net_bps": -4.414276595744681,
+      "short_gross_bps": 1.9039787234042553,
+      "short_net_bps": -4.096021276595745,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.7456223358908778,
+      "long_net_bps": -4.254377664109122,
+      "short_gross_bps": 1.5587553282182438,
+      "short_net_bps": -4.441244671781757,
+      "n_long": 2346,
+      "n_short": 2346,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.7385561725758223,
+      "long_net_bps": -4.261443827424178,
+      "short_gross_bps": 1.438733447244767,
+      "short_net_bps": -4.561266552755233,
+      "n_long": 4682,
+      "n_short": 4682,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.16551622192301432,
+    "is_t": 15.773566827937369,
+    "oos_mean_ic": 0.11440995013564059,
+    "oos_t": 16.259689265676656,
+    "retention": 0.6912310395101664,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.4415106382978722,
+      "long_net_bps": -4.558489361702128,
+      "short_gross_bps": 1.6958936170212766,
+      "short_net_bps": -4.304106382978723,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.8777226027397262,
+      "long_net_bps": -4.122277397260274,
+      "short_gross_bps": 1.4641909246575344,
+      "short_net_bps": -4.535809075342465,
+      "n_long": 2336,
+      "n_short": 2336,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.8718899828767122,
+      "long_net_bps": -4.128110017123288,
+      "short_gross_bps": 1.3638377568493147,
+      "short_net_bps": -4.636162243150685,
+      "n_long": 4672,
+      "n_short": 4672,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": 0.13380952092750742,
+    "is_t": 13.138376760192926,
+    "oos_mean_ic": 0.08430728463345412,
+    "oos_t": 13.003455365143504,
+    "retention": 0.6300544538914267,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.9807021276595744,
+      "long_net_bps": -5.019297872340426,
+      "short_gross_bps": 2.658489361702128,
+      "short_net_bps": -3.341510638297872,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.7622570937231297,
+      "long_net_bps": -4.23774290627687,
+      "short_gross_bps": 1.7864230438521065,
+      "short_net_bps": -4.213576956147893,
+      "n_long": 2326,
+      "n_short": 2326,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.6491229578675837,
+      "long_net_bps": -4.350877042132416,
+      "short_gross_bps": 1.400803955288048,
+      "short_net_bps": -4.599196044711952,
+      "n_long": 4652,
+      "n_short": 4652,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": true,
+    "is_mean_ic": 0.06909392766086024,
+    "is_t": 14.541388507732405,
+    "oos_mean_ic": 0.0420782895903554,
+    "oos_t": 10.450411721200169,
+    "retention": 0.6090012684890623,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.40373333333333306,
+      "long_net_bps": -5.596266666666667,
+      "short_gross_bps": 4.1597333333333335,
+      "short_net_bps": -1.8402666666666665,
+      "n_long": 450,
+      "n_short": 450,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 4.004336598397151,
+      "long_net_bps": -1.9956634016028492,
+      "short_gross_bps": 1.4739447907390912,
+      "short_net_bps": -4.5260552092609085,
+      "n_long": 2246,
+      "n_short": 2246,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 3.6764692787177204,
+      "long_net_bps": -2.3235307212822796,
+      "short_gross_bps": 0.6848419412288516,
+      "short_net_bps": -5.315158058771148,
+      "n_long": 4492,
+      "n_short": 4492,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": true,
+    "is_mean_ic": 0.03943316686739268,
+    "is_t": 10.191325662782184,
+    "oos_mean_ic": 0.03308218784218991,
+    "oos_t": 5.915402821762875,
+    "retention": 0.8389432163396848,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 7.627341463414635,
+      "long_net_bps": 1.627341463414635,
+      "short_gross_bps": -1.7984146341463403,
+      "short_net_bps": -7.79841463414634,
+      "n_long": 410,
+      "n_short": 410,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 8.55124572545188,
+      "long_net_bps": 2.5512457254518797,
+      "short_gross_bps": -1.8353932584269665,
+      "short_net_bps": -7.835393258426967,
+      "n_long": 2047,
+      "n_short": 2047,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 9.025499633520644,
+      "long_net_bps": 3.025499633520644,
+      "short_gross_bps": -1.977774248717322,
+      "short_net_bps": -7.977774248717322,
+      "n_long": 4093,
+      "n_short": 4093,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fbi_lead_premiumlevel_quad_dur_x_volregime_abs",
+  "family": "R16D",
+  "mechanism": "Lens expansion of the strongest duration base, volatility-regime axis: the admitted premiumlevel duration base (trailing-300s SHARE of rows where the 15s deep-lead gap sign is shared by oir, ofi_15s and z_300(iopv_premium), signed by the lead and weighted by |lead15|; whose spread-z composite posted retention 1.84 in R15) weighted by |z_300(rv_300s)| -- the third of the three new fifth-layer lenses proved alive in R15B (the vol lens carried its five-layer xwin carrier at +0.1631). Realized variance is a pure magnitude axis, expected near-ORTHOGONAL to the book/premium construction of the base, so this lens maximizes construction distance from the spread-z axis while testing whether the duration regime carries differently under unusual volatility: a backed-extension coherence holding through stretched volatility is a regime surviving turbulence (costliest to maintain), and one holding through compressed volatility is quiet accumulation -- either non-routine vol state should concentrate the negative-sign reversion against the lead sign; vol-neutral windows carry near-zero weight. Predicted NEGATIVE RankIC at 15-900s; warm-up null, never zero-filled.",
+  "max_abs_corr_vs_panel": 0.317,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": -0.12933002215741068,
+    "is_t": -13.126104425808595,
+    "oos_mean_ic": -0.11018364768662399,
+    "oos_t": -31.557437096910235,
+    "retention": 0.8519572319605483,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -1.173018018018018,
+      "long_net_bps": -7.173018018018018,
+      "short_gross_bps": -1.9748423423423427,
+      "short_net_bps": -7.974842342342343,
+      "n_long": 444,
+      "n_short": 444,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -1.2616840671811165,
+      "long_net_bps": -7.2616840671811165,
+      "short_gross_bps": -1.331343622333182,
+      "short_net_bps": -7.331343622333182,
+      "n_long": 2203,
+      "n_short": 2203,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -1.095019322573312,
+      "long_net_bps": -7.095019322573312,
+      "short_gross_bps": -1.1083246192316436,
+      "short_net_bps": -7.108324619231643,
+      "n_long": 4399,
+      "n_short": 4399,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": -0.10398257293212469,
+    "is_t": -11.02027225074318,
+    "oos_mean_ic": -0.07983239313307391,
+    "oos_t": -12.160474746119792,
+    "retention": 0.7677478146764558,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -1.0822045454545455,
+      "long_net_bps": -7.0822045454545455,
+      "short_gross_bps": -1.9992500000000002,
+      "short_net_bps": -7.99925,
+      "n_long": 440,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -1.1749225865209474,
+      "long_net_bps": -7.174922586520948,
+      "short_gross_bps": -1.3695173041894355,
+      "short_net_bps": -7.3695173041894355,
+      "n_long": 2196,
+      "n_short": 2196,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -1.0865276828434725,
+      "long_net_bps": -7.086527682843473,
+      "short_gross_bps": -1.1957051720209615,
+      "short_net_bps": -7.195705172020961,
+      "n_long": 4389,
+      "n_short": 4389,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": -0.08634239834910822,
+    "is_t": -11.398469601937375,
+    "oos_mean_ic": -0.06750771156331921,
+    "oos_t": -10.516695585291865,
+    "retention": 0.7818605094841735,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.34659090909090917,
+      "long_net_bps": -6.346590909090909,
+      "short_gross_bps": -2.529431818181818,
+      "short_net_bps": -8.529431818181818,
+      "n_long": 440,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -1.4197621225983532,
+      "long_net_bps": -7.419762122598353,
+      "short_gross_bps": -1.5182479414455627,
+      "short_net_bps": -7.518247941445563,
+      "n_long": 2186,
+      "n_short": 2186,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -1.2668368047608145,
+      "long_net_bps": -7.266836804760814,
+      "short_gross_bps": -1.4535019455252918,
+      "short_net_bps": -7.453501945525292,
+      "n_long": 4369,
+      "n_short": 4369,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": true,
+    "is_mean_ic": -0.0432682422943035,
+    "is_t": -9.569230845776545,
+    "oos_mean_ic": -0.0345927334404835,
+    "oos_t": -7.422380789222992,
+    "retention": 0.7994947704413179,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.409344262295082,
+      "long_net_bps": -2.590655737704918,
+      "short_gross_bps": -1.8756674473067918,
+      "short_net_bps": -7.875667447306792,
+      "n_long": 427,
+      "n_short": 427,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.8723314339981008,
+      "long_net_bps": -6.8723314339981005,
+      "short_gross_bps": -1.3380199430199422,
+      "short_net_bps": -7.338019943019942,
+      "n_long": 2106,
+      "n_short": 2106,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -1.3566737942504161,
+      "long_net_bps": -7.356673794250416,
+      "short_gross_bps": -0.8070420527441197,
+      "short_net_bps": -6.807042052744119,
+      "n_long": 4209,
+      "n_short": 4209,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": -0.025854723708642762,
+    "is_t": -8.252530855987189,
+    "oos_mean_ic": -0.025351370742524547,
+    "oos_t": -6.483948151485721,
+    "retention": 0.9805314892632191,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -6.737105943152455,
+      "long_net_bps": -12.737105943152455,
+      "short_gross_bps": -4.362248062015506,
+      "short_net_bps": -10.362248062015507,
+      "n_long": 387,
+      "n_short": 387,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -3.690010493179434,
+      "long_net_bps": -9.690010493179434,
+      "short_gross_bps": -0.30672612801678795,
+      "short_net_bps": -6.306726128016788,
+      "n_long": 1906,
+      "n_short": 1906,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -2.441648726699923,
+      "long_net_bps": -8.441648726699924,
+      "short_gross_bps": -0.6453688632186919,
+      "short_net_bps": -6.645368863218692,
+      "n_long": 3809,
+      "n_short": 3809,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "five_one_odd_consensus_dur_premiumlevel_w_agree_max_abs",
+  "family": "R16D",
+  "mechanism": "Belief-weighting law port onto the premiumlevel-LENS carrier: the admitted five-layer one-odd consensus duration with z_300(iopv_premium) as the fifth lens (R14 admission at +0.1639, t 25.0; its spread-z composite was the t 23.40 R15 admission) weighted by the MAX conviction magnitude among the four AGREEING layers -- the agree_max_abs functional the R15 law established as the winner wherever an explicit dissent structure exists (double patricide at rho 0.9989/0.9984 on the velocity-lens carrier, whose agree_max form posted +0.1530, t 31.0). The touch layer enters the max by migration extremeness (z-of-z-velocity) per the admitted convention, so the weight is a belief magnitude, never a raw velocity magnitude; the premium-LEVEL lens contributes its slow gap-state magnitude to the agreeing quartet. Where the unweighted carrier counts concession episodes, the agree_max weight asks how stretched the quartet's DOMINANT conviction axis is while the concession unfolds: a supermajority whose agreeing bloc carries one axis far out on the tail, with the stretched gap state resident in the quartet, should resolve the lone dissenter's concession most decisively. Predicted POSITIVE RankIC at 15-300s in the consensus direction; rows outside a clean one-odd state carry exact zero; dedup rho against the unweighted lens parent is the primary death channel.",
+  "max_abs_corr_vs_panel": 0.498,
+  "panel_corr_factor": "microprice_dev",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.23893386149972598,
+    "is_t": 27.496032215311143,
+    "oos_mean_ic": 0.17085588777970198,
+    "oos_t": 27.423227855695664,
+    "retention": 0.7150760746395836,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.463021739130435,
+      "long_net_bps": -2.536978260869565,
+      "short_gross_bps": 2.722369565217391,
+      "short_net_bps": -3.277630434782609,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.756228222996516,
+      "long_net_bps": -3.243771777003484,
+      "short_gross_bps": 2.648462543554006,
+      "short_net_bps": -3.351537456445994,
+      "n_long": 2296,
+      "n_short": 2296,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.422264891992145,
+      "long_net_bps": -3.577735108007855,
+      "short_gross_bps": 2.2646999781802317,
+      "short_net_bps": -3.7353000218197683,
+      "n_long": 4583,
+      "n_short": 4583,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.22476551753281693,
+    "is_t": 12.59701218800557,
+    "oos_mean_ic": 0.13291838470832762,
+    "oos_t": 24.271379326457502,
+    "retention": 0.5913646637942177,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 4.651173913043478,
+      "long_net_bps": -1.3488260869565218,
+      "short_gross_bps": 2.8678913043478262,
+      "short_net_bps": -3.1321086956521738,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.356523830345431,
+      "long_net_bps": -2.643476169654569,
+      "short_gross_bps": 2.653191954525579,
+      "short_net_bps": -3.346808045474421,
+      "n_long": 2287,
+      "n_short": 2287,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.7608156571178655,
+      "long_net_bps": -3.2391843428821345,
+      "short_gross_bps": 2.419374589984693,
+      "short_net_bps": -3.580625410015307,
+      "n_long": 4573,
+      "n_short": 4573,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.19676739658725026,
+    "is_t": 7.650494426082471,
+    "oos_mean_ic": 0.0927870122507373,
+    "oos_t": 14.96771858275618,
+    "retention": 0.4715568425462896,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 5.6759130434782605,
+      "long_net_bps": -0.32408695652173947,
+      "short_gross_bps": 2.1936521739130432,
+      "short_net_bps": -3.8063478260869568,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.4643829600351337,
+      "long_net_bps": -2.5356170399648663,
+      "short_gross_bps": 2.1655335968379448,
+      "short_net_bps": -3.8344664031620552,
+      "n_long": 2277,
+      "n_short": 2277,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.892185372282012,
+      "long_net_bps": -3.107814627717988,
+      "short_gross_bps": 2.273386777948605,
+      "short_net_bps": -3.726613222051395,
+      "n_long": 4553,
+      "n_short": 4553,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.11392356517274722,
+    "is_t": 5.745448529183797,
+    "oos_mean_ic": 0.04270040495271664,
+    "oos_t": 8.26681717792967,
+    "retention": 0.37481626288615677,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 5.85290909090909,
+      "long_net_bps": -0.1470909090909096,
+      "short_gross_bps": 0.7076590909090902,
+      "short_net_bps": -5.2923409090909095,
+      "n_long": 440,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 4.694624487938097,
+      "long_net_bps": -1.3053755120619028,
+      "short_gross_bps": -0.31263541192535305,
+      "short_net_bps": -6.312635411925353,
+      "n_long": 2197,
+      "n_short": 2197,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 3.99036421579786,
+      "long_net_bps": -2.00963578420214,
+      "short_gross_bps": 0.657496016389711,
+      "short_net_bps": -5.342503983610289,
+      "n_long": 4393,
+      "n_short": 4393,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.06920728826774662,
+    "is_t": 5.703061602485066,
+    "oos_mean_ic": 0.023927457892300934,
+    "oos_t": 4.675247804504114,
+    "retention": 0.3457360993502774,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -1.9330249999999998,
+      "long_net_bps": -7.933025,
+      "short_gross_bps": 3.746175,
+      "short_net_bps": -2.253825,
+      "n_long": 400,
+      "n_short": 400,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.1292238357536304,
+      "long_net_bps": -3.8707761642463696,
+      "short_gross_bps": 1.0033650475713567,
+      "short_net_bps": -4.996634952428643,
+      "n_long": 1997,
+      "n_short": 1997,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.70648384673178,
+      "long_net_bps": -3.29351615326822,
+      "short_gross_bps": 1.3014675682444272,
+      "short_net_bps": -4.698532431755573,
+      "n_long": 3993,
+      "n_short": 3993,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "five_one_odd_consensus_dur_ltshare",
+  "family": "R16B",
+  "mechanism": "Alternative fifth lens -- large-trade participation regime: the exact one-of-five-dissent configuration of the admitted five_one_odd_consensus_dur with z_300(large_trade_share_60s) replacing z_300(iopv_velocity). large_trade_share is UNSIGNED regime: the fraction of volume currently consumed by large prints, stretched-vs-compressed against its own trailing-300s norm, with no direction of its own. It is the participation INTENSITY cousin of the R15B avg_trade_size lens (round's highest IC +0.1662): size-per-print vs share-of-volume-in-prints -- two distinct participation coordinates. Plugging a pure participation-state vote into the fifth slot extends the R15B finding that the supermajority aggregate survives -- and even thrives on -- regime votes in the dissent position; a participation regime out of step with four agreeing directional lenses marks the quiet-vs-block rotation states. Predicted POSITIVE RankIC at 15-300s if the participation axis adds; dedup vs the parent and the tradesize sibling is the primary death channel. Warm-up null, exact zero outside one-odd rows.",
+  "max_abs_corr_vs_panel": 0.514,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.22371944353264525,
+    "is_t": 30.23995118422976,
+    "oos_mean_ic": 0.17167945273050866,
+    "oos_t": 24.404614477382324,
+    "retention": 0.7673872687129991,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.3819736842105264,
+      "long_net_bps": -3.6180263157894736,
+      "short_gross_bps": 1.0644315992292872,
+      "short_net_bps": -4.935568400770713,
+      "n_long": 532,
+      "n_short": 519,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.0216903572800615,
+      "long_net_bps": -3.9783096427199385,
+      "short_gross_bps": 1.835728038507822,
+      "short_net_bps": -4.164271961492178,
+      "n_long": 2603,
+      "n_short": 2493,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.9633368113522536,
+      "long_net_bps": -4.036663188647746,
+      "short_gross_bps": 2.025830891586438,
+      "short_net_bps": -3.974169108413562,
+      "n_long": 4792,
+      "n_short": 4778,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.21262835716224718,
+    "is_t": 13.095544535001364,
+    "oos_mean_ic": 0.1266292522914215,
+    "oos_t": 19.38856199240297,
+    "retention": 0.5955426358996716,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 4.002800751879699,
+      "long_net_bps": -1.9971992481203014,
+      "short_gross_bps": 0.37121387283236995,
+      "short_net_bps": -5.62878612716763,
+      "n_long": 532,
+      "n_short": 519,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.360504234026174,
+      "long_net_bps": -3.639495765973826,
+      "short_gross_bps": 1.6106741573033707,
+      "short_net_bps": -4.389325842696629,
+      "n_long": 2598,
+      "n_short": 2492,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.0089636439615544,
+      "long_net_bps": -3.9910363560384456,
+      "short_gross_bps": 2.07989109947644,
+      "short_net_bps": -3.92010890052356,
+      "n_long": 4786,
+      "n_short": 4775,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.18877463860785904,
+    "is_t": 6.906844436687658,
+    "oos_mean_ic": 0.09236626553652265,
+    "oos_t": 14.94906222942898,
+    "retention": 0.48929382790870973,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 5.851450094161959,
+      "long_net_bps": -0.14854990583804106,
+      "short_gross_bps": 0.1595375722543353,
+      "short_net_bps": -5.840462427745665,
+      "n_long": 531,
+      "n_short": 519,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.826311128224875,
+      "long_net_bps": -3.173688871775125,
+      "short_gross_bps": 1.7287499999999998,
+      "short_net_bps": -4.27125,
+      "n_long": 2597,
+      "n_short": 2504,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.1935971524288105,
+      "long_net_bps": -3.8064028475711895,
+      "short_gross_bps": 2.243807095814744,
+      "short_net_bps": -3.756192904185256,
+      "n_long": 4776,
+      "n_short": 4707,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.10520191956898946,
+    "is_t": 4.785177301820631,
+    "oos_mean_ic": 0.04060980851021767,
+    "oos_t": 4.387477003433884,
+    "retention": 0.38601775211512673,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 6.598560460652592,
+      "long_net_bps": 0.5985604606525916,
+      "short_gross_bps": -4.044234592445329,
+      "short_net_bps": -10.044234592445328,
+      "n_long": 521,
+      "n_short": 503,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.1620583333333334,
+      "long_net_bps": -2.8379416666666666,
+      "short_gross_bps": 0.16053033517182913,
+      "short_net_bps": -5.8394696648281705,
+      "n_long": 2400,
+      "n_short": 2357,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.6966487068965517,
+      "long_net_bps": -4.303351293103448,
+      "short_gross_bps": 1.6509383907037931,
+      "short_net_bps": -4.349061609296207,
+      "n_long": 4640,
+      "n_short": 4561,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.06485618182105596,
+    "is_t": 5.208663091525014,
+    "oos_mean_ic": 0.028339217352071077,
+    "oos_t": 3.8074115922202836,
+    "retention": 0.4369547598448137,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 8.082258726899385,
+      "long_net_bps": 2.0822587268993846,
+      "short_gross_bps": -2.824378947368425,
+      "short_net_bps": -8.824378947368425,
+      "n_long": 487,
+      "n_short": 475,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.0680886302596244,
+      "long_net_bps": -2.9319113697403756,
+      "short_gross_bps": -0.16872292418772616,
+      "short_net_bps": -6.168722924187726,
+      "n_long": 2234,
+      "n_short": 2216,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.8310578747628069,
+      "long_net_bps": -5.168942125237193,
+      "short_gross_bps": 2.756102099236641,
+      "short_net_bps": -3.243897900763359,
+      "n_long": 4216,
+      "n_short": 4192,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "oir_fbi_zvel_agree_spell_w_spreadz_abs",
+  "family": "R16A",
+  "mechanism": "Liquidity-state belief weight on the R15 champion spell-age carrier: the number of consecutive 3s rows the touch (oir) and deep (full-book) z-velocities have pointed the same way WITHOUT INTERRUPTION right now, signed by the touch velocity and weighted by |z_300(quoted_spread_ticks)| instead of |z_300(oir)|; zero outside an active agreement episode; warm-up null. The champion spell (w_oir_abs, +0.1519@15s, t 33.75) and the admitted spread-z meanrun composite are the two live ends of the lineage; this composes them. A two-layer coherence actively lengthening under an UNUSUAL spread state is non-routine conviction: wide quotes mark a quoter holding the tilted book while paying adverse selection, tight quotes mark urgency to trade through it, and each additional unbroken row under that state adds fresh evidence. Predicted POSITIVE RankIC at 15-900s; rho against the w_oir_abs spell champion and the spread-z meanrun parent is the primary death channel.",
+  "max_abs_corr_vs_panel": 0.192,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "30",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.08564323657627149,
+    "is_t": 6.345851308012285,
+    "oos_mean_ic": 0.13029829924042538,
+    "oos_t": 18.579115726364982,
+    "retention": 1.5214079295612017,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.5817857142857144,
+      "long_net_bps": -4.418214285714286,
+      "short_gross_bps": 1.5936708860759492,
+      "short_net_bps": -4.406329113924051,
+      "n_long": 476,
+      "n_short": 474,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.6325455315544262,
+      "long_net_bps": -4.367454468445574,
+      "short_gross_bps": 1.2623115368596416,
+      "short_net_bps": -4.737688463140358,
+      "n_long": 2361,
+      "n_short": 2401,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.5703633291085761,
+      "long_net_bps": -4.429636670891424,
+      "short_gross_bps": 1.2742047377326562,
+      "short_net_bps": -4.725795262267344,
+      "n_long": 4734,
+      "n_short": 4728,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.06912263343073717,
+    "is_t": 5.5235563426791705,
+    "oos_mean_ic": 0.10337889519919433,
+    "oos_t": 23.758839245953315,
+    "retention": 1.495586757451637,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.8769811320754717,
+      "long_net_bps": -3.1230188679245283,
+      "short_gross_bps": 1.2797679324894513,
+      "short_net_bps": -4.7202320675105485,
+      "n_long": 477,
+      "n_short": 474,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.086286315789474,
+      "long_net_bps": -3.913713684210526,
+      "short_gross_bps": 1.0516416666666664,
+      "short_net_bps": -4.948358333333333,
+      "n_long": 2375,
+      "n_short": 2400,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.918144700655807,
+      "long_net_bps": -4.081855299344193,
+      "short_gross_bps": 1.1788478676002545,
+      "short_net_bps": -4.821152132399746,
+      "n_long": 4727,
+      "n_short": 4713,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": 0.0486773087206774,
+    "is_t": 3.648290836495686,
+    "oos_mean_ic": 0.06972201491546984,
+    "oos_t": 12.042053483358362,
+    "retention": 1.4323309309385248,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.951754756871036,
+      "long_net_bps": -3.048245243128964,
+      "short_gross_bps": 1.0362236286919833,
+      "short_net_bps": -4.9637763713080165,
+      "n_long": 473,
+      "n_short": 474,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.5169890202702705,
+      "long_net_bps": -3.4830109797297295,
+      "short_gross_bps": 0.760137902214793,
+      "short_net_bps": -5.239862097785207,
+      "n_long": 2368,
+      "n_short": 2393,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.97665037194474,
+      "long_net_bps": -4.02334962805526,
+      "short_gross_bps": 0.9404273867743991,
+      "short_net_bps": -5.059572613225601,
+      "n_long": 4705,
+      "n_short": 4703,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.01851680338188082,
+    "is_t": 3.023698321226169,
+    "oos_mean_ic": 0.025220024285795,
+    "oos_t": 4.9353252462428046,
+    "retention": 1.3620074569930065,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.8349118942731288,
+      "long_net_bps": -4.165088105726872,
+      "short_gross_bps": -0.061089324618737006,
+      "short_net_bps": -6.061089324618737,
+      "n_long": 454,
+      "n_short": 459,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.5274923680767554,
+      "long_net_bps": -2.4725076319232446,
+      "short_gross_bps": -1.215288928098808,
+      "short_net_bps": -7.215288928098808,
+      "n_long": 2293,
+      "n_short": 2267,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.721098925202896,
+      "long_net_bps": -3.278901074797104,
+      "short_gross_bps": -0.8531254147312541,
+      "short_net_bps": -6.853125414731254,
+      "n_long": 4559,
+      "n_short": 4521,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.012787307841520415,
+    "is_t": 3.2517316571812858,
+    "oos_mean_ic": 0.022630965687897943,
+    "oos_t": 5.590378667608297,
+    "retention": 1.7697990826822163,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.45980676328502373,
+      "long_net_bps": -6.459806763285024,
+      "short_gross_bps": 1.461265206812652,
+      "short_net_bps": -4.5387347931873485,
+      "n_long": 414,
+      "n_short": 411,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.078835091083414,
+      "long_net_bps": -2.921164908916586,
+      "short_gross_bps": 0.2692017416545724,
+      "short_net_bps": -5.730798258345428,
+      "n_long": 2086,
+      "n_short": 2067,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.332256818730388,
+      "long_net_bps": -3.667743181269612,
+      "short_gross_bps": 1.3390002420721376,
+      "short_net_bps": -4.660999757927862,
+      "n_long": 4143,
+      "n_short": 4131,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "odd_wdi_quad_dur_ntrades_gate",
+  "family": "R16B",
+  "mechanism": "Depth odd-man read during a print flurry: the admitted odd_wdi_quad_dur (trailing-300s share of rows where resting oir, live ofi_15s and touch-conc z-velocity all agree while the deep 5-level wdi ALONE dissents, signed by the odd depth direction) emitted ONLY while z_300(n_trades_60s) >= 1.0 right now; rows outside the activity-tempo regime are exactly zero. Form (b) lens-as-gate, NEW carrier x NEW lens pair no prior round touched. The odd-wdi dissent is the iceberg hypothesis: quiet informed placement below the visible consensus. Gating it by ELEVATED print counts separates the two microstructure stories: deep dissent during a trade flurry is the lone queue absorbing active consumption and holding -- informed interest being paid to wait -- while deep dissent on a dead tape may be a stale wall nobody has tested. The 1.0sigma one-sided threshold keeps the joint state above the |mean IC| >= 0.03 floor on the already-sparse odd-man carrier. Predicted POSITIVE RankIC at 15-900s signed by the odd depth layer; gate sparsity under the floor is the primary death channel. Warm-up null, exact zero outside flurry-regime rows.",
+  "max_abs_corr_vs_panel": 0.281,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.12398936709558987,
+    "is_t": 19.55757847724058,
+    "oos_mean_ic": 0.0984826231405286,
+    "oos_t": 21.90644259346313,
+    "retention": 0.7942828118850159,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.6569430051813472,
+      "long_net_bps": -4.343056994818653,
+      "short_gross_bps": 1.479494584837545,
+      "short_net_bps": -4.5205054151624555,
+      "n_long": 579,
+      "n_short": 554,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.3963825530212084,
+      "long_net_bps": -4.603617446978792,
+      "short_gross_bps": 1.4552604577742703,
+      "short_net_bps": -4.54473954222573,
+      "n_long": 2499,
+      "n_short": 2534,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.3558463689010184,
+      "long_net_bps": -5.644153631098981,
+      "short_gross_bps": 0.7716522357964655,
+      "short_net_bps": -5.2283477642035345,
+      "n_long": 30046,
+      "n_short": 8431,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.11531513870798585,
+    "is_t": 9.154265537425562,
+    "oos_mean_ic": 0.07413809264023094,
+    "oos_t": 13.081216285283148,
+    "retention": 0.6429172567530086,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.5592214532871975,
+      "long_net_bps": -4.440778546712803,
+      "short_gross_bps": 1.6124181818181818,
+      "short_net_bps": -4.387581818181818,
+      "n_long": 578,
+      "n_short": 550,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.9627286761868005,
+      "long_net_bps": -5.0372713238132,
+      "short_gross_bps": 1.7246336633663364,
+      "short_net_bps": -4.275366336633663,
+      "n_long": 2591,
+      "n_short": 2525,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.4787629244213194,
+      "long_net_bps": -5.52123707557868,
+      "short_gross_bps": 0.801455733808675,
+      "short_net_bps": -5.198544266191325,
+      "n_long": 29982,
+      "n_short": 8415,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": 0.10151832930703768,
+    "is_t": 6.904014098752159,
+    "oos_mean_ic": 0.05964731564339705,
+    "oos_t": 8.382520448421309,
+    "retention": 0.587552179498506,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.529894366197183,
+      "long_net_bps": -4.470105633802817,
+      "short_gross_bps": 2.605218181818182,
+      "short_net_bps": -3.394781818181818,
+      "n_long": 568,
+      "n_short": 550,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.7561962000775496,
+      "long_net_bps": -5.243803799922451,
+      "short_gross_bps": 2.655774424146148,
+      "short_net_bps": -3.344225575853852,
+      "n_long": 2579,
+      "n_short": 2518,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.7699966494672652,
+      "long_net_bps": -5.230003350532735,
+      "short_gross_bps": 1.0157144563918756,
+      "short_net_bps": -4.984285543608125,
+      "n_long": 29846,
+      "n_short": 8370,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.0679171415385886,
+    "is_t": 6.08639199573873,
+    "oos_mean_ic": 0.03277111934159832,
+    "oos_t": 3.6602654919034054,
+    "retention": 0.4825161748448835,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.787779690189328,
+      "long_net_bps": -4.212220309810672,
+      "short_gross_bps": 0.23383057090239417,
+      "short_net_bps": -5.766169429097606,
+      "n_long": 581,
+      "n_short": 543,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -1.0510243902439025,
+      "long_net_bps": -7.051024390243903,
+      "short_gross_bps": 4.8517860016090095,
+      "short_net_bps": -1.1482139983909905,
+      "n_long": 2460,
+      "n_short": 2486,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.7271371989860589,
+      "long_net_bps": -4.272862801013941,
+      "short_gross_bps": 2.397550393313668,
+      "short_net_bps": -3.602449606686332,
+      "n_long": 25248,
+      "n_short": 8136,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.05258557908784798,
+    "is_t": 7.3746061217874574,
+    "oos_mean_ic": 0.028407581651063753,
+    "oos_t": 1.6881882435771804,
+    "retention": 0.5402161988861405,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.680057142857143,
+      "long_net_bps": -3.319942857142857,
+      "short_gross_bps": -5.3143283582089555,
+      "short_net_bps": -11.314328358208956,
+      "n_long": 525,
+      "n_short": 536,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.8447053571428564,
+      "long_net_bps": -6.844705357142857,
+      "short_gross_bps": 2.264615740740741,
+      "short_net_bps": -3.735384259259259,
+      "n_long": 2240,
+      "n_short": 2160,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 4.524114615149664,
+      "long_net_bps": -1.4758853848503364,
+      "short_gross_bps": 2.5829049440043708,
+      "short_net_bps": -3.4170950559956292,
+      "n_long": 26192,
+      "n_short": 7322,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "odd_wdi_quad_dur_w_agree_max_abs_x_spreadz_abs",
+  "family": "R16D",
+  "mechanism": "Double-belief composite on the deep odd-man carrier: the odd_wdi dissent duration (trailing-300s share of rows where resting oir, live ofi_15s and executable touch-conc z-velocity all agree while deep wdi ALONE dissents, signed by the odd depth layer) weighted by the MAX |z_300| of the agreeing visible trio AND further multiplied by |z_300(quoted_spread_ticks)| -- composing the two belief axes the R15 law left separate on this carrier: conviction-concentration of the OPPOSING visible bloc (agree_max, the functional that wins wherever a dissent structure exists) and liquidity-state rarity (spread-z, the only live weighting axis, ret 1.16-1.84 across the R14/R15 composites). The revealed odd-cell regularity is that committed lone dissent continues in ITS OWN direction (the minority-conviction sibling hit +0.2064, the R14 IC champion): iceberg-scale deep dissent facing a conviction-concentrated visible consensus UNDER a non-routine spread backdrop is the most decisive absorption environment the continuation can resolve. Predicted POSITIVE RankIC signed by the odd wdi at 15-900s; warm-up null, exact zero outside odd rows; double-product sparsity under the |mean IC| >= 0.03 floor is the primary death channel.",
+  "max_abs_corr_vs_panel": 0.385,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.09969886512690689,
+    "is_t": 7.5428764679940645,
+    "oos_mean_ic": 0.15407792716019747,
+    "oos_t": 21.88412416057342,
+    "retention": 1.5454331096354144,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.4340652173913044,
+      "long_net_bps": -5.565934782608696,
+      "short_gross_bps": 1.1460434782608695,
+      "short_net_bps": -4.85395652173913,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.1689764808362368,
+      "long_net_bps": -4.831023519163763,
+      "short_gross_bps": 1.2945818815331012,
+      "short_net_bps": -4.705418118466898,
+      "n_long": 2296,
+      "n_short": 2296,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.4381810250817886,
+      "long_net_bps": -4.561818974918212,
+      "short_gross_bps": 1.433526717557252,
+      "short_net_bps": -4.5664732824427485,
+      "n_long": 4585,
+      "n_short": 4585,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.08274426445140246,
+    "is_t": 10.985289116502413,
+    "oos_mean_ic": 0.11255384386293195,
+    "oos_t": 12.457898409061402,
+    "retention": 1.3602615795689057,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.37823913043478247,
+      "long_net_bps": -5.621760869565217,
+      "short_gross_bps": 1.0632608695652175,
+      "short_net_bps": -4.936739130434782,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.2255395369156836,
+      "long_net_bps": -4.774460463084316,
+      "short_gross_bps": 1.2731061598951507,
+      "short_net_bps": -4.726893840104849,
+      "n_long": 2289,
+      "n_short": 2289,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.4941333333333335,
+      "long_net_bps": -4.505866666666666,
+      "short_gross_bps": 1.5076284153005464,
+      "short_net_bps": -4.492371584699454,
+      "n_long": 4575,
+      "n_short": 4575,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": 0.06285533600128723,
+    "is_t": 10.480925225839284,
+    "oos_mean_ic": 0.08970337190463891,
+    "oos_t": 11.40360448290311,
+    "retention": 1.4271401222451798,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.2776086956521737,
+      "long_net_bps": -5.722391304347826,
+      "short_gross_bps": -0.5513478260869564,
+      "short_net_bps": -6.551347826086957,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.2956033347959635,
+      "long_net_bps": -4.704396665204037,
+      "short_gross_bps": 0.9843922773146117,
+      "short_net_bps": -5.015607722685388,
+      "n_long": 2279,
+      "n_short": 2279,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.551958287596048,
+      "long_net_bps": -4.448041712403952,
+      "short_gross_bps": 1.4443885839736557,
+      "short_net_bps": -4.555611416026345,
+      "n_long": 4555,
+      "n_short": 4555,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.028246194260733354,
+    "is_t": 4.218164437317533,
+    "oos_mean_ic": 0.03570260868979676,
+    "oos_t": 2.9239399824527084,
+    "retention": 1.2639794359634846,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -2.229931972789115,
+      "long_net_bps": -8.229931972789116,
+      "short_gross_bps": -0.801519274376417,
+      "short_net_bps": -6.8015192743764175,
+      "n_long": 441,
+      "n_short": 441,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -1.6981082310140971,
+      "long_net_bps": -7.698108231014097,
+      "short_gross_bps": 3.580104592996817,
+      "short_net_bps": -2.419895407003183,
+      "n_long": 2199,
+      "n_short": 2199,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.6069169510807738,
+      "long_net_bps": -6.606916951080774,
+      "short_gross_bps": 2.3281342434584755,
+      "short_net_bps": -3.6718657565415245,
+      "n_long": 4395,
+      "n_short": 4395,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.01525293537396013,
+    "is_t": 1.747119508982038,
+    "oos_mean_ic": 0.01241637582692609,
+    "oos_t": 1.5015663933666095,
+    "retention": 0.8140318910760859,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -8.565187032418951,
+      "long_net_bps": -14.565187032418951,
+      "short_gross_bps": 0.08800498753117234,
+      "short_net_bps": -5.911995012468828,
+      "n_long": 401,
+      "n_short": 401,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -10.38869434717359,
+      "long_net_bps": -16.38869434717359,
+      "short_gross_bps": 8.179149574787393,
+      "short_net_bps": 2.1791495747873935,
+      "n_long": 1999,
+      "n_short": 1999,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -7.168535669586983,
+      "long_net_bps": -13.168535669586984,
+      "short_gross_bps": 4.204831038798497,
+      "short_net_bps": -1.7951689612015027,
+      "n_long": 3995,
+      "n_short": 3995,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "five_one_odd_consensus_dur_tradegap",
+  "family": "R16B",
+  "mechanism": "Alternative fifth lens -- trade-timing void regime: the exact one-of-five-dissent configuration of the admitted five_one_odd_consensus_dur with z_300(trade_gap_ms) replacing z_300(iopv_velocity). trade_gap measures ms since the LAST print: it is the ABSENCE of trading rather than a property of trades -- a timing/attention regime lens none of the R15B trio (taker imbalance, trade size, volatility) covered. High-z rows are tape-quiet states relative to the trailing-300s norm, low-z rows are print flurries; the z-sign carries no price direction of its own. A trade-timing state out of step with four agreeing directional lenses isolates the silence-vs-frenzy rotation: book consensus building while the tape goes quiet is resting interest not yet expressed in prints. R15B proved the fifth-slot universe is far from saturated (three new lenses, zero screen deaths). Predicted POSITIVE RankIC at 15-300s if the timing axis adds; dedup vs the parent is the primary death channel. Warm-up null, exact zero outside one-odd rows.",
+  "max_abs_corr_vs_panel": 0.51,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.2311075916181005,
+    "is_t": 29.190930670163674,
+    "oos_mean_ic": 0.1606967662934692,
+    "oos_t": 21.63910173783725,
+    "retention": 0.695333135395295,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.501318897637795,
+      "long_net_bps": -3.498681102362205,
+      "short_gross_bps": 1.0704882459312839,
+      "short_net_bps": -4.9295117540687166,
+      "n_long": 508,
+      "n_short": 553,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.607547398144413,
+      "long_net_bps": -3.392452601855587,
+      "short_gross_bps": 1.211796502384738,
+      "short_net_bps": -4.788203497615262,
+      "n_long": 2479,
+      "n_short": 2516,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.249710934227063,
+      "long_net_bps": -3.750289065772937,
+      "short_gross_bps": 1.3497569444444446,
+      "short_net_bps": -4.650243055555555,
+      "n_long": 4774,
+      "n_short": 4896,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.21568188185647927,
+    "is_t": 13.076906992351875,
+    "oos_mean_ic": 0.12467666928649165,
+    "oos_t": 13.753379869108157,
+    "retention": 0.5780581484793191,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.7737574552683903,
+      "long_net_bps": -3.2262425447316097,
+      "short_gross_bps": 1.023110307414105,
+      "short_net_bps": -4.976889692585895,
+      "n_long": 503,
+      "n_short": 553,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.9569090170593015,
+      "long_net_bps": -3.0430909829406985,
+      "short_gross_bps": 1.3219299641862317,
+      "short_net_bps": -4.678070035813768,
+      "n_long": 2462,
+      "n_short": 2513,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.550810585538654,
+      "long_net_bps": -3.449189414461346,
+      "short_gross_bps": 1.4480045492142266,
+      "short_net_bps": -4.551995450785773,
+      "n_long": 4799,
+      "n_short": 4836,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.18802069288202894,
+    "is_t": 7.541655499116865,
+    "oos_mean_ic": 0.08845963470293178,
+    "oos_t": 10.718486256543647,
+    "retention": 0.4704781869856984,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.9304646840148694,
+      "long_net_bps": -2.0695353159851306,
+      "short_gross_bps": 1.1311775362318839,
+      "short_net_bps": -4.868822463768116,
+      "n_long": 538,
+      "n_short": 552,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.2170920245398777,
+      "long_net_bps": -2.7829079754601223,
+      "short_gross_bps": 1.1071819960861058,
+      "short_net_bps": -4.892818003913894,
+      "n_long": 2445,
+      "n_short": 2555,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.729769409773641,
+      "long_net_bps": -3.270230590226359,
+      "short_gross_bps": 1.2728685426291475,
+      "short_net_bps": -4.727131457370852,
+      "n_long": 4727,
+      "n_short": 4762,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.1087884908321668,
+    "is_t": 5.7225144046375345,
+    "oos_mean_ic": 0.04014204594092599,
+    "oos_t": 4.557520452681243,
+    "retention": 0.3689916611018627,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 5.832461538461539,
+      "long_net_bps": -0.1675384615384612,
+      "short_gross_bps": -0.5501457194899815,
+      "short_net_bps": -6.550145719489981,
+      "n_long": 520,
+      "n_short": 549,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 4.08275590551181,
+      "long_net_bps": -1.9172440944881899,
+      "short_gross_bps": 0.20371255060728768,
+      "short_net_bps": -5.796287449392712,
+      "n_long": 2413,
+      "n_short": 2470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 3.68578924544666,
+      "long_net_bps": -2.31421075455334,
+      "short_gross_bps": -0.058388935810810894,
+      "short_net_bps": -6.058388935810811,
+      "n_long": 4612,
+      "n_short": 4736,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.06888250890148742,
+    "is_t": 6.238810481924333,
+    "oos_mean_ic": 0.02508716869925708,
+    "oos_t": 3.7362800925115076,
+    "retention": 0.36420230765890926,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -3.708571428571428,
+      "long_net_bps": -9.708571428571428,
+      "short_gross_bps": 4.542283464566929,
+      "short_net_bps": -1.4577165354330708,
+      "n_long": 462,
+      "n_short": 508,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.1553455019556713,
+      "long_net_bps": -3.8446544980443287,
+      "short_gross_bps": 2.173128694861301,
+      "short_net_bps": -3.826871305138699,
+      "n_long": 2301,
+      "n_short": 2199,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.4781984334203657,
+      "long_net_bps": -3.5218015665796343,
+      "short_gross_bps": 1.1473431210040264,
+      "short_net_bps": -4.852656878995973,
+      "n_long": 4213,
+      "n_short": 4223,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "five_one_odd_consensus_dur_ntrades",
+  "family": "R16B",
+  "mechanism": "Alternative fifth lens -- trade-count tempo regime: the exact one-of-five-dissent configuration of the admitted five_one_odd_consensus_dur with z_300(n_trades_60s) replacing z_300(iopv_velocity). n_trades counts MATCHES per window: a pure participation-TEMPO regime lens, directionless by construction (many trades vs few trades says nothing about sign). Standalone trade-count z-factors died in R2 (granularity stats 0/6), but R15B proved standalone-dead granularity columns revive as fifth-layer lenses -- avg_trade_size, another dead standalone granularity stat, became the round's highest IC (+0.1662) in exactly this slot. Tempo is the third coordinate of the granularity triad (size, share, count): a print-count tempo out of step with four agreeing directional lenses marks the churn-vs-drought rotation no flow lens sees. Predicted POSITIVE RankIC at 15-300s if the tempo axis adds; dedup vs the parent is the primary death channel. Warm-up null, exact zero outside one-odd rows.",
+  "max_abs_corr_vs_panel": 0.51,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.22602433527528362,
+    "is_t": 33.10837424778516,
+    "oos_mean_ic": 0.16716253148245674,
+    "oos_t": 20.106363449267054,
+    "retention": 0.7395775825592548,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.2037158469945353,
+      "long_net_bps": -3.7962841530054647,
+      "short_gross_bps": 1.5215257352941176,
+      "short_net_bps": -4.478474264705882,
+      "n_long": 549,
+      "n_short": 544,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.9222736500203006,
+      "long_net_bps": -4.0777263499797,
+      "short_gross_bps": 1.691329243353783,
+      "short_net_bps": -4.308670756646217,
+      "n_long": 2463,
+      "n_short": 2445,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.9283678160919537,
+      "long_net_bps": -4.071632183908046,
+      "short_gross_bps": 1.6500719572368423,
+      "short_net_bps": -4.349928042763158,
+      "n_long": 4785,
+      "n_short": 4864,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.21601862203459501,
+    "is_t": 12.001500024702407,
+    "oos_mean_ic": 0.11926259331446865,
+    "oos_t": 18.081807937951773,
+    "retention": 0.552094037963861,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.3977959927140255,
+      "long_net_bps": -3.6022040072859745,
+      "short_gross_bps": 1.728051470588235,
+      "short_net_bps": -4.271948529411765,
+      "n_long": 549,
+      "n_short": 544,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.7225020308692123,
+      "long_net_bps": -4.2774979691307875,
+      "short_gross_bps": 1.9310642652476464,
+      "short_net_bps": -4.068935734752354,
+      "n_long": 2462,
+      "n_short": 2443,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.8061026178010473,
+      "long_net_bps": -4.193897382198953,
+      "short_gross_bps": 1.60485490841737,
+      "short_net_bps": -4.39514509158263,
+      "n_long": 4775,
+      "n_short": 4859,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.18930610941906423,
+    "is_t": 6.605641409325632,
+    "oos_mean_ic": 0.08592723001721146,
+    "oos_t": 16.99138269197063,
+    "retention": 0.4539062700136929,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.7976320582877963,
+      "long_net_bps": -4.202367941712204,
+      "short_gross_bps": 2.6495220588235298,
+      "short_net_bps": -3.3504779411764702,
+      "n_long": 549,
+      "n_short": 544,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.4180248397435897,
+      "long_net_bps": -4.581975160256411,
+      "short_gross_bps": 2.695288888888889,
+      "short_net_bps": -3.304711111111111,
+      "n_long": 2496,
+      "n_short": 2475,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.6848461862621156,
+      "long_net_bps": -4.315153813737885,
+      "short_gross_bps": 1.9445602334305963,
+      "short_net_bps": -4.055439766569403,
+      "n_long": 4746,
+      "n_short": 4798,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.11343306736964938,
+    "is_t": 5.589525479343119,
+    "oos_mean_ic": 0.03891741490009536,
+    "oos_t": 4.98247458971809,
+    "retention": 0.3430870362808179,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.957443609022555,
+      "long_net_bps": -3.042556390977445,
+      "short_gross_bps": 4.800810810810811,
+      "short_net_bps": -1.1991891891891893,
+      "n_long": 532,
+      "n_short": 518,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.2651775392237826,
+      "long_net_bps": -6.2651775392237825,
+      "short_gross_bps": 5.399483050847458,
+      "short_net_bps": -0.6005169491525422,
+      "n_long": 2422,
+      "n_short": 2360,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.3259815292096222,
+      "long_net_bps": -5.674018470790378,
+      "short_gross_bps": 4.024862619808306,
+      "short_net_bps": -1.9751373801916943,
+      "n_long": 4656,
+      "n_short": 4695,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.0717311027499706,
+    "is_t": 5.367754551194144,
+    "oos_mean_ic": 0.022983895333655077,
+    "oos_t": 4.719095305459171,
+    "retention": 0.3204174263675947,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 4.13635270541082,
+      "long_net_bps": -1.86364729458918,
+      "short_gross_bps": 7.218286852589642,
+      "short_net_bps": 1.2182868525896424,
+      "n_long": 499,
+      "n_short": 502,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.391964203763194,
+      "long_net_bps": -4.6080357962368055,
+      "short_gross_bps": 2.985629496402878,
+      "short_net_bps": -3.014370503597122,
+      "n_long": 2179,
+      "n_short": 2224,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.9335980861244012,
+      "long_net_bps": -5.066401913875599,
+      "short_gross_bps": 1.892636815920397,
+      "short_net_bps": -4.1073631840796025,
+      "n_long": 4180,
+      "n_short": 4221,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "wdi_zext_fade_dur_60s",
+  "family": "R16C",
+  "mechanism": "Duration-ification of the contrarian fade on the depth-weighted base: the trailing-60s SHARE of rows in the fade state -- the recent 60s peak of |z_300(wdi)| reached at least 1.5sigma AND the current magnitude sits at least 1.0sigma below that peak -- signed OPPOSITE the current z-direction. The fade sweet window is base-specific: touchconc >= 150s, ofi 150s, but wdi's magnitude-fade chain settled at 60s (the 150s upgrade was swallowed by the 60s parent in R15), so the dur substrate is ported at 60s only. A one-minute span dominated by depth-weighted unwinding is the visible reserve being pulled across the whole displayed book in real time -- the supporting wall thinning across many refreshes rather than a single fast pull -- and time-spent-in-state is the substrate that turned magnitude fade into a regime signal on the touchconc base. Predicted NEGATIVE RankIC at 15-60s under the opposite-sign convention; the |mean IC| >= 0.03 floor on the binary-share carrier and rho against wdi_zext_fade_60s (magnitude parent) are the main death channels. Warm-up null.",
+  "max_abs_corr_vs_panel": 0.554,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": -0.2266271479048476,
+    "is_t": -25.594776085193146,
+    "oos_mean_ic": -0.1635236217495894,
+    "oos_t": -19.340283821155502,
+    "retention": 0.7215535440539849,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.9355449101796406,
+      "long_net_bps": -6.93554491017964,
+      "short_gross_bps": -1.7670205479452052,
+      "short_net_bps": -7.767020547945205,
+      "n_long": 835,
+      "n_short": 876,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.7878305084745763,
+      "long_net_bps": -6.787830508474576,
+      "short_gross_bps": -1.488324492979719,
+      "short_net_bps": -7.488324492979719,
+      "n_long": 3245,
+      "n_short": 3205,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -1.0491967024539877,
+      "long_net_bps": -7.049196702453988,
+      "short_gross_bps": -1.4219686474662776,
+      "short_net_bps": -7.421968647466278,
+      "n_long": 5216,
+      "n_short": 5486,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": -0.21133502506390323,
+    "is_t": -12.084259148257093,
+    "oos_mean_ic": -0.12546363319076181,
+    "oos_t": -14.879917504743641,
+    "retention": 0.5936717453854338,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -1.3208622754491022,
+      "long_net_bps": -7.320862275449102,
+      "short_gross_bps": -1.0640410958904112,
+      "short_net_bps": -7.064041095890412,
+      "n_long": 835,
+      "n_short": 876,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.7943152375077112,
+      "long_net_bps": -6.794315237507711,
+      "short_gross_bps": -1.56186075554168,
+      "short_net_bps": -7.56186075554168,
+      "n_long": 3242,
+      "n_short": 3203,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -1.162778737286509,
+      "long_net_bps": -7.162778737286509,
+      "short_gross_bps": -1.723284644878583,
+      "short_net_bps": -7.723284644878583,
+      "n_long": 5211,
+      "n_short": 5477,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": -0.18425598881637506,
+    "is_t": -7.322288017956483,
+    "oos_mean_ic": -0.0949866557796147,
+    "oos_t": -12.132325527210375,
+    "retention": 0.5155146184924064,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -2.5075329341317367,
+      "long_net_bps": -8.507532934131737,
+      "short_gross_bps": -0.7892114285714285,
+      "short_net_bps": -6.789211428571429,
+      "n_long": 835,
+      "n_short": 875,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.5949258343634114,
+      "long_net_bps": -6.594925834363411,
+      "short_gross_bps": -1.893792995622264,
+      "short_net_bps": -7.893792995622264,
+      "n_long": 3236,
+      "n_short": 3198,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.8857652274479569,
+      "long_net_bps": -6.885765227447957,
+      "short_gross_bps": -2.1077995244192427,
+      "short_net_bps": -8.107799524419242,
+      "n_long": 5188,
+      "n_short": 5467,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": -0.10755977629256008,
+    "is_t": -5.498767970163658,
+    "oos_mean_ic": -0.03983660803890895,
+    "oos_t": -4.009612085619121,
+    "retention": 0.37036715222012273,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.589937733499378,
+      "long_net_bps": -2.410062266500622,
+      "short_gross_bps": -5.200892857142858,
+      "short_net_bps": -11.200892857142858,
+      "n_long": 803,
+      "n_short": 840,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.9947958855673418,
+      "long_net_bps": -4.005204114432658,
+      "short_gross_bps": -4.346673089274246,
+      "short_net_bps": -10.346673089274246,
+      "n_long": 3111,
+      "n_short": 3114,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.9753282626100881,
+      "long_net_bps": -5.024671737389912,
+      "short_gross_bps": -2.851969225132808,
+      "short_net_bps": -8.851969225132809,
+      "n_long": 4996,
+      "n_short": 5459,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": -0.07404494134951055,
+    "is_t": -4.8901368874449025,
+    "oos_mean_ic": -0.020785797082829134,
+    "oos_t": -2.0171544331141917,
+    "retention": 0.28071866496206677,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 4.808326300984528,
+      "long_net_bps": -1.191673699015472,
+      "short_gross_bps": -4.258116147308781,
+      "short_net_bps": -10.258116147308781,
+      "n_long": 711,
+      "n_short": 706,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.5244987423643543,
+      "long_net_bps": -3.4755012576356457,
+      "short_gross_bps": -5.388166547533951,
+      "short_net_bps": -11.38816654753395,
+      "n_long": 2783,
+      "n_short": 2798,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.8354553137544902,
+      "long_net_bps": -4.1645446862455096,
+      "short_gross_bps": -3.2703527447297027,
+      "short_net_bps": -9.270352744729703,
+      "n_long": 4733,
+      "n_short": 4791,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fbi_lead_x_oir_x_ofi_x_touchconc_zaccel_quad_w_agree_max_abs_x_spreadz_abs",
+  "family": "R16D",
+  "mechanism": "Double composite on the champion-lineage curvature quad: the touchconc zaccel quad (15s deep-lead gap ratified by oir, ofi_15s and touch curvature) weighted by the MAX among the agreeing gate layers {z_300(oir), z_300(ofi_15s), curvature belief measured as z-of-acceleration extremeness} AND further multiplied by |z_300(quoted_spread_ticks)| -- composing the max-functional belief axis with the only live liquidity-state weighting axis (spread-z composites returned retention 1.16-1.84 across R14/R15). A curvature-confirmed reserve lead with a single DOMINANT conviction axis holding under an unusual spread backdrop (stressed wide quoting or urgent tight quoting) is commitment from the belief, conviction-structure and liquidity sides simultaneously -- the rarest joint configuration of the urgency-build chain. Constant-spread windows weight neutral zero. Predicted positive RankIC at 15-300s in the lead direction; triple-product sparsity under the |mean IC| >= 0.03 floor is the primary death channel; conflict rows exactly zero.",
+  "max_abs_corr_vs_panel": 0.117,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.044018005159577676,
+    "is_t": 11.311802384544182,
+    "oos_mean_ic": 0.06325972383616432,
+    "oos_t": 15.754050952954051,
+    "retention": 1.437132909745228,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.564869565217391,
+      "long_net_bps": -3.435130434782609,
+      "short_gross_bps": 2.792695652173913,
+      "short_net_bps": -3.207304347826087,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.07204407701221145,
+      "long_net_bps": -5.927955922987788,
+      "short_gross_bps": 0.01403123605533244,
+      "short_net_bps": -5.985968763944667,
+      "n_long": 44876,
+      "n_short": 44820,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.07204407701221145,
+      "long_net_bps": -5.927955922987788,
+      "short_gross_bps": 0.01403123605533244,
+      "short_net_bps": -5.985968763944667,
+      "n_long": 44876,
+      "n_short": 44820,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.037648977839067455,
+    "is_t": 9.560654223278002,
+    "oos_mean_ic": 0.049869457250497115,
+    "oos_t": 8.627151733472552,
+    "retention": 1.3245899387671758,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.489891304347826,
+      "long_net_bps": -3.510108695652174,
+      "short_gross_bps": 2.941869565217391,
+      "short_net_bps": -3.058130434782609,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.09263333035554762,
+      "long_net_bps": -5.9073666696444525,
+      "short_gross_bps": -0.0022011537945530457,
+      "short_net_bps": -6.002201153794553,
+      "n_long": 44776,
+      "n_short": 44722,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.09263333035554762,
+      "long_net_bps": -5.9073666696444525,
+      "short_gross_bps": -0.0022011537945530457,
+      "short_net_bps": -6.002201153794553,
+      "n_long": 44776,
+      "n_short": 44722,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.0279541448132863,
+    "is_t": 8.465224790956825,
+    "oos_mean_ic": 0.0288696966383906,
+    "oos_t": 7.433197538157132,
+    "retention": 1.0327519167987265,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.9512173913043476,
+      "long_net_bps": -4.048782608695652,
+      "short_gross_bps": 2.234826086956522,
+      "short_net_bps": -3.765173913043478,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.12002557028463771,
+      "long_net_bps": -5.879974429715363,
+      "short_gross_bps": -0.04343170945354081,
+      "short_net_bps": -6.043431709453541,
+      "n_long": 44583,
+      "n_short": 44523,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.12002557028463771,
+      "long_net_bps": -5.879974429715363,
+      "short_gross_bps": -0.04343170945354081,
+      "short_net_bps": -6.043431709453541,
+      "n_long": 44583,
+      "n_short": 44523,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.018015135825588717,
+    "is_t": 5.507744712522952,
+    "oos_mean_ic": 0.010267776704388585,
+    "oos_t": 2.408552347494845,
+    "retention": 0.5699527776973086,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.3480227272727268,
+      "long_net_bps": -3.6519772727272732,
+      "short_gross_bps": 0.08656818181818181,
+      "short_net_bps": -5.913431818181818,
+      "n_long": 440,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.37186800920865987,
+      "long_net_bps": -5.62813199079134,
+      "short_gross_bps": -0.3121898065147034,
+      "short_net_bps": -6.312189806514703,
+      "n_long": 43003,
+      "n_short": 42949,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.37186800920865987,
+      "long_net_bps": -5.62813199079134,
+      "short_gross_bps": -0.3121898065147034,
+      "short_net_bps": -6.312189806514703,
+      "n_long": 43003,
+      "n_short": 42949,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.007383554057286726,
+    "is_t": 1.835662261189741,
+    "oos_mean_ic": 0.005990208777555758,
+    "oos_t": 0.9550787572097944,
+    "retention": 0.8112907051373321,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.497625,
+      "long_net_bps": -6.497625,
+      "short_gross_bps": 5.8017249999999985,
+      "short_net_bps": -0.19827500000000153,
+      "n_long": 400,
+      "n_short": 400,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.894247339336881,
+      "long_net_bps": -5.105752660663119,
+      "short_gross_bps": -0.774468232398339,
+      "short_net_bps": -6.774468232398339,
+      "n_long": 39088,
+      "n_short": 39002,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.894247339336881,
+      "long_net_bps": -5.105752660663119,
+      "short_gross_bps": -0.774468232398339,
+      "short_net_bps": -6.774468232398339,
+      "n_long": 39088,
+      "n_short": 39002,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "ofi_fbi_zvel_agree_spell_w_ofi_abs",
+  "family": "R16A",
+  "mechanism": "Spell-age form port to the executed-flow pair: the number of consecutive 3s rows the aggressor-flow (ofi_15s) z-velocity and the full-book z-velocity have pointed the same way WITHOUT INTERRUPTION right now, signed by the flow velocity and weighted by |z_300(ofi_15s)|; zero outside an active agreement episode; warm-up null. The admitted meanrun parent on this base is the most ORTHOGONAL member of the lineage (panel rho 0.073) because it couples the EXECUTED taker layer to the deep reserve rather than two resting-book layers; the live spell age is the first-passage duration SINCE taking and posting last moved jointly one way. Spell-vs-trailing increments are largest on intermittent-gate bases, and taker/reserve agreement is bursty by construction. Predicted POSITIVE RankIC at 15-300s like the parent (best at 30s); rho against the meanrun parent is the primary death channel.",
+  "max_abs_corr_vs_panel": 0.094,
+  "panel_corr_factor": "wdi",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.12169664969649296,
+    "is_t": 17.12429378183987,
+    "oos_mean_ic": 0.08024309973350223,
+    "oos_t": 15.074046518275964,
+    "retention": 0.6593698342035349,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.6598085106382976,
+      "long_net_bps": -4.340191489361702,
+      "short_gross_bps": 0.32678723404255317,
+      "short_net_bps": -5.673212765957447,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.4133632478632479,
+      "long_net_bps": -4.586636752136752,
+      "short_gross_bps": 0.9688632478632476,
+      "short_net_bps": -5.031136752136752,
+      "n_long": 2340,
+      "n_short": 2340,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.127262617621899,
+      "long_net_bps": -4.8727373823781015,
+      "short_gross_bps": 0.9597326775021385,
+      "short_net_bps": -5.040267322497861,
+      "n_long": 4676,
+      "n_short": 4676,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.10435316619953405,
+    "is_t": 14.316815616771741,
+    "oos_mean_ic": 0.07855619818132889,
+    "oos_t": 13.00426543961924,
+    "retention": 0.752791707643267,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.5981702127659572,
+      "long_net_bps": -4.401829787234043,
+      "short_gross_bps": 0.8129999999999998,
+      "short_net_bps": -5.187,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.7138184931506848,
+      "long_net_bps": -4.286181506849315,
+      "short_gross_bps": 1.3687585616438356,
+      "short_net_bps": -4.631241438356165,
+      "n_long": 2336,
+      "n_short": 2336,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.5184376339477066,
+      "long_net_bps": -4.481562366052294,
+      "short_gross_bps": 1.4099892841834547,
+      "short_net_bps": -4.590010715816545,
+      "n_long": 4666,
+      "n_short": 4666,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": 0.08586873169925,
+    "is_t": 23.162894673492158,
+    "oos_mean_ic": 0.051825724924519444,
+    "oos_t": 8.153219111032012,
+    "retention": 0.6035459462244754,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.6531702127659578,
+      "long_net_bps": -4.346829787234042,
+      "short_gross_bps": 0.3388936170212764,
+      "short_net_bps": -5.661106382978724,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.245588993981083,
+      "long_net_bps": -3.754411006018917,
+      "short_gross_bps": 0.47703353396388637,
+      "short_net_bps": -5.522966466036114,
+      "n_long": 2326,
+      "n_short": 2326,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.9743542832544123,
+      "long_net_bps": -4.025645716745588,
+      "short_gross_bps": 1.0847503228583728,
+      "short_net_bps": -4.915249677141627,
+      "n_long": 4646,
+      "n_short": 4646,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.04486191813295662,
+    "is_t": 16.37552883251946,
+    "oos_mean_ic": 0.017504089825374873,
+    "oos_t": 3.175129212755021,
+    "retention": 0.3901770266152743,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -5.1175999999999995,
+      "long_net_bps": -11.1176,
+      "short_gross_bps": -1.4277333333333333,
+      "short_net_bps": -7.427733333333333,
+      "n_long": 450,
+      "n_short": 450,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.17747996438112215,
+      "long_net_bps": -5.8225200356188775,
+      "short_gross_bps": 0.061077471059661693,
+      "short_net_bps": -5.9389225289403385,
+      "n_long": 2246,
+      "n_short": 2246,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.5493825234061525,
+      "long_net_bps": -4.450617476593847,
+      "short_gross_bps": 0.4505818100757914,
+      "short_net_bps": -5.549418189924209,
+      "n_long": 4486,
+      "n_short": 4486,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.029621899469053574,
+    "is_t": 10.5963677255511,
+    "oos_mean_ic": 0.012147980602895498,
+    "oos_t": 2.8010100625241012,
+    "retention": 0.4101013378830304,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.612609756097562,
+      "long_net_bps": -6.612609756097562,
+      "short_gross_bps": 0.7305609756097557,
+      "short_net_bps": -5.269439024390245,
+      "n_long": 410,
+      "n_short": 410,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.3750977517106555,
+      "long_net_bps": -5.624902248289344,
+      "short_gross_bps": -0.4336803519061581,
+      "short_net_bps": -6.433680351906158,
+      "n_long": 2046,
+      "n_short": 2046,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.2448482623592756,
+      "long_net_bps": -4.755151737640724,
+      "short_gross_bps": 0.27056534508076324,
+      "short_net_bps": -5.7294346549192365,
+      "n_long": 4086,
+      "n_short": 4086,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fbi_lead_premiumlevel_quad_dur_x_spreadz_abs_w_ltshare_abs",
+  "family": "R16B",
+  "mechanism": "Second lens on the strongest spread-z composite: the R15A-admitted fbi_lead_premiumlevel_quad_dur_x_spreadz_abs (ret 1.84 -- the round's highest-retention spread-z form: trailing-300s share of rows where the 15s deep-lead gap sign is shared by oir, ofi_15s and z_300(iopv_premium), signed by the lead, |lead|-weighted, further weighted by |z_300(quoted_spread_ticks)|, predicted NEGATIVE IC) additionally multiplied by |z_300(large_trade_share_60s)|, a NEW trade-behavior lens column explicitly invited by the R16B brief on this ret-1.84 form. The participation-share MAGNITUDE conditions the late-stage exhaustion story on WHO is consuming the stretched gap: under an unusual spread state AND a stretched block-participation regime, holding the backed-extension position is adverse-selection-expensive exactly when large prints are active, so the reversion AGAINST the lead sign should sharpen further. Predicted NEGATIVE RankIC at 15-900s; quad-product sparsity under the |mean IC| >= 0.03 floor is the primary death channel. Warm-up null, never zero-filled.",
+  "max_abs_corr_vs_panel": 0.24,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "60",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": -0.05234852498834039,
+    "is_t": -5.1456393843198285,
+    "oos_mean_ic": -0.09246196518254071,
+    "oos_t": -9.375830150927268,
+    "retention": 1.7662764175902723,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.4115869565217391,
+      "long_net_bps": -6.411586956521739,
+      "short_gross_bps": -0.147108695652174,
+      "short_net_bps": -6.147108695652174,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.9882678883071552,
+      "long_net_bps": -6.988267888307155,
+      "short_gross_bps": -0.9128577661431065,
+      "short_net_bps": -6.912857766143107,
+      "n_long": 2292,
+      "n_short": 2292,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.9009829619921363,
+      "long_net_bps": -6.900982961992137,
+      "short_gross_bps": -0.9164089121887287,
+      "short_net_bps": -6.916408912188729,
+      "n_long": 4578,
+      "n_short": 4578,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": -0.04024597508496889,
+    "is_t": -5.312797058654154,
+    "oos_mean_ic": -0.06608911586974145,
+    "oos_t": -11.067195053531494,
+    "retention": 1.642129821186131,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -1.0210217391304346,
+      "long_net_bps": -7.021021739130434,
+      "short_gross_bps": 0.01669565217391311,
+      "short_net_bps": -5.9833043478260866,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.989816272965879,
+      "long_net_bps": -6.989816272965879,
+      "short_gross_bps": -0.8286526684164479,
+      "short_net_bps": -6.8286526684164475,
+      "n_long": 2286,
+      "n_short": 2286,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.852589754816112,
+      "long_net_bps": -6.852589754816112,
+      "short_gross_bps": -0.9330647985989492,
+      "short_net_bps": -6.9330647985989495,
+      "n_long": 4568,
+      "n_short": 4568,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": -0.031212921357412035,
+    "is_t": -4.777810587085087,
+    "oos_mean_ic": -0.05582306542646499,
+    "oos_t": -14.96553086426373,
+    "retention": 1.7884601312144999,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -1.5130000000000001,
+      "long_net_bps": -7.513,
+      "short_gross_bps": -0.3665434782608697,
+      "short_net_bps": -6.36654347826087,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.9968321616871708,
+      "long_net_bps": -6.996832161687171,
+      "short_gross_bps": -1.1056239015817224,
+      "short_net_bps": -7.105623901581723,
+      "n_long": 2276,
+      "n_short": 2276,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.9818975373790677,
+      "long_net_bps": -6.9818975373790675,
+      "short_gross_bps": -1.3427000879507478,
+      "short_net_bps": -7.342700087950748,
+      "n_long": 4548,
+      "n_short": 4548,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": -0.01303966315304378,
+    "is_t": -5.047248575072158,
+    "oos_mean_ic": -0.028887276360074828,
+    "oos_t": -6.278090536367148,
+    "retention": 2.2153391556998785,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.09668181818181835,
+      "long_net_bps": -5.9033181818181815,
+      "short_gross_bps": -1.852681818181818,
+      "short_net_bps": -7.852681818181818,
+      "n_long": 440,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.7028051001821493,
+      "long_net_bps": -5.297194899817851,
+      "short_gross_bps": -2.5609016393442623,
+      "short_net_bps": -8.560901639344262,
+      "n_long": 2196,
+      "n_short": 2196,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.3558979033728347,
+      "long_net_bps": -5.644102096627165,
+      "short_gross_bps": -2.3985209662716502,
+      "short_net_bps": -8.39852096627165,
+      "n_long": 4388,
+      "n_short": 4388,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": -0.010207210301497556,
+    "is_t": -3.669580350073119,
+    "oos_mean_ic": -0.019293802511342644,
+    "oos_t": -3.6652715047226847,
+    "retention": 1.890213088733162,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -5.0458750000000006,
+      "long_net_bps": -11.045875,
+      "short_gross_bps": 2.1426499999999993,
+      "short_net_bps": -3.8573500000000007,
+      "n_long": 400,
+      "n_short": 400,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -2.6835070140280552,
+      "long_net_bps": -8.683507014028056,
+      "short_gross_bps": -1.823957915831663,
+      "short_net_bps": -7.823957915831663,
+      "n_long": 1996,
+      "n_short": 1996,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -2.33124373119358,
+      "long_net_bps": -8.331243731193581,
+      "short_gross_bps": -0.9136334002006027,
+      "short_net_bps": -6.913633400200602,
+      "n_long": 3988,
+      "n_short": 3988,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "touchconc_zext_fade_minus_persist_dur_150s",
+  "family": "R16C",
+  "mechanism": "Regime balance of the two faces of extremity: the trailing-150s share of rows in the fade state (recent peak of |z_300(touch-concentration)| >= 1.5sigma now decayed by >= 1.0sigma) MINUS the trailing-150s share of rows in the persist state (|z_300| currently >= 1.5sigma), signed so fade dominance points OPPOSITE the current z-direction and persist dominance points along it. R15's watchlist produced the first NEGATIVE-rho pairs in project history: fade_dur_150s x persist_dur at -0.822 -- the two regime carriers move in opposition, so their difference is itself regime information: a window that SPENT its time unwinding rather than holding an extreme has crossed from commitment to exhaustion, and the balance tips before either share alone registers it. Equal windows keep the subtraction clean. Predicted sign follows the fade-dominance-reversal hypothesis; the gate accepts either sign, and the novel content is the residual balance. The linear inheritance is the known trap: with parent rho -0.822, the difference correlates ~0.9+ with the stronger parent, so dedup vs the admitted fade_dur_150s and persist_dur is the primary death channel. Warm-up null.",
+  "max_abs_corr_vs_panel": 0.62,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": -0.21903286207326544,
+    "is_t": -18.194845083918988,
+    "oos_mean_ic": -0.16543832080991144,
+    "oos_t": -14.904312639233062,
+    "retention": 0.7553127838624193,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.3009245283018869,
+      "long_net_bps": -6.300924528301887,
+      "short_gross_bps": -2.004594127806563,
+      "short_net_bps": -8.004594127806563,
+      "n_long": 530,
+      "n_short": 579,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -1.200678820791311,
+      "long_net_bps": -7.200678820791311,
+      "short_gross_bps": -1.3405991328340559,
+      "short_net_bps": -7.340599132834056,
+      "n_long": 2578,
+      "n_short": 2537,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -1.347473414730209,
+      "long_net_bps": -7.347473414730209,
+      "short_gross_bps": -1.195905402731051,
+      "short_net_bps": -7.195905402731051,
+      "n_long": 5078,
+      "n_short": 5053,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": -0.20465729294337082,
+    "is_t": -10.899760994467712,
+    "oos_mean_ic": -0.11784486215963472,
+    "oos_t": -8.886254795072901,
+    "retention": 0.575815601119295,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.09132827324478181,
+      "long_net_bps": -5.908671726755218,
+      "short_gross_bps": -3.0508000000000006,
+      "short_net_bps": -9.0508,
+      "n_long": 527,
+      "n_short": 575,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -1.2675272585669781,
+      "long_net_bps": -7.267527258566978,
+      "short_gross_bps": -1.4474096146205797,
+      "short_net_bps": -7.44740961462058,
+      "n_long": 2568,
+      "n_short": 2517,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -1.3587681015671493,
+      "long_net_bps": -7.358768101567149,
+      "short_gross_bps": -1.1533729922665081,
+      "short_net_bps": -7.153372992266508,
+      "n_long": 5041,
+      "n_short": 5043,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": -0.17335153088389935,
+    "is_t": -6.9148393602009826,
+    "oos_mean_ic": -0.08164952369860529,
+    "oos_t": -5.967293759718512,
+    "retention": 0.4710054954939471,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.1519734345351045,
+      "long_net_bps": -4.848026565464895,
+      "short_gross_bps": -4.166138279932546,
+      "short_net_bps": -10.166138279932547,
+      "n_long": 527,
+      "n_short": 593,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -1.0255673341185707,
+      "long_net_bps": -7.025567334118571,
+      "short_gross_bps": -1.3849567610062894,
+      "short_net_bps": -7.38495676100629,
+      "n_long": 2547,
+      "n_short": 2544,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -1.1683523622047245,
+      "long_net_bps": -7.1683523622047245,
+      "short_gross_bps": -0.9559326373842819,
+      "short_net_bps": -6.955932637384282,
+      "n_long": 5080,
+      "n_short": 5077,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": -0.09814316410588848,
+    "is_t": -5.827406260093034,
+    "oos_mean_ic": -0.024124600934640018,
+    "oos_t": -1.8876136133225294,
+    "retention": 0.24581030328930029,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.4103448275862072,
+      "long_net_bps": -4.589655172413793,
+      "short_gross_bps": -4.600580762250453,
+      "short_net_bps": -10.600580762250452,
+      "n_long": 493,
+      "n_short": 551,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.7054398708636,
+      "long_net_bps": -5.2945601291364,
+      "short_gross_bps": -2.4504193548387097,
+      "short_net_bps": -8.45041935483871,
+      "n_long": 2478,
+      "n_short": 2480,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.29213436261214276,
+      "long_net_bps": -5.707865637387857,
+      "short_gross_bps": -1.7581006053016073,
+      "short_net_bps": -7.758100605301607,
+      "n_long": 4793,
+      "n_short": 4791,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": -0.0530700180820106,
+    "is_t": -4.5674860520231295,
+    "oos_mean_ic": -0.023011678853405902,
+    "oos_t": -2.8901279623468947,
+    "retention": 0.43360977977895737,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -1.5213432835820884,
+      "long_net_bps": -7.521343283582088,
+      "short_gross_bps": -2.0375848303393225,
+      "short_net_bps": -8.037584830339323,
+      "n_long": 469,
+      "n_short": 501,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 4.854154315605929,
+      "long_net_bps": -1.1458456843940708,
+      "short_gross_bps": -8.063304535637148,
+      "short_net_bps": -14.063304535637148,
+      "n_long": 2294,
+      "n_short": 2315,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 3.9237375376767907,
+      "long_net_bps": -2.0762624623232093,
+      "short_gross_bps": -5.610604794369914,
+      "short_net_bps": -11.610604794369914,
+      "n_long": 4313,
+      "n_short": 4547,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "touchconc_zext_fade_spell_150s",
+  "family": "R16A",
+  "mechanism": "Fade-state spell age on the touch-concentration base: the number of consecutive 3s rows the fade state -- the trailing-150s peak of |z_300(touch-conc asymmetry)| reached at least 1.5sigma AND the current magnitude still sits at least 1.0sigma below that peak -- has held WITHOUT INTERRUPTION right now, signed OPPOSITE the current z-direction; zero outside an active fade spell; warm-up null. The extremity spell itself is already admitted (a lengthening stretch continues); the complementary FADE state is the contrarian lineage whose trailing-share form hit -0.1686@15s. The live spell age of the unwinding is the first-passage duration SINCE the stretched executable wall started retiring: each additional unbroken row is another refresh at which the quoter did NOT re-extend, so a lengthening fade spell is sustained withdrawal, not a one-tick dip. Predicted NEGATIVE RankIC at 15-300s under the opposite-sign convention; dedup rho against the share-form fade parent and the extremity spell is the death channel.",
+  "max_abs_corr_vs_panel": 0.473,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": -0.15363519662512176,
+    "is_t": -34.564275606944335,
+    "oos_mean_ic": -0.1218861460989881,
+    "oos_t": -14.236114510568287,
+    "retention": 0.7933478055578431,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.682561475409836,
+      "long_net_bps": -6.682561475409836,
+      "short_gross_bps": -2.151303462321792,
+      "short_net_bps": -8.151303462321792,
+      "n_long": 488,
+      "n_short": 491,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -1.0165024834437086,
+      "long_net_bps": -7.016502483443709,
+      "short_gross_bps": -1.6552841845140032,
+      "short_net_bps": -7.655284184514003,
+      "n_long": 2416,
+      "n_short": 2428,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.8464634638675819,
+      "long_net_bps": -6.846463463867582,
+      "short_gross_bps": -1.646582406471183,
+      "short_net_bps": -7.6465824064711825,
+      "n_long": 4954,
+      "n_short": 4945,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": -0.15062060808220878,
+    "is_t": -11.382046422465969,
+    "oos_mean_ic": -0.08551875622526102,
+    "oos_t": -9.929794471913247,
+    "retention": 0.5677759326173006,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.390122950819672,
+      "long_net_bps": -6.390122950819672,
+      "short_gross_bps": -2.810404858299595,
+      "short_net_bps": -8.810404858299595,
+      "n_long": 488,
+      "n_short": 494,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.8142352452202827,
+      "long_net_bps": -6.814235245220282,
+      "short_gross_bps": -2.049788819875776,
+      "short_net_bps": -8.049788819875776,
+      "n_long": 2406,
+      "n_short": 2415,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.708327935222672,
+      "long_net_bps": -6.708327935222672,
+      "short_gross_bps": -1.7354357519254155,
+      "short_net_bps": -7.735435751925415,
+      "n_long": 4940,
+      "n_short": 4934,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": -0.1392457409400083,
+    "is_t": -5.569675644453008,
+    "oos_mean_ic": -0.06458904957017,
+    "oos_t": -6.854000774287591,
+    "retention": 0.46384937258509845,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.7776239669421489,
+      "long_net_bps": -5.222376033057851,
+      "short_gross_bps": -3.4377125506072876,
+      "short_net_bps": -9.437712550607287,
+      "n_long": 484,
+      "n_short": 494,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.5616576651433319,
+      "long_net_bps": -6.561657665143332,
+      "short_gross_bps": -2.327161157024793,
+      "short_net_bps": -8.327161157024793,
+      "n_long": 2407,
+      "n_short": 2420,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.45448261924009703,
+      "long_net_bps": -6.454482619240097,
+      "short_gross_bps": -1.8808942921903977,
+      "short_net_bps": -7.880894292190398,
+      "n_long": 4948,
+      "n_short": 4853,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": -0.07734597720081351,
+    "is_t": -4.480825758732792,
+    "oos_mean_ic": -0.025756032217480435,
+    "oos_t": -2.159453838896644,
+    "retention": 0.3329976961905853,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -2.824597457627118,
+      "long_net_bps": -8.824597457627117,
+      "short_gross_bps": -1.5427215189873418,
+      "short_net_bps": -7.542721518987342,
+      "n_long": 472,
+      "n_short": 474,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -1.0749329874621707,
+      "long_net_bps": -7.074932987462171,
+      "short_gross_bps": -2.485939368061486,
+      "short_net_bps": -8.485939368061485,
+      "n_long": 2313,
+      "n_short": 2342,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.3098273657289005,
+      "long_net_bps": -6.309827365728901,
+      "short_gross_bps": -1.9368588384908856,
+      "short_net_bps": -7.936858838490886,
+      "n_long": 4692,
+      "n_short": 4718,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": -0.0466511953590675,
+    "is_t": -3.7230992660648643,
+    "oos_mean_ic": -0.018453069007902796,
+    "oos_t": -2.291759598303923,
+    "retention": 0.39555404456139215,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -12.231408775981528,
+      "long_net_bps": -18.231408775981528,
+      "short_gross_bps": -5.090250000000001,
+      "short_net_bps": -11.090250000000001,
+      "n_long": 433,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.015271281571562292,
+      "long_net_bps": -6.015271281571562,
+      "short_gross_bps": -6.364067164179105,
+      "short_net_bps": -12.364067164179104,
+      "n_long": 2138,
+      "n_short": 2144,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.5164424199953286,
+      "long_net_bps": -5.483557580004671,
+      "short_gross_bps": -4.107514071294558,
+      "short_net_bps": -10.107514071294558,
+      "n_long": 4281,
+      "n_short": 4264,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fbi_lead_x_oir_x_ofi_x_premiumdiff15_quad_w_spreadz_abs",
+  "family": "R16D",
+  "mechanism": "Spread-z lens weighting of the fast premium-diff quad: the admitted premiumdiff15 quad (15s deep-lead gap gated on oir, ofi_15s and z_300 of the 15s first difference of iopv_premium, product-weighted by all three magnitudes; R15 admission at t 18.15) multiplied once more by |z_300(quoted_spread_ticks)|. Spread-z is the only weighting axis that keeps strengthening OOS (retention 1.16-1.84 across the R14/R15 spread-z composites, peaking at 1.84 in the premiumlevel lineage): a lead whose direction matches a gap moving RIGHT NOW carries the tightest temporal coupling of any premium leg, and when that instantaneous double confirmation forms under an unusual quoting state (wide = stressed quoting, tight = competitive urgency) the backdrop is non-routine on both the drift and liquidity sides. Constant-spread windows weight neutral zero, concentrating the carrier in rare-spread episodes. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exactly zero; dedup rho against the unweighted parent is the primary death channel.",
+  "max_abs_corr_vs_panel": 0.139,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.04771458915702377,
+    "is_t": 8.666596220635833,
+    "oos_mean_ic": 0.06958862789784027,
+    "oos_t": 13.757500228402042,
+    "retention": 1.4584350222283442,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.9846086956521733,
+      "long_net_bps": -3.0153913043478267,
+      "short_gross_bps": 2.419630434782609,
+      "short_net_bps": -3.580369565217391,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.08826474360416714,
+      "long_net_bps": -5.911735256395833,
+      "short_gross_bps": 0.03642453427382891,
+      "short_net_bps": -5.963575465726171,
+      "n_long": 44443,
+      "n_short": 44232,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.08826474360416714,
+      "long_net_bps": -5.911735256395833,
+      "short_gross_bps": 0.03642453427382891,
+      "short_net_bps": -5.963575465726171,
+      "n_long": 44443,
+      "n_short": 44232,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.04162130907351655,
+    "is_t": 9.88489252183811,
+    "oos_mean_ic": 0.05823766787066452,
+    "oos_t": 8.0816579117829,
+    "retention": 1.3992272027724588,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.6761956521739125,
+      "long_net_bps": -2.3238043478260875,
+      "short_gross_bps": 2.131021739130435,
+      "short_net_bps": -3.868978260869565,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.11059238713750955,
+      "long_net_bps": -5.889407612862491,
+      "short_gross_bps": 0.033920422359685475,
+      "short_net_bps": -5.966079577640315,
+      "n_long": 44346,
+      "n_short": 44133,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.11059238713750955,
+      "long_net_bps": -5.889407612862491,
+      "short_gross_bps": 0.033920422359685475,
+      "short_net_bps": -5.966079577640315,
+      "n_long": 44346,
+      "n_short": 44133,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.031138508422717655,
+    "is_t": 8.347872285450158,
+    "oos_mean_ic": 0.029533519908879046,
+    "oos_t": 5.06714432521225,
+    "retention": 0.9484564741492993,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.7294130434782615,
+      "long_net_bps": -2.2705869565217385,
+      "short_gross_bps": 2.3195869565217393,
+      "short_net_bps": -3.6804130434782607,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.13146425982967933,
+      "long_net_bps": -5.868535740170321,
+      "short_gross_bps": -0.02751655855240703,
+      "short_net_bps": -6.027516558552407,
+      "n_long": 44152,
+      "n_short": 43935,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.13146425982967933,
+      "long_net_bps": -5.868535740170321,
+      "short_gross_bps": -0.02751655855240703,
+      "short_net_bps": -6.027516558552407,
+      "n_long": 44152,
+      "n_short": 43935,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.019797145759095594,
+    "is_t": 5.2454169057740305,
+    "oos_mean_ic": 0.0153799652419442,
+    "oos_t": 2.836200684471806,
+    "retention": 0.7768779110432136,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.2157045454545456,
+      "long_net_bps": -2.7842954545454544,
+      "short_gross_bps": 0.6605,
+      "short_net_bps": -5.3395,
+      "n_long": 440,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.3952643813101666,
+      "long_net_bps": -5.604735618689833,
+      "short_gross_bps": -0.2769469360778018,
+      "short_net_bps": -6.276946936077802,
+      "n_long": 42590,
+      "n_short": 42364,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.3952643813101666,
+      "long_net_bps": -5.604735618689833,
+      "short_gross_bps": -0.2769469360778018,
+      "short_net_bps": -6.276946936077802,
+      "n_long": 42590,
+      "n_short": 42364,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.010175339314775149,
+    "is_t": 2.4540005941550636,
+    "oos_mean_ic": 0.01334226747814068,
+    "oos_t": 1.883911012994337,
+    "retention": 1.3112356320901237,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 6.542275,
+      "long_net_bps": 0.5422750000000001,
+      "short_gross_bps": 6.076925,
+      "short_net_bps": 0.07692500000000013,
+      "n_long": 400,
+      "n_short": 400,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.9474531641644478,
+      "long_net_bps": -5.052546835835552,
+      "short_gross_bps": -0.7295591104174793,
+      "short_net_bps": -6.72955911041748,
+      "n_long": 38699,
+      "n_short": 38445,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.9474531641644478,
+      "long_net_bps": -5.052546835835552,
+      "short_gross_bps": -0.7295591104174793,
+      "short_net_bps": -6.72955911041748,
+      "n_long": 38699,
+      "n_short": 38445,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "ofi_fbi_zvel_agree_spell_w_spreadz_abs",
+  "family": "R16A",
+  "mechanism": "Spell-age x liquidity-state on the executed-flow pair: the number of consecutive 3s rows the aggressor-flow (ofi_15s) z-velocity and the full-book z-velocity have pointed the same way WITHOUT INTERRUPTION right now, signed by the flow velocity and weighted by |z_300(quoted_spread_ticks)|. Composes the live spell-age substrate with the only weighting axis that keeps strengthening OOS. Taker/reserve coherence actively lengthening under an UNUSUAL spread state is non-routine: a wide quote while aggressors and reserve both lean one way marks someone paying the spread to keep pushing, a tight quote marks urgency to clear it; either way the per-row commitment of an unbroken spell is amplified. Predicted POSITIVE RankIC at 15-300s like the parent; zero outside an active spell, warm-up null. Dedup rho against the ofi-abs spell sibling and the meanrun parent is the death channel.",
+  "max_abs_corr_vs_panel": 0.047,
+  "panel_corr_factor": "wdi",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.051597839875972815,
+    "is_t": 7.070699121786645,
+    "oos_mean_ic": 0.0721226603998097,
+    "oos_t": 11.462580070717241,
+    "retention": 1.3977844920092193,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.5056871035940806,
+      "long_net_bps": -4.494312896405919,
+      "short_gross_bps": 0.8320212765957448,
+      "short_net_bps": -5.167978723404255,
+      "n_long": 473,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.0836352040816328,
+      "long_net_bps": -4.916364795918367,
+      "short_gross_bps": 0.6714200932598557,
+      "short_net_bps": -5.328579906740144,
+      "n_long": 2352,
+      "n_short": 2359,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.039244247413975,
+      "long_net_bps": -4.960755752586025,
+      "short_gross_bps": 0.8707132306393754,
+      "short_net_bps": -5.1292867693606246,
+      "n_long": 4737,
+      "n_short": 4739,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.04406040577993874,
+    "is_t": 5.206472099292007,
+    "oos_mean_ic": 0.06928744636495068,
+    "oos_t": 9.234092658353267,
+    "retention": 1.572555793312692,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.9699577167019031,
+      "long_net_bps": -4.030042283298097,
+      "short_gross_bps": 0.9819574468085106,
+      "short_net_bps": -5.018042553191489,
+      "n_long": 473,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.055984687367078,
+      "long_net_bps": -4.9440153126329225,
+      "short_gross_bps": 0.9021467967755622,
+      "short_net_bps": -5.097853203224438,
+      "n_long": 2351,
+      "n_short": 2357,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.2926400338194886,
+      "long_net_bps": -4.707359966180512,
+      "short_gross_bps": 1.092821217244294,
+      "short_net_bps": -4.907178782755706,
+      "n_long": 4731,
+      "n_short": 4732,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": 0.03095886896714032,
+    "is_t": 3.7692403674670207,
+    "oos_mean_ic": 0.043331020099889504,
+    "oos_t": 5.502886202874759,
+    "retention": 1.3996318840291277,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.4234110169491525,
+      "long_net_bps": -3.5765889830508475,
+      "short_gross_bps": 1.2297021276595745,
+      "short_net_bps": -4.770297872340425,
+      "n_long": 472,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.5772056313993175,
+      "long_net_bps": -4.422794368600682,
+      "short_gross_bps": 0.4632098765432098,
+      "short_net_bps": -5.5367901234567904,
+      "n_long": 2344,
+      "n_short": 2349,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.6780364715860898,
+      "long_net_bps": -4.32196352841391,
+      "short_gross_bps": 0.706287959227012,
+      "short_net_bps": -5.293712040772988,
+      "n_long": 4716,
+      "n_short": 4709,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.013339557186971348,
+    "is_t": 3.483590626709766,
+    "oos_mean_ic": 0.015529994272316069,
+    "oos_t": 2.7521591762449185,
+    "retention": 1.164206131781054,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.219888888888889,
+      "long_net_bps": -3.780111111111111,
+      "short_gross_bps": 2.6437915742793785,
+      "short_net_bps": -3.3562084257206215,
+      "n_long": 450,
+      "n_short": 451,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.432926073483842,
+      "long_net_bps": -3.567073926516158,
+      "short_gross_bps": -2.4608219178082194,
+      "short_net_bps": -8.46082191780822,
+      "n_long": 2259,
+      "n_short": 2263,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.6874966740576496,
+      "long_net_bps": -3.3125033259423504,
+      "short_gross_bps": -0.7130864745011087,
+      "short_net_bps": -6.713086474501109,
+      "n_long": 4510,
+      "n_short": 4510,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.009065255808294896,
+    "is_t": 2.8605893354374756,
+    "oos_mean_ic": 0.014166559679283357,
+    "oos_t": 3.5952451379981003,
+    "retention": 1.5627313755802306,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 4.188961352657005,
+      "long_net_bps": -1.8110386473429951,
+      "short_gross_bps": 4.874878640776697,
+      "short_net_bps": -1.1251213592233027,
+      "n_long": 414,
+      "n_short": 412,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.2277241715399614,
+      "long_net_bps": -4.772275828460039,
+      "short_gross_bps": -0.8902142161635839,
+      "short_net_bps": -6.890214216163584,
+      "n_long": 2052,
+      "n_short": 2054,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.4019854191980565,
+      "long_net_bps": -4.5980145808019435,
+      "short_gross_bps": 0.8153931768691034,
+      "short_net_bps": -5.184606823130896,
+      "n_long": 4115,
+      "n_short": 4133,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "ofi_zext_fade_minus_persist_dur_150s",
+  "family": "R16C",
+  "mechanism": "Regime balance of extremity's two faces on the EXECUTED-flow base: the trailing-150s share of rows in the fade state (recent peak of |z_300(ofi_15s)| >= 1.5sigma now decayed by >= 1.0sigma) MINUS the trailing-150s share of rows in the persist state (|z_300| >= 1.5sigma), signed so fade dominance points OPPOSITE the current z-direction and persist dominance along it. The fade x persist opposition was discovered on the touchconc base (watchlist rho -0.822); on the aggressor-flow base NEITHER component exists in admitted form -- an ofi persist share has never been built and the ofi fade chain has only the magnitude form -- so the difference is not a recombination of admitted factors here but a genuinely new regime balance. A flow pile that spent the last two and a half minutes UNWINDING rather than holding its extremity has exhausted its marginal aggressors; the balance between the two spent-time shares reads the tipping point. Predicted sign follows the fade-dominance-reversal hypothesis; the gate accepts either sign. The |mean IC| >= 0.03 floor on the binary-share carrier and rho against the ofi_zext_fade_150s magnitude parent are the main death channels. Warm-up null.",
+  "max_abs_corr_vs_panel": 0.22,
+  "panel_corr_factor": "ofi_60s",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": -0.11338310711843212,
+    "is_t": -14.922634320150761,
+    "oos_mean_ic": -0.07671027942162101,
+    "oos_t": -7.572524192396879,
+    "retention": 0.6765582754889119,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.9561880341880344,
+      "long_net_bps": -6.956188034188035,
+      "short_gross_bps": -0.43186046511627907,
+      "short_net_bps": -6.431860465116279,
+      "n_long": 585,
+      "n_short": 559,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.7103740157480313,
+      "long_net_bps": -6.710374015748031,
+      "short_gross_bps": -0.6962676864244741,
+      "short_net_bps": -6.696267686424474,
+      "n_long": 2540,
+      "n_short": 2615,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.7181360301407892,
+      "long_net_bps": -6.718136030140789,
+      "short_gross_bps": -0.8053687374749499,
+      "short_net_bps": -6.80536873747495,
+      "n_long": 5043,
+      "n_short": 4990,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": -0.09803906121272433,
+    "is_t": -14.468845138530972,
+    "oos_mean_ic": -0.06479478419265637,
+    "oos_t": -6.3100397745841805,
+    "retention": 0.6609078401114551,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.3564726027397259,
+      "long_net_bps": -6.356472602739726,
+      "short_gross_bps": -0.5426306306306309,
+      "short_net_bps": -6.542630630630631,
+      "n_long": 584,
+      "n_short": 555,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.7718296529968456,
+      "long_net_bps": -6.771829652996845,
+      "short_gross_bps": -0.8723097617217525,
+      "short_net_bps": -6.872309761721753,
+      "n_long": 2536,
+      "n_short": 2602,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.7382542204568024,
+      "long_net_bps": -6.738254220456803,
+      "short_gross_bps": -0.879532729103726,
+      "short_net_bps": -6.879532729103726,
+      "n_long": 5035,
+      "n_short": 4965,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": -0.08129387929609513,
+    "is_t": -17.521952419172244,
+    "oos_mean_ic": -0.03366735243374264,
+    "oos_t": -2.7453396859799177,
+    "retention": 0.4141437550435585,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.13493150684931526,
+      "long_net_bps": -6.134931506849315,
+      "short_gross_bps": 0.30517117117117115,
+      "short_net_bps": -5.694828828828829,
+      "n_long": 584,
+      "n_short": 555,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.7623815165876775,
+      "long_net_bps": -6.762381516587677,
+      "short_gross_bps": -0.5544284603421463,
+      "short_net_bps": -6.554428460342146,
+      "n_long": 2532,
+      "n_short": 2572,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.7540625622633991,
+      "long_net_bps": -6.754062562263399,
+      "short_gross_bps": -0.3674318274318275,
+      "short_net_bps": -6.367431827431828,
+      "n_long": 5019,
+      "n_short": 4914,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": -0.04035720440701555,
+    "is_t": -7.867352477604857,
+    "oos_mean_ic": -0.010324876444662854,
+    "oos_t": -0.9185149016863163,
+    "retention": 0.2558372562314553,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.9429094076655054,
+      "long_net_bps": -5.057090592334495,
+      "short_gross_bps": -0.8378897338403045,
+      "short_net_bps": -6.837889733840305,
+      "n_long": 574,
+      "n_short": 526,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.1248167752442993,
+      "long_net_bps": -6.124816775244299,
+      "short_gross_bps": 0.5024848973016517,
+      "short_net_bps": -5.497515102698348,
+      "n_long": 2456,
+      "n_short": 2483,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.2992891794979963,
+      "long_net_bps": -6.299289179497996,
+      "short_gross_bps": -0.24466528497409348,
+      "short_net_bps": -6.244665284974094,
+      "n_long": 4741,
+      "n_short": 4825,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": -0.027155599347626826,
+    "is_t": -4.56114194904315,
+    "oos_mean_ic": 0.003903544664616934,
+    "oos_t": 0.4588922889611036,
+    "retention": 0.14374732130366594,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.40316008316008123,
+      "long_net_bps": -6.403160083160081,
+      "short_gross_bps": -1.1146370967741959,
+      "short_net_bps": -7.114637096774196,
+      "n_long": 481,
+      "n_short": 496,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -3.9118752764263593,
+      "long_net_bps": -9.91187527642636,
+      "short_gross_bps": 6.216307961504811,
+      "short_net_bps": 0.21630796150481135,
+      "n_long": 2261,
+      "n_short": 2286,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -2.1609685449196654,
+      "long_net_bps": -8.160968544919665,
+      "short_gross_bps": 2.791502038966924,
+      "short_net_bps": -3.208497961033076,
+      "n_long": 4419,
+      "n_short": 4414,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "five_one_consensus_xwin_persist_dur_tradegap_gate",
+  "family": "R16B",
+  "mechanism": "Durable commitment read through a silent tape: the admitted five_one_consensus_xwin_persist_dur emitted ONLY while z_300(trade_gap_ms) >= 1.0 right now -- the time since the last print is stretched at least 1sigma beyond its own trailing-300s norm; rows outside the trade-silence regime are exactly zero. Form (b) lens-as-gate from the R16B brief, using a NEW trade-behavior column: a cross-scale-invariant supermajority that persists while the tape goes QUIET is commitment expressed in resting quotes but not yet consumed by prints -- the unexecuted-interest state where the consensus still has its full information edge; when prints flow freely the same consensus is being arbitraged away in real time. The 1.0sigma one-sided threshold is deliberately softer than the 1.5sigma extremity gates: the persist carrier is already sparse, so a harder gate would push the joint state under the |mean IC| >= 0.03 floor. Predicted POSITIVE RankIC at 15-300s; gate sparsity under the floor is the primary death channel. Warm-up null, exact zero outside silence-regime rows.",
+  "max_abs_corr_vs_panel": 0.108,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.0441666962117176,
+    "is_t": 13.113178200156321,
+    "oos_mean_ic": 0.04140784087406345,
+    "oos_t": 6.920916869569699,
+    "retention": 0.937535392630925,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.030591569705493767,
+      "long_net_bps": -5.969408430294506,
+      "short_gross_bps": 0.017025343489713102,
+      "short_net_bps": -5.982974656510287,
+      "n_long": 23463,
+      "n_short": 28094,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.08179902860226661,
+      "long_net_bps": -5.9182009713977335,
+      "short_gross_bps": -0.03566386953426668,
+      "short_net_bps": -6.035663869534266,
+      "n_long": 46325,
+      "n_short": 46357,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.08179902860226661,
+      "long_net_bps": -5.9182009713977335,
+      "short_gross_bps": -0.03566386953426668,
+      "short_net_bps": -6.035663869534266,
+      "n_long": 46325,
+      "n_short": 46357,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.041444756598807184,
+    "is_t": 11.580001644381236,
+    "oos_mean_ic": 0.03411748249827322,
+    "oos_t": 5.7661398690386845,
+    "retention": 0.8232038332022718,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.030450604365096286,
+      "long_net_bps": -5.969549395634903,
+      "short_gross_bps": 0.016270956695441256,
+      "short_net_bps": -5.9837290433045585,
+      "n_long": 23413,
+      "n_short": 28034,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.12720886965927536,
+      "long_net_bps": -5.872791130340724,
+      "short_gross_bps": -0.07667574637352187,
+      "short_net_bps": -6.076675746373522,
+      "n_long": 46225,
+      "n_short": 46257,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.12720886965927536,
+      "long_net_bps": -5.872791130340724,
+      "short_gross_bps": -0.07667574637352187,
+      "short_net_bps": -6.076675746373522,
+      "n_long": 46225,
+      "n_short": 46257,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.036766467574597346,
+    "is_t": 8.113098189662614,
+    "oos_mean_ic": 0.02272574546969513,
+    "oos_t": 3.8084292679869245,
+    "retention": 0.6181106581312364,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.00872517479517866,
+      "long_net_bps": -5.991274825204822,
+      "short_gross_bps": -0.0043874041699506075,
+      "short_net_bps": -6.00438740416995,
+      "n_long": 23313,
+      "n_short": 27914,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.22454557305812062,
+      "long_net_bps": -5.775454426941879,
+      "short_gross_bps": -0.1737481816010595,
+      "short_net_bps": -6.173748181601059,
+      "n_long": 46025,
+      "n_short": 46057,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.22454557305812062,
+      "long_net_bps": -5.775454426941879,
+      "short_gross_bps": -0.1737481816010595,
+      "short_net_bps": -6.173748181601059,
+      "n_long": 46025,
+      "n_short": 46057,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.020132750747390266,
+    "is_t": 6.460532889516253,
+    "oos_mean_ic": 0.014107934854754303,
+    "oos_t": 3.3276767865256556,
+    "retention": 0.7007455181743142,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.4087094624611283,
+      "long_net_bps": -6.408709462461128,
+      "short_gross_bps": -1.5645880924791702,
+      "short_net_bps": -7.56458809247917,
+      "n_long": 22510,
+      "n_short": 18123,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.6689643765330693,
+      "long_net_bps": -5.3310356234669305,
+      "short_gross_bps": -0.5937042449860601,
+      "short_net_bps": -6.593704244986061,
+      "n_long": 44437,
+      "n_short": 44476,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.6689643765330693,
+      "long_net_bps": -5.3310356234669305,
+      "short_gross_bps": -0.5937042449860601,
+      "short_net_bps": -6.593704244986061,
+      "n_long": 44437,
+      "n_short": 44476,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.012579112581612695,
+    "is_t": 4.697214828238209,
+    "oos_mean_ic": 0.01152461971026049,
+    "oos_t": 2.1939166269370807,
+    "retention": 0.9161711237966347,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -2.660190188237589,
+      "long_net_bps": -8.66019018823759,
+      "short_gross_bps": -5.776994197103429,
+      "short_net_bps": -11.776994197103429,
+      "n_long": 20506,
+      "n_short": 20507,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.7777966352923742,
+      "long_net_bps": -5.222203364707626,
+      "short_gross_bps": -0.6889387281524643,
+      "short_net_bps": -6.688938728152464,
+      "n_long": 40479,
+      "n_short": 40508,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.7777966352923742,
+      "long_net_bps": -5.222203364707626,
+      "short_gross_bps": -0.6889387281524643,
+      "short_net_bps": -6.688938728152464,
+      "n_long": 40479,
+      "n_short": 40508,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ }
+]

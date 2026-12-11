@@ -1,0 +1,17 @@
+{
+ "by_family_dominant_mode": {
+  "R17B/is_dead": [
+   "oir_fbi_zvel_spell_minus_meanrun"
+  ],
+  "R17B/oos_collapse": [
+   "ofi_fbi_zvel_spell_minus_meanrun",
+   "ti60_zext_up_minus_down_persist_dur_300s",
+   "ti60_zext_fade_minus_persist_dur_150s",
+   "wdi_zext_up_minus_down_persist_dur_300s"
+  ],
+  "R17D/is_dead": [
+   "odd_wdi_agree_max_spreadz_agree_gate_div_z_spread_z"
+  ]
+ },
+ "notes": []
+}

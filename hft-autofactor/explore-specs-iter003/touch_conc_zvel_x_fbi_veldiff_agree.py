@@ -1,0 +1,87 @@
+"""Explore-lane prototype spec (iter-003 R12, family R12B).
+
+touch_conc_zvel_x_fbi_veldiff_agree: the touch-concentration z-velocity
+pulse weighted by |z_300(contemporaneous deep-vs-touch velocity
+divergence)| and emitted only when the divergence shares the pulse sign.
+Velocity-carrier sibling of the zaccel cross-layer confirmation.
+"""
+import polars as pl
+
+from hft_autofactor.explore import explore_prototype
+
+W = 100  # 100 x 3s rows = 300s trailing z window
+VEL = 5  # 5 x 3s rows = 15s velocity lookback
+
+
+def _z(x: pl.Expr, w: int) -> pl.Expr:
+    """Trailing causal z-score; constant windows map to 0.0 (neutral)."""
+    m = x.rolling_mean(window_size=w, min_samples=w)
+    s = x.rolling_std(window_size=w, min_samples=w)
+    z = (x - m) / s
+    return pl.when(s.is_not_null() & (s == 0.0)).then(pl.lit(0.0)).otherwise(z)
+
+
+def _fullbook_imb() -> pl.Expr:
+    """(total_bid - total_ask)/(total_bid + total_ask); null on empty book."""
+    tb = pl.col("total_bid_vol").cast(pl.Float64)
+    ta = pl.col("total_ask_vol").cast(pl.Float64)
+    den = tb + ta
+    return (
+        pl.when(den > 0.0)
+        .then((tb - ta) / den)
+        .otherwise(pl.lit(None, dtype=pl.Float64))
+    )
+
+
+def _touch_conc_asym() -> pl.Expr:
+    """bid1/depth5_bid - ask1/depth5_ask; null when a top-5 side is empty."""
+    bq = pl.col("bid1_qty").cast(pl.Float64)
+    aq = pl.col("ask1_qty").cast(pl.Float64)
+    db = pl.col("depth_bid5").cast(pl.Float64)
+    da = pl.col("depth_ask5").cast(pl.Float64)
+    tb_share = pl.when(db > 0.0).then(bq / db).otherwise(pl.lit(None, dtype=pl.Float64))
+    ta_share = pl.when(da > 0.0).then(aq / da).otherwise(pl.lit(None, dtype=pl.Float64))
+    return tb_share - ta_share
+
+
+def compute(part: pl.DataFrame) -> pl.Series:
+    """zvel * |veldiff z| gated on sharing the pulse sign; else 0.0."""
+    zo = _z(pl.col("oir"), W)
+    zf = _z(_fullbook_imb(), W)
+    zc = _z(_touch_conc_asym(), W)
+    vo = zo - zo.shift(VEL)               # touch-regime z-velocity now
+    vf = zf - zf.shift(VEL)               # full-book z-velocity now
+    div = _z(vf - vo, W)                  # contemporaneous deep-minus-touch velocity divergence
+    zv = zc - zc.shift(VEL)               # touch-conc z-velocity (carrier)
+    agree = (zv.sign() == div.sign()).cast(pl.Float64)
+    return part.select((zv * div.abs() * agree).alias("value"))["value"]
+
+
+PROTOTYPE = explore_prototype(
+    name="touch_conc_zvel_x_fbi_veldiff_agree",
+    mechanism=(
+        "Reserves racing with the pulse: the touch-concentration "
+        "z-velocity (carrier) weighted by |z_300 of the CONTEMPORANEOUS "
+        "divergence between the full-book imbalance z-velocity and the "
+        "oir z-velocity|, emitted ONLY when that divergence shares the "
+        "pulse's sign; gate-failure rows are exactly zero. This replaces "
+        "the dead lagged deep-lead agree gate with a same-instant "
+        "relative-speed condition: when an executable migration pulse "
+        "coincides with deep reserves moving one-sided FASTER than the "
+        "top-of-book regime, the whole book is repositioning in the "
+        "pulse direction at once and the pulse continues. When the deep "
+        "layer lags or opposes, the pulse is thin-backed and is dropped "
+        "to zero. Predicted positive RankIC at 15-300s."
+    ),
+    info_set=(
+        "oir, total_bid_vol, total_ask_vol, bid1_qty, ask1_qty, "
+        "depth_bid5, depth_ask5"
+    ),
+    inspiration=(
+        "iter-003 R12B direction 5: velocity-carrier variant of the "
+        "contemporaneous fbi-vs-oir velocity-divergence confirmation -- "
+        "the cross-layer idiom of touch_conc_zvel_x_fbi_lead_agree with "
+        "the lag removed."
+    ),
+    compute=compute,
+)

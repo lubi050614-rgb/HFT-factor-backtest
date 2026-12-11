@@ -1,0 +1,100 @@
+[
+  {
+    "name": "quad_two_two_ofi_pair_dur",
+    "family": "R13C",
+    "hypothesis": "Trailing-300s share of rows where the four layer signs {oir, ofi_15s, touchconc zvel, iopv_velocity z} split exactly 2-vs-2, signed by the direction of the pair containing live flow ofi_15s: with no majority, the costliest-to-fake pair wins resolution (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "quad_two_two_fast_pair_dur",
+    "family": "R13C",
+    "hypothesis": "Share of rows in the fast-pair 2-vs-2 split ({ofi_15s, touchconc zvel} vs {oir, iopv_velocity z}), signed by the fast pair: the two costly layers beat the two displayable/lagging layers, which must re-quote into the pressure (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "quad_two_two_flowarb_pair_dur",
+    "family": "R13C",
+    "hypothesis": "Share of rows where the informed outsiders {ofi_15s, iopv_velocity z} pair against both local book layers {oir, touchconc zvel} in a 2-vs-2 split, signed by the outsiders: the whole visible book stale on both levels re-quotes into external pressure (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "quad_one_odd_consensus_dur_w_tri_max_abs",
+    "family": "R13C",
+    "hypothesis": "Admitted 1-vs-3 single-dissent consensus share weighted by the max |z_300| of the three AGREEING layers: a stretched consensus trio forces the lone dissenter to concede fastest (positive RankIC), and moves the round-12 champion weighting recipe off the odd-oir microprice wall.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "quad_one_odd_consensus_dur_w_mean_abs",
+    "family": "R13C",
+    "hypothesis": "Admitted 1-vs-3 consensus share weighted by the MEAN |z_300| of the three agreeing layers: broad-based (all-three) commitment, not one hero tail, should resolve most reliably with the consensus (positive RankIC) and decorrelate from the max-weighted twin.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "quad_allagree_dur_w_maxz_abs",
+    "family": "R13C",
+    "hypothesis": "Share of rows where ALL FOUR layers {oir, ofi_15s, touchconc zvel, iopv_velocity z} align, signed by the common direction and weighted by the max layer |z_300|: minutes of four-layer alignment in a stretched regime is the most committed no-dissent state (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "triple_odd_touchconc_xwin_persist_dur",
+    "family": "R13C",
+    "hypothesis": "Share of rows where touchconc is the lone dissenter under BOTH a fast 60s and the slow 300s z-view, signed by the odd touch direction: dissent stable across both time scales is structural commitment, not a pulse, and continues in its own direction (positive RankIC, stronger than the single-window parent).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "triple_odd_ofi_xwin_persist_dur",
+    "family": "R13C",
+    "hypothesis": "Share of rows where ofi_15s is the lone dissenter under BOTH a fast 60s and the slow 300s z-view, signed by the odd flow direction: flow leaning against both book layers on every view for minutes is sustained informed flow, concentrating the weakest odd cell into cross-scale-committed rows (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "quad_consensus_xwin_persist_dur",
+    "family": "R13C",
+    "hypothesis": "Share of rows where a >=3-of-4 majority direction exists under BOTH the fast 60s and slow 300s z-views and the two majorities agree, signed by the common direction: a majority that looks identical from both horizons is durable commitment, while direction flips between scales are churn (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "quad_wdi_one_odd_consensus_dur",
+    "family": "R13C",
+    "hypothesis": "Share of rows where exactly one of {oir, ofi_15s, touchconc zvel, wdi z} dissents from the other three, signed by the consensus direction: the round-12 champion aggregate with the depth leg swapped in for the arbitrage leg -- wdi is an independent live lens, so the clean 1-vs-3 state continues with the consensus (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "odd_wdi_quad_dur",
+    "family": "R13C",
+    "hypothesis": "Share of rows where the 5-level depth imbalance wdi z ALONE dissents against aligned oir/ofi_15s/touchconc layers, signed by the odd depth direction: the deep queue leaning against the whole visible consensus is quiet informed placement below the surface, and committed lone dissent continues in its own direction (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur",
+    "family": "R13C",
+    "hypothesis": "Share of rows where exactly one of FIVE layers {oir, ofi_15s, touchconc zvel, iopv_velocity z, wdi z} dissents from the other four, signed by the four-layer consensus direction: the cleanest supermajority across every independent lens the panel offers leaves the lone dissenter nowhere to hide (positive RankIC, sparser but cleaner than the four-layer parent).",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "triple_odd_ofi_dur_w_odd_abs",
+    "family": "R13C",
+    "hypothesis": "Admitted odd-ofi dissent duration weighted by the odd layer's own |z_300(ofi_15s)|: only EXTREME lone-flow dissent against both book layers is sustained informed flow rather than an exhaustion pulse, concentrating the weakest odd cell on its most committed rows (positive RankIC).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "triple_odd_ofi_dur_w_agree_max_abs",
+    "family": "R13C",
+    "hypothesis": "Admitted odd-ofi dissent duration weighted by the max |z_300| of the two AGREEING book layers (resting oir + executable touch): ports the round-12 champion agree-conviction recipe onto the never-weighted odd-ofi base, away from the odd-oir microprice wall -- dissent against a stretched book consensus marks the decisive rows (positive RankIC signed by the odd flow).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  }
+]

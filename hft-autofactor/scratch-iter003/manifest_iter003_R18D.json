@@ -1,0 +1,286 @@
+[
+  {
+    "name": "five_one_odd_consensus_dur_ltns_w_agree_max_abs",
+    "family": "R18D",
+    "hypothesis": "Belief-weighting law port onto the signed block-flow LENS carrier, completing fifth-vote-swap round 2 across all four trade-behavior lenses: the five-layer one-odd consensus duration with z_300(large_trade_net_share_60s) as the fifth vote, weighted by the MAX conviction magnitude among the four AGREEING layers (touch entering by migration extremeness per the admitted convention). The UNWEIGHTED ltns fifth-vote carrier (R16B _ltnetshare) was killed at pooled rho 0.9147 against the tradeimb sibling; R17D then proved agree_max re-weighting patricides its unweighted lens parent at rho ~0.989 on ltshare/ntrades/tradegap (IC +0.167 to +0.178) -- belief functional over lens on one-odd consensus carriers, lens increment living in the fifth-VOTE slot. This tests whether the re-weighting rescues the block-flow lens increment: the quartet's dominant conviction axis stretched while institutional net flow itself leans hard is concession resolved under paid-for block conviction. Predicted POSITIVE RankIC at 15-300s; exact zero outside one-odd rows; dedup vs the tradeimb library holder (the 0.9147 wall) and the three admitted round-2 siblings is the primary death channel. Gate strings: split = \"train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward\"; criteria = \"RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.\"",
+    "columns_used": [
+      "oir",
+      "ofi_15s",
+      "wdi",
+      "large_trade_net_share_60s",
+      "bid1_qty",
+      "ask1_qty",
+      "depth_bid5",
+      "depth_ask5"
+    ],
+    "target_horizons": [
+      "15s",
+      "30s",
+      "60s",
+      "300s"
+    ]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_volregime_w_agree_max_abs",
+    "family": "R18D",
+    "hypothesis": "Belief-weighting law port onto the volatility-regime fifth-vote carrier: the admitted five_one_odd_consensus_dur_volregime (R15B fifth-lens swap, z_300(rv_300s) replacing the iopv velocity vote, +0.1631) weighted by the MAX conviction magnitude among the four AGREEING layers -- the functional that R17D proved patricides its unweighted lens parent at rho ~0.989 on all three trade-behavior fifth-vote carriers. This is the ONE non-trade-behavior member of the fifth-vote universe: rv_300s is a pure magnitude/regime axis whose z-sign votes stretched-vs-compressed volatility, near-orthogonal to the book/flow/touch construction; the open question is whether the round-2 law (belief functional > lens on one-odd consensus carriers) extends to a regime lens carrying no directional trade information. Predicted POSITIVE RankIC at 15-300s in the consensus direction; exact zero outside one-odd rows; dedup vs the unweighted volregime parent (patricide channel) is the primary death channel. Gate strings: split = \"train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward\"; criteria = \"RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.\"",
+    "columns_used": [
+      "oir",
+      "ofi_15s",
+      "wdi",
+      "rv_300s",
+      "bid1_qty",
+      "ask1_qty",
+      "depth_bid5",
+      "depth_ask5"
+    ],
+    "target_horizons": [
+      "15s",
+      "30s",
+      "60s",
+      "300s"
+    ]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_premiumlevel_w_agree_max_abs_x_spreadz_abs",
+    "family": "R18D",
+    "hypothesis": "Ret-enhancement axis on the belief-weighted premium-lens carrier: the admitted five_one_odd_consensus_dur_premiumlevel_w_agree_max_abs (R16D agree_max patricide at rho 0.9900, +0.1709) multiplied by |z_300(quoted_spread_ticks)|. Spread-z is the one weighting axis that keeps strengthening OOS (retention 1.16-1.84 on composite families; the UNweighted premiumlevel x spreadz sibling was itself the R15 admission at t 23.40) -- stacking belief functional and ret axis at once: a supermajority whose agreeing quartet carries a stretched dominant conviction axis with the slow premium-gap state resident in the quartet, resolving its lone dissenter WHILE quoting costs are non-routine is concession paid for under stressed market-making. Predicted POSITIVE RankIC at 15-300s; exact zero outside one-odd rows; dedup vs the R15 unweighted spreadz sibling and the agree_max parent (replacement range: must beat both or stand independent) is the primary death channel. Gate strings: split = \"train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward\"; criteria = \"RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.\"",
+    "columns_used": [
+      "oir",
+      "ofi_15s",
+      "wdi",
+      "iopv_premium",
+      "quoted_spread_ticks",
+      "bid1_qty",
+      "ask1_qty",
+      "depth_bid5",
+      "depth_ask5"
+    ],
+    "target_horizons": [
+      "15s",
+      "30s",
+      "60s",
+      "300s"
+    ]
+  },
+  {
+    "name": "touchconc_zext_ofi_agree_dur_x_spreadz_abs",
+    "family": "R18D",
+    "hypothesis": "The lens-FREE ret-enhancement cell on the ofi-agree carrier: the admitted touchconc_zext_ofi_agree_dur (trailing-300s share of rows with |z_300(touch-concentration)| >= 1.5 AND z_300(ofi_15s) sharing the sign, signed by the extremity) multiplied by |z_300(quoted_spread_ticks)| ALONE. R17A admitted the two LENS x spreadz doubles of this carrier (ltshare x spreadz at +0.1568 ret 1.32, negative-rho-replacing the fade spreadz leg at rho -0.9681) but the single spreadz cross was never built, so the marginal content of the lens inside those doubles is unmeasured -- this is the ablation cell: aggressor-validated touch extremity under an unusual quoting-cost regime with no participation condition. If it dominates the doubles the lens was dead weight; if it collapses to the unweighted parent the ret axis needs the lens to bite. Predicted POSITIVE RankIC at 15-900s; dedup vs the unweighted parent and the admitted ltshare x spreadz double is the primary death channel. Gate strings: split = \"train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward\"; criteria = \"RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.\"",
+    "columns_used": [
+      "bid1_qty",
+      "ask1_qty",
+      "depth_bid5",
+      "depth_ask5",
+      "ofi_15s",
+      "quoted_spread_ticks"
+    ],
+    "target_horizons": [
+      "15s",
+      "30s",
+      "60s",
+      "300s",
+      "900s"
+    ]
+  },
+  {
+    "name": "touchconc_zext_ofi_agree_dur_w_ltshare_abs_x_ntrades_abs",
+    "family": "R18D",
+    "hypothesis": "Tempo-lens second weighting on the R17A star carrier: the admitted touchconc_zext_ofi_agree_dur_w_ltshare_abs (+0.1784 at 15s, the round's highest IC, rho 0.9191 patricide) further multiplied by |z_300(n_trades_60s)|. ltshare and ntrades are the two INDEPENDENT unsigned trade-behavior regime coordinates R16 established (participation share vs print tempo; same family, no mutual swallowing, each carries increment). The brief's volregime cross on this star was claimed by the concurrent R18A sibling family, so this deepens the star along the trade-behavior axis instead: aggressor-validated touch extremity persisting while large-print participation is stretched AND print tempo is non-routine is the displayed footprint fed in the most active execution regime -- commitment confirmed from both the size and the arrival-rate coordinates of the tape. Predicted POSITIVE RankIC at 15-900s; double-product sparsity under the floor and dedup vs the star parent and the spreadz/ltshare double are the death channels. Gate strings: split = \"train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward\"; criteria = \"RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.\"",
+    "columns_used": [
+      "bid1_qty",
+      "ask1_qty",
+      "depth_bid5",
+      "depth_ask5",
+      "ofi_15s",
+      "large_trade_share_60s",
+      "n_trades_60s"
+    ],
+    "target_horizons": [
+      "15s",
+      "30s",
+      "60s",
+      "300s",
+      "900s"
+    ]
+  },
+  {
+    "name": "touchconc_ofi_agree_minus_fade_dur",
+    "family": "R18D",
+    "hypothesis": "Explicit regime SWITCH reading at the 60s clock: the trailing-60s SIGNED MASS of flow-confirmed extremity rows (|z_300(touch-conc)| >= 1.5 AND z_300(ofi_15s) sharing the sign) MINUS the trailing-60s signed mass of fade rows (recent 60s peak >= 1.5 sigma decayed by >= 1.0 sigma), every regime row signed by its OWN extremity direction at occurrence (on agree rows the common touch/ofi sign = the agreement direction) instead of the read-time z direction re-signing the whole window wholesale. Negative-rho follow-through of R17's new pair (ofi_agree x fade at rho -0.792/-0.778): the carriers are sign-opposite regime cousins and their difference on a short clock reads commitment ROTATING into exhaustion within one minute. Two explicit differentiations from the R17B twin killed at rho 0.991 by fade_minus_persist_dur_300s: the 60s share/peak window and the occurrence-direction signing convention (a direction flip inside the window leaves the old commitment mass signed by its own direction). Predicted POSITIVE RankIC at 15-300s; dedup vs the 60s/150s/300s fade-minus-persist differences and the ofi-agree parent are the walls. Gate strings: split = \"train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward\"; criteria = \"RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.\"",
+    "columns_used": [
+      "bid1_qty",
+      "ask1_qty",
+      "depth_bid5",
+      "depth_ask5",
+      "ofi_15s"
+    ],
+    "target_horizons": [
+      "15s",
+      "30s",
+      "60s",
+      "300s"
+    ]
+  },
+  {
+    "name": "wdi_fbi_zvel_agree_meanrun_ltns_gate_x_spreadz_abs",
+    "family": "R18D",
+    "hypothesis": "Gate + ret-axis double condition on the depth-vs-reserve coherence carrier: the admitted wdi_fbi_zvel_agree_meanrun_ltns_gate (mean length of trailing-300s episodes where the 5-level depth-weighted z-velocity and the full-book z-velocity point the same way, signed by the wdi velocity, emitted ONLY while |z_300(large_trade_net_share_60s)| >= 1.0 -- R17 admission at t +25.89) further multiplied by |z_300(quoted_spread_ticks)|. Spread-z is the one axis with consistent OOS enhancement (ret 1.16-1.84; the carrier's volregime x spreadz cousin posted +0.1232 ret 1.58 in R17), and the gate is the pure regime form R17 lesson 6 identified as cleaner than weighting: long coherence runs between visible depth and hidden reserve persisting while institutional prints are stretched AND quoting itself is stressed -- coherence with skin in the game paid for in the costliest backdrop. Predicted POSITIVE RankIC at 15-900s; gate-x-weight sparsity under the floor and dedup vs the gated parent and the volregime x spreadz sibling are the death channels. Gate strings: split = \"train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward\"; criteria = \"RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.\"",
+    "columns_used": [
+      "wdi",
+      "total_bid_vol",
+      "total_ask_vol",
+      "large_trade_net_share_60s",
+      "quoted_spread_ticks"
+    ],
+    "target_horizons": [
+      "15s",
+      "30s",
+      "60s",
+      "300s",
+      "900s"
+    ]
+  },
+  {
+    "name": "ofi_fbi_zvel_agree_spell_w_ltns_abs_x_spreadz_abs",
+    "family": "R18D",
+    "hypothesis": "Spell age x block-flow lens x ret axis on the weakest-memory coherence base: the admitted ofi_fbi_zvel_agree_spell_w_ltns_abs (live length of the CURRENT unbroken ofi_15s-vs-full-book z-velocity agreement episode, signed by the flow velocity, weighted by |z_300(large_trade_net_share_60s)| -- R17 admission at rho 0.9539 replacement) further multiplied by |z_300(quoted_spread_ticks)|. The spreadz axis is the consistent OOS enhancer (ret 1.16-1.84; the oir_fbi spell x spreadz cousin was the R16 admission at ret 1.50) and ltns is the R16 champion lens: a taker/reserve coherence actively lengthening while block flow is stretched AND quoting costs are non-routine is institutional conviction arriving with the coherence exactly when holding the opposite side is most expensive. Predicted POSITIVE RankIC at 15-300s; triple-product sparsity under the floor and dedup vs the ltns parent are the death channels. Gate strings: split = \"train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward\"; criteria = \"RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.\"",
+    "columns_used": [
+      "ts_ms",
+      "ofi_15s",
+      "total_bid_vol",
+      "total_ask_vol",
+      "large_trade_net_share_60s",
+      "quoted_spread_ticks"
+    ],
+    "target_horizons": [
+      "15s",
+      "30s",
+      "60s",
+      "300s"
+    ]
+  },
+  {
+    "name": "wdi_zext_fade_dur_60s_w_ltshare_abs_x_ltns_abs",
+    "family": "R18D",
+    "hypothesis": "Signed block-flow lens on the participation-weighted fade carrier: the admitted wdi_zext_fade_dur_60s_w_ltshare_abs (trailing-60s fade-state share -- recent |z_300(wdi)| peak >= 1.5 sigma now decayed by >= 1.0 sigma -- signed OPPOSITE the current z, weighted by |z_300(large_trade_share_60s)| -- R17 watchlist-targeted admission at rho 0.9468 patricide) further multiplied by |z_300(large_trade_net_share_60s)|. The brief's first axis (spreadz) was claimed by the R18B sibling family; the signed-net-flow MAGNITUDE is the other independent R16 trade-behavior coordinate (ltns and ltshare: same family, no mutual swallowing). Depth-weighted unwinding while participation is stretched AND institutional net flow leans hard is reserve withdrawal ABSORBED against an active block-flow backdrop -- the fade that predicts the snap, the watchlist differentiation against the 0.828 magnitude-grandparent wall carried one lens generation further. Predicted NEGATIVE RankIC at 15-60s; triple-product sparsity and dedup vs the ltshare parent and spreadz sibling are the death channels. Gate strings: split = \"train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward\"; criteria = \"RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.\"",
+    "columns_used": [
+      "wdi",
+      "large_trade_share_60s",
+      "large_trade_net_share_60s"
+    ],
+    "target_horizons": [
+      "15s",
+      "30s",
+      "60s",
+      "300s"
+    ]
+  },
+  {
+    "name": "wdi_zext_fade_dur_60s_w_ltshare_abs_x_volregime_abs",
+    "family": "R18D",
+    "hypothesis": "King axis on the participation-weighted fade carrier: the admitted wdi_zext_fade_dur_60s_w_ltshare_abs (R17 watchlist-targeted admission patriciding its parent at rho 0.9468) multiplied by |z_300(rv_300s)|, the R17 king axis (weighting hierarchy volregime > ltns > agree_max > consensus_mean). rv_300s is a pure magnitude axis near-orthogonal to the book construction of the fade -- the second differentiation axis against the watchlist 0.828 wall least likely to be implicit in the existing lens. Depth-weighted unwinding on a stretched participation tape while realized variance itself sits far from its norm is the fade regime under an active risk backdrop -- exhaustion expressed in turbulence, where reversal information is most expensive and most credible; vol-neutral fades weight toward zero. Predicted NEGATIVE RankIC at 15-60s; the R17 note that SINGLE volregime weighting died on fade carriers makes the lens-stacked form the test; dedup vs the ltshare parent is the death channel. Gate strings: split = \"train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward\"; criteria = \"RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.\"",
+    "columns_used": [
+      "wdi",
+      "large_trade_share_60s",
+      "rv_300s"
+    ],
+    "target_horizons": [
+      "15s",
+      "30s",
+      "60s",
+      "300s"
+    ]
+  },
+  {
+    "name": "five_one_consensus_xwin_persist_dur_x_volregime_abs_w_ltshare_abs",
+    "family": "R18D",
+    "hypothesis": "Volregime cross + participation weight on the KING: the R17 champion five_one_consensus_xwin_persist_dur_x_volregime_abs (+0.1412 at 15s, t +36.25 -- project-wide king by replacement-coronation at rho 0.9920 over the R16 ltns champion) further multiplied by |z_300(large_trade_share_60s)|. The volregime axis answers how stretched the RISK backdrop is; the participation axis answers how much of the tape is institutional-size -- construction-distant direction-free coordinates (R16 law: independent lenses). A cross-scale-invariant supermajority persisting through BOTH a stretched volatility regime and stretched block participation is durable commitment maintained in the costliest tape the market can offer. The king's double CONDITIONS (volregime x spreadz) are the concurrent R18A family's territory; this is the king's trade-behavior composition. Predicted POSITIVE RankIC at 15-900s; double-product sparsity and dedup vs the king parent (replacement range) are the death channels. Gate strings: split = \"train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward\"; criteria = \"RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.\"",
+    "columns_used": [
+      "oir",
+      "ofi_15s",
+      "iopv_velocity",
+      "wdi",
+      "rv_300s",
+      "large_trade_share_60s",
+      "bid1_qty",
+      "ask1_qty",
+      "depth_bid5",
+      "depth_ask5"
+    ],
+    "target_horizons": [
+      "15s",
+      "30s",
+      "60s",
+      "300s",
+      "900s"
+    ]
+  },
+  {
+    "name": "five_one_consensus_xwin_persist_dur_w_agree_max_abs_x_volregime_abs",
+    "family": "R18D",
+    "hypothesis": "Composing the top weighting generations on the consensus carrier: the admitted five_one_consensus_xwin_persist_dur_w_agree_max_abs (R15 belief weighting -- MAX |z_300| among the four AGREEING slow-view layers, touch by migration extremeness -- later replaced by the ltns lens at rho 0.9979 in R16) multiplied by |z_300(rv_300s)|, the R17 king axis that in turn replaced the ltns champion at rho 0.9920. The replacement chain ran agree_max -> ltns -> volregime; this asks whether the FIRST and THIRD generation weightings compose: agree_max answers how HARD the agreeing bloc is committed, volregime answers how stretched the risk backdrop is -- two orthogonal commitment axes the intermediate ltns lens never joined at once. Cross-scale invariance + conviction concentration + turbulence = the most fully articulated durable-commitment environment the carrier can express. Predicted POSITIVE RankIC at 15-900s; dedup vs the volregime king (replacement range) and double-product sparsity are the death channels. Gate strings: split = \"train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward\"; criteria = \"RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.\"",
+    "columns_used": [
+      "oir",
+      "ofi_15s",
+      "iopv_velocity",
+      "wdi",
+      "rv_300s",
+      "bid1_qty",
+      "ask1_qty",
+      "depth_bid5",
+      "depth_ask5"
+    ],
+    "target_horizons": [
+      "15s",
+      "30s",
+      "60s",
+      "300s",
+      "900s"
+    ]
+  },
+  {
+    "name": "odd_wdi_quad_dur_w_agree_max_abs_x_volregime_abs",
+    "family": "R18D",
+    "hypothesis": "King axis on the belief-weighted dissent carrier: the live odd_wdi_quad_dur_w_agree_max_abs (resting oir, live ofi_15s and touch-conc z-velocity agree while deep wdi ALONE dissents, signed by the odd depth layer, weighted by the MAX |z_300| of the agreeing visible trio) multiplied by |z_300(rv_300s)|. The R16-admitted SPREADZ cross of this carrier (t 21.88, ret 1.55) proved the ret-axis sibling line alive; the volregime cross is the natural sibling the brief selects -- and R17 is explicit: the UNweighted volregime cross on this base passed screen but died pooled dedup (rho ~0.92 vs the ltshare/odd_wdi siblings), so belief-weighting is the required differentiator. Committed lone depth dissent against a conviction-concentrated visible trio persisting while the volatility regime is stretched is iceberg-scale informed placement held through turbulence -- the odd-cell regularity under the costliest risk backdrop. Predicted POSITIVE RankIC signed by the odd wdi at 15-900s; dedup vs the spreadz sibling and the dead unweighted volregime cousin is the primary death channel. Gate strings: split = \"train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward\"; criteria = \"RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.\"",
+    "columns_used": [
+      "oir",
+      "ofi_15s",
+      "wdi",
+      "rv_300s",
+      "bid1_qty",
+      "ask1_qty",
+      "depth_bid5",
+      "depth_ask5"
+    ],
+    "target_horizons": [
+      "15s",
+      "30s",
+      "60s",
+      "300s",
+      "900s"
+    ]
+  },
+  {
+    "name": "odd_wdi_quad_dur_w_odd_wdi_abs_x_volregime_abs",
+    "family": "R18D",
+    "hypothesis": "Self-belief weighting x king axis on the deep odd-man base: the admitted odd_wdi_quad_dur_w_odd_wdi_abs (signed by the odd depth layer, weighted by |z_300(wdi)| -- the MINORITY conviction dimension, R14 admission) multiplied by |z_300(rv_300s)|. The R17 ledger showed the UNweighted volregime cross on this base died pooled dedup at rho ~0.92 against BOTH the odd_wdi self-belief parent and the ltshare sibling -- so the brief pairs the king axis with the self-belief weight: does the volregime increment survive when the carrier already carries the dissenter's OWN magnitude? An extreme deep imbalance facing down three agreeing surface views while realized variance sits far from its norm is iceberg-scale informed placement MAINTAINED through turbulence -- the committed lone dissenter holding conviction exactly when the risk backdrop is stretched. Predicted POSITIVE RankIC signed by the odd wdi at 15-900s; dedup vs the self-belief parent (rho 0.92 wall) and the agree_max-volregime sibling are the death channels. Gate strings: split = \"train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward\"; criteria = \"RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.\"",
+    "columns_used": [
+      "oir",
+      "ofi_15s",
+      "wdi",
+      "rv_300s",
+      "bid1_qty",
+      "ask1_qty",
+      "depth_bid5",
+      "depth_ask5"
+    ],
+    "target_horizons": [
+      "15s",
+      "30s",
+      "60s",
+      "300s",
+      "900s"
+    ]
+  }
+]

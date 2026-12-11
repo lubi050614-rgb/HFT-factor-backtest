@@ -1,0 +1,100 @@
+[
+  {
+    "name": "fbi_lead_premiumlevel_quad_dur_x_tradeimb_abs",
+    "family": "R16D",
+    "hypothesis": "Lens expansion of the strongest duration base, taker-flow axis: the admitted premiumlevel duration base (trailing-300s share of rows where the 15s deep-lead gap sign is shared by oir, ofi_15s and z_300(iopv_premium), signed by the lead and weighted by |lead15|) weighted by |z_300(trade_imbalance_60s)| INSTEAD of the spread-z axis whose composite on this exact base posted retention 1.84 in R15 -- the single strongest OOS-vs-IS enhancement of the round. The trade lens is the strongest of the three new fifth-layer lenses proved alive in R15B (taker-flow lens carried its five-layer xwin carrier at t 33.47): a minutes-long backed-extension regime persisting while aggressive taker imbalance is itself stretched is four-layer coherence with real executed aggression resident, so the negative-sign lineage's reversion against the lead sign should sharpen; taker-neutral windows carry near-zero weight. Predicted NEGATIVE RankIC at 15-900s; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "trade_imbalance_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_premiumlevel_quad_dur_x_tradesize_abs",
+    "family": "R16D",
+    "hypothesis": "Lens expansion of the strongest duration base, institutional-footprint axis: the admitted premiumlevel duration base (signed, |lead15|-weighted trailing-300s share of the four-layer premium-LEVEL agreement; spread-z composite retention 1.84 in R15) weighted by |z_300(avg_trade_size_60s)| -- the second of the three new R15B lenses (size lens carried its five-layer xwin carrier at +0.1662, the round's highest IC). Unusually large prints mark block/institutional participation: a minutes-long backed-extension regime persisting while average trade size is stretched is coherence with institutional-size flow resident, raising the cost of holding the stretched gap and deepening the negative-sign reversion against the lead sign; size-neutral windows carry near-zero weight. Predicted NEGATIVE RankIC at 15-900s; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "avg_trade_size_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_premiumlevel_quad_dur_x_volregime_abs",
+    "family": "R16D",
+    "hypothesis": "Lens expansion of the strongest duration base, volatility-regime axis: the admitted premiumlevel duration base (signed, |lead15|-weighted trailing-300s share of the four-layer premium-LEVEL agreement; spread-z composite retention 1.84 in R15) weighted by |z_300(rv_300s)| -- the third of the three new R15B lenses (vol lens carried its five-layer xwin carrier at +0.1631). Realized variance is a pure magnitude axis, expected near-orthogonal to the book/premium construction, maximizing construction distance from the spread-z axis: a backed-extension coherence holding through stretched volatility is a regime surviving turbulence (costliest to maintain), one holding through compressed volatility is quiet accumulation -- either non-routine vol state should concentrate the negative-sign reversion against the lead sign; vol-neutral windows carry near-zero weight. Predicted NEGATIVE RankIC at 15-900s; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "rv_300s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_premiumlevel_quad_dur_x_spreadz_x_tradeimb_abs",
+    "family": "R16D",
+    "hypothesis": "Double-lens composite on the strongest duration base: the admitted premiumlevel duration base (signed, |lead15|-weighted trailing-300s share of the four-layer premium-LEVEL agreement) multiplied by BOTH |z_300(quoted_spread_ticks)| AND |z_300(trade_imbalance_60s)| -- the two strongest live weighting axes at once: spread-z alone posted retention 1.84 on exactly this base (the round's strongest OOS-vs-IS enhancement, from a spreadz family returning ret 1.16-1.84 across the board), and the taker-flow lens is the strongest of the three new R15B lenses. The double lens isolates the rarest joint backdrop: a minutes-long backed-extension regime holding under an UNUSUAL quoting state AND stretched aggressive flow simultaneously, where the negative-sign reversion against the lead sign should bite hardest; constant-spread or taker-neutral windows map to zero weight. Predicted NEGATIVE RankIC at 15-900s; double-product sparsity under the |mean IC| >= 0.03 floor is the primary death channel; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "quoted_spread_ticks", "trade_imbalance_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumdiff15_quad_w_spreadz_abs",
+    "family": "R16D",
+    "hypothesis": "Spread-z lens weighting of the fast premium-diff quad: the admitted premiumdiff15 quad (15s deep-lead gap gated on oir, ofi_15s and z_300 of the 15s first difference of iopv_premium, product-weighted by all three magnitudes; R15 admission at t 18.15) multiplied once more by |z_300(quoted_spread_ticks)|. Spread-z is the only weighting axis that keeps strengthening OOS (retention 1.16-1.84 across the R14/R15 composites, peaking at 1.84 in the premiumlevel lineage): a lead matching a gap moving RIGHT NOW carries the tightest temporal coupling of any premium leg, and when that double confirmation forms under an unusual quoting state the backdrop is non-routine on both the drift and liquidity sides; constant-spread windows weight neutral zero. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exactly zero; dedup rho against the unweighted parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumdiff300_quad_w_tradeimb_abs",
+    "family": "R16D",
+    "hypothesis": "Trade-lens weighting of the slow premium-diff quad: the admitted premiumdiff300 quad (15s deep-lead gap gated on oir, ofi_15s and z_300 of the 300s first difference of iopv_premium, product-weighted by all three magnitudes; R15 admission at t 15.33) multiplied by |z_300(trade_imbalance_60s)| -- the strongest of the three new R15B fifth-layer lenses. The slow leg integrates minutes of ETF-vs-NAV gap migration along the AP absorption path; aggressive taker imbalance stretched in the SAME direction is the executed-trade footprint of that absorption -- a five-minute drift that is simultaneously the direction of consumed-liquidity aggression is the most structurally-confirmed displacement with real trade-side residency; taker-neutral windows carry near-zero weight. Predicted positive RankIC at 15-900s in the lead direction; conflict rows exactly zero; dedup rho against the unweighted parent and the premiumlevel lineage is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "trade_imbalance_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_premiumlevel_w_agree_max_abs",
+    "family": "R16D",
+    "hypothesis": "Belief-weighting law port onto the premiumlevel-LENS carrier: the admitted five-layer one-odd consensus duration with z_300(iopv_premium) as the fifth lens (R14 admission +0.1639, t 25.0; its spread-z composite was the t 23.40 R15 admission) weighted by the MAX conviction magnitude among the four AGREEING layers -- the agree_max_abs functional the R15 law established as the winner wherever an explicit dissent structure exists (double patricide rho 0.9989/0.9984 on the velocity-lens carrier, whose agree_max form posted +0.1530 t 31.0). Touch enters the max by migration extremeness (z-of-z-velocity) per the admitted convention; the premium-LEVEL lens contributes its slow gap-state magnitude to the agreeing quartet. Where the unweighted carrier counts concession episodes, agree_max asks how stretched the quartet's DOMINANT conviction axis is while the concession unfolds. Predicted POSITIVE RankIC at 15-300s in the consensus direction; rows outside a clean one-odd state carry exact zero; dedup rho against the unweighted lens parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "iopv_premium", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumlevel_quad_w_agree_max_abs",
+    "family": "R16D",
+    "hypothesis": "Max-functional belief swap on the premiumlevel quad: the backed-extension quad (15s deep-lead gap gated on oir, ofi_15s and z_300(iopv_premium) sharing the lead sign, product-weighted by the three gate magnitudes) with the PRODUCT weight REPLACED by the MAX among the agreeing gate layers {z_300(oir), z_300(ofi_15s), z_300(iopv_premium)} on agreement rows. The R15 law established agree_max as the winning belief functional on dissent carriers; this ports it onto the gate quads, where the functionals isolate different commitment structures: the product rewards BREADTH of joint conviction (all three legs large together), the max rewards episodes dominated by a SINGLE stretched conviction axis -- reserves leading while one of regime, flow or the gap itself sits far out on its tail. Predicted positive RankIC at 15-900s in the lead direction; conflict rows exactly zero; dedup rho against the product-weighted parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumlevel_rangeposvel_hybrid_quad_w_agree_max_abs",
+    "family": "R16D",
+    "hypothesis": "Max-functional belief swap on the freshly-crowned hybrid champion: the premiumlevel-rangeposvel hybrid quad (R15 admission at t 21.08, a true in-library replacement of the plain premiumlevel quad at rho 0.8804 -- the current richest premiumlevel-lineage carrier) with the product weight REPLACED by the MAX among the agreeing gate layers {z_300(oir), z_300(ofi_15s), |hybrid leg|}, the hybrid leg being the SUM of the premium-LEVEL z and the day-range-position VELOCITY z. The max functional isolates hybrid episodes dominated by a SINGLE stretched conviction axis rather than the breadth-of-joint-conviction rows the product emphasizes: backed extension whose dominant axis is the cross leg is displacement confirmed fundamental and technical at once, from one stretched source. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exactly zero; dedup rho against the product-weighted champion parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_rangeposaccel_quad_w_agree_max_abs",
+    "family": "R16D",
+    "hypothesis": "Max-functional belief swap on the range-acceleration quad: the admitted rangeposaccel quad (R15 admission at t 18.75 -- 15s deep-lead gap gated on oir, ofi_15s and the z-scored ACCELERATION of the day-range position, product-weighted) with the product weight REPLACED by the MAX among the agreeing gate layers {z_300(oir), z_300(ofi_15s), |accel z|}. The kinematic-ladder leg marks propagation gaining momentum; the max functional asks which single conviction axis dominates that accelerating regime: a reserve lead confirmed by acceleration while ONE axis is stretched far out on its tail is breakout momentum concentrated on its dominant dimension, the costliest configuration to oppose. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exactly zero; dedup rho against the product-weighted parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_rangeposvel_sfgap_quad_w_agree_max_abs",
+    "family": "R16D",
+    "hypothesis": "Max-functional belief swap on the slow-fast divergence quad: the admitted rangeposvel_sfgap quad (R15 admission at t 14.09 -- 15s deep-lead gap gated on oir, ofi_15s and the gap between the 15s and the 30s z-readings of the envelope-travel velocity, product-weighted) with the product weight REPLACED by the MAX among the agreeing gate layers {z_300(oir), z_300(ofi_15s), |fast-minus-slow travel gap|}. A positive two-scale gap means the most recent 15s step is pulling AWAY from the half-minute integrated travel -- anchored traversal freshly re-accelerating; the max functional isolates which single conviction axis dominates that fresh-acceleration regime: reserves leading while breakout fuel is being added NOW from one stretched axis is the most concentrated propagation commitment. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exactly zero; dedup rho against the product-weighted parent and the acceleration-leg sibling is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_touchconc_zaccel_quad_w_agree_max_abs",
+    "family": "R16D",
+    "hypothesis": "Max-functional belief swap on the champion-lineage curvature quad: the admitted touchconc zaccel quad (15s deep-lead gap ratified by oir, ofi_15s and touch-concentration curvature, product-weighted; the kinematic heir of the champion quad lineage) with the product weight REPLACED by the MAX among the agreeing gate layers {z_300(oir), z_300(ofi_15s), curvature belief}, the curvature leg entering the max as the extremeness of its own trailing distribution (z-of-acceleration) -- the same belief-magnitude convention the five_one carrier uses for touch migration, keeping the three axes scale-comparable. A curvature-confirmed reserve lead dominated by a SINGLE stretched conviction axis is urgency-build concentrated on its dominant dimension, the configuration most costly to oppose. Predicted positive RankIC at 15-60s in the lead direction; conflict rows exactly zero; dedup rho against the product-weighted parent (and its mean-agreement-mass sibling) is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_touchconc_zaccel_quad_w_agree_max_abs_x_spreadz_abs",
+    "family": "R16D",
+    "hypothesis": "Double composite on the champion-lineage curvature quad: the touchconc zaccel quad weighted by the MAX among the agreeing gate layers {z_300(oir), z_300(ofi_15s), curvature belief measured as z-of-acceleration extremeness} AND further multiplied by |z_300(quoted_spread_ticks)| -- composing the max-functional belief axis with the only live liquidity-state weighting axis (spread-z composites returned retention 1.16-1.84 across R14/R15). A curvature-confirmed reserve lead with a single DOMINANT conviction axis holding under an unusual spread backdrop is commitment from the belief, conviction-structure and liquidity sides simultaneously -- the rarest joint configuration of the urgency-build chain; constant-spread windows weight neutral zero. Predicted positive RankIC at 15-300s in the lead direction; triple-product sparsity under the |mean IC| >= 0.03 floor is the primary death channel; conflict rows exactly zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "odd_wdi_quad_dur_w_agree_max_abs_x_spreadz_abs",
+    "family": "R16D",
+    "hypothesis": "Double-belief composite on the deep odd-man carrier: the odd_wdi dissent duration (trailing-300s share of rows where resting oir, live ofi_15s and executable touch-conc z-velocity all agree while deep wdi ALONE dissents, signed by the odd depth layer) weighted by the MAX |z_300| of the agreeing visible trio AND further multiplied by |z_300(quoted_spread_ticks)| -- composing the two belief axes the R15 law left separate on this carrier: conviction-concentration of the OPPOSING visible bloc (agree_max, the functional that wins wherever a dissent structure exists) and liquidity-state rarity (spread-z, ret 1.16-1.84 across the R14/R15 composites). The odd-cell regularity is that committed lone dissent continues in ITS OWN direction (the minority-conviction sibling hit +0.2064, the R14 IC champion): iceberg-scale deep dissent facing a conviction-concentrated visible consensus UNDER a non-routine spread backdrop is the most decisive absorption environment the continuation can resolve. Predicted POSITIVE RankIC signed by the odd wdi at 15-900s; warm-up null, exact zero outside odd rows; double-product sparsity under the |mean IC| >= 0.03 floor is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "quoted_spread_ticks", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  }
+]

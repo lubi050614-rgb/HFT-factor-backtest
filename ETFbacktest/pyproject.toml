@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hft-platform"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["hftbacktest==2.4.4", "numpy>=2,<2.3", "pyarrow", "pandas", "PyYAML", "numba", "pydantic>=2,<3"]
+
+[project.scripts]
+hft-bt = "hft_platform.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

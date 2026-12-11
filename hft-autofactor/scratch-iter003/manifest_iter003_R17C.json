@@ -1,0 +1,100 @@
+[
+ {
+  "name": "wdi_fbi_zvel_agree_meanrun_x_volregime_abs",
+  "family": "R17C",
+  "hypothesis": "Volregime lens transplant to a second dur carrier: the admitted all-5-horizon wdi x fbi meanrun port (mean length of trailing-300s wdi-vs-full-book z-velocity agreement episodes, signed by the wdi velocity) weighted by |z_300(rv_300s)| instead of the agree_max weight that won in R16C. R16D proved volregime is the strongest fifth-layer lens on the premiumlevel negative-sign lineage (rho 0.9441 true replacement); realized variance is a pure magnitude axis near-orthogonal to any book carrier, so this is the sharpest test of whether the lens transfers off its discovery carrier. Predicted POSITIVE RankIC at 15-900s; dedup vs the agree_max/w_wdi siblings is the death channel.",
+  "columns_used": ["wdi", "total_bid_vol", "total_ask_vol", "rv_300s"],
+  "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+ },
+ {
+  "name": "odd_wdi_quad_dur_x_volregime_abs",
+  "family": "R17C",
+  "hypothesis": "Volregime lens on the deep odd-man duration carrier: admitted odd_wdi_quad_dur (trailing-300s share of rows where resting oir, live ofi_15s and touch-conc z-velocity agree while deep wdi ALONE dissents, signed by the odd depth layer) weighted by |z_300(rv_300s)|. RV is an orthogonal magnitude axis, maximizing construction distance from the agree_max and spread-z weights already live on this carrier; lone depth dissent holding under non-routine volatility is iceberg absorption under turbulence. Predicted POSITIVE RankIC signed by the odd wdi; dedup vs the weighted siblings is the death channel.",
+  "columns_used": ["oir", "ofi_15s", "wdi", "rv_300s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+  "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+ },
+ {
+  "name": "touchconc_zext_fade_dur_150s_x_volregime_abs",
+  "family": "R17C",
+  "hypothesis": "Volregime lens on the negative-sign fade dur lineage: admitted touchconc_zext_fade_dur_150s (trailing-150s share of rows in the fade state, signed OPPOSITE the current z-direction) weighted by |z_300(rv_300s)|. The fade family is the contrarian negative-sign lineage and R16D showed volregime is the strongest lens on negative-sign dur carriers; a sustained withdrawal regime under non-routine volatility concentrates the reversion. Predicted NEGATIVE RankIC at 15-300s under the opposite-sign convention; dedup vs the unweighted fade_dur parent is the death channel.",
+  "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "rv_300s"],
+  "target_horizons": ["15s", "30s", "60s", "300s"]
+ },
+ {
+  "name": "wdi_zext_fade_dur_60s_x_volregime_abs",
+  "family": "R17C",
+  "hypothesis": "Volregime lens on the depth-weighted fade carrier at its 60s sweet window: admitted wdi_zext_fade_dur_60s (trailing-60s share of rows in the wdi fade state, signed opposite the z-direction) weighted by |z_300(rv_300s)|. wdi fade keeps 60s (150s swallowed by 60s parent in R15); volregime lens ported at 60s only. Depth reserve being pulled across the book under non-routine vol concentrates the fade-reversal. Predicted NEGATIVE RankIC at 15-60s; dedup vs the unweighted wdi fade_dur parent (on the R16 watchlist at rho 0.849 vs its magnitude parent) is the death channel.",
+  "columns_used": ["wdi", "rv_300s"],
+  "target_horizons": ["15s", "30s", "60s"]
+ },
+ {
+  "name": "five_one_consensus_xwin_persist_dur_x_volregime_abs",
+  "family": "R17C",
+  "hypothesis": "Volregime weighting of the consensus carrier: admitted five_one_consensus_xwin_persist_dur (+0.1383, t 31.4 -- cross-window persistent five-layer supermajority duration) weighted by |z_300(rv_300s)|. A fifth-vote-SWAP volregime variant exists (rv replaces the iopv vote) but pure volregime WEIGHTING of the xwin-persist carrier is untested; RV magnitude is orthogonal to the book/flow/iopv consensus. Durable commitment surviving turbulence. Predicted POSITIVE RankIC; dedup vs the agree_max/ltns/spread-z siblings and the fifth-vote-swap variant is the death channel.",
+  "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "rv_300s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+  "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+ },
+ {
+  "name": "touchconc_zext_fade_minus_persist_dur_150s_x_volregime_abs",
+  "family": "R17C",
+  "hypothesis": "Volregime lens on the negative-rho regime DIFFERENCE carrier: admitted touchconc_zext_fade_minus_persist_dur_150s (-0.1654, t -14.90 -- trailing-150s fade_share MINUS persist_share, state-signed) weighted by |z_300(rv_300s)|. This is the R16 negative-rho regime discovery; the difference carries more info than either side. The commitment-to-exhaustion transition is most decisive under non-routine volatility. Predicted sign follows fade-dominance-reversal; dedup vs the unweighted regime-difference parent is the death channel.",
+  "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "rv_300s"],
+  "target_horizons": ["15s", "30s", "60s", "300s"]
+ },
+ {
+  "name": "odd_wdi_quad_dur_x_volregime_abs_x_spreadz_abs",
+  "family": "R17C",
+  "hypothesis": "Double-condition composite on the deep odd-man carrier: odd_wdi_quad_dur weighted by BOTH |z_300(rv_300s)| (R16D champion lens) and |z_300(quoted_spread_ticks)| (the ret>1 spread-z OOS-enhancement axis), signed by the odd depth layer. Composes the two live weighting laws; both are state-rarity lenses orthogonal to the carrier and to each other. Lone depth dissent under BOTH unusual vol AND non-routine spread is the rarest absorption environment. Predicted POSITIVE RankIC; double-product sparsity under the |mean IC|>=0.03 floor and dedup vs the single-lens siblings are the death channels.",
+  "columns_used": ["oir", "ofi_15s", "wdi", "rv_300s", "quoted_spread_ticks", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+  "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+ },
+ {
+  "name": "wdi_fbi_zvel_agree_meanrun_x_volregime_abs_x_spreadz_abs",
+  "family": "R17C",
+  "hypothesis": "Double-condition composite on the wdi x fbi meanrun carrier: mean agreement-episode length weighted by BOTH |z_300(rv_300s)| and |z_300(quoted_spread_ticks)|, signed by the wdi velocity. Composes the volregime lens and the spread-z axis (the only live interaction dimension, retention>1 OOS). A depth-vs-reserve coherence run holding under both unusual vol and a non-routine spread backdrop is conviction persisting through the most adverse quoting conditions. Predicted POSITIVE RankIC; double-product sparsity and dedup vs single-lens siblings are the death channels.",
+  "columns_used": ["wdi", "total_bid_vol", "total_ask_vol", "rv_300s", "quoted_spread_ticks"],
+  "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+ },
+ {
+  "name": "ofi_zext_fade_spell_150s",
+  "family": "R17C",
+  "hypothesis": "Fade-state spell age on the weak-memory executed-flow base: live length of the CURRENT unbroken ofi fade episode (trailing-150s peak of |z_300(ofi_15s)| >= 1.5sigma now decayed by >= 1.0sigma), signed OPPOSITE the z-direction, via the proven cum_max(ts_ms) recipe; zero outside an active spell, warm-up null. The R16A law: weaker base memory -> larger spell-vs-trailing divergence; ofi's bursty taker gate is more intermittent than the touchconc base on which the fade spell lived at rho 0.9298. Predicted NEGATIVE RankIC at 15-300s; dedup vs ofi_zext_fade_150s magnitude parent and the regime-difference sibling is the death channel.",
+  "columns_used": ["ts_ms", "ofi_15s"],
+  "target_horizons": ["15s", "30s", "60s", "300s"]
+ },
+ {
+  "name": "wdi_zext_fade_spell_60s",
+  "family": "R17C",
+  "hypothesis": "Fade-state spell age on the depth-weighted base at its 60s sweet window: live length of the CURRENT unbroken wdi fade episode (trailing-60s peak of |z_300(wdi)| >= 1.5sigma now decayed by >= 1.0sigma), signed opposite the z-direction, via the cum_max recipe; zero outside an active spell, warm-up null. Live first-passage duration of the depth reserve retiring, differentiated from the admitted trailing-share wdi_zext_fade_dur_60s. Predicted NEGATIVE RankIC at 15-60s; dedup vs the wdi fade dur/magnitude chain (magnitude parent on the watchlist at rho 0.849) is the death channel.",
+  "columns_used": ["ts_ms", "wdi"],
+  "target_horizons": ["15s", "30s", "60s"]
+ },
+ {
+  "name": "ofi_fbi_zvel_agree_spell_w_ltns_abs",
+  "family": "R17C",
+  "hypothesis": "Trade-behavior lens weight on the weak-memory executed-flow spell: live length of the current unbroken ofi_15s-vs-full-book z-velocity agreement episode, signed by the ofi velocity, weighted by |z_300(large_trade_net_share_60s)| instead of ofi/spread-z; zero outside an active episode, warm-up null. The ofi_fbi spell branch is the most orthogonal of the spell family (lowest-rho spell swap at 0.8501); ltns is the R16 champion trade-behavior lens (t 34.55), not yet applied to this spell, near-independent of the intermittent gate. Predicted POSITIVE RankIC at 15-300s; dedup vs the two admitted ofi_fbi spell siblings (w_ofi_abs/w_spreadz_abs) is the death channel.",
+  "columns_used": ["ts_ms", "ofi_15s", "total_bid_vol", "total_ask_vol", "large_trade_net_share_60s"],
+  "target_horizons": ["15s", "30s", "60s", "300s"]
+ },
+ {
+  "name": "ofi_zext_fade_spell_150s_x_spreadz_abs",
+  "family": "R17C",
+  "hypothesis": "Spread-z conditioning of the fade spell on a CHANGED base: live length of the current unbroken ofi fade episode, signed opposite the z-direction and weighted by |z_300(quoted_spread_ticks)|; zero outside an active spell, warm-up null. In R16A the touchconc fade_spell x spreadz was swallowed by the admitted touchconc fade_150s x spreadz library factor, so the base is changed to weak-memory ofi to escape that death: withdrawal lengthening under an unusual quoting regime. Predicted NEGATIVE RankIC at 15-300s; dedup vs the ofi fade spell base and the touchconc fade_150s x spreadz factor is the death channel.",
+  "columns_used": ["ts_ms", "ofi_15s", "quoted_spread_ticks"],
+  "target_horizons": ["15s", "30s", "60s", "300s"]
+ },
+ {
+  "name": "ofi_fbi_zvel_ts_agree_spell_w_ofi_abs",
+  "family": "R17C",
+  "hypothesis": "Timescale-confirmation (ts_agree) GATE on the weak-memory executed-flow spell: live length of the current unbroken ofi-vs-full-book z-velocity agreement episode that holds at BOTH the 15s and 60s velocity scales, signed by the 15s ofi velocity, weighted by |z_300(ofi_15s)|; zero outside an active multi-scale episode, warm-up null. This is a gate modification, not a re-weighting, so it is structurally distinct from the admitted single-scale w_ofi_abs/w_spreadz_abs siblings; the ts_agree law is that a direction invariant across two time scales is durable commitment. Predicted POSITIVE RankIC at 15-300s; dedup vs the two single-scale ofi_fbi spell siblings is the death channel.",
+  "columns_used": ["ts_ms", "ofi_15s", "total_bid_vol", "total_ask_vol"],
+  "target_horizons": ["15s", "30s", "60s", "300s"]
+ },
+ {
+  "name": "wdi_zext_fade_spell_60s_w_ltns_abs",
+  "family": "R17C",
+  "hypothesis": "Spell-age x trade-behavior lens on a weak-memory base: live length of the current unbroken wdi fade episode (60s sweet window), signed opposite the z-direction and weighted by |z_300(large_trade_net_share_60s)|; zero outside an active spell, warm-up null. ltns is the R16 champion lens; its magnitude marks block-flow intensity. A lengthening depth-reserve withdrawal while block flow is stretched is big players re-positioning AGAINST the retiring reserve -- the fade reversal is most likely to resolve under institutional-footprint intensity. Predicted NEGATIVE RankIC at 15-60s; dedup vs the wdi fade spell/dur/magnitude chain is the death channel.",
+  "columns_used": ["ts_ms", "wdi", "large_trade_net_share_60s"],
+  "target_horizons": ["15s", "30s", "60s"]
+ }
+]

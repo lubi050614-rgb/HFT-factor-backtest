@@ -1,0 +1,7 @@
+# Example negotiated ETF terms and futures margin. Replace with account-specific terms.
+- {exchange: SZSE, symbol: 159915.SZ, type: etf, effective: '2025-06-11', tick: 0.001, lot: 100, multiplier: 1, t_plus: 1, commission: 0.0001, minimum: 5}
+- {exchange: SSE, symbol: 510300.SH, type: etf, effective: '2025-06-11', tick: 0.001, lot: 100, multiplier: 1, t_plus: 1, commission: 0.0001, minimum: 5}
+- &future {exchange: CFFEX, symbol: IF, type: future, effective: '2024-07-01', tick: 0.2, lot: 1, multiplier: 300, margin: 0.15, OPEN: 0.000023, CLOSE_TODAY: 0.00023, CLOSE_YD: 0.000023, broker_fee_bps: 0}
+- {<<: *future, symbol: IH}
+- {<<: *future, symbol: IC, multiplier: 200}
+- {<<: *future, symbol: IM, multiplier: 200}

@@ -1,0 +1,14 @@
+{
+ "by_family_dominant_mode": {
+  "R13B/oos_collapse": [
+   "touch_conc_zaccel_x_dev_open_agree"
+  ],
+  "R13D/is_dead": [
+   "range_pos_vel_triple_agree_dur_w_vel_abs"
+  ],
+  "R13D/oos_collapse": [
+   "dev_open_vel_x_wdiz_agree_dur_w_vel_abs"
+  ]
+ },
+ "notes": []
+}

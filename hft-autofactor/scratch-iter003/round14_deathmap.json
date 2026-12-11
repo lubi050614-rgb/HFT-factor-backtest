@@ -1,0 +1,18 @@
+{
+ "by_family_dominant_mode": {
+  "R14A/oos_collapse": [
+   "fbi_lead_term_structure_x_oir_x_ofi_x_rangeposvel_quad_dur"
+  ],
+  "R14B/oos_collapse": [
+   "fbi_lead_term_premiumvel_quad_dur_w_term_abs",
+   "fbi_lead_term_premiumvel_quad_agree_meanrun_300s"
+  ],
+  "R14C/oos_collapse": [
+   "five_one_minus_allfive_contrast_dur"
+  ],
+  "R14D/oos_collapse": [
+   "fbi_lead_term_structure_quad_dur_w_term_abs"
+  ]
+ },
+ "notes": []
+}

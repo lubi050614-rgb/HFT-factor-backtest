@@ -1,0 +1,100 @@
+[
+  {
+    "name": "fbi_lead_x_oir_div_x_ofi15",
+    "family": "R11A",
+    "hypothesis": "Aggressor-bait confirmation of the admitted 15s fade cell: the deep-lead gap emitted only AGAINST the slow oir regime, further restricted to rows where z_300(ofi_15s) shares the lead sign, so fresh executed flow is chasing an unbacked reserve move. Trapped aggressor flow gives the reversal both fuel and distance, concentrating the parent's fade edge. Value carries the lead sign; predicted NEGATIVE RankIC, strongest at 15-60s.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_div_x_touchconc",
+    "family": "R11A",
+    "hypothesis": "Display-ratified fade: the admitted 15s fade cell restricted to rows where z_300(touch-concentration asymmetry) shares the lead sign, so executable best-price thickness visibly supports a reserve move the slow regime still opposes. Displayed size without regime backing is the cheapest commitment in the book and resolves via cancellation against the lead. Value carries the lead sign; predicted NEGATIVE RankIC at 15-60s.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_div_x_ofi15",
+    "family": "R11A",
+    "hypothesis": "Stale-trap fade at the 30s lag: the admitted 30s-lag fade cell (lead AGAINST the oir regime) restricted to rows where z_300(ofi_15s) shares the lead sign. A 30s-old contradicted reserve program with fresh aggressor flow still chasing it has accumulated the most trapped urgency, so the snap-back is larger and more orderly. Value carries the lead sign; predicted NEGATIVE RankIC, peaking near 30s and spanning 15-300s.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_div_x_touchconc",
+    "family": "R11A",
+    "hypothesis": "Stale-display fade at the 30s lag: the admitted 30s-lag fade cell restricted to rows where z_300(touch-concentration) shares the lead sign. A half-minute-old lead opposed by the quoting regime, whose only visible support is top-of-book thickness, profiles as passive absorption or abandoned intent whose lingering display is cleared against the lead direction. Value carries the lead sign; predicted NEGATIVE RankIC over 15-300s.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "oir_fbi_zvel_mismatch_dur_x_oir_extreme1p5",
+    "family": "R11A",
+    "hypothesis": "Regime-concentrated layer decoupling: the admitted touch-vs-deep velocity-split duration (signed by the touch velocity) emitted only when |z_300(oir)| >= 1.5. Under a strongly tilted quoting regime a sustained sign-split between the executable tip and the deep queue is a decisive decoupling that resolves toward the touch; under moderate regimes it is mostly churn. Predicted POSITIVE RankIC across all five horizons like the parent, with higher per-row conviction.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_fbi_zvel_mismatch_dur_w_oir_abs",
+    "family": "R11A",
+    "hypothesis": "Conviction-scaled layer decoupling: the admitted touch-vs-deep velocity-split duration multiplied continuously by |z_300(oir)| with no discrete cutoff. Resolution conviction should scale smoothly with regime tilt, retaining weak-regime episodes while extreme regimes dominate by weight; complements the hard-gated sibling. Predicted POSITIVE RankIC across all five horizons, same direction as the parent.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_fbi_zvel_mismatch_dur_x_fbi_extreme1p5",
+    "family": "R11A",
+    "hypothesis": "Deep-commitment layer decoupling: the admitted velocity-split duration emitted only when the DEEP regime is extreme, |z_300(fbi)| >= 1.5. A split is most informative when the deep queue holds a large committed position the executable touch persistently opposes -- the costliest conflict in the book, resolving toward the touch because the touch pays to maintain its stance. Predicted POSITIVE RankIC over 15-300s, same direction as the parent.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_triple",
+    "family": "R11A",
+    "hypothesis": "Flow-confirmed propagation speed: the admitted term-structure cell (lead30 minus lead15, weighted by |z_300(oir)|, gated on the regime sharing the slope sign) gains a third leg requiring z_300(ofi_15s) to also share the slope sign. Executed urgency corroborating the decay or build of the reserve edge separates real propagation from queue reshuffling. Predicted POSITIVE RankIC at 15-60s, preserving the admitted parent's direction.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s"]
+  },
+  {
+    "name": "fbi_lead_accel_x_oir_x_ofi_triple",
+    "family": "R11A",
+    "hypothesis": "Flow-confirmed building lead: the admitted building-lead cell (15s acceleration of the lead gap gated on oir agreement) gains a third leg requiring z_300(ofi_15s) to share the acceleration sign. A widening reserve edge backed simultaneously by the quoting regime and by executed aggressor urgency is the youngest, most propulsive configuration. Predicted POSITIVE RankIC at 15-60s, preserving the parent's direction.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s"]
+  },
+  {
+    "name": "fbi_lead_accel_x_oir_x_touchconc_triple",
+    "family": "R11A",
+    "hypothesis": "Display-confirmed building lead: the admitted building-lead cell gains a touch-layer third leg requiring z_300(touch-concentration) to share the acceleration sign. Unlike the ofi-legged sibling, confirmation comes from DISPLAYED commitment -- an accelerating reserve edge that the best-price thickness is piling into, the costliest participation to fake. Predicted POSITIVE RankIC at 15-60s, preserving the parent's direction.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s"]
+  },
+  {
+    "name": "fbi_lead30_x_touchconc_x_ofi_triple",
+    "family": "R11A",
+    "hypothesis": "Flow-backed touch-ratified slow lead: the admitted fbi_lead30_x_touchconc_agree cell gains a third leg requiring z_300(ofi_15s) to share the lead sign, completing the propagation chain deep -> display -> aggressor. A 30s-old program confirmed on both independent front-end layers is the least likely to stall. Predicted POSITIVE RankIC over 15-300s, preserving the parent's direction.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_touchconc_triple",
+    "family": "R11A",
+    "hypothesis": "Display-leg swap of the champion triple: the admitted fbi_lead_x_oir_x_ofi_triple with the fast confirmatory leg swapped from executed ofi flow to z_300(touch-concentration). Tests whether the lead cell's fast confirmation comes from visible inventory allocation as well as from executed urgency. Predicted POSITIVE RankIC at 15-60s like the parent; brackets an independent confirmation channel.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_extreme1p5_triple",
+    "family": "R11A",
+    "hypothesis": "Extreme-conviction subset of the champion triple: the admitted fbi_lead_x_oir_x_ofi_triple further restricted to rows where BOTH |z_300(oir)| >= 1.5 and |z_300(ofi_15s)| >= 1.5. Agreement between merely moderate regimes is cheap and common; a lead corroborated under two simultaneously tilted flow regimes marks rare full-stack conviction episodes. Predicted POSITIVE RankIC at 15-60s on a far sparser subset, same sign as the parent.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_touchconc_quad",
+    "family": "R11A",
+    "hypothesis": "Maximal four-layer confirmation of the reserve lead: the champion triple extended with BOTH fast legs at once -- oir regime, ofi_15s flow and touch-concentration display must all share the gap sign, weighted by all three magnitudes. The bet is that per-row conviction rises more than coverage falls on the project's highest-conviction cell. Predicted POSITIVE RankIC at 15-60s like the parent, else dies cleanly in dedup as a strict subset.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s"]
+  }
+]

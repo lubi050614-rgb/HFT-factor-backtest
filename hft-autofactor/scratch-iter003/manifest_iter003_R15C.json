@@ -1,0 +1,100 @@
+[
+  {
+    "name": "oir_fbi_zvel_agree_meanrun_w_fbi_abs",
+    "family": "R15C",
+    "hypothesis": "ALTERNATIVE BELIEF WEIGHT on the champion weighted-dur carrier: the admitted mean length of touch/deep z-velocity agreement episodes in the trailing 300s, signed by the touch velocity, weighted by |z_300(fbi)| instead of the champion's |z_300(oir)|. This form conditions conviction on the DEEP reserve layer's own stretch rather than the touch regime's: long coherence episodes while the full book itself is stretched are backed by resting inventory already committed to one side. |z|-magnitude weighting is the live weighting law (only |vel| weighting is poison). Predicted positive RankIC at 15-900s; rho >= 0.85 vs the admitted w_oir_abs champion (admitted at rho-to-parent 0.868) is the primary death channel.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_fbi_zvel_agree_meanrun_w_spreadz_abs",
+    "family": "R15C",
+    "hypothesis": "ALTERNATIVE BELIEF WEIGHT on the champion weighted-dur carrier: the admitted mean length of touch/deep z-velocity agreement episodes in the trailing 300s, signed by the touch velocity, weighted by |z_300(quoted_spread_ticks)| -- the one live weighting axis through R3/R4/R13, never yet applied to the oir_fbi coherence carrier. Coherence formed under an unusual spread state carries extra information (wide = stressed quoting where coherence is expensive to maintain, tight = competitive urgency); constant-spread windows map to neutral zero, concentrating signal in rare-spread episodes. Predicted positive RankIC at 15-300s; sparsity under the |mean IC| >= 0.03 floor is the primary death channel.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "oir_fbi_zvel_agree_meanrun_w_oir_x_fbi_abs",
+    "family": "R15C",
+    "hypothesis": "DOUBLE COMPOSITE BELIEF WEIGHT on the champion weighted-dur carrier: the admitted mean length of touch/deep z-velocity agreement episodes in the trailing 300s, signed by the touch velocity, weighted by the product |z_300(oir)| x |z_300(fbi)|. The product concentrates conviction on episodes where BOTH the executable touch regime AND the deep reserve layer are simultaneously stretched -- coherence backed by maximal committed inventory on both layers -- and multiplicatively discounts one-layer-tilted episodes. Predicted positive RankIC at 15-900s; rho >= 0.85 vs the admitted w_oir_abs champion is the primary death channel (the product contains the champion's weight as a factor).",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_fbi_zvel_agree_meanrun_w_oir_abs_150s",
+    "family": "R15C",
+    "hypothesis": "WEIGHTED-DUR WINDOW SCAN: the admitted w_oir_abs champion carrier with the episode AGGREGATION window shrunk from 300s to 150s (50 rows), regime z held at 300s. This is the aggregation-window knob of the weighted DUR form -- a different knob from the raw meanrun windows that died R14. The 150s window isolates episodes forming or freshly broken right now: agreement currently unbroken under a tilted regime is forming commitment rather than established regime, and the marginal information in episode length is freshest at this scale. Predicted positive RankIC at 15-300s; rho vs the admitted 300s weighted champion is the main death channel.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "oir_fbi_zvel_agree_meanrun_w_oir_abs_600s",
+    "family": "R15C",
+    "hypothesis": "WEIGHTED-DUR WINDOW SCAN: the admitted w_oir_abs champion carrier with the episode AGGREGATION window stretched from 300s to 600s (200 rows), regime z held at 300s. A 600s aggregation window for an episode STATISTIC under belief weighting -- explicitly not the dead raw-meanrun windows nor 600s extreme-state persist shares. Coherence episodes long enough to outlast the z-window that spawned them are structural commitments persisting through multiple quoting regimes, the slowest conviction clock in the lineage. Predicted positive RankIC at 60-900s; rho vs the admitted 300s weighted champion is the main death channel.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_fbi_zvel_agree_spell_w_oir_abs",
+    "family": "R15C",
+    "hypothesis": "WEIGHTED-DUR FORM SCAN (spell): the length of the CURRENT unbroken touch/deep velocity-agreement episode, signed by the touch velocity and weighted by |z_300(oir)|; zero outside an active episode. The champion averages episode lengths over the trailing 300s, mixing fresh and stale spells; the live spell age is the first-passage duration since coherence began -- each unbroken row is another quote refresh at which both layers kept moving together under a tilted regime, the freshest conviction clock in the lineage; newly broken episodes reset to zero exactly at the structural break. Predicted positive RankIC at 15-900s; rho vs the champion meanrun carrier is the main death channel.",
+    "columns_used": ["ts_ms", "oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "wdi_fbi_zvel_agree_meanrun_w_wdi_abs",
+    "family": "R15C",
+    "hypothesis": "WEIGHTED-DUR BASE PORT to the second depth layer: mean length of trailing-300s episodes where the wdi (5-level depth-weighted imbalance) z-velocity and the full-book z-velocity agree, signed by the wdi velocity and weighted by |z_300(wdi)|. wdi aggregates the five visible depth levels rather than the executable touch, so this pair reads visible-depth commitments moving with the whole-book reserve -- a distinct depth carrier from the champion's oir base. Predicted positive RankIC at 15-900s; rho vs the oir_fbi champion lineage through the wdi~=oir proxy relation is the primary death channel.",
+    "columns_used": ["wdi", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_wdi_zvel_agree_meanrun_w_oir_abs",
+    "family": "R15C",
+    "hypothesis": "WEIGHTED-DUR BASE PORT to the visible-book internal pair: mean length of trailing-300s episodes where the touch (oir) z-velocity and the 5-level depth-weighted (wdi) z-velocity agree, signed by the touch velocity and weighted by |z_300(oir)|. Both layers live inside the visible book -- no deep reserve participates -- so episodes measure the touch and the displayed depth stack jointly committing to one direction, the purest display-side consensus the recipe can weight; sustained visible coherence under a tilted regime is displayed conviction others can see and trade against. Predicted positive RankIC at 15-900s; rho vs the oir_fbi champion lineage and wdi library factors is the primary death channel.",
+    "columns_used": ["oir", "wdi"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "ofi_fbi_zvel_agree_meanrun_w_ofi_abs",
+    "family": "R15C",
+    "hypothesis": "WEIGHTED-DUR BASE PORT to the executed-flow pair: mean length of trailing-300s episodes where the aggressor-flow (ofi_15s) z-velocity and the full-book z-velocity agree, signed by the flow velocity and weighted by |z_300(ofi_15s)|. This couples the EXECUTED taker layer to the deep reserve layer: long agreement episodes mean aggressive trades and resting-inventory motion stayed jointly one-directional for minutes -- demand-driven displacement confirmed on both the taking and posting side. Predicted positive RankIC at 15-300s; the |mean IC| >= 0.03 floor on the new base pair and rho vs the oir_fbi champion lineage are the main death channels.",
+    "columns_used": ["ofi_15s", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "wdi_zext_fade_150s",
+    "family": "R15C",
+    "hypothesis": "FADE CHAIN window upgrade on the live wdi base: the drop of the current |z_300(wdi)| below its trailing-150s peak, signed OPPOSITE the current z-direction; fresh peaks emit zero. The admitted 60s parent (t -14.5) reads unwinding over one minute; the 150s peak window integrates reserve withdrawal across two and a half minutes -- a once-stretched depth-weighted wall systematically thinned across many refreshes, repricing of intent rather than a single fast pull, drifting against the pile's sign over matching slower horizons. Predicted NEGATIVE RankIC at 15-300s; rho vs the admitted 60s parent is the main death channel.",
+    "columns_used": ["wdi"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "ofi_zext_fade_150s",
+    "family": "R15C",
+    "hypothesis": "FADE CHAIN window upgrade on the edge-admitted ofi base: the drop of the current |z_300(ofi_15s)| below its trailing-150s peak, signed OPPOSITE the current z-direction; fresh peaks emit zero. The 60s form was an edge admission with realized |IC| near the 0.03 floor at 30s; the 150s peak window integrates aggressor-flow unwinding across two and a half minutes -- a flow pile that took minutes to relax marks a sustained absence of marginal aggressors, and the window upgrade that replaced 60s with 150s on the touchconc base may lift this base above the floor. Predicted NEGATIVE RankIC at 15-300s; the IC floor and rho vs the 60s sibling are the main death channels.",
+    "columns_used": ["ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_fade_300s",
+    "family": "R15C",
+    "hypothesis": "FADE CHAIN window extension on the champion base: the drop of the current |z_300(touch-conc asymmetry)| below its trailing-300s peak, signed OPPOSITE the current z-direction; fresh peaks emit zero. The fade chain's live window has only ever extended (60s admitted, 150s REPLACED it) -- unlike persist, which caps hard at 60s. The 300s peak window measures unwinding against the whole recent regime: interest extreme any time in the last five minutes and since decayed is a completed or abandoned commitment, and price keeps drifting against the pile's sign while the decay is in progress. Predicted NEGATIVE RankIC at 15-900s; rho vs the admitted 150s parent (nested peak window) is the main death channel.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_zext_fade_150s_x_spreadz_abs",
+    "family": "R15C",
+    "hypothesis": "SPREAD-REGIME WEIGHTED FADE: the admitted touchconc_zext_fade_150s carrier multiplied by |z_300(quoted_spread_ticks)| -- fade in thick vs thin spread regimes. Withdrawal under an unusual spread state carries extra conviction: with an UNUSUALLY WIDE quote, displaying one-sided interest is expensive so its withdrawal is a deliberate costly decision; with an UNUSUALLY TIGHT quote, urgency makes withdrawal informative; constant-spread windows map to neutral zero, concentrating signal in rare-spread episodes. Spread-z is the only live weighting axis. Predicted NEGATIVE RankIC at 15-300s; sparsity under the |mean IC| >= 0.03 floor and rho vs the admitted 150s parent are the main death channels.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_fade_dur_150s",
+    "family": "R15C",
+    "hypothesis": "FADE DURATION SUBSTRATE: the trailing-150s SHARE of rows in the fade state -- the 150s peak of |z_300(touch-conc asymmetry)| reached >= 1.5sigma AND the current magnitude sits >= 1.0sigma below that peak -- signed OPPOSITE the current z-direction. The admitted fade family measures the point-in-time DROP magnitude; the share measures how much of the last two and a half minutes was SPENT unwinding a genuine extremity. A window dominated by the fade state is a sustained withdrawal REGIME versus a single-point drop that may instantly re-extend -- the dur-ification of the contrarian signal. Predicted NEGATIVE RankIC at 15-300s; the IC floor on the binary-share carrier and rho vs the magnitude-fade parents are the main death channels.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  }
+]

@@ -1,0 +1,58 @@
+{
+ "by_family_dominant_mode": {
+  "R8A/is_dead": [
+   "trade_gap_zvel_extreme_15s",
+   "trade_gap_zaccel_ts_agree",
+   "trade_gap_vel_accel_div_15s",
+   "trade_size_zaccel_extreme_15s",
+   "arrival_size_x_zvel_15s"
+  ],
+  "R8A/oos_collapse": [
+   "trade_gap_z_cross_vel_15s",
+   "ntrades_zaccel_ts_agree",
+   "ev_per_trade_zvel_15s",
+   "ti60_zaccel_ts_agree"
+  ],
+  "R8A/retention_or_sign": [
+   "ltns_zaccel_ts_agree",
+   "ti60_zvel_ts_agree",
+   "ti_zregime_agree_15_60"
+  ],
+  "R8B/is_dead": [
+   "premium_zext_x_spreadwide",
+   "premium_vel_x_spreadnarrow",
+   "premium_zext_x_spreadnarrow"
+  ],
+  "R8B/oos_collapse": [
+   "premium_vel_x_ti60_agree",
+   "premium_stale_flow_ext"
+  ],
+  "R8C/is_dead": [
+   "range_pos_vel_accel_div_15s",
+   "dist_high_zvel_ts_agree",
+   "gap_ext_vel_ts_agree",
+   "gap_prog_z_oir_agree_300s"
+  ],
+  "R8C/oos_collapse": [
+   "range_pos_zaccel_1p5sig_gate_15s",
+   "near_high_fade_vel_60s",
+   "range_up_share_300s",
+   "range_ext_oir_agree_60s",
+   "gap_prog_vel_oir_agree_15s"
+  ],
+  "R8C/retention_or_sign": [
+   "dev_open_vel_accel_div_15s"
+  ],
+  "R8D/is_dead": [
+   "touch_conc_vel_x_deeplev_z",
+   "slope_extreme_revert_15s"
+  ],
+  "R8D/oos_collapse": [
+   "touch_bid_absorb_60s"
+  ],
+  "R8D/retention_or_sign": [
+   "slope_vel_x_conc_vel_15s"
+  ]
+ },
+ "notes": []
+}

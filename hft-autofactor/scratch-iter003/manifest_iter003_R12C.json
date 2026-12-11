@@ -1,0 +1,100 @@
+[
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_x_touchconc_quad",
+    "family": "R12C",
+    "hypothesis": "Quad-confirmation upgrade of the admitted fbi_lead_term_structure_x_oir_x_ofi_triple (+0.1484 at 15s): the propagation-speed slope (lead30 minus lead15) is additionally gated on the touch-concentration display sharing its sign and weighted by all three confirmation magnitudes. Coverage falls relative to the triple, betting that per-row conviction rises more than coverage drops. Predicted positive RankIC at 15-60s like the parent, else dies cleanly in dedup as its strict superset.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_accel_x_oir_x_ofi_x_touchconc_quad",
+    "family": "R12C",
+    "hypothesis": "Quad-confirmation upgrade of the admitted fbi_lead_accel_x_oir_x_ofi_triple (+0.1122 at 30s): the building-lead acceleration additionally requires the touch-concentration display to share its sign, weighted by all three magnitudes. Deliberate FALSIFIER -- the accel x oir x touchconc triple already died at rho 0.971 vs its parent, so the touchconc leg adds little independent information on this base; predicted weak positive RankIC at 30-60s if anything survives, most likely dedup-dead against the admitted triple.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_x_ofi_x_touchconc_quad",
+    "family": "R12C",
+    "hypothesis": "Quad-confirmation upgrade of the admitted fbi_lead30_x_touchconc_x_ofi_triple (+0.0852): the touch-ratified 30s-lag lead gains z_300(oir) as the new fourth sign-and-weight leg. A half-minute-old reserve program still ratified by display, aggressor flow AND a tilted quoting regime is the most structural form of the propagation chain. Predicted positive RankIC at 15-300s preserving the parent's direction, with the regime leg buying durability at the cost of coverage.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_touchconc_quad_w_oir_abs",
+    "family": "R12C",
+    "hypothesis": "Conviction-scaled form of the admitted champion quad fbi_lead_x_oir_x_ofi_x_touchconc_quad: the four-layer agreement value multiplied once more by |z_300(oir)| so the regime magnitude enters squared, with no discrete cutoff. Four-layer agreement under an extreme regime is the costliest configuration to oppose; weak-regime agreements are retained at reduced weight rather than excluded. The w_oir_abs recipe beat its parent by +0.036 IC in round 11; predicted positive RankIC at 15-60s, improving on or dedup-dead against the champion quad.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_triple_w_ofi_abs",
+    "family": "R12C",
+    "hypothesis": "Conviction-scaled form of the admitted fbi_lead_term_structure_x_oir_x_ofi_triple: the propagation-speed slope multiplied once more by |z_300(ofi_15s)| so the aggressor-flow magnitude enters squared, with no discrete cutoff. A slope corroborated by dominant executed order flow in the same direction is being paid for with real urgency, and the largest flow episodes should dominate the signal by weight rather than by exclusion. Predicted positive RankIC at 15-60s like the parent, improving on it or dying cleanly in dedup.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_touchconc_quad_x_oir_extreme1p5",
+    "family": "R12C",
+    "hypothesis": "Regime-concentrated form of the admitted champion quad: the four-layer agreement value emitted ONLY when |z_300(oir)| >= 1.5, else exactly zero. Under a strongly tilted regime a four-layer agreement is decisive -- deep reserves led and every front-end layer committed while the market was already stretched, the costliest configuration to fade; under moderate regimes the same agreement is partly layer churn and is zeroed. Round-6 pattern: 1.5-sigma gates live on slow layers while 3-sigma dies. Predicted positive RankIC at 15-300s preserving the parent's direction at higher per-row conviction.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_wdi_quad",
+    "family": "R12C",
+    "hypothesis": "Cross-leg variant of the champion quad: the touch-concentration display leg REPLACED by z_300(wdi), the depth-weighted whole-book imbalance -- the 15s deep-lead gap gated on oir, ofi_15s and wdi sharing the lead sign, weighted by all three magnitudes. wdi reads the depth-weighted tilt of the top-5 book as a whole, correlated with oir but measuring queue-depth weighting rather than top-of-book ratio; if the agreement survives the swap, the confirmation is about book-side coherence generally. Predicted positive RankIC at 15-60s, or informative dedup death if wdi is too collinear with oir.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_touchconc_zaccel_quad",
+    "family": "R12C",
+    "hypothesis": "Kinematic variant of the champion quad: the touch-concentration z-velocity display leg REPLACED by the z-acceleration (curvature) leg -- the 15s deep-lead gap gated on oir, ofi_15s and touch curvature sharing the lead sign, weighted by all three magnitudes. The champion lineage has migrated up the kinematic order, so this tests whether the lead survives confirmation by COMPOUNDING executable commitment rather than merely arriving commitment: reserves that moved first while best-price piling is itself steepening. Predicted positive RankIC at 15-60s in the lead direction.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_triple_w_oir_abs",
+    "family": "R12C",
+    "hypothesis": "Conviction-scaled form of the admitted fbi_lead_term_structure_x_oir_x_ofi_triple: the propagation-speed slope multiplied once more by |z_300(oir)| so the regime magnitude enters squared, with no discrete cutoff. Under a strongly tilted regime a slope-flow agreement is backed by committed quoting interest and should dominate the resolution, while weak-regime agreements remain at reduced weight. The w_oir_abs recipe beat its parent by +0.036 IC in round 11; predicted positive RankIC at 15-60s, improving on the admitted triple or dying cleanly in dedup.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_x_ofi_x_touchconc_quad_w_oir_abs",
+    "family": "R12C",
+    "hypothesis": "Conviction-scaled form of the 30s-lag quad: the four-layer agreement on the deeper-lag lead multiplied once more by |z_300(oir)| so the regime magnitude enters squared, with no discrete cutoff. A half-minute-old reserve program still ratified on every front-end layer is structural interest; under a strongly tilted regime the commitment is costliest to unwind and continuation conviction should scale with the tilt. The slow-lag lead pairs naturally with the slow regime axis, both integrating over minutes. Predicted positive RankIC at 15-300s in the lead direction.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_x_wdi_quad",
+    "family": "R12C",
+    "hypothesis": "Cross-leg variant of the term-structure quad: the admitted triple's fourth leg is z_300(wdi) -- the depth-weighted whole-book tilt must share the lag-surface slope sign, with its magnitude entering the weight. When the top-5 book's depth-weighted tilt leans with the slope, mid-book queue geometry corroborates the propagation reading rather than the slope being far-depth reshuffling; the leg swap tests whether book-side coherence generally confirms the speed ratio. Predicted positive RankIC at 15-60s.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_x_ofi_x_wdi_quad",
+    "family": "R12C",
+    "hypothesis": "Cross-leg quad on the deeper lag: the 30s deep-lead gap gated on oir, ofi_15s AND z_300(wdi) sharing the lead sign, weighted by all three magnitudes -- queue geometry replaces best-price thickness as the display leg. A slow program whose mid-book depth weighting leans with it has room to keep propagating, while one against the queue tilt is likelier to stall; this cell also supplies the oir leg missing from the admitted fbi_lead30_x_touchconc_x_ofi_triple. Predicted positive RankIC at 15-300s in the lead direction.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_x_ofi_x_touchconc_zaccel_quad",
+    "family": "R12C",
+    "hypothesis": "Kinematic variant on the deeper lag: the 30s deep-lead gap gated on oir, ofi_15s and the touch-concentration z-acceleration sharing the lead sign, weighted by all three magnitudes. The slowest lead paired with the fastest kinematic order: a reserve program already half a minute old whose executable commitment is COMPOUNDING right now is late in its chain yet still steepening -- the least exhausted, most urgent form of slow propagation. Predicted positive RankIC at 15-300s in the lead direction.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_x_touchconc_quad_x_oir_extreme1p5",
+    "family": "R12C",
+    "hypothesis": "Regime-concentrated form of the term-structure quad: the four-layer agreement on the propagation-speed slope emitted ONLY when |z_300(oir)| >= 1.5, else exactly zero. Under a strongly tilted regime a slope confirmed on every front-end layer is a committed propagation -- the market is stretched AND every layer is paying to move the same way, so continuation is the likely resolution; moderate-regime agreements are zeroed as partly queue churn. Round-6 pattern: 1.5-sigma gates live on slow layers while 3-sigma dies. Predicted positive RankIC at 15-300s.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  }
+]

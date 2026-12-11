@@ -1,0 +1,100 @@
+[
+  {
+    "name": "dev_open_vel_x_oir_x_premium_div_15s",
+    "family": "R11D",
+    "hypothesis": "The 30s velocity of deviation-from-open (bps), weighted by |z_300(oir)| x |z_300(iopv_premium)| and emitted only when the slow oir regime supports the stretch while z_300(iopv_velocity) drifts against it, isolates unsupported open-anchor stretch: book-side fuel with fundamental flow running the other way marks over-extension with AP restoration assembling against it. This ports the round-10 contrarian recipe (every admitted fbi_lead x premium cell was negative) onto the admitted dev_open_vel triple lineage. Predicted NEGATIVE RankIC (value carries stretch velocity sign), strongest at 15-60s with a 300s tail.",
+    "columns_used": ["mid_px", "open_px", "oir", "iopv_velocity", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "dev_open_vel_x_oir_x_premium_agree_15s",
+    "family": "R11D",
+    "hypothesis": "Agree twin of the div cell: the 30s deviation-from-open velocity weighted by |z_300(oir)| x |z_300(iopv_premium)|, emitted only when both the slow oir regime AND z_300(iopv_velocity) lean with the stretch. Premium motion accompanying the stretch in the same direction validates the displacement fundamentally, so continuation in the stretch direction is expected; the pair tests whether the contrarian div half dominates the anchor x premium surface as it did for fbi_lead x premium in round 10. Predicted POSITIVE RankIC at 15-300s.",
+    "columns_used": ["mid_px", "open_px", "oir", "iopv_velocity", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "dev_open_zaccel_x_oir_x_premium_div_15s",
+    "family": "R11D",
+    "hypothesis": "The 15s z-acceleration of z_300(deviation-from-open bps), weighted by |z_300(oir)| x |z_300(iopv_premium)| and emitted only when the oir regime supports the curvature while premium velocity opposes it, isolates over-extension at the derivative level: curvature still steepening a stretch the premium flow opposes is the pushing side spending its last fuel while AP restoration queues against the gap. Ports the round-10 all-negative fbi_lead x premium recipe onto the admitted dev_open_zaccel lineage. Predicted NEGATIVE RankIC (value carries curvature sign), concentrated at 15-60s with 300s as a secondary target.",
+    "columns_used": ["mid_px", "open_px", "oir", "iopv_velocity", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "dev_open_zaccel_x_oir_x_premium_agree_15s",
+    "family": "R11D",
+    "hypothesis": "Agree twin of the zaccel div cell: the 15s z-acceleration of z_300(deviation-from-open) weighted by |z_300(oir)| x |z_300(iopv_premium)|, emitted only when both the oir regime AND premium velocity lean with the curvature. Convex steepening of the stretch that the premium flow itself validates is fundamentally accompanied commitment, so continuation is expected; the pair isolates which half of the anchor x premium surface carries the edge. Predicted POSITIVE RankIC, strongest at 15-60s.",
+    "columns_used": ["mid_px", "open_px", "oir", "iopv_velocity", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "range_pos_vel_x_oir_x_premium_div_15s",
+    "family": "R11D",
+    "hypothesis": "The 15s velocity of day-range position, weighted by |z_300(oir)| x |z_300(iopv_premium)| and emitted only when the slow oir regime supports the travel while premium velocity drifts against it, isolates exhaustion at the envelope's edge: travel with book-side support but fundamental flow opposing marks AP restoration assembling against the move. Ports the round-10 contrarian premium recipe onto the admitted range-position velocity lineage. Predicted NEGATIVE RankIC (value carries travel sign), strongest at 15-60s with a 300s tail.",
+    "columns_used": ["mid_px", "oir", "iopv_velocity", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "range_pos_vel_x_oir_x_premium_agree_15s",
+    "family": "R11D",
+    "hypothesis": "Agree twin of the range-velocity div cell: the 15s day-range-position velocity weighted by |z_300(oir)| x |z_300(iopv_premium)|, emitted only when both the oir regime AND premium velocity lean with the travel. Envelope travel accompanied by same-direction premium motion is fundamentally validated displacement, so continuation is expected; the pair tests whether the contrarian div half dominates as it did for fbi_lead x premium. Predicted POSITIVE RankIC at 15-300s.",
+    "columns_used": ["mid_px", "oir", "iopv_velocity", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "range_pos_accel_x_oir_x_premium_div_15s",
+    "family": "R11D",
+    "hypothesis": "The 15s acceleration of day-range position, weighted by |z_300(oir)| x |z_300(iopv_premium)| and emitted only when the oir regime supports the curvature while premium velocity opposes it, isolates convex exhaustion at the envelope's edge: accelerating travel into the range boundary against the premium flow is over-extension that inverts. Ports the round-10 contrarian recipe onto the admitted range_pos_accel triple lineage (+0.1354). Predicted NEGATIVE RankIC (value carries acceleration sign), strongest at 15-60s with the parent's 900s tail retained.",
+    "columns_used": ["mid_px", "oir", "iopv_velocity", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "range_pos_accel_x_oir_x_premium_agree_15s",
+    "family": "R11D",
+    "hypothesis": "Agree twin of the range-accel div cell: the 15s day-range-position acceleration weighted by |z_300(oir)| x |z_300(iopv_premium)|, emitted only when both the oir regime AND premium velocity lean with the curvature. Convex envelope travel that the premium flow validates is a fully-backed commitment (informed participants pushing harder with the IOPV gap moving with them), so continuation is expected. Predicted POSITIVE RankIC at 15-60s with the admitted parent's 900s tail retained as a target.",
+    "columns_used": ["mid_px", "oir", "iopv_velocity", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "dev_open_vel_x_oir_x_premium_zext_agree_15s",
+    "family": "R11D",
+    "hypothesis": "The most over-extended open-anchor state: the 30s stretch velocity weighted by |z_300(oir)| x |z_300(iopv_premium)|, emitted only when the oir regime supports the stretch, the premium LEVEL is stretched beyond 1.5 sigma, and the stretch still pushes further into the stretch (same sign). At maximal premium extension AP creation/redemption economics bite hardest, so accompaniment flips to over-extension and the move fades; threshold follows the round-6/7 calibration (1.5-sigma live, 3-sigma dead). Predicted NEGATIVE RankIC at 15-300s.",
+    "columns_used": ["mid_px", "open_px", "oir", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "range_pos_vel_x_oir_x_premium_zext_agree_15s",
+    "family": "R11D",
+    "hypothesis": "Range-edge over-extension under a stretched premium: the 15s day-range-position velocity weighted by |z_300(oir)| x |z_300(iopv_premium)|, emitted only when the oir regime supports the travel, |z_300(iopv_premium)| >= 1.5, and the travel pushes further into the stretch (same sign). Envelope travel exactly where the premium is maximally extended is where AP restoration economics are most acute, so the continuation edge inverts; threshold follows the 1.5-sigma-live calibration. Predicted NEGATIVE RankIC at 15-300s.",
+    "columns_used": ["mid_px", "oir", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "range_pos_accel_x_oir_x_premium_zext_agree_15s",
+    "family": "R11D",
+    "hypothesis": "Convex over-extension at the range edge: the 15s day-range-position acceleration weighted by |z_300(oir)| x |z_300(iopv_premium)|, emitted only when the oir regime supports the curvature, |z_300(iopv_premium)| >= 1.5, and the acceleration pushes further into the stretch (same sign). The day-anchor still accelerating while the premium sits maximally extended is the sharpest statement that the push has outrun the fundamental gap, so the admitted parent curvature cell's continuation edge should invert. Predicted NEGATIVE RankIC at 15-300s with the parent's 900s tail as a secondary target.",
+    "columns_used": ["mid_px", "oir", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "dev_open_vel_x_oir_x_premium_mom_div_15s",
+    "family": "R11D",
+    "hypothesis": "Open-anchor stretch against the premium program: the 30s deviation-from-open velocity weighted by |z_300(oir)| x |mom|, where mom is the admitted 60s sign-persistence momentum of z_300(iopv_velocity) used as the opposing leg, emitted only when the oir regime supports the stretch while the minute-long momentum program runs the other way. A persistent fundamental program opposing a book-supported stretch means AP restoration flow has been assembling against it, so the stretch fades. Predicted NEGATIVE RankIC (value carries stretch velocity sign) at 15-300s.",
+    "columns_used": ["mid_px", "open_px", "oir", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "range_pos_vel_x_oir_x_premium_mom_div_15s",
+    "family": "R11D",
+    "hypothesis": "Envelope travel against the premium program: the 15s day-range-position velocity weighted by |z_300(oir)| x |mom|, where mom is the admitted 60s sign-persistence momentum of z_300(iopv_velocity) used as the opposing leg, emitted only when the oir regime supports the travel while the momentum program runs the other way. Travel toward the envelope's edge opposed by a persistent fundamental drift marks exhaustion with AP restoration already assembling against the move. Predicted NEGATIVE RankIC (value carries travel sign) at 15-300s.",
+    "columns_used": ["mid_px", "oir", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "range_pos_accel_x_oir_x_premium_mom_div_15s",
+    "family": "R11D",
+    "hypothesis": "Convex envelope travel against the premium program: the 15s day-range-position acceleration weighted by |z_300(oir)| x |mom|, where mom is the admitted 60s sign-persistence momentum of z_300(iopv_velocity) used as the opposing leg, emitted only when the oir regime supports the curvature while the momentum program runs the other way. Accelerating into the envelope against a minute-long fundamental program is the pushing side spending its last commitment against queued AP restoration, so the move inverts. Predicted NEGATIVE RankIC, strongest at 15-60s with the admitted parent's 900s tail retained.",
+    "columns_used": ["mid_px", "oir", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  }
+]

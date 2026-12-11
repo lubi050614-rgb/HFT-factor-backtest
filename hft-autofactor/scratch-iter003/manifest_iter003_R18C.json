@@ -1,0 +1,100 @@
+[
+ {
+  "name": "odd_wdi_quad_dur_ltns_gate",
+  "family": "R18C",
+  "hypothesis": "Lens-as-gate on the admitted odd_wdi quartet carrier with the block-flow NET lens: trailing-300s deep-dissent share (oir, ofi_15s and touch-conc z-velocity agree while deep wdi ALONE dissents, signed by the odd depth layer) emitted ONLY while |z_300(large_trade_net_share_60s)| >= 1.0, exact zero outside. The R16 ntrades gate on this carrier was proved alive at t 21.91; the ltns lens conditions on institutional FOOTPRINT intensity instead of trade tempo -- deep dissent being tested by big directional prints and holding is informed absorption paid to wait. Predicted POSITIVE RankIC at 15-900s signed by the odd depth layer; gate sparsity under the |mean IC|>=0.03 floor and dedup vs the ntrades-gate sibling are the death channels.",
+  "columns_used": ["oir", "ofi_15s", "wdi", "large_trade_net_share_60s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+  "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+ },
+ {
+  "name": "odd_wdi_quad_dur_ltshare_gate",
+  "family": "R18C",
+  "hypothesis": "Lens-as-gate on the admitted odd_wdi quartet carrier with the UNSIGNED participation lens: deep-dissent share emitted ONLY while |z_300(large_trade_share_60s)| >= 1.0, exact zero outside. Unlike the ltns gate (block-flow net lean), this isolates the regime where large prints dominate-or-abandon volume regardless of directional lean; deep dissent under stretched participation is the lone queue absorbing institutional consumption, and under compressed participation it is dissent waiting for the arena to return. Predicted POSITIVE RankIC signed by the odd depth layer; gate sparsity and dedup vs the ntrades/ltns-gate siblings are the death channels.",
+  "columns_used": ["oir", "ofi_15s", "wdi", "large_trade_share_60s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+  "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+ },
+ {
+  "name": "odd_wdi_quad_dur_tradegap_gate",
+  "family": "R18C",
+  "hypothesis": "Lens-as-gate on the admitted odd_wdi quartet carrier with the trade-timing VOID lens: deep-dissent share emitted ONLY while |z_300(trade_gap_ms)| >= 1.0, exact zero outside. Both tails are informative -- deep dissent holding through tape SILENCE is resting conviction not yet consumed by prints, while deep dissent through BUNCHED prints is the lone queue surviving a consumption burst; routine-timing rows are zeroed out. Predicted POSITIVE RankIC signed by the odd depth layer; gate sparsity and dedup vs the ntrades/ltns-gate siblings are the death channels.",
+  "columns_used": ["oir", "ofi_15s", "wdi", "trade_gap_ms", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+  "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+ },
+ {
+  "name": "five_one_consensus_xwin_persist_dur_ltns_gate",
+  "family": "R18C",
+  "hypothesis": "Lens-as-gate on the KING carrier, never gated (only ever weighted): five_one cross-window persistent supermajority duration (+0.1383, t 31.4) emitted ONLY while |z_300(large_trade_net_share_60s)| >= 1.0, exact zero outside. A cross-scale-invariant supermajority persisting while big directional prints are active is durable commitment being PAID for in the block arena; the same persistence on a block-quiet tape is consensus nobody large has tested. The gate's zero-mass is the decorrelator. Predicted POSITIVE RankIC at 15-900s; if the gate sparsifies the king below the |mean IC|>=0.03 floor that is a clean informative death; dedup vs the w_ltns_abs weighting sibling (magnitude vs 0/1 form) is the other channel.",
+  "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "large_trade_net_share_60s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+  "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+ },
+ {
+  "name": "five_one_consensus_xwin_persist_dur_ltshare_gate",
+  "family": "R18C",
+  "hypothesis": "Lens-as-gate on the KING carrier with the UNSIGNED participation lens: five_one cross-window persistent supermajority duration emitted ONLY while |z_300(large_trade_share_60s)| >= 1.0, exact zero outside. Stretched participation = consensus being constructed inside the big-order arena; compressed participation = consensus holding with the arena empty; both departures from routine are zeroed in the ungated parent's average. Predicted POSITIVE RankIC; gate sparsity below the |mean IC|>=0.03 floor is a clean informative death; dedup vs the ltns-gate sibling and the weighted siblings is the other channel.",
+  "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "large_trade_share_60s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+  "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+ },
+ {
+  "name": "fbi_lead_premiumlevel_quad_dur_ltns_gate",
+  "family": "R18C",
+  "hypothesis": "Lens-as-gate on the negative-sign premiumlevel dur lineage (admitted as w_lead_abs, three generations, only ever weighted/crossed): trailing-300s four-layer backed-extension share signed by the lead and |lead|-weighted, emitted ONLY while |z_300(large_trade_net_share_60s)| >= 1.0, exact zero outside. Backed extension burning while big directional prints are active is the costliest regime to hold the stretched gap -- institutional flow pays the AP creation/redemption cost, sharpening the exhaustion reversion AGAINST the lead. Predicted NEGATIVE RankIC at 15-900s; gate sparsity and dedup vs the w_ltshare/x_spreadz lineage members are the death channels.",
+  "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "large_trade_net_share_60s"],
+  "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+ },
+ {
+  "name": "fbi_lead_premiumlevel_quad_dur_ltshare_gate",
+  "family": "R18C",
+  "hypothesis": "Lens-as-gate vs dense-weighting contrast on the premiumlevel dur lineage: the lineage already carries a w_ltshare WEIGHTING member; the gate form sets the carrier to EXACT zero outside |z_300(large_trade_share_60s)| >= 1.0 rows -- zero-mass is information a weight cannot express, the structural escape from the ~0.85 dedup wall. Backed extension under stretched OR compressed participation are both exhaustion-reversion-concentrating departures from routine. Predicted NEGATIVE RankIC under the exhaustion-against-lead convention; gate sparsity and pooled dedup vs the w_ltshare weighting member are the death channels.",
+  "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "large_trade_share_60s"],
+  "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+ },
+ {
+  "name": "touchconc_zext_fade_dur_150s_ltns_gate",
+  "family": "R18C",
+  "hypothesis": "Lens-as-gate on the fade-window carrier, never gated (R17C only volregime-weighted it): trailing-150s fade-state share signed OPPOSITE the current z-direction, emitted ONLY while |z_300(large_trade_net_share_60s)| >= 1.0, exact zero outside. R17D names stretched block activity the COSTLIEST fade regime: a stretched executable wall retired while big directional prints are active is unwinding that real flow pays for -- the contrarian reversion concentrates there; fade time on a block-quiet tape may re-extend untested. Predicted NEGATIVE RankIC at 15-300s; gate sparsity and dedup vs the ungated parent are the death channels.",
+  "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "large_trade_net_share_60s"],
+  "target_horizons": ["15s", "30s", "60s", "300s"]
+ },
+ {
+  "name": "touchconc_zext_fade_dur_150s_ntrades_gate",
+  "family": "R18C",
+  "hypothesis": "Lens-as-gate on the fade-window carrier with the trade-count tempo lens: trailing-150s fade-state share signed opposite the z-direction, emitted ONLY while |z_300(n_trades_60s)| >= 1.0, exact zero outside. Fade unwinding during ELEVATED tempo is exhaustion being EXECUTED and confirmed in the tape; the two-sided gate also isolates tempo-void fade rows where the withdrawal stays latent. Distinct from the fade-MINUS-persist ntrades-gate cousin (regime balance vs pure fade duration). Predicted NEGATIVE RankIC at 15-300s; gate sparsity and dedup vs the ungated parent and the regime-difference cousin are the death channels.",
+  "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "n_trades_60s"],
+  "target_horizons": ["15s", "30s", "60s", "300s"]
+ },
+ {
+  "name": "oir_fbi_zvel_agree_meanrun_ltshare_gate",
+  "family": "R18C",
+  "hypothesis": "Lens-as-gate extending the R17 wdi_fbi gate port across the book-pair bases: the oir spell-lineage meanrun carrier (mean length of trailing-300s resting-touch-vs-full-book z-velocity agreement episodes, signed by the touch velocity) emitted ONLY while |z_300(large_trade_share_60s)| >= 1.0, exact zero outside. The unsigned participation lens is new to the whole meanrun family (R16 law: ltns vs ltshare carry distinct information); long coherence runs while participation departs from routine are the two book halves moving together inside the big-order arena. Predicted POSITIVE RankIC at 15-900s; gate sparsity and dedup vs the w_oir_abs/w_spreadz_abs weighted siblings are the death channels.",
+  "columns_used": ["oir", "total_bid_vol", "total_ask_vol", "large_trade_share_60s"],
+  "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+ },
+ {
+  "name": "ofi_fbi_zvel_agree_meanrun_ltshare_gate",
+  "family": "R18C",
+  "hypothesis": "Lens-as-gate on the most orthogonal spell branch: the ofi_fbi meanrun carrier (mean length of trailing-300s executed-flow-vs-full-book z-velocity agreement episodes, signed by the flow velocity) emitted ONLY while |z_300(large_trade_share_60s)| >= 1.0, exact zero outside. Long taker-vs-reserve agreement runs while large-print participation departs from routine are displacement confirmed on both the taking and posting sides inside the big-order arena. Predicted POSITIVE RankIC at 15-300s; gate sparsity and dedup vs the w_ofi_abs weighted sibling and the oir_fbi ltshare-gate sibling are the death channels.",
+  "columns_used": ["ofi_15s", "total_bid_vol", "total_ask_vol", "large_trade_share_60s"],
+  "target_horizons": ["15s", "30s", "60s", "300s"]
+ },
+ {
+  "name": "five_one_odd_consensus_dur_ltshare_ntrades_gate",
+  "family": "R18C",
+  "hypothesis": "Lens-as-gate where the carrier's fifth vote is ITSELF a participation lens and the gate is a DIFFERENT trade-behavior axis: the admitted ltshare fifth-lens one-odd consensus carrier (R16B, R17 agree_max-patricided) emitted ONLY while |z_300(n_trades_60s)| >= 1.0, exact zero outside. The R16 law says the four trade-behavior lenses carry distinct information; gating a participation-vote consensus on print tempo tests whether the tempo arena adds resolution the share vote alone cannot. Predicted POSITIVE RankIC at 15-300s; gate sparsity and dedup vs the ltshare parent and the agree_max successor are the death channels.",
+  "columns_used": ["oir", "ofi_15s", "large_trade_share_60s", "wdi", "n_trades_60s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+  "target_horizons": ["15s", "30s", "60s", "300s"]
+ },
+ {
+  "name": "touchconc_zext_ofi_agree_dur_ntrades_gate",
+  "family": "R18C",
+  "hypothesis": "Lens-as-gate completing the lens set on the touchconc ofi-agree carrier (R17 admitted ltns and ltshare gates at t 18.2/18.1): flow-validated extremity duration emitted ONLY while |z_300(n_trades_60s)| >= 1.0, exact zero outside. Aggressor-validated touch extremity building during a print flurry is the footprint being constructed AND consumed in real time; the two-sided gate also admits tempo-void rows where validated extremity accumulates unexecuted. Predicted POSITIVE RankIC at 15-900s; gate sparsity and dedup vs the ltns/ltshare-gate siblings and the w_ltshare_abs weighting member are the death channels.",
+  "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "ofi_15s", "n_trades_60s"],
+  "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+ },
+ {
+  "name": "wdi_zext_fade_dur_60s_tradegap_gate",
+  "family": "R18C",
+  "hypothesis": "Lens-as-gate on the watchlist depth fade carrier (R17 ltshare-REPLACED as w_ltshare_abs): trailing-60s wdi fade-state share signed opposite the z-direction, emitted ONLY while |z_300(trade_gap_ms)| >= 1.0, exact zero outside. Depth-reserve resolution NOT yet in prints: a visible wall thinning while the tape is SILENT is resting interest repositioning before any execution reveals it; the two-sided gate also admits print-burst rows where the unwind is consumed as fast as it appears. The gate's zero-mass differentiates from the dense weighting sibling. Predicted NEGATIVE RankIC at 15-60s; gate sparsity and dedup vs the w_ltshare_abs replacement are the death channels.",
+  "columns_used": ["wdi", "trade_gap_ms"],
+  "target_horizons": ["15s", "30s", "60s"]
+ }
+]

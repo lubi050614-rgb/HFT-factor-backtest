@@ -1,0 +1,331 @@
+{
+  "round": "iter003_round8",
+  "generated_at": "2026-08-10T13:09:04",
+  "summary": {
+    "screen_pass": 25,
+    "screen_fail": 31,
+    "dedup_killed": 16,
+    "admitted_new": 20,
+    "library_total": 151
+  },
+  "family_table": {
+    "R8A": {
+      "submitted": 14,
+      "pass": 2,
+      "admitted": 2
+    },
+    "R8B": {
+      "submitted": 14,
+      "pass": 9,
+      "admitted": 9
+    },
+    "R8C": {
+      "submitted": 14,
+      "pass": 4,
+      "admitted": 3
+    },
+    "R8D": {
+      "submitted": 14,
+      "pass": 10,
+      "admitted": 6
+    }
+  },
+  "admitted_top": [
+    {
+      "name": "range_pos_vel_oir_agree_15s",
+      "family": "R8C",
+      "best_horizon_s": "15",
+      "oos_t": 20.535860775092985,
+      "oos_mean_ic": 0.1263289658576407,
+      "n_passed": 3,
+      "mechanism": "Confirmed envelope travel: the 15s velocity of the day-range position gated by touch-quote agreement. A price move through the anchored range means different things depending on whether the top-of-book is rebuilding in the same direction: position rising while the touch turns BID-heavy is quote-led confirmation -- market makers repositioning their quotes ahead of continuation (informed inventory intent), the same climb with an OFFER-heavy touch is price running ahead of quoting intent (exhaustion candidate). The strict sign-agreement gate keeps only the confirmed cell and zeroes conflict rows, and |oir| weights by the strength of the quote commitment. This is deliberately NOT the round-2-dead linear product (range_pos - 0.5) x flow, which mixed confirmed and conflicted rows and died IS-dead on both ofi_z and wdi channels; the agreement-gated VELOCITY (not level) product is a different statistical object. Touch base is oir per the round-6 lesson (wdi is a rho 0.86-0.90 surrogate; microprice_dev an oir surrogate)."
+    },
+    {
+      "name": "premium_vel_x_oir_div",
+      "family": "R8B",
+      "best_horizon_s": "15",
+      "oos_t": -20.23636874875004,
+      "oos_mean_ic": -0.1329879612735349,
+      "n_passed": 3,
+      "mechanism": "Unsupported premium drift -- premium velocity AGAINST the book: z_300(iopv_velocity) scaled by |z_300(oir)|, emitted ONLY when the two signs disagree. A premium that expands while the top-of-book is ask-heavy (or compresses while it is bid-heavy) has no ETF-side demand fuel: the displacement is either a stale anchor artifact (IOPV lagging a basket move) or a thin-quote wobble. In both cases the AP restoration trade is one-sided and unopposed -- creation sellers face no buy wall when they sell into the overpriced ETF, redemption buyers face no sell wall when they lift the underpriced one -- so the premium SNAPS BACK and the ETF mid reverts against the velocity direction. Value carries the velocity sign, hence the prediction is a NEGATIVE RankIC (reversion) concentrated at 15-300s. Agreement rows are exactly zero (backed displacements are the companion premium_vel_x_oir_agree's job; the two specs partition the sample, so their row sets are disjoint and their economics opposite). Distinct from the dead R2 iopv_vel_x_ofi_z product: that scored both episodes in one symmetric z; this isolates only the divergence tail where the reversion mechanics are clean."
+    },
+    {
+      "name": "fbi_lead_oir_zvel_diff_15s",
+      "family": "R8D",
+      "best_horizon_s": "60",
+      "oos_t": -18.1334214344929,
+      "oos_mean_ic": -0.07342426365343967,
+      "n_passed": 5,
+      "mechanism": "Deep support on its way to the touch: the full-book imbalance z-velocity measured 15s AGO minus the touch imbalance z-velocity NOW, regime-normalized against its own trailing distribution. A persistently POSITIVE value means the deep queue was already rebuilding one-sided a quarter-minute before the executable tip started -- patient reserves moving first, the hidden-depth lead that precedes touch surfacing: the executable levels catch up, the imbalance propagates, and price follows in the deep side's direction. A NEGATIVE value means the touch ran ahead of a still-quiet deep book 15s ago and has not been validated since -- front-running without reserves, prone to snap-back. The explicit cross-level lag is the distinction: contemporaneous divergence (the sibling factors) measures who is faster RIGHT NOW; this measures who STARTED first, the queue-reactive lead/lag structure across layers. All windows are strictly trailing."
+    },
+    {
+      "name": "touch_conc_asym_zvel_15s",
+      "family": "R8D",
+      "best_horizon_s": "15",
+      "oos_t": 16.891949877207878,
+      "oos_mean_ic": 0.173907664374408,
+      "n_passed": 4,
+      "mechanism": "Queue-piling at the executable price, side against side: bid1_qty/depth_bid5 is the fraction of the bid side's visible top-5 depth parked exactly AT the touch (queue concentration at the head); the bid-minus-ask difference of these shares says which side is stacking the tradeable level, and its 15s z-velocity catches the ACTIVE migration event. Queue-position theory: size arriving at the touch is the costliest, most competitive placement (queue-jumping ahead of expected action), so a fast bid-side concentration pulse flags traders who expect the bid touch to be consumed or defended imminently -- urgent executable interest that resolves within seconds and precedes the impact it signals. This is the touch-vs-level-2 boundary, a layer no library factor measures: the admitted concentration factors (conc_imb_z/mom, visible_share, hidden shares) all use the top5-vs-full-book boundary, and the static-shape level of any share is in the dead class -- this is its fast derivative."
+    },
+    {
+      "name": "touch_conc_asym_1p5sig_revert_15s",
+      "family": "R8D",
+      "best_horizon_s": "15",
+      "oos_t": -14.800996180323231,
+      "oos_mean_ic": -0.11375533939825622,
+      "n_passed": 3,
+      "mechanism": "Decay of a stretched touch-concentration regime: minus the 15s z-velocity of the touch-concentration asymmetry, weighted by |z|, emitted ONLY when the concentration regime is stretched beyond 1.5sigma (two-sided hard gate); sub-threshold rows are exactly zero. The economic bet is spoof-vs-real: a touch stacked unusually one-sided at the executable level is often transient display -- size posted to look urgent (spoof / quote-fade positioning) rather than to execute, and such extreme head-concentration decays as the displayed size is pulled. Betting AGAINST the velocity of a stretched concentration regime is therefore a bet that the extreme placement is unwinding -- the spoof being lifted -- and the price pressure it projected reverses within seconds. Real, execution-bound piling shows up as persistent moderate concentration, not 1.5sigma extremes, so the gate isolates the unstable display regime. Round-6 established 1.5sigma two-sided gates as live and 3sigma as too tight; this applies that gate to a shape-reversion question rather than an imbalance-acceleration one."
+    },
+    {
+      "name": "oir_fbi_zvel_diff_15s",
+      "family": "R8D",
+      "best_horizon_s": "15",
+      "oos_t": 9.985429561005411,
+      "oos_mean_ic": 0.09667190878003577,
+      "n_passed": 5,
+      "mechanism": "Touch leading the queue, regime-normalized: the difference between the 15s z-velocity of the touch imbalance (oir) and the 15s z-velocity of the full-book imbalance. When the executable tip is rebuilding bid-heavy FASTER than the whole book (positive divergence), urgency is concentrating where it actually trades -- front-loaded demand that consumes the ask stack within seconds, upward continuation at 15-30s; when the broad book is improving faster than the touch (negative divergence), support is still queued deep and has not yet surfaced to the executable levels -- a lagging touch that either catches up (continuation) or signals the depth is not serious (fade). Both components are z-scored first, so the difference compares normalized EDGES, not raw scales. This is the velocity-of-the-gap question; the admitted top5_book_div_z/mom factors measure the LEVEL/raw-delta of a wdi-vs-full gap -- a different derivative on a different touch column (oir), and oir is preferred over the near-twin wdi per round-7 collinearity findings."
+    },
+    {
+      "name": "premium_vel_x_ofi15_agree",
+      "family": "R8B",
+      "best_horizon_s": "15",
+      "oos_t": 9.806706070808135,
+      "oos_mean_ic": 0.08202548323126516,
+      "n_passed": 2,
+      "mechanism": "Fast-flow-backed premium displacement: z_300(iopv_velocity) scaled by |z_300(ofi_15s)| and emitted ONLY when the two share sign. ofi_15s aggregates order-book-delta flow over the last 15 seconds -- the footprint of aggressive programs actively rebuilding the book. When the premium velocity sign agrees with this fast flow, the ETF-vs-NAV displacement is being transacted NOW: buy programs lifting the ETF above its IOPV (or sell programs pressing it below) are the same agents creating the premium movement. AP creation/redemption is the closing force but its basket leg executes over minutes, so on 15-60s horizons the confirmed flow dominates and the ETF displacement CONTINUES in the velocity direction. Value carries the velocity sign (predicted positive RankIC at the short horizons, decaying as arbitrage catches up toward 900s). Disagreement rows are exactly zero. Distinct from premium_vel_x_oir_agree (book-state backing: oir is a level of quote imbalance; ofi_15s is a FLOW of book changes -- a different economic lens and a faster one) and from the dead R2 iopv_vel_x_ofi_z (two-sided z of the velocity x ofi_60s product; here the gate is one-sided, fast-horizon, and magnitude-weighted)."
+    },
+    {
+      "name": "premium_vel_x_oir_agree",
+      "family": "R8B",
+      "best_horizon_s": "15",
+      "oos_t": 9.731090209661417,
+      "oos_mean_ic": 0.19026781277995436,
+      "n_passed": 2,
+      "mechanism": "Flow-backed premium displacement: z_300(iopv_velocity) scaled by |z_300(oir)| and emitted ONLY when the two share sign. The IOPV premium is the gap between the ETF's trade price and its authorized-participant (AP) fair value; creation/redemption arbitrage closes the gap, but the AP basket leg is slow to execute, so on seconds-to-a-minute horizons the ETF-side displacement dominates. A premium that is expanding while the top-of-book is bid-heavy is being pushed by genuine ETF demand -- the same demand that lifted the price is still stacked in the book -- so the displacement CONTINUES before AP creation supply can absorb it; the mirror statement holds for premium compression under ask-heavy books (redemption pressure with sell-side backing). Agreement marks demand-driven premium moves; the value carries the velocity sign, predicting short-horizon continuation of the ETF displacement that decays toward the 900s horizon as creation/redemption catches up. Disagreement rows are exactly zero (unbacked premium drift is the companion divergence spec's job). Distinct from the dead R2 product form iopv_vel_x_ofi_z (z of the raw velocity x flow product, which also scores disagreement episodes as negative products): the one-sided magnitude-weighted agreement gate isolates only the confirmed episodes."
+    }
+  ],
+  "dedup_killed": [
+    {
+      "name": "deep_lev_asym_zvel_15s",
+      "against": "touch_deep_veldiff_15s",
+      "rho": -0.9825700615617131,
+      "kill_oos_t": -16.1,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=-16.10 (4h)"
+    },
+    {
+      "name": "touch_deep_veldiff_15s",
+      "against": "touch_conc_asym_zvel_15s",
+      "rho": 0.9768407778028078,
+      "kill_oos_t": 16.79,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=16.79 (4h)"
+    },
+    {
+      "name": "oir_fbi_vel_div_15s",
+      "against": "touch_deep_veldiff_15s",
+      "rho": 0.9676478301413818,
+      "kill_oos_t": 14.73,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=14.73 (4h)"
+    },
+    {
+      "name": "oir_fbi_vel_div_15s",
+      "against": "deep_lev_asym_zvel_15s",
+      "rho": -0.9671980521293002,
+      "kill_oos_t": 14.73,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=14.73 (4h)"
+    },
+    {
+      "name": "oir_fbi_vel_div_15s",
+      "against": "oir_vel_accel_div_15s",
+      "rho": 0.9654900311937392,
+      "kill_oos_t": 14.73,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=14.73 (4h)"
+    },
+    {
+      "name": "oir_fbi_vel_div_15s",
+      "against": "oir_vel_jerk_div_15s",
+      "rho": 0.964524750555231,
+      "kill_oos_t": 14.73,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=14.73 (4h)"
+    },
+    {
+      "name": "oir_vel_accel_div_15s",
+      "against": "touch_deep_veldiff_15s",
+      "rho": 0.9460899921730087,
+      "kill_oos_t": 15.92,
+      "kill_n_h": 5,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=15.92 (5h)"
+    },
+    {
+      "name": "oir_vel_jerk_div_15s",
+      "against": "touch_deep_veldiff_15s",
+      "rho": 0.9457747742662659,
+      "kill_oos_t": 16.16,
+      "kill_n_h": 5,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=16.16 (5h)"
+    },
+    {
+      "name": "oir_vel_accel_div_15s",
+      "against": "deep_lev_asym_zvel_15s",
+      "rho": -0.9429965641459379,
+      "kill_oos_t": 15.92,
+      "kill_n_h": 5,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=15.92 (5h)"
+    },
+    {
+      "name": "deep_lev_asym_zvel_15s",
+      "against": "oir_vel_jerk_div_15s",
+      "rho": -0.9425151322034939,
+      "kill_oos_t": -16.1,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=-16.10 (4h)"
+    },
+    {
+      "name": "oir_fbi_vel_div_15s",
+      "against": "touch_conc_asym_zvel_15s",
+      "rho": 0.9385013982958407,
+      "kill_oos_t": 14.73,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=14.73 (4h)"
+    },
+    {
+      "name": "deep_lev_asym_zvel_15s",
+      "against": "touch_conc_asym_zvel_15s",
+      "rho": -0.9258746259043678,
+      "kill_oos_t": -16.1,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=-16.10 (4h)"
+    },
+    {
+      "name": "oir_vel_accel_div_15s",
+      "against": "touch_conc_asym_zvel_15s",
+      "rho": 0.9223739878738288,
+      "kill_oos_t": 15.92,
+      "kill_n_h": 5,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=15.92 (5h)"
+    },
+    {
+      "name": "oir_vel_jerk_div_15s",
+      "against": "touch_conc_asym_zvel_15s",
+      "rho": 0.9222138363900722,
+      "kill_oos_t": 16.16,
+      "kill_n_h": 5,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=16.16 (5h)"
+    },
+    {
+      "name": "dev_open_vel_ts_agree",
+      "against": "range_pos_vel_ts_agree",
+      "rho": 0.9200712855316148,
+      "kill_oos_t": -2.44,
+      "kill_n_h": 1,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=-2.44 (1h)"
+    },
+    {
+      "name": "touch_conc_asym_vel_z_120s",
+      "against": "oir_mom_60s",
+      "rho": 0.8588273608891656,
+      "kill_oos_t": 11.52,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=11.52 (4h)"
+    }
+  ],
+  "death_modes": {
+    "is_dead": 14,
+    "oos_collapse": 12,
+    "retention_or_sign": 5
+  },
+  "death_by_family": {
+    "R8A/is_dead": [
+      "trade_gap_zvel_extreme_15s",
+      "trade_gap_zaccel_ts_agree",
+      "trade_gap_vel_accel_div_15s",
+      "trade_size_zaccel_extreme_15s",
+      "arrival_size_x_zvel_15s"
+    ],
+    "R8A/oos_collapse": [
+      "trade_gap_z_cross_vel_15s",
+      "ntrades_zaccel_ts_agree",
+      "ev_per_trade_zvel_15s",
+      "ti60_zaccel_ts_agree"
+    ],
+    "R8A/retention_or_sign": [
+      "ltns_zaccel_ts_agree",
+      "ti60_zvel_ts_agree",
+      "ti_zregime_agree_15_60"
+    ],
+    "R8B/is_dead": [
+      "premium_zext_x_spreadwide",
+      "premium_vel_x_spreadnarrow",
+      "premium_zext_x_spreadnarrow"
+    ],
+    "R8B/oos_collapse": [
+      "premium_vel_x_ti60_agree",
+      "premium_stale_flow_ext"
+    ],
+    "R8C/is_dead": [
+      "range_pos_vel_accel_div_15s",
+      "dist_high_zvel_ts_agree",
+      "gap_ext_vel_ts_agree",
+      "gap_prog_z_oir_agree_300s"
+    ],
+    "R8C/oos_collapse": [
+      "range_pos_zaccel_1p5sig_gate_15s",
+      "near_high_fade_vel_60s",
+      "range_up_share_300s",
+      "range_ext_oir_agree_60s",
+      "gap_prog_vel_oir_agree_15s"
+    ],
+    "R8C/retention_or_sign": [
+      "dev_open_vel_accel_div_15s"
+    ],
+    "R8D/is_dead": [
+      "touch_conc_vel_x_deeplev_z",
+      "slope_extreme_revert_15s"
+    ],
+    "R8D/oos_collapse": [
+      "touch_bid_absorb_60s"
+    ],
+    "R8D/retention_or_sign": [
+      "slope_vel_x_conc_vel_15s"
+    ]
+  },
+  "fail_detail_count": 31,
+  "n_rows_pooled": 314053,
+  "next_round_brief_seed": {
+    "strongest_clusters": [
+      "range_pos_vel_oir_agree_15s",
+      "premium_vel_x_oir_div",
+      "fbi_lead_oir_zvel_diff_15s",
+      "touch_conc_asym_zvel_15s"
+    ],
+    "dead_dominant_modes": [
+      "is_dead",
+      "oos_collapse",
+      "retention_or_sign"
+    ],
+    "watchlist_subthreshold": [
+      "touch_conc_asym_zvel_15s x wdi_zvel_extreme_15s rho=+0.834",
+      "dev_open_z_ofi_agree_15s x ofi_concord_15_60 rho=+0.813",
+      "premium_vel_x_ofi15_agree x iopv_vel_z_300s rho=+0.780",
+      "touch_conc_asym_zvel_15s x oir_z_cross_vel_15s rho=+0.776",
+      "touch_conc_asym_zvel_15s x oir_vel_accel_div_ts_agree rho=+0.760",
+      "fbi_lead_oir_zvel_diff_15s x oir_vel_jerk_div_15s rho=-0.760",
+      "fbi_lead_oir_zvel_diff_15s x oir_vel_accel_div_15s rho=-0.756",
+      "dev_open_z_ofi_agree_15s x mid_roll_range_pos_300s rho=+0.744",
+      "premium_vel_x_ti15_agree x iopv_vel_z_300s rho=+0.735",
+      "premium_zaccel_ts_agree x premium_vel_15x60_agree rho=+0.731"
+    ]
+  },
+  "prose_to_fill": [
+    "trigger",
+    "pipeline_run",
+    "death_map.notes",
+    "lessons"
+  ],
+  "next_step": "fill prose in candidates.json['iter003_round8'] (trigger/pipeline_run/death_map.notes/lessons), then run `hftaf-explore round --stage render --round iter003_round8`, then commit as DracoMeowa"
+}

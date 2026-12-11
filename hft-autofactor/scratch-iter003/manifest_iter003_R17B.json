@@ -1,0 +1,100 @@
+[
+  {
+    "name": "wdi_zext_fade_minus_persist_dur_60s",
+    "family": "R17B",
+    "hypothesis": "FADE x PERSIST regime DIFFERENCE ported to the wdi base at its 60s sweet window: trailing-60s fade share MINUS persist share of |z_300(wdi)|, signed so fade dominance points opposite the current extremity and persist dominance along it. The template was PROVEN in R16C (touchconc champion IC -0.1654 t -14.90 true-replaced the fade single leg at rho 0.956), and on wdi NO persist leg has ever been built, so the difference is not a recombination of admitted factors; it also targets the R16 watchlist pair wdi_zext_fade_dur_60s x wdi_zext_fade_60s rho 0.849. Gate: 55d train / 10d OOS + 1d embargo purged walk-forward; per horizon IS+OOS NW |t|>=2.0, retention>=0.5 same sign, |mean IC|>=0.03 IS and OOS; panel and pooled |Spearman|<=0.85.",
+    "columns_used": ["wdi"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "ofi_zext_fade_minus_persist_dur_60s",
+    "family": "R17B",
+    "hypothesis": "Fast-window scan of the admitted R16C ofi regime DIFFERENCE: trailing-60s fade share MINUS persist share of |z_300(ofi_15s)|, state-signed. The 60s balance reads marginal-aggressor exhaustion on a one-minute clock, earlier than the admitted 150s carrier; ofi fade single legs coexist at BOTH 60s and 150s, so window siblings can survive here. Gate: 55d train / 10d OOS + 1d embargo purged walk-forward; per horizon IS+OOS NW |t|>=2.0, retention>=0.5 same sign, |mean IC|>=0.03 IS and OOS; panel and pooled |Spearman|<=0.85 (dedup vs the 150s sibling is the wall).",
+    "columns_used": ["ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_fade_minus_persist_dur_60s",
+    "family": "R17B",
+    "hypothesis": "Short-window scan of the R16C champion touchconc regime DIFFERENCE: trailing-60s fade share MINUS persist share of |z_300(touch-conc)|, state-signed. A minute that just flipped from holding an extreme to unwinding it is the earliest read of exhaustion, which the 150s champion smooths away; fade window siblings coexist at 60s/150s on this base. Gate: 55d train / 10d OOS + 1d embargo purged walk-forward; per horizon IS+OOS NW |t|>=2.0, retention>=0.5 same sign, |mean IC|>=0.03 IS and OOS; panel and pooled |Spearman|<=0.85 (dedup vs the 150s champion is the wall).",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_fade_minus_persist_dur_300s",
+    "family": "R17B",
+    "hypothesis": "Long-window scan of the R16C champion touchconc regime DIFFERENCE: trailing-300s fade share MINUS persist share of |z_300(touch-conc)|, state-signed. The 300s balance integrates the commitment-vs-exhaustion ledger over a full positioning cycle -- a window that NET unwound over five minutes is a different regime object from one mid-flip on the 150s clock; long dur substrates differentiated most from parents in the spell-vs-meanrun lineage. Gate: 55d train / 10d OOS + 1d embargo purged walk-forward; per horizon IS+OOS NW |t|>=2.0, retention>=0.5 same sign, |mean IC|>=0.03 IS and OOS; panel and pooled |Spearman|<=0.85.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_zext_fade_minus_persist_dur_150s_x_spreadz_abs",
+    "family": "R17B",
+    "hypothesis": "Difference x weighting: the R16C champion touchconc fade-minus-persist 150s carrier multiplied by |z_300(quoted_spread_ticks)| -- the spread-z ret>1 OOS-enhancement law (seven ret>1 composites in R16 alone) applied to the difference template for the first time. Commit-or-unwind decisions under unusual spread states are costly/deliberate (wide) or urgent (tight), concentrating the balance read where it has price consequences; constant-spread windows map to neutral zero. Gate: 55d train / 10d OOS + 1d embargo purged walk-forward; per horizon IS+OOS NW |t|>=2.0, retention>=0.5 same sign, |mean IC|>=0.03 IS and OOS; panel and pooled |Spearman|<=0.85.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_fade_minus_persist_dur_150s_w_ltns_abs",
+    "family": "R17B",
+    "hypothesis": "Difference x lens weighting: the R16C champion touchconc fade-minus-persist 150s carrier weighted by |z_300(large_trade_net_share_60s)| -- the R16 lens KING (champion t 34.55) applied to the difference template. A commit-vs-unwind tipping point under an unusual signed block-trade footprint is institutional exit/entry rather than retail churn; magnitude-weighted so both block directions amplify while the carrier keeps its state signing. Gate: 55d train / 10d OOS + 1d embargo purged walk-forward; per horizon IS+OOS NW |t|>=2.0, retention>=0.5 same sign, |mean IC|>=0.03 IS and OOS; panel and pooled |Spearman|<=0.85.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "large_trade_net_share_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "wdi_zext_fade_minus_persist_dur_60s_x_spreadz_abs",
+    "family": "R17B",
+    "hypothesis": "Difference x weighting on the new wdi carrier: wdi fade-minus-persist 60s balance multiplied by |z_300(quoted_spread_ticks)|. Weighting is the brief's lever for window/base variants to carry increment past their parents instead of being swallowed; the rare-spread episodes reshape the carrier's rank and the ret>1 spreadz law supplies OOS enhancement. Gate: 55d train / 10d OOS + 1d embargo purged walk-forward; per horizon IS+OOS NW |t|>=2.0, retention>=0.5 same sign, |mean IC|>=0.03 IS and OOS; panel and pooled |Spearman|<=0.85.",
+    "columns_used": ["wdi", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "ofi_zext_fade_minus_persist_dur_150s_w_ltns_abs",
+    "family": "R17B",
+    "hypothesis": "Difference x lens weighting on the admitted ofi carrier: the R16C ofi fade-minus-persist 150s balance weighted by |z_300(large_trade_net_share_60s)|. Executed-flow exhaustion while large prints lean one way marks the big money actively exiting its own momentum; the parent was admitted at low panel corr (0.220 vs ofi_60s), so the dedup wall is the parent itself and the lens must add the increment. Gate: 55d train / 10d OOS + 1d embargo purged walk-forward; per horizon IS+OOS NW |t|>=2.0, retention>=0.5 same sign, |mean IC|>=0.03 IS and OOS; panel and pooled |Spearman|<=0.85.",
+    "columns_used": ["ofi_15s", "large_trade_net_share_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_ofi_agree_minus_fade_dur",
+    "family": "R17B",
+    "hypothesis": "NEW opposing-structure pair: trailing-300s share of FLOW-CONFIRMED extremity rows (|z_300(touch-conc)| >= 1.5 AND z_300(ofi_15s) same sign) MINUS trailing-300s FADE share (peak >= 1.5 decayed by >= 1.0), signed by the extremity direction. Arrival-validated commitment (continuation along z) vs exhaustion decay (reversal against z) are the two lifecycle faces of extremity and NOT complements, so the difference leaves a genuine residual balance -- the property that let the R16C difference true-replace its parent. Gate: 55d train / 10d OOS + 1d embargo purged walk-forward; per horizon IS+OOS NW |t|>=2.0, retention>=0.5 same sign, |mean IC|>=0.03 IS and OOS; panel and pooled |Spearman|<=0.85.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_fbi_zvel_spell_minus_meanrun",
+    "family": "R17B",
+    "hypothesis": "NEW opposing-structure pair of two live duration statistics: the LIVE agreement spell age (current unbroken oir/fbi z-velocity agreement episode, cum_max recipe) MINUS the trailing-300s MEAN episode length (meanrun), signed by the touch velocity. Spell is right-now first-passage state, meanrun is window memory; the difference isolates whether the live coherence is outlasting its recent peers (commitment accelerating -> continuation) or dead-or-young against a window of long episodes (coherence break). Gate: 55d train / 10d OOS + 1d embargo purged walk-forward; per horizon IS+OOS NW |t|>=2.0, retention>=0.5 same sign, |mean IC|>=0.03 IS and OOS; panel and pooled |Spearman|<=0.85.",
+    "columns_used": ["ts_ms", "oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "ofi_fbi_zvel_spell_minus_meanrun",
+    "family": "R17B",
+    "hypothesis": "Episode-vitality difference, second base: live ofi/fbi agreement spell age MINUS trailing mean episode length, signed by the flow velocity. The ofi_fbi base is the WEAKEST-memory carrier in the spell lineage (its R16 spell replaced the meanrun parent at rho 0.8501, the lowest replacement rho), and the memory law says duration-form divergence is largest there; taker/reserve agreement is bursty so the live-vs-typical episode gap swings widest. Gate: 55d train / 10d OOS + 1d embargo purged walk-forward; per horizon IS+OOS NW |t|>=2.0, retention>=0.5 same sign, |mean IC|>=0.03 IS and OOS; panel and pooled |Spearman|<=0.85.",
+    "columns_used": ["ts_ms", "ofi_15s", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "ti60_zext_up_minus_down_persist_dur_300s",
+    "family": "R17B",
+    "hypothesis": "NEW opposing-structure pair from the signed flow column: trailing-300s share of rows with z_300(trade_imbalance_60s) >= +1.5sigma (BUY-side extremity HELD) MINUS share with z <= -1.5sigma (SELL-side extremity held). Which side's extreme imbalance the tape spent its time holding -- accumulation vs distribution -- is a regime balance the instantaneous level (panel column itself) and the sign-transition persist family do not carry; not a complement pair, so the difference leaves residual content. Gate: 55d train / 10d OOS + 1d embargo purged walk-forward; per horizon IS+OOS NW |t|>=2.0, retention>=0.5 same sign, |mean IC|>=0.03 IS and OOS; panel and pooled |Spearman|<=0.85.",
+    "columns_used": ["trade_imbalance_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "ti60_zext_fade_minus_persist_dur_150s",
+    "family": "R17B",
+    "hypothesis": "FADE x PERSIST regime DIFFERENCE ported to the signed aggressor-imbalance base: trailing-150s fade share MINUS persist share of |z_300(trade_imbalance_60s)|, state-signed. NEITHER a ti60 fade nor a ti60 persist carrier exists in admitted form, so the proven R16C template yields a genuinely new regime balance here: a flow imbalance that spent two and a half minutes unwinding its own extremity has exhausted the marginal takers on that side. Gate: 55d train / 10d OOS + 1d embargo purged walk-forward; per horizon IS+OOS NW |t|>=2.0, retention>=0.5 same sign, |mean IC|>=0.03 IS and OOS; panel and pooled |Spearman|<=0.85.",
+    "columns_used": ["trade_imbalance_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "wdi_zext_up_minus_down_persist_dur_300s",
+    "family": "R17B",
+    "hypothesis": "Book-side twin of the directional persistence balance: trailing-300s share of rows with z_300(wdi) >= +1.5sigma (bid-heavy extremity held) MINUS share with z <= -1.5sigma (ask-heavy extremity held). Holding a hard one-sided deep-book lean for minutes is quoters repeatedly re-posting a one-sided reserve -- deliberate inventory commitment -- so the NET held balance predicts drift toward the held side; distinct from the wdi fade-minus-persist siblings (any-side commit-vs-unwind). Gate: 55d train / 10d OOS + 1d embargo purged walk-forward; per horizon IS+OOS NW |t|>=2.0, retention>=0.5 same sign, |mean IC|>=0.03 IS and OOS; panel and pooled |Spearman|<=0.85.",
+    "columns_used": ["wdi"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  }
+]

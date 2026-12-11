@@ -1,0 +1,100 @@
+[
+  {
+    "name": "fbi_lead_ts_agree_x_oir_agree",
+    "family": "R10B",
+    "hypothesis": "The multi-lag agreement lead factor (ts_agree, strongest admitted lead form) gated by the slow touch regime: emitted weighted by |z_300(oir)| only when the 300s oir regime shares the lead sign. Slow-regime agreement extracts the validated-propagation subset, the double-confirmation upgrade of ts_agree. Predicted positive RankIC at 15-900s, a sign flip from the parent's negative average, mirroring the admitted fbi_lead_x_oir_agree agree-cell flip from its negative ungated parent.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_triple",
+    "family": "R10B",
+    "hypothesis": "The 15s lead gap weighted by |z_300(oir)| * |z_300(ofi_15s)|, emitted only when BOTH flow lenses share the gap sign. ofi_15s is the second leg alongside oir (it died alone on the lead in R9 but can concentrate an already-gated cell), upgrading the admitted fbi_lead_x_oir_agree cell. Predicted positive RankIC at 15-300s: continuation in the value's sign direction under full dual-flow confirmation.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_agree",
+    "family": "R10B",
+    "hypothesis": "The 30s-lag lead gap weighted by |z_300(oir)| and emitted only when the slow regime shares the lead sign, adding the regime leg to the admitted fbi_lead30 parent (-0.1465 ungated, five horizons). The agreement cell keeps only episodes where the executable layer has committed alongside the patient reserve program. Predicted positive RankIC at 15-300s: validated propagation continues in the value's sign direction.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_extreme1p5_x_oir_agree",
+    "family": "R10B",
+    "hypothesis": "The 15s lead emitted only when |lead15| >= 1.5 AND z_300(oir) agrees with the lead sign, weighted by |z_300(oir)|: extreme-regime plus flow confirmation, upgrading fbi_lead_extreme_1p5sig_15s. Extreme leads are deliberate reserve moves; regime agreement marks them backed at the executable layer. Predicted positive RankIC at 15-300s (agree-cell continuation), versus the parent's negative ungated average.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_touchconc_agree",
+    "family": "R10B",
+    "hypothesis": "The 15s lead gap weighted by |z_300(touch-concentration asymmetry)|, emitted when the touch-concentration z shares the gap sign: the touch layer as an independent confirmatory leg, untried on the lead family. Queue concentration at the best price ratifies reserve intent at the only price that trades. Predicted positive RankIC at 15-300s: leads ratified at the executable layer continue.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_ts_agree_x_touchconc",
+    "family": "R10B",
+    "hypothesis": "Multi-lag agreement lead further gated by touch-concentration agreement (both the 15s and 60s lags plus the touch layer all same sign), weighted by |touch z|. Triple verification across the lag surface and the executable layer isolates the most confirmed reserve programs. Predicted positive RankIC at 15-900s: continuation in the value's sign direction for the triple-confirmed cell.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead30_x_touchconc_agree",
+    "family": "R10B",
+    "hypothesis": "The 30s-lag lead weighted by |z_300(touch-conc)| and emitted when touch concentration shares the lead sign: touch-layer confirmation of the deeper-lag lead. A half-minute reserve lead needs independent ratification; executable queue concentration supplies it. Predicted positive RankIC at 15-300s: the ratified deep-lag lead continues.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_agree",
+    "family": "R10B",
+    "hypothesis": "The watchlist term-structure slope (30s-lag lead minus 15s-lag lead, the admitted parent construction) weighted by |z_300(oir)| and emitted when the slow regime shares the slope sign. Regime agreement should concentrate the borderline 900s-only effect into a multi-horizon form. Predicted negative RankIC at 15-900s, preserving the parent's direction: regime-aligned decaying leads keep marking consumed edge.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_lead_x_ofi15_agree",
+    "family": "R10B",
+    "hypothesis": "The reversed lead (touch imbalance leading the deep book, the most orthogonal admitted factor) weighted by |z_300(ofi_15s)| and emitted when aggressive flow shares the reversed-lead sign. Flow confirmation separates backed consumption-led moves from unbacked touch flicker. Predicted negative RankIC at 15-300s, preserving the parent's direction in the validated subset.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "oir_lead_extreme_1p5sig",
+    "family": "R10B",
+    "hypothesis": "The reversed lead emitted only in the |z| >= 1.5 regime, value carrying the reversed-lead sign. Extreme touch-led episodes are unmistakable consumption events or badly overrun touches, where the middle of the distribution is quote churn. Predicted negative RankIC at 15-300s: tail concentration preserves the parent's direction with stronger per-row conviction.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_div",
+    "family": "R10B",
+    "hypothesis": "FADE cell: the 15s lead gap emitted only AGAINST the oir regime (strictly opposite signs), weighted by |z_300(oir)|. Deep reserves moving against the sustained quoting regime are unbacked positioning whose informational edge inverts. Predicted negative RankIC at 15-300s, the opposite sign to the positive agree twin: value-positive rows (bid-led under a bid-weak regime) precede downward drift.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_accel_x_oir_agree",
+    "family": "R10B",
+    "hypothesis": "The 15s acceleration of the lead gap (lead15.diff(5), re-normalized) gated by oir agreement and weighted by |z_300(oir)|: a lead that is itself building. An accelerating lead is a nascent reserve program whose edge over the touch is widening now, unlike a stable mature lead. Predicted positive RankIC at 15-300s: a building lead in the regime's direction continues.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_ts_agree_x_gap_extreme",
+    "family": "R10B",
+    "hypothesis": "The ts_agree multi-lag cell emitted only when |lead15| >= 1.5, concentrating the strongest admitted lead form in the extreme regime without adding a new leg. Extreme magnitude filters oscillating churn that agrees across lags by construction noise. Predicted negative RankIC at 15-900s, preserving the parent's direction with stronger per-row signal.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_div",
+    "family": "R10B",
+    "hypothesis": "30s-lag fade cell, mirror of fbi_lead_x_oir_div: the deeper-lag lead emitted only against the slow regime, weighted by |z_300(oir)|. A reserve program that had half a minute to be validated and remains opposed by the quoting regime is stale, unbacked depth whose edge fully inverts. Predicted negative RankIC at 15-300s, opposite to the positive agree twin at this lag.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  }
+]

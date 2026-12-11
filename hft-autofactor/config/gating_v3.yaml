@@ -1,0 +1,33 @@
+profiles:
+  v3_taker: &strict
+    max_abs_corr: 0.70
+    min_abs_ic: 0.025
+    use_hl_hurdle: true
+    cluster_t_by_date: true
+    use_dev_audit_oos_hurdle: true
+    adjust_horizon_multiplicity: true
+    cost_scenarios_bps_per_side: [0.9, 1.4, 2.9]
+    min_oos_t: 2.0
+    min_retention: 0.50
+    ic_nw_max_lag: 3
+    min_finite_frac: 0.85
+    min_active_frac: 0.05
+    max_top1_var_share: 0.50
+    max_spec_cols: 4
+    min_lag1_retention: 0.70
+    min_inst_sign_agreement: 0.60
+    min_resid_ic: 0.015
+    min_resid_is_t: 2.5
+    min_resid_oos_t: 1.5
+    min_net_edge_bps: 2.0
+    cost_bps_per_side: 3.0
+    edge_tau: 0.05
+  v3_maker:
+    <<: *strict
+    min_abs_ic: 0.030
+    min_retention: 0.60
+    min_net_edge_bps: 1.0
+  v4_calibrated:
+    <<: *strict
+    min_net_edge_bps: 0.0
+  v2_compat: {}

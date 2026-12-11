@@ -1,0 +1,289 @@
+{
+  "round": "iter003_round10",
+  "generated_at": "2026-08-10T16:24:39",
+  "summary": {
+    "screen_pass": 47,
+    "screen_fail": 9,
+    "dedup_killed": 15,
+    "admitted_new": 39,
+    "library_total": 231
+  },
+  "family_table": {
+    "R10A": {
+      "submitted": 14,
+      "pass": 13,
+      "admitted": 11
+    },
+    "R10B": {
+      "submitted": 14,
+      "pass": 14,
+      "admitted": 11
+    },
+    "R10C": {
+      "submitted": 14,
+      "pass": 10,
+      "admitted": 9
+    },
+    "R10D": {
+      "submitted": 14,
+      "pass": 10,
+      "admitted": 8
+    }
+  },
+  "admitted_top": [
+    {
+      "name": "fbi_lead_x_oir_x_ofi_triple",
+      "family": "R10B",
+      "best_horizon_s": "15",
+      "oos_t": 61.936481990874405,
+      "oos_mean_ic": 0.11837373094372153,
+      "n_passed": 2,
+      "mechanism": "Triple confirmation of the reserve lead: the 15s deep-lead gap weighted by |z_300(oir)| AND |z_300(ofi_15s)|, emitted only on rows where BOTH flow lenses share the gap sign; zero otherwise. This upgrades the admitted fbi_lead_x_oir_agree cell by adding fast order-flow as an independent second leg. R9 showed ofi_15s ALONE on the lead collapses out-of-sample, but the base-dependent conditioner lesson says a second leg that is redundant alone can still concentrate an already-gated cell. When reserves led bid, the sustained top-of-book regime is bid-heavy, AND recent aggressive flow was also net-buying, the lead is corroborated by queue state AND by executed urgency at once -- the widest independent confirmation stack available, predicted to continue in the value's sign direction at 15-300s."
+    },
+    {
+      "name": "fbi_lead_x_oir_div",
+      "family": "R10B",
+      "best_horizon_s": "60",
+      "oos_t": -32.67458313925132,
+      "oos_mean_ic": -0.10987563589978924,
+      "n_passed": 3,
+      "mechanism": "The fade half of the lead: the 15s deep-lead gap emitted only where the slow touch regime z_300(oir) points AGAINST the lead (strictly opposite signs), weighted by |z_300(oir)|. This is the explicit complement of the admitted fbi_lead_x_oir_agree cell: where that one scores validated propagation, this one scores unbacked positioning -- reserves that started moving one-sided while the sustained quoting regime leans the other way. Such a lead has no executable follow-through; the deep side is either spoofing liquidity, passively absorbing, or simply wrong about the direction the touch will take, and its informational edge should invert. The cell therefore predicts the OPPOSITE RankIC sign to its agree twin (negative here vs the agree cell's positive): high value marks a bid-led reserve move under a bid-weak regime whose implied continuation fails."
+    },
+    {
+      "name": "fbi_lead30_x_oir_div",
+      "family": "R10B",
+      "best_horizon_s": "30",
+      "oos_t": -24.601021622334883,
+      "oos_mean_ic": -0.15403311796488853,
+      "n_passed": 2,
+      "mechanism": "The fade half of the deeper-lag lead: the 30s-lag deep-lead gap emitted only where the sustained touch regime z_300(oir) points AGAINST the lead, weighted by |z_300(oir)|. This is the mirror of fbi_lead_x_oir_div at the 30s lag and the explicit complement of fbi_lead30_x_oir_agree. A reserve program that started half a minute ago and is STILL opposed by the slow quoting regime is the most unbacked positioning available: it had time to be validated and was not. Such stale, contradicted depth is most plausibly passive absorption or abandoned intent whose informational edge fully inverts. The cell predicts the opposite RankIC sign to its agree twin: negative here, since the agree twin is predicted positive (continuation when validated), at 15-300s."
+    },
+    {
+      "name": "triple_disagree_dur",
+      "family": "R10C",
+      "best_horizon_s": "30",
+      "oos_t": 24.244637349507958,
+      "oos_mean_ic": 0.07552307187584226,
+      "n_passed": 5,
+      "mechanism": "Broadest cross-layer dissonance regime: the trailing-300s SHARE of rows where the three layer signs -- premium velocity z, resting oir z, and touch-concentration 15s z-velocity -- are NOT all equal, signed by the touch direction. The R10C pairwise factors each compare two layers; this aggregates across all three at once. When the premium, the resting book, and the executable touch are not all pointing the same way for minutes, the market is in a high-dissonance regime where at least one layer is display; resolution then follows the costliest-to-maintain, most executable layer -- the touch -- so the dissonance share signed by the touch predicts the direction the regime settles. High share = unsettled multi-layer regime that resolves toward the executable layer. Predicted positive RankIC at 15-900s; warm-up null, never zero-filled."
+    },
+    {
+      "name": "premium_momentum_x_oir_x_ofi_triple",
+      "family": "R10A",
+      "best_horizon_s": "15",
+      "oos_t": 20.402771672221345,
+      "oos_mean_ic": 0.15775596410996245,
+      "n_passed": 2,
+      "mechanism": "Dual-flow-confirmed premium momentum: the 60s sign-persistence momentum of z_300(iopv_velocity), emitted ONLY when z_300(oir) AND z_300(ofi_15s) both agree with the momentum sign, weighted by the product of the two flow extremities. Round 9 admitted the parent premium_momentum_x_oir_agree (+0.1630 at 15s); the fast book-delta leg is the same second leg that produced the admitted premium_vel_x_ofi15_x_oir_double_agree (+0.1787) on the velocity base, here ported to the persistence base. A minute-long premium drift with the quoting regime AND the fastest order-flow lens both pointing the same way is the highest-conviction continuation cell of the momentum family -- the program, its quoting environment and its fresh aggressor flow all coherent. Rows failing either gate are exactly zero; the value carries the momentum sign, predicted positive RankIC at 15-300s."
+    },
+    {
+      "name": "fbi_lead_accel_x_oir_agree",
+      "family": "R10B",
+      "best_horizon_s": "30",
+      "oos_t": 19.27592435008352,
+      "oos_mean_ic": 0.1034670022361335,
+      "n_passed": 2,
+      "mechanism": "A lead that is itself building: the 15s change of the admitted 15s deep-lead factor (lead15.diff(5), re-normalized against its own trailing distribution), emitted weighted by |z_300(oir)| only where the slow touch regime shares the acceleration's sign. Level and slope carry different information: a large-but-stable lead is mature and largely consumed, while an ACCELERATING lead means the deep book's edge over the touch is widening right now -- fresh reserve commitment arriving faster than the touch can respond. When that build points the same way as the sustained quoting regime, the nascent program has both momentum and executable cover, predicted positive at 15-300s (continuation in the value's sign direction), the dynamic analogue of the admitted oir-agree cell on the lead level."
+    },
+    {
+      "name": "range_pos_accel_x_oir_x_ofi_triple_15s",
+      "family": "R10A",
+      "best_horizon_s": "15",
+      "oos_t": 19.241166038657564,
+      "oos_mean_ic": 0.1353609136836972,
+      "n_passed": 3,
+      "mechanism": "Dual-flow-confirmed curvature of envelope travel: the 15s acceleration (second difference) of the day-range position, emitted only when the slow book regime z_300(oir) AND the fast book-delta flow z_300(ofi_15s) both point the same way as the acceleration, weighted by both magnitudes. Round 9 admitted the single-gate parent range_pos_accel_x_oir_agree_15s (+0.1195 at 15s, four horizons including 900s); this adds the independent fast-flow leg that turned the sibling velocity triple into a parent-replacing upgrade. Position accelerating WITH a bid-heavy regime and concurrent bid-side book-delta flow is a convex, fully-backed commitment into the envelope's edge -- informed participants pushing harder as they approach stops -- while single-legged or conflicted curvature is exactly zero. The value carries the acceleration sign; predicted positive RankIC, strongest at 15-60s with the parent's 900s tail retained as a target."
+    },
+    {
+      "name": "premium_zaccel_x_oir_x_touchconc_triple",
+      "family": "R10A",
+      "best_horizon_s": "15",
+      "oos_t": 18.172253107225263,
+      "oos_mean_ic": 0.14346310409423238,
+      "n_passed": 2,
+      "mechanism": "Touch-confirmed premium curvature: the 15s z-acceleration of z_300(iopv_premium), emitted ONLY when z_300(oir) AND z_300(touch-concentration asymmetry) both agree with the curvature sign, weighted by both conviction layers. Round 9 admitted the parent premium_zaccel_x_oir_agree (+0.1433 at 15s); this adds the touch-concentration leg from the round-9 triple-gate champion. Premium curvature WITH a leaning book AND active queue piling at the executable level cannot be AP creation/redemption closure (which pushes the premium AGAINST the prevailing book) -- it is demand actively repricing the ETF against a slow anchor while the restoration leg is still being assembled, so the displacement CONTINUES. Conflict rows are exactly zero; the value carries the acceleration sign, predicted positive RankIC at 15-60s."
+    }
+  ],
+  "dedup_killed": [
+    {
+      "name": "fbi_lead_x_premium_agree",
+      "against": "premium_vel_x_fbi_lead_agree",
+      "rho": 1.0,
+      "kill_oos_t": -4.93,
+      "kill_n_h": 2,
+      "killed_reason": "rho>=0.999 near-identical series; library precedence unless >20% stronger; kill |OOS t|=-4.93 (2h)"
+    },
+    {
+      "name": "premium_vel_x_fbi_lead30_agree",
+      "against": "fbi_lead30_x_premium_agree",
+      "rho": 0.9805414783443839,
+      "kill_oos_t": -7.27,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=-7.27 (2h)"
+    },
+    {
+      "name": "premium_momentum_x_oir_agree",
+      "against": "premium_momentum_x_oir_x_touchconc_triple",
+      "rho": 0.9757769359775622,
+      "kill_oos_t": 8.8,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=8.80 (2h)"
+    },
+    {
+      "name": "oir_fbi_zvel_diff_x_premium_agree",
+      "against": "premium_vel_x_fbi_zvel_diff_agree",
+      "rho": 0.9749171057023691,
+      "kill_oos_t": 5.09,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=5.09 (3h)"
+    },
+    {
+      "name": "premium_vel_x_touchwall_agree",
+      "against": "premium_vel_x_touchwall_x_oir_agree",
+      "rho": 0.9739054447168342,
+      "kill_oos_t": 8.55,
+      "kill_n_h": 1,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=8.55 (1h)"
+    },
+    {
+      "name": "premium_zaccel_x_oir_agree",
+      "against": "premium_zaccel_x_oir_x_touchconc_triple",
+      "rho": 0.9714585894170868,
+      "kill_oos_t": 16.31,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=16.31 (2h)"
+    },
+    {
+      "name": "fbi_lead_ts_agree_x_gap_extreme",
+      "against": "fbi_lead_extreme_1p5sig_15s",
+      "rho": 0.959264538869739,
+      "kill_oos_t": -16.78,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=-16.78 (3h)"
+    },
+    {
+      "name": "fbi_lead30_x_oir_agree",
+      "against": "fbi_lead30_x_touchconc_agree",
+      "rho": 0.9273449809218838,
+      "kill_oos_t": 8.99,
+      "kill_n_h": 1,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=8.99 (1h)"
+    },
+    {
+      "name": "dev_open_vel_x_oir_agree_15s",
+      "against": "dev_open_vel_x_oir_x_ofi_triple_15s",
+      "rho": 0.9172884731645505,
+      "kill_oos_t": 13.32,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=13.32 (3h)"
+    },
+    {
+      "name": "fbi_lead_ts_agree_x_touchconc",
+      "against": "fbi_lead_ts_agree_x_oir_agree",
+      "rho": 0.9083410876457861,
+      "kill_oos_t": 6.46,
+      "kill_n_h": 1,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=6.46 (1h)"
+    },
+    {
+      "name": "touchconc_oir_mismatch_dur",
+      "against": "triple_disagree_dur",
+      "rho": 0.9008643307848249,
+      "kill_oos_t": 14.74,
+      "kill_n_h": 5,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=14.74 (5h)"
+    },
+    {
+      "name": "dev_open_vel_x_touchconc_agree_15s",
+      "against": "dev_open_vel_x_oir_agree_15s",
+      "rho": 0.8903901526971137,
+      "kill_oos_t": 9.61,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=9.61 (3h)"
+    },
+    {
+      "name": "premium_conc_mismatch_dur",
+      "against": "triple_disagree_dur",
+      "rho": 0.8671846622429487,
+      "kill_oos_t": 20.39,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=20.39 (4h)"
+    },
+    {
+      "name": "fbi_lead_x_premium_agree",
+      "against": "fbi_lead_ts_agree_x_premium_agree",
+      "rho": 0.8643750297876558,
+      "kill_oos_t": -4.93,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=-4.93 (2h)"
+    },
+    {
+      "name": "premium_vel_x_fbi_lead_agree",
+      "against": "fbi_lead_ts_agree_x_premium_agree",
+      "rho": 0.8643750297876558,
+      "kill_oos_t": -4.93,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=-4.93 (2h)"
+    }
+  ],
+  "death_modes": {
+    "retention_or_sign": 2,
+    "oos_collapse": 6,
+    "is_dead": 1
+  },
+  "death_by_family": {
+    "R10A/retention_or_sign": [
+      "premium_zaccel_x_totalvol_imb_agree"
+    ],
+    "R10C/oos_collapse": [
+      "premium_ofi_mismatch_dur",
+      "premium_oir_mismatch_dur",
+      "oir_ofi_mismatch_break"
+    ],
+    "R10C/retention_or_sign": [
+      "oir_ofi_mismatch_dur_vel"
+    ],
+    "R10D/is_dead": [
+      "oir_lead_x_premium_agree"
+    ],
+    "R10D/oos_collapse": [
+      "fbi_lead_x_premium_zext_div",
+      "fbi_lead_x_premium_conc_mismatch",
+      "premium_lead_agree_dur"
+    ]
+  },
+  "fail_detail_count": 9,
+  "n_rows_pooled": 314053,
+  "next_round_brief_seed": {
+    "strongest_clusters": [
+      "fbi_lead_x_oir_x_ofi_triple",
+      "fbi_lead_x_oir_div",
+      "fbi_lead30_x_oir_div",
+      "triple_disagree_dur"
+    ],
+    "dead_dominant_modes": [
+      "oos_collapse",
+      "retention_or_sign",
+      "is_dead"
+    ],
+    "watchlist_subthreshold": [
+      "fbi_lead_x_touchconc_agree x fbi_lead_x_oir_agree rho=+0.829",
+      "range_pos_vel_x_touchconc_agree_15s x range_pos_vel_oir_agree_15s rho=+0.823",
+      "fbi_lead_ts_agree_x_premium_div x fbi_lead_x_premium_div rho=+0.822",
+      "fbi_lead30_x_oir_div x fbi_lead30_oir_zvel_diff_15s rho=+0.822",
+      "fbi_lead_x_oir_div x fbi_lead_oir_zvel_diff_15s rho=+0.817",
+      "fbi_lead_x_oir_div x fbi_lead30_x_oir_div rho=+0.815",
+      "range_pos_vel_x_touchconc_agree_15s x range_pos_vel_triple_agree_15s rho=+0.811",
+      "touchconc_ofi_mismatch_dur x premium_conc_mismatch_dur rho=+0.794",
+      "touchconc_ofi_mismatch_dur x touch_conc_asym_zvel_15s rho=+0.791",
+      "fbi_lead_x_oir_div x fbi_lead_ts_agree rho=+0.788"
+    ]
+  },
+  "prose_to_fill": [
+    "trigger",
+    "pipeline_run",
+    "death_map.notes",
+    "lessons"
+  ],
+  "next_step": "fill prose in candidates.json['iter003_round10'] (trigger/pipeline_run/death_map.notes/lessons), then run `hftaf-explore round --stage render --round iter003_round10`, then commit as DracoMeowa"
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_x_rangeposvel_quad_dur",
+    "family": "R14A",
+    "hypothesis": "Duration form of the round-13 champion: trailing-300s SHARE of rows where the term-structure rangeposvel quad agreement (slope, oir, ofi_15s and day-range-position velocity sharing the slope sign) holds, signed by the current slope and weighted by |slope|. The pulse form fires on isolated coherent rows; minutes of unbroken four-layer coherence is a structural propagation regime. Duration substrates have beaten instantaneous products since R12 and no duration form of the rangeposvel quad exists. Predicted positive RankIC at 15-300s in the slope direction; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_rangeposvel_quad_dur",
+    "family": "R14A",
+    "hypothesis": "Duration form of the admitted single-lag rangeposvel quad (R13 t +24.2): trailing-300s SHARE of rows where the 15s deep-lead gap, oir, ofi_15s and the day-range-position velocity all share the lead sign, signed by the current lead and weighted by |lead|. Measures sustained anchor-confirmed reserve leadership rather than single pulses; coverage differs from the term-structure dur twin by the base derivative. Predicted positive RankIC at 15-300s in the lead direction; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_x_rangeposvel_spell_dur",
+    "family": "R14A",
+    "hypothesis": "Episode-duration (first-passage) form of the champion base: length of the CURRENT unbroken spell of rows where the term-structure rangeposvel quad agreement holds, signed by the slope and weighted by |slope|, zero outside an active spell. The trailing-share twin mixes fresh with stale spells; a spell actively lengthening is the propagation regime being re-posted right now, and it resets to zero exactly when the structure breaks. Predicted positive RankIC at 15-900s in the slope direction; conflict rows exact zero.",
+    "columns_used": ["ts_ms", "oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_x_rangeposvel_quad_w_spreadz_abs",
+    "family": "R14A",
+    "hypothesis": "Spread-z weighting port onto the round-13 champion: the admitted term-structure rangeposvel quad multiplied once more by |z_300(quoted_spread_ticks)|. Four-layer agreement formed under unusual spread states (wide = stressed quoting, tight = competitive urgency) carries extra information; constant-spread windows map to neutral zero, concentrating the signal in rare-spread episodes. Spread-z was the ONLY live weighting axis through R13 (rho 0.229 vs parent, retention 1.33 on the accel quad). Predicted positive RankIC at 15-300s in the slope direction; conflict rows exact zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_rangeposvel_quad_w_spreadz_abs",
+    "family": "R14A",
+    "hypothesis": "Spread-z weighting port onto the second base: the admitted single-lag rangeposvel quad multiplied once more by |z_300(quoted_spread_ticks)|. Same liquidity-state conviction logic as the term-structure port but on the lead15 base, giving the pattern two independent bases and shifting coverage away from the touchconc-lineage accel w_spreadz parent. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exact zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_x_rangepremiumvel_hybrid_quad",
+    "family": "R14A",
+    "hypothesis": "Cross-leg mixing (hybrid fourth leg): on the champion term-structure base the confirming leg is the SUM of two z-velocities -- day-range-position velocity plus z_300(iopv_velocity) -- as ONE sign-and-weight leg (the term_accel_hybrid trick applied to legs). The anchor and arbitrage axes are independent sides of the market; their sum double-counts episodes where the print clears envelope zones AND the NAV gap drifts the same way, while mixed readings cancel toward the gate. Predicted positive RankIC at 15-300s in the slope direction; conflict rows exact zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_rangepremiumvel_hybrid_quad",
+    "family": "R14A",
+    "hypothesis": "Cross-leg mixing on the single-lag base: the admitted 15s deep-lead gap gated on oir, ofi_15s and the SUM of day-range-position velocity z plus premium velocity z as one leg. Relative to the pure premiumvel cell this adds the anchored-envelope reading; relative to the pure rangeposvel cell it adds the arbitrage-side reading -- the hybrid fires only when BOTH expressions point with the lead. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exact zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_accel_hybrid_x_oir_x_ofi_x_rangeposvel_quad",
+    "family": "R14A",
+    "hypothesis": "Cross-leg mixing (hybrid base): the rangeposvel leg ported onto the term_accel_hybrid base (lag-surface slope summed with building acceleration), gated on oir, ofi_15s and the day-range-position velocity sharing the hybrid sign, weighted by all three. The admitted touchconc version nests near the touch family; the near-orthogonal anchor leg asks whether a doubly-differentiated program simultaneously clearing envelope zones shifts coverage away from both the touchconc hybrid quad and the single-kinematic rangeposvel quads. Predicted positive RankIC at 15-300s; conflict rows exact zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_x_rangeposlevel_quad",
+    "family": "R14A",
+    "hypothesis": "Alternative rangepos dimension (LEVEL): the champion term-structure base with z_300 of the range-position LEVEL (mid's location in the envelope, not its motion) as the fourth leg. Residency is a slower, state-like dimension: reserves steepening while price already HOLDS the same-side envelope zone is a breakout position maintained, not churn passing through. The standalone level is historically contrarian, so this tests whether conditioning on a confirmed base flips residency into continuation. Predicted positive RankIC at 15-300s; conflict rows exact zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_rangeposlevel_quad",
+    "family": "R14A",
+    "hypothesis": "Alternative rangepos dimension (LEVEL) on the single-lag base: the admitted 15s deep-lead gap gated on oir, ofi_15s and z_300 of the range-position level sharing the lead sign. A lead whose direction matches the envelope zone price already occupies is a breakout that has arrived and stayed; coverage differs from the velocity quad by construction (level vs first difference of the same anchor series). Predicted positive RankIC at 15-300s in the lead direction; conflict rows exact zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_rangeposvel30_quad",
+    "family": "R14A",
+    "hypothesis": "Alternative velocity window: the admitted single-lag base with the fourth leg widened from the 15s to the 30s difference of the day-range position. The half-minute traversal reading averages over quote bounce, agreeing with the minutes-scale reserve lead only when envelope travel is sustained; it trades reaction speed for noise rejection and shifts the leg's row set relative to the admitted 15s quad for dedup purposes. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exact zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_x_rangeedge_vel_quad",
+    "family": "R14A",
+    "hypothesis": "Distance-to-envelope-edge transform: on the champion term-structure base the fourth leg is the z-scored 15s velocity of the signed squared offset (pos-0.5)|pos-0.5| -- plain envelope travel reweighted by |pos-0.5| so motion near the envelope edges (stop-zone clearance) is amplified and mid-range churn damped. The |pos-0.5| dynamics are different information from the raw signed velocity: the leg fires only when traversal happens at the anchored extremes, reserves still steepening the same way. Predicted positive RankIC at 15-300s; conflict rows exact zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_x_ofi_x_rangeposvel_quad",
+    "family": "R14A",
+    "hypothesis": "SLOW pairing: the 30s-lag deep-lead base gated on oir, ofi_15s and the 15s day-range-position velocity sharing the lead sign, weighted by all three. Following the admitted fbi_lead30 x premiumvel slow-lag pairing logic, the slow program is paired with the traded-print expression -- a half-minute-old reserve lead whose direction price is simultaneously travelling through the anchored day range is propagation already begun, not a stale book artifact. Predicted positive RankIC at 15-900s in the lead direction; conflict rows exact zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_x_ofi_x_rangeposvel30_quad",
+    "family": "R14A",
+    "hypothesis": "DOUBLE-SLOW pairing: the 30s-lag deep-lead base gated on oir, ofi_15s and the 30s day-range-position velocity sharing the lead sign -- the slowest cell of the rangeposvel grid. Both base and anchor leg integrate over half a minute, the most structural joint state, targeting the long horizons fast cells miss per the slow-axis-pairs-with-slow-base lesson of the fbi_lead30 lineage. Predicted positive RankIC at 15-900s in the lead direction; conflict rows exact zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  }
+]

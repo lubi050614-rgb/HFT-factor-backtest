@@ -1,0 +1,100 @@
+[
+  {
+    "name": "touch_conc_zvel_x_oir_x_ofi_triple",
+    "family": "R10A",
+    "hypothesis": "The 15s z-velocity of touch-concentration asymmetry, weighted by |z_300(oir)| x |z_300(ofi_15s)| and emitted only when both flow lenses share its sign, isolates queue-piling at the executable price that is backed by quoting intent and aggressor flow simultaneously. This triple-confirmation upgrade of the admitted R8 touch champion touch_conc_asym_zvel_15s (+0.1739 at 15s) should concentrate the continuation signal into its highest-conviction subset. Predicted positive RankIC (value carries pulse sign), strongest at 15-60s with the parent's 900s tail retained.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "oir", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "dev_open_vel_x_oir_x_ofi_triple_15s",
+    "family": "R10A",
+    "hypothesis": "The 30s velocity of deviation-from-open (bps) emitted only when z_300(oir) AND z_300(ofi_15s) both lean with the stretch is an anchored trend refueled on both the quoting-regime and aggressor-flow channels. This mirrors the admitted range_pos_vel_triple_agree_15s dual-flow upgrade recipe on the twin open anchor, upgrading the admitted dev_open_vel_x_oir_agree_15s (+0.1616 at 15s). Predicted positive RankIC (value carries stretch direction) at 15-300s; conflict rows are exactly zero.",
+    "columns_used": ["mid_px", "open_px", "oir", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "range_pos_accel_x_oir_x_ofi_triple_15s",
+    "family": "R10A",
+    "hypothesis": "The 15s acceleration of day-range position emitted only when z_300(oir) AND z_300(ofi_15s) both point with it is convex, fully-backed envelope travel -- informed participants pushing harder with quoting intent and fresh flow both concurring. This dual-flow upgrade of the admitted range_pos_accel_x_oir_agree_15s (+0.1195 at 15s, four horizons incl. 900s) follows the recipe that replaced the sibling velocity parent at rho 0.981 with higher t. Predicted positive RankIC (value carries acceleration sign), strongest at 15-60s.",
+    "columns_used": ["mid_px", "oir", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "dev_open_zaccel_x_oir_x_ofi_triple_15s",
+    "family": "R10A",
+    "hypothesis": "The 15s z-acceleration of z_300(deviation-from-open) emitted only when z_300(oir) AND z_300(ofi_15s) both lean with the curvature is the open-anchor stretch actively steepening under quote-side fuel AND aggressor flow. This dual-flow upgrade of the admitted dev_open_zaccel_x_oir_agree_15s (+0.1504 at 15s) zeroes fade signatures where either leg conflicts. Predicted positive RankIC (value carries curvature sign) at 15-300s.",
+    "columns_used": ["mid_px", "open_px", "oir", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "premium_momentum_x_oir_x_touchconc_triple",
+    "family": "R10A",
+    "hypothesis": "The 60s sign-persistence momentum of z_300(iopv_velocity) emitted only when z_300(oir) AND z_300(touch-concentration asymmetry) both agree is a premium program whose flow environment is stacked on every layer at once. This applies the round-9 champion recipe (premium_vel_x_oir_x_touchconc_agree, +0.1890) to the admitted momentum parent premium_momentum_x_oir_agree (+0.1630 at 15s). Predicted positive RankIC (value carries momentum sign) at 15-300s; conflict rows exactly zero.",
+    "columns_used": ["iopv_velocity", "oir", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "premium_momentum_x_ofi15_agree",
+    "family": "R10A",
+    "hypothesis": "The 60s momentum of z_300(iopv_velocity) gated by z_300(ofi_15s) agreement tests whether the persistence base tolerates the fast book-delta gate that premium VELOCITY tolerated when admitted in R8 (premium_vel_x_ofi15_agree), with fast flow used strictly as the confirming leg per the premium recipe. A minute of one-way premium drift whose fastest flow lens still concurs is a program still executing now. Predicted positive RankIC (value carries momentum sign) at 15-300s; opposed-flow rows exactly zero.",
+    "columns_used": ["iopv_velocity", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "premium_zaccel_x_oir_x_touchconc_triple",
+    "family": "R10A",
+    "hypothesis": "The 15s z-acceleration of z_300(iopv_premium) emitted only when z_300(oir) AND z_300(touch-concentration asymmetry) both agree is premium curvature that cannot be AP closure (which pushes against the book) -- it is demand repricing the ETF while the restoration leg is still assembling. This triple-gate upgrade of the admitted premium_zaccel_x_oir_agree (+0.1433 at 15s) carries the champion recipe from the velocity base to curvature. Predicted positive RankIC (value carries acceleration sign) at 15-60s.",
+    "columns_used": ["iopv_premium", "oir", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "premium_zaccel_x_totalvol_imb_agree",
+    "family": "R10A",
+    "hypothesis": "Premium curvature backed by the whole visible book: the 15s z-acceleration of z_300(iopv_premium) emitted only when it agrees with z_300 of the full visible-book imbalance (total_bid_vol vs total_ask_vol), weighted by the imbalance extremity. The admitted zaccel parents conditioned on the touch level (ofi_15s, R8) and the top-of-book ratio (oir, +0.1433 in R9); the broadest cross-level lens is a genuinely independent second leg -- curvature still steepening while ALL displayed resting interest leans the same way is demand stacked across the whole quoting surface, continuing at 15-300s. Predicted positive RankIC (curvature-sign continuation).",
+    "columns_used": ["iopv_premium", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "premium_momentum_x_oir_x_ofi_triple",
+    "family": "R10A",
+    "hypothesis": "The 60s momentum of z_300(iopv_velocity) gated by BOTH z_300(oir) and z_300(ofi_15s) agreeing is the highest-conviction continuation cell of the momentum family: program, quoting environment and fresh aggressor flow all coherent. This dual-flow upgrade of the admitted premium_momentum_x_oir_agree (+0.1630 at 15s) ports the recipe of the admitted premium_vel_x_ofi15_x_oir_double_agree (+0.1787) to the persistence base. Predicted positive RankIC (value carries momentum sign) at 15-300s.",
+    "columns_used": ["iopv_velocity", "oir", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "oir_fbi_zvel_diff_x_premium_agree",
+    "family": "R10A",
+    "hypothesis": "The contemporaneous gap between the 15s z-velocity of the touch imbalance and that of the full-book imbalance, weighted by |z_300(iopv_velocity)| and emitted only when the premium velocity shares the gap sign, conditions the admitted five-horizon parent oir_fbi_zvel_diff_15s (+0.0967 at 15s) on the nav-anchor regime -- a genuinely independent leg orthogonal to book-flow columns. Touch racing the deep book WITH the premium velocity is creation/redemption pressure with direction. Predicted positive RankIC (value carries gap sign) across 15-900s.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touch_conc_zvel_x_premium_agree",
+    "family": "R10A",
+    "hypothesis": "The 15s z-velocity of touch-concentration asymmetry, weighted by |z_300(iopv_premium)| and emitted only when z_300(iopv_velocity) shares its sign, joins two already-admitted sources (the R8 touch-layer champion and the premium regime family) whose combination has never been submitted. Queue piling at the executable touch while the premium is displaced AND still moving the same way is tradeable commitment backed by nav dislocation. Predicted positive RankIC (value carries pulse sign) at 15-300s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "iopv_premium", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "dev_open_vel_x_touchconc_agree_15s",
+    "family": "R10A",
+    "hypothesis": "The 30s velocity of deviation-from-open (bps) gated by z_300(touch-concentration asymmetry) agreement ports R9B's richest interaction dimension (premium x touch-conc was the first perfect family, 14/14) to the open anchor, whose velocity under the oir gate was admitted (+0.1616 at 15s). A widening stretch with queue size piling at the executable touch on the same side is anchor travel with tradeable-level commitment. Predicted positive RankIC (value carries stretch direction) at 15-300s.",
+    "columns_used": ["mid_px", "open_px", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "range_pos_vel_x_touchconc_agree_15s",
+    "family": "R10A",
+    "hypothesis": "The 15s range-position velocity gated by z_300(touch-concentration asymmetry) agreement brings the touch layer -- independent of the book-state and book-delta gates already admitted on this base -- to the range-position anchor. Envelope travel with the tradeable level actively stacking size on the same side is quote-led commitment rather than exhaustion. Predicted positive RankIC (value carries travel direction) at 15-300s; conflict rows exactly zero.",
+    "columns_used": ["mid_px", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "premium_vel_x_touchwall_x_oir_agree",
+    "family": "R10A",
+    "hypothesis": "Premium z-velocity scaled by the supporting-side touch-wall z AND |z_300(oir)|, emitted only when the wall is unusually thick (z >= 1) and the book regime agrees, adds the slow regime leg to the single-horizon watchlist factor premium_vel_x_touchwall_agree (+0.1412 at 15s only). A fat committed wall plus a concurring regime means AP restorers must chew through displayed commitment while the whole book opposes them, so the displacement should persist beyond 15s. Predicted positive RankIC (value carries displacement sign) at 15-300s.",
+    "columns_used": ["iopv_velocity", "bid1_qty", "ask1_qty", "oir"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  }
+]

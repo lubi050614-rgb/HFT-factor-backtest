@@ -1,0 +1,100 @@
+[
+  {
+    "name": "ofi_fbi_zvel_ts_agree_spell_w_ltns_abs",
+    "family": "R18B",
+    "hypothesis": "WATCHLIST PAIR 1 strike (ts_agree spell x plain agree spell, rho 0.844): the admitted timescale-confirmation spell carrier (live ofi-vs-full-book z-velocity agreement episode holding at BOTH 15s and 60s velocity scales, signed by the 15s ofi velocity) re-weighted by |z_300(large_trade_net_share_60s)|. The ts_agree carrier has only the ofi-abs weight so far, and the R17C law says the ltns lens true-replaced the plain ofi-abs spell at rho 0.9539, so the block-flow lens on the multi-scale carrier is the direct differentiator: cross-scale taker/reserve commitment under an unusual signed block footprint is institutional multi-horizon conviction. Split: train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward. Criteria: RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.",
+    "columns_used": ["ts_ms", "ofi_15s", "total_bid_vol", "total_ask_vol", "large_trade_net_share_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "ofi_fbi_zvel_ts_agree_spell_w_ltshare_abs",
+    "family": "R18B",
+    "hypothesis": "WATCHLIST PAIR 1 strike, second differentiator: the admitted timescale-confirmation spell carrier weighted by |z_300(large_trade_share_60s)| -- the UNSIGNED participation axis (how much of the tape is institutional prints) vs the directional ltns axis. Multi-scale taker/reserve coherence building while large-print participation is itself stretched is reserve re-posted in step with program activity; participation-neutral windows are suppressed. The participation axis won the R17 watchlist strike on the wdi fade dur carrier (rho 0.9468), so the weighting increment is proven alive. Split: train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward. Criteria: RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.",
+    "columns_used": ["ts_ms", "ofi_15s", "total_bid_vol", "total_ask_vol", "large_trade_share_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "wdi_zext_fade_dur_60s_w_ltshare_abs_ntrades_gate",
+    "family": "R18B",
+    "hypothesis": "WATCHLIST PAIR 2 strike (wdi_zext_fade_dur_60s_w_ltshare_abs x wdi_zext_fade_60s, rho 0.828): the freshly admitted ltshare-weighted wdi fade-duration carrier gated by the CURRENT trade-count tempo regime -- emitted only while z_300(n_trades_60s) >= 1.0, exact zero outside. The lens-as-GATE form supplies STRUCTURAL decorrelation (multiplicative zeroing reshapes the rank distribution in a way no weight can; R17 gate family all admitted), and a participation-weighted depth fade resolving DURING a print flurry is exhaustion being EXECUTED -- prints consuming the stretched wall in real time. Split: train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward. Criteria: RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.",
+    "columns_used": ["wdi", "large_trade_share_60s", "n_trades_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "wdi_zext_fade_dur_60s_w_ltshare_abs_x_spreadz_abs",
+    "family": "R18B",
+    "hypothesis": "WATCHLIST PAIR 2 strike, second differentiator: the ltshare-weighted wdi fade-duration carrier multiplied by |z_300(quoted_spread_ticks)| -- the spread-z ret>1 OOS-enhancement law on the watchlist member. Commit-or-unwind decisions under UNUSUAL spread states are qualitatively different episodes (wide = quoters paying the adverse-selection premium to step away; tight = urgency without cover), concentrating the participation-weighted fade balance where it has the largest price consequences. Split: train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward. Criteria: RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.",
+    "columns_used": ["wdi", "large_trade_share_60s", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_fade_minus_persist_dur_300s_w_ltns_abs",
+    "family": "R18B",
+    "hypothesis": "WATCHLIST PAIR 3 strike, 300s member (touchconc fade-minus-persist 300s x 150s, rho 0.809): the admitted long-window regime DIFFERENCE (trailing-300s fade share MINUS persist share of |z_300(touch-conc)|, state-signed) weighted by |z_300(large_trade_net_share_60s)|. The 300s member is unweighted-only so far while its 150s sibling already has the admitted ltns version (rho 0.9035 true replacement of the R16C champion); a five-minute commit-vs-exhaustion ledger tipping under an unusual signed block footprint is institutional entry/exit across the whole positioning cycle. Split: train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward. Criteria: RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "large_trade_net_share_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_zext_fade_minus_persist_dur_150s_w_ltns_abs_x_spreadz_abs",
+    "family": "R18B",
+    "hypothesis": "WATCHLIST PAIR 3 strike, 150s member: the spread-z RETRY rebuilt on the ADMITTED STRONGER base -- the R17B ltns-weighted 150s difference champion (true-replaced the R16C champion at rho 0.9035) crossed with |z_300(quoted_spread_ticks)|, after the spreadz interaction on the unweighted carrier was contested in R17. The triple condition (difference x block lens x spread regime) concentrates the reversal read into the costliest episodes under the ret>1 spreadz law. Split: train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward. Criteria: RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "large_trade_net_share_60s", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "wdi_fbi_zvel_agree_meanrun_x_volregime_abs_w_agree_max_abs",
+    "family": "R18B",
+    "hypothesis": "WATCHLIST PAIR 4 strike (volregime x agree_max weightings of the wdi_fbi meanrun carrier, rho 0.809): DOUBLE WEIGHTING composing BOTH near-collinear admitted parents into one factor -- mean length of trailing-300s wdi-vs-full-book z-velocity agreement episodes, signed by the wdi velocity, weighted by |z_300(rv_300s)| AND by the max |z_300| of the two agreeing layers. Long coherence runs holding through a non-routine vol regime while the dominant layer is ALSO far out on its tail are maximal regime conviction priced in both amplitude and commitment axes; single-axis-neutral windows are multiplicatively suppressed. Split: train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward. Criteria: RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.",
+    "columns_used": ["wdi", "total_bid_vol", "total_ask_vol", "rv_300s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "wdi_fbi_zvel_agree_meanrun_w_ltshare_abs",
+    "family": "R18B",
+    "hypothesis": "WATCHLIST PAIR 4 strike, second differentiator: third-axis weighting of the all-5-horizon wdi x fbi meanrun carrier by |z_300(large_trade_share_60s)| -- the brief's third-axis slot names the ltns instantiation but R17A already built it, so the untested UNSIGNED participation axis takes the slot. Long depth-vs-reserve coherence building while large-print participation is itself stretched is resting commitment backed by the largest participants; participation-neutral windows are suppressed. The participation axis is the proven watchlist differentiator (R17 rho 0.9468 patricide on the wdi fade dur carrier). Split: train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward. Criteria: RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.",
+    "columns_used": ["wdi", "total_bid_vol", "total_ask_vol", "large_trade_share_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_zext_fade_minus_persist_dur_60s_w_ltns_abs",
+    "family": "R18B",
+    "hypothesis": "LINEAGE DEEPENING 5: lens weighting of the unweighted 60s member of the touchconc regime DIFFERENCE -- trailing-60s fade share MINUS persist share of |z_300(touch-conc)|, state-signed, weighted by |z_300(large_trade_net_share_60s)|. The 60s member is the ret-1.67 champion window of the family; a minute whose commit-vs-unwind balance just flipped while an unusual signed block footprint leans one way is institutional exhaustion/entry EXECUTED at the tip, and the ltns lens already true-replaced the 150s champion's parent (rho 0.9035). Split: train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward. Criteria: RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "large_trade_net_share_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_fade_minus_persist_dur_300s_w_ltshare_abs",
+    "family": "R18B",
+    "hypothesis": "LINEAGE DEEPENING 6: second lens on the IC-highest 300s member of the touchconc regime DIFFERENCE -- trailing-300s fade share MINUS persist share of |z_300(touch-conc)|, state-signed, weighted by |z_300(large_trade_share_60s)|. The participation axis asks how much of the tape IS institutional (vs ltns's which-way): a five-minute ledger tipping while large-print participation is stretched is the slow regime flip backed by program-level activity; participation-neutral windows are suppressed. Split: train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward. Criteria: RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "large_trade_share_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "wdi_zext_fade_minus_persist_dur_60s_w_ltns_abs",
+    "family": "R18B",
+    "hypothesis": "LINEAGE DEEPENING 7: lens weighting of the wdi member (ret 1.50) of the regime DIFFERENCE -- trailing-60s fade share MINUS persist share of |z_300(wdi)|, state-signed, weighted by |z_300(large_trade_net_share_60s)|. The wdi base keeps its 60s sweet window (the 150s upgrade was swallowed in R15 -- avoided); a minute whose depth-weighted ledger tips under an unusual signed block footprint is the displayed reserve re-posted against institutional flow. Split: train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward. Criteria: RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.",
+    "columns_used": ["wdi", "large_trade_net_share_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "wdi_zext_fade_minus_persist_dur_60s_w_ltshare_abs",
+    "family": "R18B",
+    "hypothesis": "LINEAGE DEEPENING 8: second lens on the wdi member of the regime DIFFERENCE -- trailing-60s fade share MINUS persist share of |z_300(wdi)|, state-signed, weighted by |z_300(large_trade_share_60s)|. The participation axis is proven alive on THIS base's duration lineage (R17 watchlist patricide at rho 0.9468 on the fade dur carrier); a minute whose commit-vs-unwind balance tips while large-print participation is stretched is the balance backed by the largest participants. Split: train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward. Criteria: RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.",
+    "columns_used": ["wdi", "large_trade_share_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "ofi_zext_fade_minus_persist_dur_60s_w_ltns_abs",
+    "family": "R18B",
+    "hypothesis": "LINEAGE DEEPENING 9, lift-or-kill probe: lens weighting of the MARGINAL ofi member of the regime DIFFERENCE (t -6.51 over 3h) -- trailing-60s fade share MINUS persist share of |z_300(ofi_15s)|, state-signed, weighted by |z_300(large_trade_net_share_60s)|. Aggressor-flow exhaustion whose minute balance tips under an unusual signed block footprint is the marginal takers being the big money leaving its own momentum; the lens may lift the member past the |mean IC| floor or kill it cleanly -- both outcomes resolve the lineage question. Split: train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward. Criteria: RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.",
+    "columns_used": ["ofi_15s", "large_trade_net_share_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_extreme_minus_quiet_dur_150s",
+    "family": "R18B",
+    "hypothesis": "LINEAGE DEEPENING 10, NEW mechanism-level opposite pair: trailing-150s share of rows with |z_300(touch-conc)| >= 1.5 (held extremity, concentrated footprint SUSTAINED) MINUS share of rows with |z_300| < 0.25 (near-zero concentration = balanced, diffused tape), signed by the current extremity direction -- extremity dominance continues along z, calm dominance mean-reverts. Sustain-vs-diffuse is decay-vs-sustain flavored and NOT the dead up-vs-down or spell-vs-meanrun forms; the two states are not complements (windows can be rich in neither), so the difference leaves a genuine residual balance. Gate accepts either IC sign. Split: train 55d / OOS 10d + 1d embargo, purged day-blocked walk-forward. Criteria: RankIC-primary: per horizon IS+OOS Newey-West |t|>=2.0, retention>=0.5 same sign, |IS mean IC|>=0.03 and |OOS mean IC|>=0.03; panel |Spearman|<=0.85; pooled dedup |Spearman|<=0.85.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  }
+]

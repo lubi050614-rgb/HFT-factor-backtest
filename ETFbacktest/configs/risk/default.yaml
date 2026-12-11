@@ -1,0 +1,6 @@
+spread_warn_ticks: 3
+spread_burst_ticks: 8
+depth_crit_ratio: 0.2
+max_position: 100000
+stale_ns: 10000000000
+cooldown_ns: 1000000000

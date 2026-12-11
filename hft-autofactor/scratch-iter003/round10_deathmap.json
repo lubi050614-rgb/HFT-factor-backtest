@@ -1,0 +1,24 @@
+{
+ "by_family_dominant_mode": {
+  "R10A/retention_or_sign": [
+   "premium_zaccel_x_totalvol_imb_agree"
+  ],
+  "R10C/oos_collapse": [
+   "premium_ofi_mismatch_dur",
+   "premium_oir_mismatch_dur",
+   "oir_ofi_mismatch_break"
+  ],
+  "R10C/retention_or_sign": [
+   "oir_ofi_mismatch_dur_vel"
+  ],
+  "R10D/is_dead": [
+   "oir_lead_x_premium_agree"
+  ],
+  "R10D/oos_collapse": [
+   "fbi_lead_x_premium_zext_div",
+   "fbi_lead_x_premium_conc_mismatch",
+   "premium_lead_agree_dur"
+  ]
+ },
+ "notes": []
+}

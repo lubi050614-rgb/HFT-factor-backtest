@@ -1,0 +1,100 @@
+[
+  {
+    "name": "touchconc_zaccel_ofi_agree_dur_w_ofi15_abs",
+    "family": "R13D",
+    "hypothesis": "Admitted two-layer zaccel-ofi agreement duration scaled row-wise by |z_300(ofi_15s)|: minutes of flow-validated executable compounding inside an extreme aggressor-flow regime are the committed version, so continuation conviction scales with the agreeing flow magnitude. Predicted positive RankIC at 15-900s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_zaccel_wdi_agree_dur_w_wdi_abs",
+    "family": "R13D",
+    "hypothesis": "Duration analog of the R12B champion touch_conc_zaccel_x_wdi_agree pulse, scaled by |z_300(wdi)|: minutes of executable curvature compounding in agreement with an extreme whole-book depth-imbalance regime are structural urgency, not isolated pulses. Predicted positive RankIC at 15-900s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "wdi"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "quad_one_odd_consensus_dur_w_consensus_mean_abs",
+    "family": "R13D",
+    "hypothesis": "Admitted four-layer single-dissent consensus duration scaled by the MEAN |z_300| of the three agreeing layers: a consensus stretched across all agreeing layers is the version the lone dissenter concedes hardest, sharpening the parent's continuation signal. Predicted positive RankIC at 15-900s.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_zext_persist_dur_w_ext_depth",
+    "family": "R13D",
+    "hypothesis": "Admitted extremity-persistence duration scaled by the extremity DEPTH beyond the 1.5sigma gate ((|z|-1.5)+): regimes parked far past the structural line are costlier re-posted commitment than regimes just inside it, so signed continuation scales with depth. Predicted positive RankIC at 15-900s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_quad_dur_w_lead_abs",
+    "family": "R13D",
+    "hypothesis": "Duration analog of the fbi_lead quad pulse stack scaled by |lead15|: minutes of unbroken four-layer coherence (deep reserve lead shared by oir, ofi_15s and touch-conc) are a structural propagation regime whose continuation scales with the lead magnitude. Predicted positive RankIC at 15-300s.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "dev_open_vel_x_wdiz_agree_dur_w_vel_abs",
+    "family": "R13D",
+    "hypothesis": "Duration analog of the admitted retention-1.38 wdi-confirmed open-anchor stretch cell, scaled by |z_300(v30)|: minutes of unbroken whole-book confirmation of the stretch-from-open, concentrated on stretches still racing, is stacked demand behind the move. Predicted positive RankIC at 15-300s.",
+    "columns_used": ["mid_px", "open_px", "wdi"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "range_pos_vel_triple_agree_dur_w_vel_abs",
+    "family": "R13D",
+    "hypothesis": "Duration analog of the admitted retention-1.25 double-confirmed envelope-travel triple, scaled by |z_300(v15)|: minutes of simultaneous resting-regime and executable-display confirmation of envelope travel, concentrated on travels still moving hard, is stacked continuation. Predicted positive RankIC at 15-300s.",
+    "columns_used": ["mid_px", "oir", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_zaccel_ofi_x_fbi_zvel_joint_dur",
+    "family": "R13D",
+    "hypothesis": "Combined-gate duration: trailing share of rows where two independent agreement gates (zaccel-ofi curvature/flow agreement AND oir/full-book velocity coherence) hold simultaneously in one direction, signed by the curvature -- whole confirmation stack aligned across timescales. Predicted positive RankIC at 15-900s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "oir", "ofi_15s", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_ofi_dual_zext_persist_dur",
+    "family": "R13D",
+    "hypothesis": "Combined-gate extremity persistence: trailing share of rows where BOTH |z_300(touch-conc)| >= 1.5 and |z_300(ofi_15s)| >= 1.5 with matching signs, signed by the shared direction -- display and arrival jointly certify the one-sidedness. Predicted positive RankIC at 15-900s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_oir_ofi_agree_maxrun_300s",
+    "family": "R13D",
+    "hypothesis": "Run-length substrate: the longest CONSECUTIVE run of three-layer full alignment (touch zvel / oir / ofi z-signs) in the trailing 300s, signed by the current touch direction -- one long unbroken episode is actively defended interest, unlike scattered flickers at the same share. Predicted positive RankIC at 15-900s.",
+    "columns_used": ["ts_ms", "oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_fbi_zvel_agree_meanrun_300s",
+    "family": "R13D",
+    "hypothesis": "Run-length substrate: the MEAN length of touch/deep velocity-agreement episodes (agree rows divided by episode starts) in the trailing 300s, signed by the touch velocity -- episode quality separates persistent whole-book commitment from choppy flicker at equal share. Predicted positive RankIC at 15-900s.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_zext_spell_dur",
+    "family": "R13D",
+    "hypothesis": "First-passage duration substrate: the length of the CURRENT unbroken extremity spell (rows since |z_300(touch-conc)| last dropped below 1.5sigma), signed by the z-direction -- each additional unbroken row is another quote refresh at which the quoter chose to stay stretched, so the signed direction keeps gaining commitment. Predicted positive RankIC at 15-900s.",
+    "columns_used": ["ts_ms", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "range_pos_vel_x_agree_dur_x_oir_abs_15s",
+    "family": "R13D",
+    "hypothesis": "Duration-legged triple: the 15s range-position velocity weighted by |z_300(oir)| and by the sustained three-layer alignment duration share, emitted only when travel, regime, flow and display all share one sign -- envelope travel inside an already-sustained alignment regime is the next step of an established trend. Predicted positive RankIC at 15-300s.",
+    "columns_used": ["mid_px", "oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "dev_open_vel_x_zext_dur_x_wdi_abs_15s",
+    "family": "R13D",
+    "hypothesis": "Duration-legged triple: the 30s deviation-from-open velocity weighted by |z_300(wdi)| and by the extremity-persistence duration share, emitted only when the stretch, the executable display and the whole-book regime all agree -- fast kinematics on top of a durable extremity regime is committed continuation. Predicted positive RankIC at 15-300s.",
+    "columns_used": ["mid_px", "open_px", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  }
+]

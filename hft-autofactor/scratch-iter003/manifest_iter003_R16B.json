@@ -1,0 +1,100 @@
+[
+  {
+    "name": "five_one_odd_consensus_dur_ltnetshare",
+    "family": "R16B",
+    "hypothesis": "ALTERNATIVE FIFTH LAYER, universe test: z_300(large_trade_net_share_60s) (signed block-flow footprint) replaces z_300(iopv_velocity) in the five_one universe. Unlike trade_imbalance_60s which aggregates ALL aggressive flow (the R15B t 33.47 lens), this column isolates BLOCK-size prints only with a direction -- the institutional footprint. A 4-vs-1 where ONLY the block-flow lens dissents is the large-order-decoupling state: block prints leaning against four agreeing book/flow views is the informed-placement signature no book lens can express. Predicted positive RankIC at 15-300s; dedup vs the parent and the tradeimb sibling is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "large_trade_net_share_60s", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_ltshare",
+    "family": "R16B",
+    "hypothesis": "ALTERNATIVE FIFTH LAYER, universe test: z_300(large_trade_share_60s) (UNSIGNED large-trade participation regime -- fraction of volume consumed by large prints, stretched-vs-compressed vs own trailing-300s norm) replaces z_300(iopv_velocity). It is the participation-INTENSITY cousin of the R15B avg_trade_size lens (+0.1662, round's highest IC): size-per-print vs share-of-volume-in-prints -- two distinct participation coordinates. A pure participation-state vote in the fifth slot extends the R15B finding that the supermajority aggregate thrives on regime votes in the dissent position. Predicted positive RankIC at 15-300s; dedup vs the parent and tradesize sibling is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "large_trade_share_60s", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_ntrades",
+    "family": "R16B",
+    "hypothesis": "ALTERNATIVE FIFTH LAYER, universe test: z_300(n_trades_60s) (trade-count TEMPO regime, directionless by construction -- many matches vs few matches says nothing about sign) replaces z_300(iopv_velocity). Standalone trade-count z-factors died in R2 (granularity stats 0/6), but R15B proved standalone-dead granularity columns revive as fifth-layer lenses -- avg_trade_size, another dead standalone granularity stat, became the round's highest IC in exactly this slot. Tempo is the third coordinate of the granularity triad (size, share, count). Predicted positive RankIC at 15-300s if the tempo axis adds; dedup vs the parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "n_trades_60s", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_tradegap",
+    "family": "R16B",
+    "hypothesis": "ALTERNATIVE FIFTH LAYER, universe test: z_300(trade_gap_ms) (trade-timing VOID regime -- ms since the last print, the ABSENCE of trading rather than a property of trades; high-z = tape quiet vs own trailing-300s norm) replaces z_300(iopv_velocity). A timing/attention regime lens none of the R15B trio covered: a trade-timing state out of step with four agreeing directional lenses isolates the silence-vs-frenzy rotation -- book consensus building while the tape goes quiet is resting interest not yet expressed in prints. Predicted positive RankIC at 15-300s if the timing axis adds; dedup vs the parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "trade_gap_ms", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_consensus_xwin_persist_dur_w_ltns_abs",
+    "family": "R16B",
+    "hypothesis": "Belief weighting of the champion carrier by a NEW trade-behavior lens: the admitted five_one_consensus_xwin_persist_dur (+0.1383, t 31.4) weighted by |z_300(large_trade_net_share_60s)|. The belief-weighting lineage won by patricide in R15B (agree_max_abs killed its unweighted parent at rho 0.9989): carrier rows gain information multiplied by an independent conviction magnitude. The block-flow MAGNITUDE (direction-free) marks how strongly institutional-size prints are leaning either way -- a cross-scale-invariant supermajority persisting while block flow is stretched far out on its tail is durable commitment WITH big players actively positioned. Predicted positive RankIC at 15-300s; dedup vs the parent and the agree_max/spreadz weighted siblings is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "large_trade_net_share_60s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_consensus_xwin_persist_dur_w_voltempo_abs",
+    "family": "R16B",
+    "hypothesis": "NEW lens column DEBUT as belief weight: the admitted five_one_consensus_xwin_persist_dur weighted by |z_300(buy_vol_60s + sell_vol_60s)| -- total side-attributed executed volume, the turnover-TEMPO regime (how much is being consumed, regardless of which side consumes). R2 killed standalone vol-tempo z-factors (granularity stats 0/6), but R15B proved standalone-dead granularity columns revive as belief weights on live carriers. Tempo magnitude answers a question none of the R15B lenses asked -- not WHO trades (size/share) or HOW aggressively (taker imbalance) but HOW MUCH: a cross-scale-invariant supermajority persisting through a volume-tempo stretch is commitment surviving actual consumption. Predicted positive RankIC at 15-300s; dedup vs the parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "buy_vol_60s", "sell_vol_60s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_persist_dur_w_ltshare_abs",
+    "family": "R16B",
+    "hypothesis": "NEW carrier x NEW lens pair: the admitted touchconc_zext_persist_dur (trailing-300s share of rows with |z_300(touch-conc asymmetry)| >= 1.5, signed by the current z-direction) weighted by |z_300(large_trade_share_60s)|. The carrier measures structural one-sidedness AT the executable price surviving hundreds of refreshes; the weight marks how much of current volume is block-size prints, direction-free. A touch that has stayed extreme for minutes WHILE large-trade participation is simultaneously stretched is the book footprint being fed by institutional-size interest, not retail churn -- the continuation qualifier the pure book carrier cannot see. Ports the R15B fifth-layer trade-behavior mine onto a second proven carrier family. Predicted positive RankIC at 15-900s; dedup vs the carrier parent is the primary death channel.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "large_trade_share_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "five_one_consensus_xwin_persist_dur_tradegap_gate",
+    "family": "R16B",
+    "hypothesis": "Lens as GATE with a NEW trade-behavior column: the admitted five_one_consensus_xwin_persist_dur emitted ONLY while z_300(trade_gap_ms) >= 1.0 right now (time since the last print stretched 1sigma beyond its own trailing-300s norm); rows outside the trade-silence regime are exactly zero. A cross-scale-invariant supermajority persisting while the tape goes QUIET is commitment expressed in resting quotes but not yet consumed by prints -- the unexecuted-interest state where the consensus keeps its full information edge; when prints flow freely the same consensus is being arbitraged away in real time. The 1.0sigma one-sided threshold is deliberately softer than 1.5sigma extremity gates because the persist carrier is already sparse. Predicted positive RankIC at 15-300s; gate sparsity under the |mean IC| >= 0.03 floor is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "trade_gap_ms", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "odd_wdi_quad_dur_ntrades_gate",
+    "family": "R16B",
+    "hypothesis": "Lens as GATE, NEW carrier x NEW lens pair: the admitted odd_wdi_quad_dur (deep-book 1-vs-3 dissent share, signed by the odd wdi layer) emitted ONLY while z_300(n_trades_60s) >= 1.0 right now; rows outside the activity-tempo regime are exactly zero. The odd-wdi dissent is the iceberg hypothesis; gating it by ELEVATED print counts separates the two microstructure stories: deep dissent during a trade flurry is the lone queue absorbing active consumption and holding -- informed interest being paid to wait -- while deep dissent on a dead tape may be a stale wall nobody has tested. The 1.0sigma one-sided threshold keeps the joint state above the |mean IC| >= 0.03 floor on the already-sparse odd-man carrier. Predicted positive RankIC at 15-900s signed by the odd depth layer; gate sparsity under the floor is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "n_trades_60s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "quad_wdi_one_odd_consensus_dur_w_agree_max_abs_x_ltns_abs",
+    "family": "R16B",
+    "hypothesis": "agree_max weighting x NEW lens (form c), NEW carrier x NEW lens pair: the R15B-admitted quad_wdi_one_odd_consensus_dur_w_agree_max_abs (t 18.50) further multiplied by |z_300(large_trade_net_share_60s)|. R15B established the double-composite recipe (weighted carrier x second conditioner) with retention 1.58-1.68 and OOS stronger than IS; here the second conditioner leaves the book/spread universe entirely for the block-flow footprint MAGNITUDE: a conviction-concentrated 1-vs-3 deep-book supermajority coexisting with stretched institutional-size flow is dissent structure confirmed from the conviction, structure AND trade-behavior sides at once. Predicted positive RankIC at 15-300s; triple-product sparsity under the |mean IC| >= 0.03 floor and dedup vs the agree_max parent are the primary death channels.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "large_trade_net_share_60s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_consensus_xwin_persist_dur_x_spreadz_abs_x_ntrades_abs",
+    "family": "R16B",
+    "hypothesis": "Spreadz x lens double conditioning (form d): the admitted five_one_consensus_xwin_persist_dur_x_spreadz_abs (ret 1.58, t 23.06) further multiplied by |z_300(n_trades_60s)|, a NEW trade-behavior lens. Spread-z-weighted forms show retention 1.16-1.84 with OOS stronger than IS across R14-R15; the trade-tempo MAGNITUDE adds the third commitment axis -- a cross-scale-invariant supermajority persisting under BOTH an unusual quoting regime and an unusual match-rate regime is commitment confirmed from the liquidity side and the participation-tempo side simultaneously (many prints = structure survives consumption; few prints = untested resting interest; either extreme qualifies the routine middle). Predicted positive RankIC at 15-300s; triple-product sparsity under the |mean IC| >= 0.03 floor is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "quoted_spread_ticks", "n_trades_60s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_premiumlevel_quad_dur_x_spreadz_abs_w_ltshare_abs",
+    "family": "R16B",
+    "hypothesis": "SECOND LENS on the strongest spread-z composite, explicitly invited by the R16B brief: the R15A-admitted fbi_lead_premiumlevel_quad_dur_x_spreadz_abs (ret 1.84 -- the round's highest-retention spread-z form, predicted NEGATIVE IC) additionally multiplied by |z_300(large_trade_share_60s)|, a NEW trade-behavior lens. The participation-share MAGNITUDE conditions the late-stage exhaustion story on WHO is consuming the stretched gap: under an unusual spread state AND a stretched block-participation regime, holding the backed-extension position is adverse-selection-expensive exactly when large prints are active, so the reversion AGAINST the lead sign should sharpen further. Predicted negative RankIC at 15-900s; quad-product sparsity under the |mean IC| >= 0.03 floor is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "quoted_spread_ticks", "large_trade_share_60s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "odd_wdi_quad_dur_w_ltns_abs",
+    "family": "R16B",
+    "hypothesis": "Belief weighting, NEW carrier x NEW lens pair: the admitted odd_wdi_quad_dur (deep-book 1-vs-3 dissent share, signed by the odd wdi layer) weighted by |z_300(large_trade_net_share_60s)|. The MAGNITUDE of the signed block-flow share measures how hard institutional-size prints are leaning EITHER way right now. Deep-queue lone dissent coexisting with a stretched block-flow footprint is the iceberg hypothesis with footprint confirmation: big prints are active somewhere while the visible 5-level queue quietly holds against the local consensus -- the informed-placement reading of the odd cell, weighted by how intense the large-order arena is. R15B proved trade-behavior magnitudes are live belief weights. Predicted positive RankIC at 15-900s signed by the odd depth layer; dedup vs the carrier parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "large_trade_net_share_60s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "five_one_consensus_xwin_persist_dur_w_agree_max_abs_x_voltempo_abs",
+    "family": "R16B",
+    "hypothesis": "agree_max weighting x NEW lens (form c) on the champion lineage: the R15B-admitted five_one_consensus_xwin_persist_dur_w_agree_max_abs (t 32.61 -- agree_max_abs belief weighting won by patricide on this carrier) further multiplied by |z_300(buy_vol_60s + sell_vol_60s)|, the NEW executed-volume tempo lens making its debut. Cross-scale invariance answers how DURABLE the commitment is, agree_max answers how HARD the agreeing bloc is committed, and the tempo magnitude answers under HOW MUCH consumption the structure persists -- three orthogonal commitment axes (time-scale, conviction structure, trade volume) composed on the champion carrier. Predicted positive RankIC at 15-300s; triple-product sparsity under the |mean IC| >= 0.03 floor and dedup vs the agree_max parent are the primary death channels.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "buy_vol_60s", "sell_vol_60s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  }
+]

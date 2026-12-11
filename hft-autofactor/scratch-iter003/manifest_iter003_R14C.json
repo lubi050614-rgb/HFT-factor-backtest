@@ -1,0 +1,100 @@
+[
+  {
+    "name": "five_one_odd_consensus_dur_w_consensus_mean_abs",
+    "family": "R14C",
+    "hypothesis": "The R13 patricide recipe applied to the five-layer carrier: the admitted five_one_odd_consensus_dur (15s +0.1474, t 28.0) multiplied by the MEAN |z_300| of the four AGREEING layers. Conviction-weighting has patricided the unweighted consensus parent three rounds running (R11/R12/R13); a supermajority whose four agreeing views are ALL stretched far out on the same tail is the version the lone dissenter must concede hardest. Predicted positive RankIC at 15-900s; watchlist proximity to the parent (already rho 0.792 vs its weighted sibling) is the expected death channel.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_w_odd_inv_abs",
+    "family": "R14C",
+    "hypothesis": "Untested weighting dimension -- minority conviction: the admitted five_one weighted by the WEAKNESS of the lone dissenter, 1/(1+|z_odd|). A supermajority whose single opposing layer is itself weak faces no substantive resistance anywhere (cleanest 4-vs-1 form), while a strong lone dissenter is the seed of a genuine contested front; sign stays the four-layer consensus. The decreasing dual of every previous magnitude weight. Predicted positive RankIC at 15-900s if weak dissent marks the cleaner state.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_w_agree_max_abs",
+    "family": "R14C",
+    "hypothesis": "Conviction-concentration dual of the mean recipe: the admitted five_one weighted by the MAX conviction magnitude among the four AGREEING layers (touch layer measured by extremeness of its migration, z-of-z-velocity, per the admitted triple_odd_ofi_w_agree_max_abs convention -- a belief magnitude, never a raw velocity magnitude). Where the mean weight rewards breadth of agreement strength, the max rewards a single dominant conviction axis stretched far out on the tail; the two functionals isolate different commitment structures of the same state. Predicted positive RankIC at 15-900s.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "five_one_consensus_xwin_persist_dur",
+    "family": "R14C",
+    "hypothesis": "The quad_consensus_xwin_persist_dur recipe (+0.1803, t 21.7) on the richer five-layer carrier: trailing-300s share of rows where the exact one-of-five dissent configuration with consensus direction (slow 300s z-view) coincides with a >=4-of-5 supermajority under the fast 60s z-view pointing the SAME way, signed by the common direction. A supermajority direction invariant across the 60s/300s scales is durable commitment; a direction that flips between scales is churn. Predicted positive RankIC at 15-900s.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "five_one_odd_consensus_meanrun_300s",
+    "family": "R14C",
+    "hypothesis": "Episode quality of the five-one state: the MEAN length of consecutive exact-one-of-five dissent episodes inside the trailing 300s (episode rows / episode starts), signed by the current consensus direction. A 15% five-one share made of two-row flickers is churn, while the same share made of long committed episodes is sustained supermajority pressure the lone dissenter keeps failing to break; the run-length substrate (meanrun lived on admitted gates in R13D) separates the regimes. Predicted positive RankIC at 15-900s; zero outside five-one rows.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "allfive_unanimous_consensus_dur",
+    "family": "R14C",
+    "hypothesis": "Unanimity state duration: trailing-300s share of rows where ALL five layer signs agree and are decisive (5-vs-0), signed by the common direction -- the rarest, purest consensus cell vs the admitted 4-vs-1 parent. No opposing queue anywhere across resting, live, executable, cross-market and deep views. If information saturates at 4-vs-1 this dedup-dies against the parent; if commitment breadth still adds at the margin, unanimity carries even stronger continuation. Predicted positive RankIC at 15-900s.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "five_one_minus_allfive_contrast_dur",
+    "family": "R14C",
+    "hypothesis": "Signed contrast of the two supermajority cells: trailing signed share of exact 4-vs-1 one-odd rows MINUS signed share of 5-vs-0 unanimous rows -- isolates active one-front resistance (supermajority with EXACTLY one contested front) net of the unanimity backdrop. If the marginal information lies in the presence of the last opposing front -- the queue everyone watches concede -- this contrast out-carries both raw cells and sits far from each in rank space; if unanimity is purer, the sign flips. Predicted positive RankIC at 15-300s under the active-resistance hypothesis.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "quad_wdi_one_odd_consensus_dur_w_consensus_mean_abs",
+    "family": "R14C",
+    "hypothesis": "Weighting law on the R13-admitted UNWEIGHTED wdi quartet: quad_wdi_one_odd_consensus_dur multiplied by the MEAN |z_300| of the three AGREEING layers (resting/live/executable). Conviction-weighting patricided the unweighted consensus parent three rounds running; both wdi carriers entered the library unweighted, so the law has never been applied to them. A 1-vs-3 state with all three agreeing views stretched far out on the tail is the version the deep dissenting queue must concede hardest. Predicted positive RankIC at 15-900s.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "odd_wdi_quad_dur_w_odd_wdi_abs",
+    "family": "R14C",
+    "hypothesis": "Minority conviction on the deep odd-man base: the admitted odd_wdi_quad_dur weighted by |z_300(wdi)|, signed by the odd depth layer. The revealed odd-cell regularity is that COMMITTED lone dissent continues in its OWN direction; commitment here is how far out on its tail the deep 5-level queue sits against the entire visible consensus -- iceberg-scale informed placement vs near-neutral indecision. Increasing-weight dual of the five_one odd-inverse spec on an odd-signed base. Predicted positive RankIC signed by odd wdi at 15-900s.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_bookslope",
+    "family": "R14C",
+    "hypothesis": "ALTERNATIVE FIFTH LAYER, flagged: z_300(book_slope) (display-slope layer) replaces z_300(iopv_velocity) in the five_one universe, making all five lenses LOCAL-book views. If the iopv lens contributes mainly book-internal information the slope substitute reproduces the parent at close rank distance; if the arbitrage axis is genuinely incremental this variant weakens or dedup-dies. Quote-shape died as a LEVEL source in R4 but has never voted as a sign layer inside a consensus aggregate. Predicted positive RankIC at 15-300s; dedup vs parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "book_slope", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_premiumlevel",
+    "family": "R14C",
+    "hypothesis": "ALTERNATIVE FIFTH LAYER, flagged: z_300(iopv_premium) (gap LEVEL) replaces z_300(iopv_velocity) (gap drift) in the five_one universe. Unconditional premium level died 0/8 in R1, and R8 showed premium only lives flow-conditioned; inside the supermajority configuration the premium sign never votes alone -- it is conditioned by construction on four other independent views agreeing, the strongest conditioning available. Tests whether the cross-market lens contributes via drift or via stretched-gap STATE. Predicted positive RankIC at 15-300s; dedup vs parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "iopv_premium", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_x_spreadz_abs",
+    "family": "R14C",
+    "hypothesis": "Spread-z on a consensus carrier (untested): the admitted five_one multiplied by |z_300(quoted_spread_ticks)|. Spread-z was the only live interaction dimension through R3/R4 and the only live weighting axis on quads; a supermajority formed under an unusual spread state (wide = stressed quoting where committed consensus is expensive, tight = competitive urgency) carries extra conviction, while constant-spread windows map to neutral zero. Predicted positive RankIC at 15-300s; sparsity under the |mean IC| >= 0.03 floor is the main death channel.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "quoted_spread_ticks", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_w_consensus_mean_abs_x_spreadz_abs",
+    "family": "R14C",
+    "hypothesis": "Double conviction on the richest carrier: the weighted five_one (mean |z| of the four agreeing layers) further multiplied by |z_300(quoted_spread_ticks)| -- belief-magnitude weighting composed with liquidity-state weighting. The maximally-differentiated cell of the R14C grid: a stretched four-view consensus holding together under a non-routine spread backdrop is commitment from both the belief and the liquidity side at once. Low coverage, so per-row conviction must carry it. Predicted positive RankIC at 15-300s; sparsity is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "quoted_spread_ticks", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "odd_wdi_quad_dur_w_agree_max_abs",
+    "family": "R14C",
+    "hypothesis": "Port of the admitted triple_odd_ofi_dur_w_agree_max_abs recipe to the never-weighted wdi dissent base: odd_wdi_quad_dur weighted by the MAX of |z_300(oir)|, |z_300(ofi_15s)| and the touch layer's migration extremeness (z-of-z-velocity -- a belief magnitude). Dissent against a conviction-concentrated visible consensus marks the strongest absorption environment the deep queue can face; under the odd-cell regularity the committed deep dissenter still continues in ITS OWN direction, concentrated exactly where that continuation is most decisive. Predicted positive RankIC signed by odd wdi at 15-900s.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  }
+]

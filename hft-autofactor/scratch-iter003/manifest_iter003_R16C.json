@@ -1,0 +1,100 @@
+[
+  {
+    "name": "oir_wdi_zvel_agree_spell_w_oir_abs",
+    "family": "R16C",
+    "hypothesis": "SPELL AGE port of the champion form to the visible-book internal pair: the live length of the CURRENT unbroken oir-vs-wdi z-velocity agreement episode (cum_max(ts_ms) recipe), signed by the oir velocity and weighted by |z_300(oir)|; zero outside an active episode. The meanrun parent killed the R14 champion at rho 0.9672 (t 32.53), and the spell form then beat its own trailing parent on the oir_fbi base (t 33.75 champion) -- live episode age is the first-passage duration since coherence began while the trailing mean mixes fresh and stale spells, and the memory law says the divergence is largest on proven-memory bases. Predicted positive RankIC at 15-900s; rho vs the oir_wdi meanrun parent and the oir_fbi spell champion is the primary death channel.",
+    "columns_used": ["ts_ms", "oir", "wdi"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_wdi_zvel_agree_meanrun_w_wdi_abs",
+    "family": "R16C",
+    "hypothesis": "BELIEF-WEIGHT SIDE swap on the admitted oir x wdi port: mean length of trailing-300s oir-vs-wdi z-velocity agreement episodes, signed by the oir velocity, weighted by |z_300(wdi)| instead of the admitted port's |z_300(oir)|. Which layer's conviction certifies a visible-book coherence episode better -- the depth stack's own stretch or the touch regime's own stretch? Weighting by the depth layer concentrates conviction on episodes formed while the displayed 5-level book is itself unusually one-sided. Predicted positive RankIC at 15-900s; rho vs the admitted w_oir_abs port parent (weights correlated through the wdi~=oir proxy) is the primary death channel.",
+    "columns_used": ["oir", "wdi"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_wdi_zvel_agree_meanrun_w_spreadz_abs",
+    "family": "R16C",
+    "hypothesis": "SPREAD-REGIME conditioning on the admitted oir x wdi port: mean length of trailing-300s oir-vs-wdi z-velocity agreement episodes, signed by the oir velocity, weighted by |z_300(quoted_spread_ticks)| -- the one live weighting axis through R3-R15, whose spreadz-weighted members kept showing retention > 1 OOS enhancement (1.84 peak in R15). Coherence formed under an unusual spread state carries extra information (wide = stressed quoting where coherence is expensive to maintain, tight = competitive urgency); constant-spread windows map to neutral zero, concentrating signal in rare-spread episodes. Predicted positive RankIC at 15-300s; sparsity under the |mean IC| >= 0.03 floor and rho vs the w_oir_abs parent are the main death channels.",
+    "columns_used": ["oir", "wdi", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "oir_wdi_zvel_agree_meanrun_w_agree_max_abs",
+    "family": "R16C",
+    "hypothesis": "AGREE-MAX belief weight on the admitted oir x wdi port: mean length of trailing-300s oir-vs-wdi z-velocity agreement episodes, signed by the oir velocity, weighted by the MAX |z_300| of the two layers. The R15 law: wherever a carrier has a clear dissent structure, agree_max weighting wins (two patricides at rho 0.9989/0.9984); the oir x wdi pair HAS dissent structure -- touch and depth stack can point opposite ways -- and agree_max answers 'how HARD is the most stretched layer committed?' while the episode statistic answers how long both moved together. Predicted positive RankIC at 15-900s; rho vs the admitted w_oir_abs parent (agree_max lower-bounds it) is the primary death channel.",
+    "columns_used": ["oir", "wdi"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_wdi_zvel_agree_spell_w_spreadz_abs",
+    "family": "R16C",
+    "hypothesis": "SPELL AGE x liquidity-state on the visible-book internal pair: the live length of the current unbroken oir-vs-wdi z-velocity agreement episode, signed by the oir velocity and weighted by |z_300(quoted_spread_ticks)|; zero outside an active episode. Composes the two live R16C directions -- the oir_wdi port whose meanrun form replaced the R14 champion, and spread-z, the only weighting axis with repeated retention > 1 OOS enhancement. A display-side coherence actively lengthening under an unusual spread state is non-routine commitment; constant-spread windows map to neutral zero. Predicted positive RankIC at 15-300s; sparsity under the IC floor and rho vs the w_oir_abs spell sibling are the main death channels.",
+    "columns_used": ["ts_ms", "oir", "wdi", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "wdi_fbi_zvel_agree_meanrun_w_spreadz_abs",
+    "family": "R16C",
+    "hypothesis": "SPREAD-REGIME conditioning on the all-5-horizon wdi x fbi port (+0.1644, t 23.89 in R15): mean length of trailing-300s wdi-vs-full-book z-velocity agreement episodes, signed by the wdi velocity, weighted by |z_300(quoted_spread_ticks)|. Depth-vs-reserve coherence aggregated under an unusual spread state carries extra conviction (wide = stressed quoting where joint one-directionality is expensive, tight = urgency); constant-spread windows map to neutral zero. R16A ports the spell form of this composition; this spec keeps the admitted trailing-mean carrier so the spread-z axis is tested on the form that passed all five horizons. Predicted positive RankIC at 15-300s; the IC floor on the sparse weight and rho vs the admitted w_wdi_abs parent are the main death channels.",
+    "columns_used": ["wdi", "total_bid_vol", "total_ask_vol", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "wdi_fbi_zvel_agree_meanrun_w_agree_max_abs",
+    "family": "R16C",
+    "hypothesis": "AGREE-MAX belief weight on the all-5-horizon wdi x fbi port: mean length of trailing-300s wdi-vs-full-book z-velocity agreement episodes, signed by the wdi velocity, weighted by the MAX |z_300| of the two layers. The wdi x fbi pair HAS dissent structure -- visible depth and whole-book reserve can migrate opposite ways, exactly the divergence this port's gate tracks -- and the agree_max law (wins wherever dissent structure is present) says the dominant-layer conviction weight upgrades the carrier. A long coherence run while the dominant layer sits far out on its tail is maximal depth conviction. Predicted positive RankIC at 15-900s; rho vs the admitted w_wdi_abs parent is the primary death channel.",
+    "columns_used": ["wdi", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_zext_fade_minus_persist_dur_150s",
+    "family": "R16C",
+    "hypothesis": "FADE x PERSIST regime DIFFERENCE on the touchconc base: trailing-150s share of rows in the fade state (1.5sigma peak decayed by >= 1.0sigma) MINUS trailing-150s share of rows in the persist state (|z_300| >= 1.5), signed so fade dominance points opposite the current extremity and persist dominance along it. R15's first NEGATIVE-rho watchlist pair (fade_dur_150s x persist_dur = -0.822) means the two carriers move in opposition, so their balance is itself regime information: the window that SPENT its time unwinding rather than holding an extreme has crossed from commitment to exhaustion. Known trap: with parent rho -0.822 the linear difference inherits ~0.9+ correlation with the stronger parent, so dedup vs the admitted parents is the primary death channel.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "ofi_zext_fade_minus_persist_dur_150s",
+    "family": "R16C",
+    "hypothesis": "FADE x PERSIST regime DIFFERENCE on the executed-flow base: trailing-150s fade share of |z_300(ofi_15s)| MINUS trailing-150s persist share, signed so fade dominance points opposite the current extremity and persist dominance along it. On this base NEITHER component exists in admitted form -- an ofi persist share has never been built and the ofi fade chain only has the magnitude form -- so the difference is a genuinely new regime balance rather than a recombination of admitted factors. A flow pile that spent two and a half minutes unwinding rather than holding its extremity has exhausted its marginal aggressors. The |mean IC| floor on the binary-share carrier and rho vs ofi_zext_fade_150s are the main death channels.",
+    "columns_used": ["ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_persist_gate_nofade_dur",
+    "family": "R16C",
+    "hypothesis": "PURE-PERSIST regime GATE: the persist carrier (trailing-300s share of |z_300(touch-conc)| >= 1.5 rows, signed by z) emitted ONLY on rows where the extremity is active right now AND the fade state is inactive -- no >= 1.0sigma decay from the 150s peak has set in -- with all other rows emitting exact 0.0. The negative-rho discovery makes fade and persist faces of one regime; an extreme stretched AND still intact (never yet cracked) is the cleanest continuation regime -- real interest re-posted at the executable price with no withdrawal in progress -- while the topping-out coexistence state is suppressed. Predicted positive RankIC at 15-300s; rho vs touchconc_zext_persist_dur (this gate concentrates it) is the primary death channel.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_fade_gate_nopersist_dur",
+    "family": "R16C",
+    "hypothesis": "PURE-FADE regime GATE (mirror): the fade carrier (trailing-150s fade share, signed OPPOSITE z) emitted ONLY on rows where the fade state is active right now AND the extremity has already fallen below the 1.5sigma persist threshold -- nothing extreme is left to hold -- with all other rows emitting exact 0.0. Complementary half of the regime cycle: the stretched executable wall has both cracked and left extremity behind, a completed abandonment rather than a topping-out wobble, and price keeps drifting against the pile's sign while the decay is in progress. Predicted NEGATIVE RankIC at 15-300s under the opposite-sign convention; rho vs touchconc_zext_fade_dur_150s (this gate concentrates it) is the primary death channel.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_fade_x_persist_dur",
+    "family": "R16C",
+    "hypothesis": "FADE x PERSIST regime PRODUCT: trailing-150s fade share multiplied by trailing-300s persist share, signed by the current z-direction. The product lights only in windows where BOTH regimes were active -- extremity repeatedly forming AND decaying within the same span -- the churn or regime-switching windows: commitment posted, tested, and withdrawn in cycles rather than a clean trend or clean exhaustion. Neither pure-persist nor pure-fade windows light the product, so it isolates the boundary between the two regimes; the multiplicative form breaks the linear inheritance that threatens the difference variant. Predicted sign follows the current extremity under churn; the IC floor on the sparsely-lit carrier is the main death channel, with dedup rho vs both parents structurally muted.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "ofi_zext_fade_dur_150s",
+    "family": "R16C",
+    "hypothesis": "FADE DURATION substrate on the executed-flow base: trailing-150s SHARE of rows in the fade state (150s peak of |z_300(ofi_15s)| >= 1.5sigma now decayed by >= 1.0sigma), signed OPPOSITE the current z-direction; fresh no-fade windows emit zero. The dur form realized -0.1686 (t -14.74) on the touchconc base -- the killer form of the R15 fade chain -- and the ofi base's magnitude chain already advanced 60s -> 150s by replacement, establishing 150s as the ofi sweet window, but the dur substrate has never been built on this base. A span dominated by flow unwinding is a sustained absence of marginal aggressors. Predicted NEGATIVE RankIC at 15-300s; the IC floor on the binary-share carrier and rho vs ofi_zext_fade_150s are the main death channels.",
+    "columns_used": ["ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "wdi_zext_fade_dur_60s",
+    "family": "R16C",
+    "hypothesis": "FADE DURATION substrate on the depth-weighted base: trailing-60s SHARE of rows in the fade state (60s peak of |z_300(wdi)| >= 1.5sigma now decayed by >= 1.0sigma), signed OPPOSITE the current z-direction; fresh no-fade windows emit zero. The fade sweet window is base-specific: touchconc >= 150s, ofi 150s, but wdi's magnitude chain settled at 60s (the 150s upgrade was swallowed by the 60s parent in R15), so the dur substrate is ported at 60s only. A one-minute span dominated by depth-weighted unwinding is the visible reserve being pulled across the whole displayed book in real time. Predicted NEGATIVE RankIC at 15-60s; the IC floor and rho vs wdi_zext_fade_60s are the main death channels.",
+    "columns_used": ["wdi"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  }
+]

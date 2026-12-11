@@ -1,0 +1,16 @@
+seed: 42
+data:
+  instrument: 159915.SZ
+  exchange: SZSE
+  dates: ['2025-06-11']
+  raw_path_template: 'C:/Users/EDY/Desktop/quantdocs/ETF-click-data'
+  feed_latency_ns: 1000000
+strategy: {entry_point: 'hft_platform.strategy:JoinAndCancel', params: {order_qty: 100}}
+risk_guard: {config_path: ../risk/default.yaml}
+execution:
+  rules_path: ../rules/instruments.yaml
+  initial_cash: 1000000
+  entry_latency_ns: 2000000
+  resp_latency_ns: 2000000
+  queue_models: [historical_fifo, conservative, power_prob_3]
+output: {dir: ../../outputs}

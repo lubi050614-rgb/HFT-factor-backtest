@@ -1,0 +1,100 @@
+[
+  {
+    "name": "five_one_odd_consensus_dur_w_agree_max_abs_x_spreadz_abs",
+    "family": "R15B",
+    "hypothesis": "Double composite on the WINNING weighting: the R14-admitted agree_max_abs-weighted five_one (+0.1530, t 31.0 -- the belief-weighting winner on the five-layer supermajority carrier) further multiplied by |z_300(quoted_spread_ticks)|. The mean-weighted double composite survived its parent's death in R14 (+0.1297, ret 1.54), so the composite RECIPE is weighting-agnostic; this tests whether it also composes with the max-functional weighting that WON on this carrier. A conviction-concentrated four-view supermajority holding under a non-routine spread backdrop is commitment from the belief, conviction-structure and liquidity sides at once. Predicted positive RankIC at 15-300s; triple-product sparsity under the |mean IC| >= 0.03 floor is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "quoted_spread_ticks", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "quad_wdi_one_odd_consensus_dur_w_agree_max_abs",
+    "family": "R15B",
+    "hypothesis": "Belief-weighting law is CARRIER-DEPENDENT: consensus_mean_abs won three rounds running (R11-R13) on quad-consensus carriers, but agree_max_abs won in R14 on the five-layer carrier -- when there is an explicit dissenter, the agreeing bloc's single most extreme conviction axis matters most. This ports the WINNING five-layer functional onto the wdi quartet carrier (whose mean-abs port was admitted at t 17.5): the one-of-four dissent share among {resting oir, live ofi_15s, executable touch-conc z-velocity, deep wdi z}, signed by the three-layer consensus, weighted by the MAX |z_300| of the agreeing trio (touch measured by migration extremeness z-of-z-velocity -- a belief magnitude). Is max better or worse than mean on the wdi carrier? Predicted positive RankIC at 15-900s; dedup vs the admitted mean-weighted sibling is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "quad_wdi_one_odd_consensus_dur_w_agree_max_abs_x_spreadz_abs",
+    "family": "R15B",
+    "hypothesis": "Double composite on the deep-book quartet: quad_wdi_one_odd_consensus_dur weighted by the MAX |z_300| of the three agreeing layers and FURTHER multiplied by |z_300(quoted_spread_ticks)| -- both R15B (a) moves composed on the wdi carrier at once: conviction-concentration (max-functional belief weight) with liquidity-state weighting (non-routine spread backdrop). A conviction-concentrated 1-vs-3 deep-book supermajority holding under an unusual spread is commitment from belief, conviction-structure and liquidity sides simultaneously. Tests whether the double-composite recipe that survived on the five-layer mean carrier also composes on the max-weighted wdi carrier. Predicted positive RankIC at 15-300s; triple-product sparsity is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "quoted_spread_ticks", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_consensus_xwin_persist_dur_x_spreadz_abs",
+    "family": "R15B",
+    "hypothesis": "Durable commitment under a non-routine spread backdrop: the admitted five_one_consensus_xwin_persist_dur (+0.1383, t 31.4 -- slow 300s exact-one-of-five dissent coinciding with a fast 60s >=4-of-5 supermajority pointing the same way, trailing share signed by the common direction) multiplied by |z_300(quoted_spread_ticks)|. Spread-z was the only live interaction dimension across R3-R5 and survived as a composite on the weighted five_one in R14; a cross-scale-invariant supermajority persisting while the quoting regime is unusual (wide = stressed quoting, tight = competitive urgency) is commitment confirmed from both the time-scale and liquidity sides. Predicted positive RankIC at 15-300s; sparsity under the |mean IC| >= 0.03 floor is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "quoted_spread_ticks", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_consensus_xwin_persist_dur_w_agree_max_abs",
+    "family": "R15B",
+    "hypothesis": "Conviction-concentrated durable commitment: the admitted five_one_consensus_xwin_persist_dur weighted by the MAX |z_300| among the four AGREEING slow-view layers (touch measured by migration extremeness z-of-z-velocity -- a belief magnitude, never a raw velocity magnitude). The persist state already requires the supermajority to be INVARIANT across the 60s and 300s time scales; the agree_max weight further requires the slow agreeing bloc to carry a single dominant conviction axis stretched far out on the tail. Cross-scale invariance answers 'how DURABLE is the commitment?', agree_max answers 'how HARD is the agreeing bloc committed?' -- two orthogonal commitment axes composed on the same carrier. Predicted positive RankIC at 15-900s; dedup vs the unweighted parent (five_one variants already sit at rho 0.7-0.79 against weighted forms) is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "five_one_consensus_xwin_persist_dur_f30s",
+    "family": "R15B",
+    "hypothesis": "Cross-window pair scan of the persist carrier: the admitted five_one xwin persist construction with the fast z-view shortened from 60s to 30s (slow 300s exact-one-of-five config x fast 30s >=4-of-5 supermajority, signed by the common direction). The admitted pair is (300s, 60s); this tests the SHORTER end of the window-pair axis -- whether directional invariance strengthens when the fast view reacts on the 30s scale (closer to the ofi_15s native horizon and the 15s velocity lag), or whether 60s is the sweet spot and 30s adds noise. A supermajority invariant between 300s and even 30s is commitment confirmed at a wider scale ratio. Predicted positive RankIC at 15-900s if persistence lives at faster scales; dedup vs the admitted (300s, 60s) parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_tradeimb",
+    "family": "R15B",
+    "hypothesis": "ALTERNATIVE FIFTH LAYER, universe test: z_300(trade_imbalance_60s) (aggressive taker-flow layer) replaces z_300(iopv_velocity) in the five_one universe, making the set {resting oir, live ofi_15s, executable touch-conc z-velocity, taker-flow imbalance, deep wdi} span THREE distinct information domains -- resting quotes, BOOK-side flow (ofi is book delta) and TRADE-side aggression (signed executed volume) -- instead of the cross-market arbitrage axis. R14 proved the fifth-lens-swap universe is live (bookslope and premiumlevel both admitted). ofi_15s and trade_imbalance_60s measure different sides of the microstructure, so a 4-vs-1 where ONLY the taker lens dissents is the informed-trade signature the book lenses cannot see. Predicted positive RankIC at 15-300s; dedup vs the parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "trade_imbalance_60s", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_tradesize",
+    "family": "R15B",
+    "hypothesis": "ALTERNATIVE FIFTH LAYER, universe test: z_300(avg_trade_size_60s) (institutional-footprint layer) replaces z_300(iopv_velocity). avg_trade_size is a REGIME lens, not a directional one: its z-sign marks whether prints are currently LARGER or SMALLER than their own trailing-300s norm, a proxy for block/institutional participation rather than direction. Plugging a regime vote into the fifth slot tests whether the supermajority aggregate survives when one of its five votes is a participation state instead of a directional view: elevated average trade size aligned with four agreeing directional lenses is large-order flow CONFIRMING the consensus. Predicted positive RankIC at 15-300s if the participation state adds; dedup vs the parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "avg_trade_size_60s", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_volregime",
+    "family": "R15B",
+    "hypothesis": "ALTERNATIVE FIFTH LAYER, universe test: z_300(rv_300s) (volatility-regime layer) replaces z_300(iopv_velocity). rv_300s is a pure REGIME lens -- realized variance carries no directional sign of its own, only stretched-vs-compressed state -- so this is the sharpest test of whether the five_one aggregate needs a directional fifth vote at all. RV is expected ORTHOGONAL to the book/flow/iopv lenses by construction (magnitude of moves, not their sign or queue placement), maximizing construction distance from the parent and from the local-book substitutes (bookslope/premiumlevel). If the signal survives replacing the arbitrage axis with a volatility state, the information is genuinely in the 4-vs-1 structure. Predicted positive RankIC at 15-300s if structure survives; dedup is the weaker death channel here (orthogonality expected).",
+    "columns_used": ["oir", "ofi_15s", "rv_300s", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_150s",
+    "family": "R15B",
+    "hypothesis": "Duration window scan of the five-layer carrier: the plain five_one one-odd share (exactly one of {resting oir, live ofi_15s, executable touch-conc z-velocity, iopv_velocity z, deep wdi z} dissenting, signed by the four-layer consensus) with the DURATION aggregation window shortened from 300s to 150s while the lens z-states stay measured at 300s. The admitted parent couples share and z at 300s; this decouples them to scan the duration horizon axis. A 150s share reacts twice as fast to regime entry/exit: if supermajority episodes earn their continuation early (the first 1-2 minutes carry most of the drift), the shorter window concentrates the signal; if duration itself is the signal, the parent wins. Predicted positive RankIC at 15-300s shifted toward the short end; dedup vs the 300s parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "five_one_odd_consensus_spell_dur",
+    "family": "R15B",
+    "hypothesis": "Spell form of the five-layer carrier: the LIVE length of the current unbroken one-odd supermajority episode (consecutive 3s rows since the exact-one-of-five configuration last broke), signed by the current consensus direction; zero outside an active episode. Deliberately NOT the chain-died five_one_odd_consensus_meanrun_300s: the meanrun averaged the lengths of ALL episodes (including broken ones) inside a trailing window, while this is the first-passage AGE of the LIVE episode -- each additional unbroken row is another quote refresh at which the lone dissenter stayed alone, so a lengthening spell is resistance failing in real time; newly broken episodes reset to zero exactly when the structure breaks. Predicted positive RankIC at 15-900s; dedup vs the admitted share-form parent is the primary death channel.",
+    "columns_used": ["ts_ms", "oir", "ofi_15s", "iopv_velocity", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_x_zext_dur",
+    "family": "R15B",
+    "hypothesis": "Two admitted live substrates interacted: the five-layer supermajority consensus duration (trailing-300s share of exact one-of-five dissent rows, signed by the four-layer consensus) MULTIPLIED by the touch-conc z-extremity persistence duration (trailing-300s share of rows with |z_300(touch-conc)| >= 1.5). Both carriers are admitted and floor-immune; their product marks the JOINT regime -- a committed 4-vs-1 five-view consensus coexisting with a touch queue that has stayed stretched beyond 1.5sigma for a large share of the last five minutes. Sustained executable-price one-sidedness is the physical footprint of the same committed interest the consensus votes describe: supermajority WITH skin in the game, continuation follows the consensus sign. Predicted positive RankIC at 15-900s; double-share sparsity and dedup vs both parents are the primary death channels.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_zext_gate",
+    "family": "R15B",
+    "hypothesis": "Instantaneous-regime gate on the consensus duration: the admitted five_one carrier emitted ONLY while the touch-concentration asymmetry is CURRENTLY stretched beyond |z_300| >= 1.5; rows outside the extremity state are exactly zero. Unlike the duration-product sibling (which measures the extremity REGIME over the whole trailing window), this gate keys the consensus to the instantaneous executable-price state: a 4-vs-1 five-view supermajority read at a moment when the touch itself is extreme is consensus with the execution queue actively leaning, timing the continuation trade to when the footprint is live rather than averaged. 1.5sigma is the round-6-established live extremity threshold. Predicted positive RankIC at 15-300s; gate sparsity under the |mean IC| >= 0.03 floor is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_zext_agree",
+    "family": "R15B",
+    "hypothesis": "Directionally-aligned extremity gate on the consensus duration: the admitted five_one carrier emitted ONLY when the touch-concentration asymmetry is both stretched beyond |z_300| >= 1.5 AND its sign MATCHES the four-layer consensus direction, weighted by the extremity magnitude |z_300(touch-conc)| (a belief magnitude, z-level not velocity). The tightest of the three zext-regime cells: it excludes supermajority states where the executable touch queue dissents or points against the consensus, keeping only episodes where the extreme execution queue is ALIGNED with the majority -- the queue everyone can trade against leaning exactly where the consensus says. Predicted positive RankIC at 15-300s; triple-condition sparsity under the |mean IC| >= 0.03 floor is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "wdi", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  }
+]

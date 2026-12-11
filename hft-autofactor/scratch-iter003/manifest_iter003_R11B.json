@@ -1,0 +1,100 @@
+[
+  {
+    "name": "triple_disagree_ext_dur",
+    "family": "R11B",
+    "hypothesis": "Conviction-concentrated triple dissonance: the trailing-300s share of rows where premium-velocity z, resting oir z and touch-concentration z-velocity signs are not all equal, weighted by the SQUARED magnitude of the most extreme layer (Herfindahl-style concentration) and signed by the executable touch. Squared weighting isolates splits backed by far-out tails rather than sign noise, and such high-conviction dissonance should still resolve toward the touch. Predicted positive RankIC at all horizons, 15s-900s, like the admitted unweighted parent.",
+    "columns_used": ["iopv_velocity", "oir", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_ofi_mismatch_ext_dur",
+    "family": "R11B",
+    "hypothesis": "Conviction-concentrated stale-quotes regime: the trailing-300s resting-oir vs live-ofi sign-mismatch share weighted by the SQUARED magnitude of the more extreme layer, signed by the live order flow. Extreme persistent splits are the stalest quotes and resolve toward the trading stream. Predicted positive RankIC at all horizons (15s-900s), sharpening the admitted parent's frequency-based share into an extremity-based one.",
+    "columns_used": ["oir", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_ofi_mismatch_ext_dur",
+    "family": "R11B",
+    "hypothesis": "Conviction-concentrated executable-vs-flow split: the trailing-300s touch-concentration z-velocity vs ofi_15s z-sign mismatch share weighted by the SQUARED magnitude of the more extreme layer, signed by the touch. Squared weights concentrate the series on the most unsupported touch postures, which are the most pullable and resolve in the touch direction. Predicted positive RankIC at all horizons (15s-900s), extending the admitted parent's 4-horizon profile.",
+    "columns_used": ["ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "triple_disagree_resolved_dur",
+    "family": "R11B",
+    "hypothesis": "Disagreement-regime resolution phase: trailing-300s share of rows where the three layer signs (premium velocity z, oir z, touch-concentration z-velocity) are aligned NOW but were in triple disagreement within the prior 30s, signed by the newly formed touch consensus. The consensus that ends a minutes-long multi-layer split is freshly committed directional information and continues. Predicted positive RankIC, strongest at 15s-300s while the resolution is freshest.",
+    "columns_used": ["iopv_velocity", "oir", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "oir_fbi_zvel_resolved_dur",
+    "family": "R11B",
+    "hypothesis": "Intra-book split resolution: trailing-300s share of rows where touch z-velocity (oir) and deep-book z-velocity (fbi) signs agree NOW but were split within the prior 30s, signed by the touch velocity. A tip and deep queue that just re-coupled after a sustained split are freshly committed two-layer pressure that continues. Predicted positive RankIC, strongest at 15s-300s, complementing the admitted mismatch parent's fade regime.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "oir_ofi_mismatch_recency_dur",
+    "family": "R11B",
+    "hypothesis": "Recency-concentrated stale-quotes regime: the resting-oir vs live-ofi sign-mismatch share over the trailing 300s weighted with a QUADRATIC ramp (oldest row weight 1, newest 10000), signed by the live order flow. The newest third of the window carries most of the weight, so the series tracks how much the mismatch regime is currently in force rather than its window occupancy. Predicted positive RankIC, strongest at 15s-300s where recency dominates, distinct from the uniform-share parent.",
+    "columns_used": ["oir", "ofi_15s", "ts_ms"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "triple_odd_oir_dur",
+    "family": "R11B",
+    "hypothesis": "Odd-man decomposition, resting-book dissent: trailing-300s share of rows where ofi z-sign and touch-concentration z-velocity sign agree while the resting oir z-sign alone dissents, signed by the odd (oir) direction. With both fast layers aligned, the resting book's opposite posture is stale quoting that gets run over, so resolution runs against the odd layer. Predicted NEGATIVE RankIC at all horizons (15s-900s).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "triple_odd_ofi_dur",
+    "family": "R11B",
+    "hypothesis": "Odd-man decomposition, live-flow dissent: trailing-300s share of rows where resting oir z-sign and touch-concentration z-velocity sign agree while the live ofi_15s z-sign alone dissents, signed by the odd (ofi) direction. Flow pushing against both the resting regime and the executable touch for minutes is absorbed taker pressure, and resolution follows the aligned book layers against the odd flow. Predicted NEGATIVE RankIC at all horizons (15s-900s).",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "triple_odd_touchconc_dur",
+    "family": "R11B",
+    "hypothesis": "Odd-man decomposition, executable-touch dissent: trailing-300s share of rows where resting oir z-sign and live ofi z-sign agree while the touch-concentration z-velocity sign alone dissents, signed by the odd (touch) direction. The executable queue is the costliest layer to maintain, so touch migration standing alone against both slow layers for minutes is committed informed posture that leads resolution. Predicted POSITIVE RankIC at all horizons (15s-900s); a negative IC would falsify the cluster's touch-anchoring premise.",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_fbi_zvel_mismatch_ext_dur",
+    "family": "R11B",
+    "hypothesis": "Conviction-concentrated touch-vs-deep velocity split: the trailing-300s share of rows where touch (oir) and deep-book (fbi) z-velocity signs disagree, weighted by the SQUARED magnitude of the faster-racing layer, signed by the touch velocity. Squared weights isolate genuine counter-migration with conviction rather than sign noise around zero; resolution follows the costliest-to-maintain executable tip. Predicted positive RankIC at all horizons (15s-900s), extending the admitted parent.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_fbi_zvel_mismatch_deep_dur",
+    "family": "R11B",
+    "hypothesis": "Deep-signed, deep-dominant velocity split: trailing-300s share of rows where touch and deep z-velocity signs disagree AND the deep layer's velocity magnitude is larger, signed by the DEEP direction. Deep queue capital is slower to post and costlier to fake, so when it dominates a multi-minute split it may be the informed side. Predicted positive RankIC at 15s-900s if deep capital leads resolution; the distinct sample plus distinct signer keeps it clear of the touch-signed parent.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_fbi_zvel_agree_dur",
+    "family": "R11B",
+    "hypothesis": "Sustained two-layer book coherence: trailing-300s share of rows where touch (oir) and deep-book (fbi) z-velocity signs agree, signed by the touch velocity. The agree-vs-mismatch flip of the admitted parent; tip and deep migrating together for minutes is committed single-direction pressure with no split to resolve, hence continuation. Predicted positive RankIC at all horizons (15s-900s), partitioning the sample opposite the mismatch sibling.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_ofi_mismatch_stretch_dur",
+    "family": "R11B",
+    "hypothesis": "Mismatch duration concentrated on stretched-premium regimes: the touch-signed trailing-300s touch-concentration vs ofi sign-mismatch share softly weighted by |z_300(iopv_premium)|. The premium level never signs the output; it only concentrates magnitude where a large AP gap coexists with a touch-vs-flow split, and the touch direction then decides which way the gap resolves. Predicted positive RankIC, strongest at 15s-300s where restoration economics bite.",
+    "columns_used": ["ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "oir_ofi_agree_ext_dur",
+    "family": "R11B",
+    "hypothesis": "Conviction-concentrated dual-flow continuation: the trailing-300s resting-oir vs live-ofi sign-AGREEMENT share weighted by the SQUARED magnitude of the more extreme layer, signed by the live order flow. Squared extremity weighting isolates episodes where demand is stacked hard on both the posted book and the live stream at once -- the highest-conviction trends -- rather than near-zero-sign chop. Predicted positive RankIC at all horizons (15s-900s), sharpening the admitted agree parent.",
+    "columns_used": ["oir", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  }
+]

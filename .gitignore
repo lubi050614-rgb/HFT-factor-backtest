@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+.venv_*/
+.hft-runtime/
+.cache/
+.local_out_*/
+.local_etfbt_*/
+.local_nas_*/
+outputs/
+*.parquet
+*.npz
+*.pkl

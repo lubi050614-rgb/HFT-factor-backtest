@@ -1,0 +1,23 @@
+{
+ "by_family_dominant_mode": {
+  "R9A/oos_collapse": [
+   "premium_vel_momentum_60s",
+   "premium_div_x_ofi15_agree",
+   "premium_vel_oir_agree_share_300s",
+   "premium_vel_accel_div_60s"
+  ],
+  "R9C/oos_collapse": [
+   "fbi_lead_x_ofi15_agree",
+   "lead_regime_share_300s"
+  ],
+  "R9C/retention_or_sign": [
+   "fbi_lag_reversal_persist_60s"
+  ],
+  "R9D/oos_collapse": [
+   "range_pos_vel_x_ofi15_agree_15s",
+   "dev_open_vel_x_ofi15_agree_15s",
+   "range_pos_vel_x_ti15_agree_15s"
+  ]
+ },
+ "notes": []
+}

@@ -1,0 +1,29 @@
+# build artifacts
+build/
+*.o
+*.a
+*.so
+*.exe
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+venv/
+.venv/
+.venv_*/
+.cache/
+
+# local scratch / survey caches -- never commit
+.survey_tmp/
+.local_out_*/
+.local_etfbt_*/
+.local_nas_*/
+*.tmp
+
+# editor/OS noise
+.vscode/
+.idea/
+.DS_Store

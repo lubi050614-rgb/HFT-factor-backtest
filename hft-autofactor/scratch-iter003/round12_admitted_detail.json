@@ -1,0 +1,4277 @@
+[
+ {
+  "name": "fbi_lead_accel_x_oir_x_ofi_x_touchconc_quad",
+  "family": "R12C",
+  "mechanism": "All-four agreement on the building lead: the admitted acceleration triple (15s acceleration of the deep-lead gap, weighted by |z_300(oir)| x |z_300(ofi_15s)|, gated on both sharing the acceleration sign) extended with the touch-concentration display as a fourth sign-and-weight leg. An accelerating lead means the deep book's edge over the touch is widening right now; adding best-price thickness piling in on the same side asks whether the acceleration has already reached the executable layer. This is a deliberate FALSIFIER: the accel x oir x touchconc triple died at rho 0.971 vs the parent, so the touchconc leg adds little independent information on this base; predicted weak positive RankIC at 30-60s if anything survives, most likely dedup-dead against the admitted triple.",
+  "max_abs_corr_vs_panel": 0.401,
+  "panel_corr_factor": "microprice_dev",
+  "best_horizon_s": "30",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.19194225944239074,
+    "is_t": 24.566193098973407,
+    "oos_mean_ic": 0.13521361774085336,
+    "oos_t": 31.230652124420132,
+    "retention": 0.7044494429400846,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.2048888888888896,
+      "long_net_bps": -2.7951111111111104,
+      "short_gross_bps": 3.5994,
+      "short_net_bps": -2.4006,
+      "n_long": 450,
+      "n_short": 450,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.525140813589629,
+      "long_net_bps": -3.474859186410371,
+      "short_gross_bps": 2.7065891819400982,
+      "short_net_bps": -3.2934108180599018,
+      "n_long": 2237,
+      "n_short": 2237,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.2358975233178287,
+      "long_net_bps": -5.764102476682171,
+      "short_gross_bps": 0.17527451462275742,
+      "short_net_bps": -5.824725485377242,
+      "n_long": 41063,
+      "n_short": 40690,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.18757136916669098,
+    "is_t": 13.427232887539972,
+    "oos_mean_ic": 0.11093740694944118,
+    "oos_t": 42.01215499918278,
+    "retention": 0.5914410469054757,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.856866666666667,
+      "long_net_bps": -2.143133333333333,
+      "short_gross_bps": 4.092777777777777,
+      "short_net_bps": -1.9072222222222228,
+      "n_long": 450,
+      "n_short": 450,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.0853801431127006,
+      "long_net_bps": -2.9146198568872994,
+      "short_gross_bps": 3.0188327370304116,
+      "short_net_bps": -2.9811672629695884,
+      "n_long": 2236,
+      "n_short": 2236,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.28109448607483706,
+      "long_net_bps": -5.718905513925163,
+      "short_gross_bps": 0.18846968428311087,
+      "short_net_bps": -5.811530315716889,
+      "n_long": 40969,
+      "n_short": 40606,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.16383985422162545,
+    "is_t": 7.764588951762911,
+    "oos_mean_ic": 0.06975860264429892,
+    "oos_t": 18.805000412243203,
+    "retention": 0.42577310005376817,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.4451111111111112,
+      "long_net_bps": -2.5548888888888888,
+      "short_gross_bps": 3.2206000000000006,
+      "short_net_bps": -2.7793999999999994,
+      "n_long": 450,
+      "n_short": 450,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.970157232704403,
+      "long_net_bps": -3.029842767295597,
+      "short_gross_bps": 2.8637735849056605,
+      "short_net_bps": -3.1362264150943395,
+      "n_long": 2226,
+      "n_short": 2226,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.3306552755442243,
+      "long_net_bps": -5.669344724455776,
+      "short_gross_bps": 0.09167144906743181,
+      "short_net_bps": -5.908328550932568,
+      "n_long": 40792,
+      "n_short": 40426,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.09747957840320548,
+    "is_t": 6.028340194248815,
+    "oos_mean_ic": 0.030017696768336467,
+    "oos_t": 3.9395893414052434,
+    "retention": 0.30793831138840233,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.4712325581395347,
+      "long_net_bps": -2.5287674418604653,
+      "short_gross_bps": -0.3016511627906973,
+      "short_net_bps": -6.301651162790697,
+      "n_long": 430,
+      "n_short": 430,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.7413699906803357,
+      "long_net_bps": -2.2586300093196643,
+      "short_gross_bps": 1.4604706430568497,
+      "short_net_bps": -4.5395293569431505,
+      "n_long": 2146,
+      "n_short": 2146,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.7686760634920635,
+      "long_net_bps": -5.231323936507937,
+      "short_gross_bps": -0.418211674150096,
+      "short_net_bps": -6.418211674150096,
+      "n_long": 39375,
+      "n_short": 38975,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.06267299539432097,
+    "is_t": 6.0946330806382845,
+    "oos_mean_ic": 0.019374113380280375,
+    "oos_t": 3.5075360576222625,
+    "retention": 0.309130164569028,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 6.33974358974359,
+      "long_net_bps": 0.3397435897435903,
+      "short_gross_bps": -1.226564102564102,
+      "short_net_bps": -7.226564102564102,
+      "n_long": 390,
+      "n_short": 390,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 5.327466598150051,
+      "long_net_bps": -0.6725334018499494,
+      "short_gross_bps": 0.7083093525179854,
+      "short_net_bps": -5.291690647482015,
+      "n_long": 1946,
+      "n_short": 1946,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.5806141088138068,
+      "long_net_bps": -4.419385891186193,
+      "short_gross_bps": -1.2347738337862313,
+      "short_net_bps": -7.234773833786232,
+      "n_long": 35694,
+      "n_short": 35328,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fbi_lead30_x_oir_x_ofi_x_touchconc_quad_w_oir_abs",
+  "family": "R12C",
+  "mechanism": "Conviction-scaled slow propagation: the 30s-lag quad (30s deep-lead gap gated on oir, touch-conc and ofi_15s all sharing the gap sign, weighted by all three magnitudes) multiplied once more by |z_300(oir)|, so the regime magnitude enters squared with no discrete cutoff. A half-minute-old reserve program still ratified on every front-end layer is structural interest; when that agreement happens under a strongly tilted quoting regime, the commitment is costliest to unwind and the continuation conviction should scale with the tilt, while moderate-regime agreements stay in the signal at reduced weight. The slow-lag lead pairs naturally with the slow regime axis: both integrate over minutes. Predicted positive RankIC at 15-300s in the lead direction.",
+  "max_abs_corr_vs_panel": 0.34,
+  "panel_corr_factor": "microprice_dev",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.15277399783563597,
+    "is_t": 27.24260172140312,
+    "oos_mean_ic": 0.09814871592779166,
+    "oos_t": 32.131520273252384,
+    "retention": 0.6424438537858145,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.894434782608695,
+      "long_net_bps": -3.105565217391305,
+      "short_gross_bps": 3.3307173913043484,
+      "short_net_bps": -2.6692826086956516,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.218285964145168,
+      "long_net_bps": -3.781714035854832,
+      "short_gross_bps": 0.7159692746278112,
+      "short_net_bps": -5.2840307253721885,
+      "n_long": 2287,
+      "n_short": 6314,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.15319311707940939,
+      "long_net_bps": -5.846806882920591,
+      "short_gross_bps": 0.1052405502308251,
+      "short_net_bps": -5.894759449769175,
+      "n_long": 43005,
+      "n_short": 42673,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": false,
+    "is_mean_ic": 0.15294876311686537,
+    "is_t": 11.983768489083408,
+    "oos_mean_ic": 0.07577740724064874,
+    "oos_t": 19.182680571779976,
+    "retention": 0.4954430862755562,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.56045652173913,
+      "long_net_bps": -3.43954347826087,
+      "short_gross_bps": 3.0701739130434778,
+      "short_net_bps": -2.9298260869565222,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.502725284339458,
+      "long_net_bps": -3.497274715660542,
+      "short_gross_bps": 0.5698128469468674,
+      "short_net_bps": -5.430187153053133,
+      "n_long": 2286,
+      "n_short": 6305,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.1629644130601972,
+      "long_net_bps": -5.837035586939803,
+      "short_gross_bps": 0.10563577434355774,
+      "short_net_bps": -5.894364225656442,
+      "n_long": 42909,
+      "n_short": 42578,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.13882227712577377,
+    "is_t": 7.102897026640412,
+    "oos_mean_ic": 0.04985688468611729,
+    "oos_t": 10.479814171901554,
+    "retention": 0.3591418158408875,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.0622608695652174,
+      "long_net_bps": -4.937739130434783,
+      "short_gross_bps": 2.570847826086956,
+      "short_net_bps": -3.429152173913044,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.201502636203866,
+      "long_net_bps": -3.798497363796134,
+      "short_gross_bps": 0.2850891719745223,
+      "short_net_bps": -5.714910828025477,
+      "n_long": 2276,
+      "n_short": 6280,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.1889181977764775,
+      "long_net_bps": -5.811081802223523,
+      "short_gross_bps": 0.051354940674167876,
+      "short_net_bps": -5.948645059325832,
+      "n_long": 42725,
+      "n_short": 42393,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.08303471577213054,
+    "is_t": 4.966149265619679,
+    "oos_mean_ic": 0.015446864986809833,
+    "oos_t": 2.282467705062201,
+    "retention": 0.1860289981506068,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -1.529272727272727,
+      "long_net_bps": -7.529272727272727,
+      "short_gross_bps": 1.527272727272727,
+      "short_net_bps": -4.472727272727273,
+      "n_long": 440,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.399462659380692,
+      "long_net_bps": -4.600537340619308,
+      "short_gross_bps": -2.669920674268716,
+      "short_net_bps": -8.669920674268717,
+      "n_long": 2196,
+      "n_short": 6051,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.445276506067873,
+      "long_net_bps": -5.554723493932127,
+      "short_gross_bps": -0.27678719866999163,
+      "short_net_bps": -6.276787198669991,
+      "n_long": 41283,
+      "n_short": 40902,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.05198057861304471,
+    "is_t": 4.302531475252871,
+    "oos_mean_ic": 0.010531977822508223,
+    "oos_t": 2.687647681078765,
+    "retention": 0.20261370887982352,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.7039250000000001,
+      "long_net_bps": -4.296075,
+      "short_gross_bps": 2.7360750000000005,
+      "short_net_bps": -3.2639249999999995,
+      "n_long": 400,
+      "n_short": 400,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.2444589178356706,
+      "long_net_bps": -4.75554108216433,
+      "short_gross_bps": -11.253056514628389,
+      "short_net_bps": -17.25305651462839,
+      "n_long": 1996,
+      "n_short": 5503,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.9817523246209996,
+      "long_net_bps": -5.018247675379,
+      "short_gross_bps": -0.8580128084385004,
+      "short_net_bps": -6.858012808438501,
+      "n_long": 37533,
+      "n_short": 37163,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "touch_conc_zaccel_x_wdi_agree",
+  "family": "R12B",
+  "mechanism": "Accelerating queue-piling under depth-weighted confirmation: the second difference of the touch-concentration asymmetry z-score over successive 15s steps, weighted by |z_300(wdi)| and emitted ONLY when the 5-level depth-weighted imbalance shares the acceleration's sign; gate-failure rows are exactly zero. The admitted acceleration triple confirms with oir and ofi; wdi is the third available book lens and reads the top-five queue MASS rather than just the best price or fresh flow, so it conditions on whether the whole near-book leans the same way. Compounding executable piling while five levels of depth lean with it is broad-based commitment behind the pulse, so its impact continues in the value's sign direction. Predicted positive RankIC at 15-300s.",
+  "max_abs_corr_vs_panel": 0.603,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.2652855542615679,
+    "is_t": 28.959926677706914,
+    "oos_mean_ic": 0.18729297131644104,
+    "oos_t": 28.81281947557134,
+    "retention": 0.7060051642758232,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.3146170212765957,
+      "long_net_bps": -2.6853829787234043,
+      "short_gross_bps": 3.9166808510638296,
+      "short_net_bps": -2.0833191489361704,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.4901964972234083,
+      "long_net_bps": -3.5098035027765917,
+      "short_gross_bps": 2.7065570269115757,
+      "short_net_bps": -3.2934429730884243,
+      "n_long": 2341,
+      "n_short": 2341,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.285071627111396,
+      "long_net_bps": -3.714928372888604,
+      "short_gross_bps": 2.4475176395125082,
+      "short_net_bps": -3.5524823604874918,
+      "n_long": 4677,
+      "n_short": 4677,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.24392845404131475,
+    "is_t": 12.337698055615752,
+    "oos_mean_ic": 0.13728806327274795,
+    "oos_t": 21.362259333013156,
+    "retention": 0.5628210280441295,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.4594893617021274,
+      "long_net_bps": -2.5405106382978726,
+      "short_gross_bps": 3.8545957446808514,
+      "short_net_bps": -2.1454042553191486,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.6290539383561646,
+      "long_net_bps": -3.3709460616438354,
+      "short_gross_bps": 2.6609931506849316,
+      "short_net_bps": -3.3390068493150684,
+      "n_long": 2336,
+      "n_short": 2336,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.509025069637883,
+      "long_net_bps": -3.490974930362117,
+      "short_gross_bps": 2.5391879151489176,
+      "short_net_bps": -3.4608120848510824,
+      "n_long": 4667,
+      "n_short": 4667,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": 0.214616116455429,
+    "is_t": 7.029384792481243,
+    "oos_mean_ic": 0.10761732696470416,
+    "oos_t": 18.79017969515468,
+    "retention": 0.5014410322118278,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.0050212765957443,
+      "long_net_bps": -2.9949787234042557,
+      "short_gross_bps": 4.434872340425533,
+      "short_net_bps": -1.5651276595744674,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.8245098882201205,
+      "long_net_bps": -3.1754901117798795,
+      "short_gross_bps": 3.0089767841788477,
+      "short_net_bps": -2.9910232158211523,
+      "n_long": 2326,
+      "n_short": 2326,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.699229610501398,
+      "long_net_bps": -3.300770389498602,
+      "short_gross_bps": 2.7878437701743057,
+      "short_net_bps": -3.2121562298256943,
+      "n_long": 4647,
+      "n_short": 4647,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.1278929516648477,
+    "is_t": 5.511548173662121,
+    "oos_mean_ic": 0.046707296329786215,
+    "oos_t": 5.98335801058489,
+    "retention": 0.3652061800261355,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 5.659755555555555,
+      "long_net_bps": -0.340244444444445,
+      "short_gross_bps": 3.4627555555555554,
+      "short_net_bps": -2.5372444444444446,
+      "n_long": 450,
+      "n_short": 450,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 5.318766696349065,
+      "long_net_bps": -0.6812333036509353,
+      "short_gross_bps": 0.974661620658949,
+      "short_net_bps": -5.025338379341051,
+      "n_long": 2246,
+      "n_short": 2246,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 4.456044127479385,
+      "long_net_bps": -1.5439558725206153,
+      "short_gross_bps": 1.2898283931357253,
+      "short_net_bps": -4.710171606864275,
+      "n_long": 4487,
+      "n_short": 4487,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.0834009471485036,
+    "is_t": 5.363027520128989,
+    "oos_mean_ic": 0.029684431813811744,
+    "oos_t": 3.8660449396001666,
+    "retention": 0.35592439688911076,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.018560975609756298,
+      "long_net_bps": -6.0185609756097564,
+      "short_gross_bps": -3.8331707317073165,
+      "short_net_bps": -9.833170731707316,
+      "n_long": 410,
+      "n_short": 410,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 5.935122189638318,
+      "long_net_bps": -0.06487781036168183,
+      "short_gross_bps": -0.17765884652981417,
+      "short_net_bps": -6.177658846529814,
+      "n_long": 2046,
+      "n_short": 2046,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 5.275497920234892,
+      "long_net_bps": -0.7245020797651076,
+      "short_gross_bps": -0.02528749694152254,
+      "short_net_bps": -6.025287496941522,
+      "n_long": 4087,
+      "n_short": 4087,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fbi_lead_term_structure_x_oir_x_ofi_x_touchconc_quad",
+  "family": "R12C",
+  "mechanism": "Display-confirmed propagation speed: the admitted term-structure triple (lead30 minus lead15, the lag-surface slope of the reserve lead, weighted by |z_300(oir)| x |z_300(ofi_15s)| and gated on both sharing the slope sign) gains a fourth leg -- the touch-concentration display must ALSO share the slope sign, with its magnitude entering the weight. The slope measures how fast the reserve edge is being consumed or built as it propagates toward the present; when quoting regime, executed aggressor flow AND best-price thickness all lean the same way, the propagation chain deep -> touch is corroborated on every observable layer at once. Coverage drops relative to the triple, so the bet is that per-row conviction rises more than coverage falls; predicted positive RankIC at 15-60s like the parent, else dies cleanly in dedup as its strict superset.",
+  "max_abs_corr_vs_panel": 0.418,
+  "panel_corr_factor": "microprice_dev",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.2139013532124551,
+    "is_t": 30.74716085577566,
+    "oos_mean_ic": 0.15011194605415598,
+    "oos_t": 25.728674635636033,
+    "retention": 0.7017811893179515,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.2145652173913044,
+      "long_net_bps": -2.7854347826086956,
+      "short_gross_bps": 3.3836086956521743,
+      "short_net_bps": -2.6163913043478257,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.7886488850021864,
+      "long_net_bps": -3.2113511149978136,
+      "short_gross_bps": 2.682579798863139,
+      "short_net_bps": -3.317420201136861,
+      "n_long": 2287,
+      "n_short": 2287,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.277633938333698,
+      "long_net_bps": -3.722366061666302,
+      "short_gross_bps": 0.8036909541300077,
+      "short_net_bps": -5.1963090458699925,
+      "n_long": 4573,
+      "n_short": 11707,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.19959290572913813,
+    "is_t": 14.654161405928418,
+    "oos_mean_ic": 0.11352269314815266,
+    "oos_t": 20.183575918779322,
+    "retention": 0.5687711831913059,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.480260869565217,
+      "long_net_bps": -2.519739130434783,
+      "short_gross_bps": 3.045391304347826,
+      "short_net_bps": -2.954608695652174,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.011045494313211,
+      "long_net_bps": -2.988954505686789,
+      "short_gross_bps": 2.771846019247594,
+      "short_net_bps": -3.228153980752406,
+      "n_long": 2286,
+      "n_short": 2286,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.5147446855139166,
+      "long_net_bps": -3.4852553144860834,
+      "short_gross_bps": 0.7903518534372057,
+      "short_net_bps": -5.209648146562794,
+      "n_long": 4563,
+      "n_short": 11681,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.17531033701525817,
+    "is_t": 8.09321634955993,
+    "oos_mean_ic": 0.08037897114096612,
+    "oos_t": 11.618043635543508,
+    "retention": 0.45849533181817065,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.852391304347826,
+      "long_net_bps": -3.147608695652174,
+      "short_gross_bps": 3.2891739130434785,
+      "short_net_bps": -2.7108260869565215,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.4394200351493844,
+      "long_net_bps": -3.5605799648506156,
+      "short_gross_bps": 2.7908831282952544,
+      "short_net_bps": -3.2091168717047456,
+      "n_long": 2276,
+      "n_short": 2276,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.3606405458947837,
+      "long_net_bps": -3.6393594541052163,
+      "short_gross_bps": 0.8124378708401411,
+      "short_net_bps": -5.187562129159859,
+      "n_long": 4543,
+      "n_short": 11629,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.10409820419048646,
+    "is_t": 5.994545745161828,
+    "oos_mean_ic": 0.029175871742517047,
+    "oos_t": 4.537731407259049,
+    "retention": 0.2802725750112741,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.3195,
+      "long_net_bps": -3.6805,
+      "short_gross_bps": 2.3209772727272724,
+      "short_net_bps": -3.6790227272727276,
+      "n_long": 440,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.433875227686703,
+      "long_net_bps": -4.566124772313297,
+      "short_gross_bps": 2.3733515482695804,
+      "short_net_bps": -3.6266484517304196,
+      "n_long": 2196,
+      "n_short": 2196,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.002466347250741,
+      "long_net_bps": -3.997533652749259,
+      "short_gross_bps": 0.25351724752651794,
+      "short_net_bps": -5.746482752473482,
+      "n_long": 4383,
+      "n_short": 11219,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.06153896476429988,
+    "is_t": 5.3224967414121895,
+    "oos_mean_ic": 0.01437162179375745,
+    "oos_t": 3.0664721171121543,
+    "retention": 0.23353694441890818,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 7.06605,
+      "long_net_bps": 1.0660499999999997,
+      "short_gross_bps": -1.2995999999999999,
+      "short_net_bps": -7.2996,
+      "n_long": 400,
+      "n_short": 400,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.7813777555110226,
+      "long_net_bps": -3.2186222444889774,
+      "short_gross_bps": 1.208922845691383,
+      "short_net_bps": -4.791077154308617,
+      "n_long": 1996,
+      "n_short": 1996,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.346156163695708,
+      "long_net_bps": -3.653843836304292,
+      "short_gross_bps": -0.7046965828750981,
+      "short_net_bps": -6.704696582875098,
+      "n_long": 3983,
+      "n_short": 10184,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "touchconc_oir_ofi_agree_dur_w_oir_abs",
+  "family": "R12D",
+  "mechanism": "Conviction-scaled sustained full alignment: the admitted touchconc_oir_ofi_agree_dur (live on all 5 horizons, +0.0923) -- trailing-300s share of rows where the touch-concentration 15s z-velocity sign agrees with BOTH the oir z-sign and the ofi_15s z-sign, signed by the touch -- multiplied by |z_300(oir)|. The parent's claim is that minutes of three-layer alignment are structural: stacked interest keeps pushing the same way; the weighting adds that alignment inside an EXTREME resting-quote regime is the committed version -- quoting intent is not merely leaning with flow and touch but stretched, so continuation conviction scales with the book-regime extremity. Duration stays a plain frequency share (champion w_oir_abs recipe, row scaling). Predicted positive RankIC at 15-900s; warm-up null, never zero-filled.",
+  "max_abs_corr_vs_panel": 0.42,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.20737273446808455,
+    "is_t": 16.53086839198527,
+    "oos_mean_ic": 0.16040524248054905,
+    "oos_t": 25.347853999699282,
+    "retention": 0.773511729456584,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.8410217391304349,
+      "long_net_bps": -4.158978260869565,
+      "short_gross_bps": 1.647695652173913,
+      "short_net_bps": -4.352304347826087,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.8610757839721255,
+      "long_net_bps": -4.138924216027874,
+      "short_gross_bps": 2.201337108013937,
+      "short_net_bps": -3.798662891986063,
+      "n_long": 2296,
+      "n_short": 2296,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.5886733580624046,
+      "long_net_bps": -4.411326641937595,
+      "short_gross_bps": 2.090048003491163,
+      "short_net_bps": -3.909951996508837,
+      "n_long": 4583,
+      "n_short": 4583,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.17259086223500006,
+    "is_t": 13.77079979544874,
+    "oos_mean_ic": 0.11131589123424561,
+    "oos_t": 17.8355839267357,
+    "retention": 0.6449697845687663,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.2166086956521744,
+      "long_net_bps": -3.7833913043478256,
+      "short_gross_bps": 1.2940217391304345,
+      "short_net_bps": -4.705978260869566,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.0003716659379096,
+      "long_net_bps": -3.9996283340620904,
+      "short_gross_bps": 2.336908613904679,
+      "short_net_bps": -3.663091386095321,
+      "n_long": 2287,
+      "n_short": 2287,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.6620358626722063,
+      "long_net_bps": -4.337964137327794,
+      "short_gross_bps": 2.103061447627378,
+      "short_net_bps": -3.896938552372622,
+      "n_long": 4573,
+      "n_short": 4573,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": 0.13589261930635968,
+    "is_t": 10.86130401170032,
+    "oos_mean_ic": 0.08362890331591154,
+    "oos_t": 12.231678103063476,
+    "retention": 0.6154043077746295,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.264086956521739,
+      "long_net_bps": -3.735913043478261,
+      "short_gross_bps": 1.1583260869565213,
+      "short_net_bps": -4.841673913043479,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.1480983750548965,
+      "long_net_bps": -3.8519016249451035,
+      "short_gross_bps": 2.6562187088274043,
+      "short_net_bps": -3.3437812911725957,
+      "n_long": 2277,
+      "n_short": 2277,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.590748956731825,
+      "long_net_bps": -4.409251043268175,
+      "short_gross_bps": 2.2646958049637598,
+      "short_net_bps": -3.7353041950362402,
+      "n_long": 4553,
+      "n_short": 4553,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": true,
+    "is_mean_ic": 0.06795625674088179,
+    "is_t": 12.232599029843529,
+    "oos_mean_ic": 0.03446827083393768,
+    "oos_t": 6.842736657697761,
+    "retention": 0.5072126171599725,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.696727272727273,
+      "long_net_bps": -3.303272727272727,
+      "short_gross_bps": -1.7477500000000001,
+      "short_net_bps": -7.74775,
+      "n_long": 440,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.0698179335457443,
+      "long_net_bps": -2.9301820664542557,
+      "short_gross_bps": 0.8618843878015477,
+      "short_net_bps": -5.138115612198452,
+      "n_long": 2197,
+      "n_short": 2197,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.9568085590712496,
+      "long_net_bps": -4.043191440928751,
+      "short_gross_bps": 0.6326269064420669,
+      "short_net_bps": -5.367373093557934,
+      "n_long": 4393,
+      "n_short": 4393,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.041418020777483966,
+    "is_t": 10.214123350596312,
+    "oos_mean_ic": 0.020797656929792668,
+    "oos_t": 3.958876550861479,
+    "retention": 0.5021402891636695,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.2804500000000004,
+      "long_net_bps": -6.28045,
+      "short_gross_bps": -5.436349999999997,
+      "short_net_bps": -11.436349999999997,
+      "n_long": 400,
+      "n_short": 400,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.087060590886329,
+      "long_net_bps": -4.912939409113671,
+      "short_gross_bps": -0.7792538808212316,
+      "short_net_bps": -6.779253880821232,
+      "n_long": 1997,
+      "n_short": 1997,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.4616303531179566,
+      "long_net_bps": -3.5383696468820434,
+      "short_gross_bps": -1.1284898572501885,
+      "short_net_bps": -7.128489857250188,
+      "n_long": 3993,
+      "n_short": 3993,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "quad_one_odd_consensus_dur",
+  "family": "R12A",
+  "mechanism": "Four-layer single-dissent consensus: the trailing-300s share of rows where EXACTLY ONE of the four layer signs -- resting oir, live ofi_15s, executable touch-concentration z-velocity, and iopv_velocity z -- dissents from the other three, signed by the three-layer CONSENSUS direction. Unlike the per-odd-layer cells that ask which layer is odd, this aggregate asks how much of the window the market spent in a clean one-against-three state at all, and takes the side of the forming three-layer majority. A clean supermajority across resting, live, executable and arbitrage layers is the market's freshest committed view, and the lone dissenter is the queue that must eventually concede, so continuation in the consensus direction follows: predicted POSITIVE RankIC. Warm-up null, never zero-filled.",
+  "max_abs_corr_vs_panel": 0.27,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.14346234627035756,
+    "is_t": 18.202792410526314,
+    "oos_mean_ic": 0.11470990945105937,
+    "oos_t": 23.66938358392554,
+    "retention": 0.7995819978775918,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.2456862745098038,
+      "long_net_bps": -4.754313725490196,
+      "short_gross_bps": 0.668562874251497,
+      "short_net_bps": -5.331437125748503,
+      "n_long": 510,
+      "n_short": 501,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.1225554642563682,
+      "long_net_bps": -4.877444535743631,
+      "short_gross_bps": 1.2130519750519748,
+      "short_net_bps": -4.786948024948025,
+      "n_long": 2434,
+      "n_short": 2405,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.1785163899531717,
+      "long_net_bps": -4.821483610046828,
+      "short_gross_bps": 1.0354209968186638,
+      "short_net_bps": -4.964579003181337,
+      "n_long": 4698,
+      "n_short": 4715,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.131790447598052,
+    "is_t": 31.590113624003248,
+    "oos_mean_ic": 0.08785289336911269,
+    "oos_t": 16.26603215593297,
+    "retention": 0.6666104787583349,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.468075396825397,
+      "long_net_bps": -4.531924603174603,
+      "short_gross_bps": 0.4778875968992248,
+      "short_net_bps": -5.522112403100775,
+      "n_long": 504,
+      "n_short": 516,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.0747642679900744,
+      "long_net_bps": -4.925235732009925,
+      "short_gross_bps": 1.432256046705588,
+      "short_net_bps": -4.567743953294412,
+      "n_long": 2418,
+      "n_short": 2398,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.388979679144385,
+      "long_net_bps": -4.611020320855615,
+      "short_gross_bps": 1.0734091875797533,
+      "short_net_bps": -4.926590812420247,
+      "n_long": 4675,
+      "n_short": 4702,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.11724035385518729,
+    "is_t": 14.863284163507453,
+    "oos_mean_ic": 0.04873676867591683,
+    "oos_t": 5.412587788469891,
+    "retention": 0.41569960404687467,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.48305389221557,
+      "long_net_bps": -3.51694610778443,
+      "short_gross_bps": -0.5391886792452828,
+      "short_net_bps": -6.5391886792452825,
+      "n_long": 501,
+      "n_short": 530,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.7896581909128803,
+      "long_net_bps": -5.21034180908712,
+      "short_gross_bps": 1.4455084396871143,
+      "short_net_bps": -4.5544915603128855,
+      "n_long": 2399,
+      "n_short": 2429,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.4976612209802236,
+      "long_net_bps": -4.502338779019777,
+      "short_gross_bps": 0.8990047701647874,
+      "short_net_bps": -5.100995229835212,
+      "n_long": 4652,
+      "n_short": 4612,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.06408196042576289,
+    "is_t": 7.041706934151111,
+    "oos_mean_ic": 0.01946819896765992,
+    "oos_t": 5.538457019649178,
+    "retention": 0.30380155098739947,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.9911434108527137,
+      "long_net_bps": -4.008856589147286,
+      "short_gross_bps": 1.2048170731707304,
+      "short_net_bps": -4.79518292682927,
+      "n_long": 516,
+      "n_short": 492,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.2878799328295549,
+      "long_net_bps": -5.712120067170445,
+      "short_gross_bps": 1.6314643463497447,
+      "short_net_bps": -4.368535653650255,
+      "n_long": 2382,
+      "n_short": 2356,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.370127203749163,
+      "long_net_bps": -4.629872796250837,
+      "short_gross_bps": 1.2769966629588432,
+      "short_net_bps": -4.723003337041157,
+      "n_long": 4481,
+      "n_short": 4495,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.04188814720230141,
+    "is_t": 4.858190744402191,
+    "oos_mean_ic": 0.01830141312530171,
+    "oos_t": 3.0561533907118634,
+    "retention": 0.43691149758698794,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 6.245466666666666,
+      "long_net_bps": 0.24546666666666628,
+      "short_gross_bps": 3.3112860310421293,
+      "short_net_bps": -2.6887139689578707,
+      "n_long": 450,
+      "n_short": 451,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.8619562113279391,
+      "long_net_bps": -5.138043788672061,
+      "short_gross_bps": 2.974455635491606,
+      "short_net_bps": -3.025544364508394,
+      "n_long": 2101,
+      "n_short": 2085,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.9634632139399812,
+      "long_net_bps": -4.036536786060019,
+      "short_gross_bps": 2.3860821446138716,
+      "short_net_bps": -3.6139178553861284,
+      "n_long": 4132,
+      "n_short": 4066,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "triple_odd_touchconc_dur_w_touchzvel_abs",
+  "family": "R12D",
+  "mechanism": "Conviction-scaled executable dissent: the admitted triple_odd_touchconc_dur -- trailing-300s share of rows where the touch-concentration 15s z-velocity alone dissents against agreeing oir and ofi_15s layers, signed by the odd touch -- multiplied by |z_300 of the touch z-velocity|. The parent tests whether the executable layer leads resolution even when it stands alone against both slower layers; the weighting asks whether only EXTREME lone migrations do: a touch racing far out on its own against the resting regime and the live stream is the most committed, costliest posture, and if it is informed the scaled value should concentrate the parent's signal there. Duration stays a plain frequency share (champion w_oir_abs recipe, row scaling). Predicted positive RankIC like the parent; warm-up null, never zero-filled.",
+  "max_abs_corr_vs_panel": 0.41,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.19107794377953677,
+    "is_t": 14.867933954518271,
+    "oos_mean_ic": 0.1658455634440997,
+    "oos_t": 23.610884641286045,
+    "retention": 0.8679471851311638,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.1342608695652174,
+      "long_net_bps": -3.8657391304347826,
+      "short_gross_bps": 2.861978260869565,
+      "short_net_bps": -3.138021739130435,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.8924825783972128,
+      "long_net_bps": -4.107517421602787,
+      "short_gross_bps": 2.4586803135888498,
+      "short_net_bps": -3.5413196864111502,
+      "n_long": 2296,
+      "n_short": 2296,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.7047327078332968,
+      "long_net_bps": -4.295267292166703,
+      "short_gross_bps": 2.0776543748636267,
+      "short_net_bps": -3.9223456251363733,
+      "n_long": 4583,
+      "n_short": 4583,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.16298670966656753,
+    "is_t": 13.888010280196877,
+    "oos_mean_ic": 0.11790816435622793,
+    "oos_t": 18.57532580655898,
+    "retention": 0.7234219562898122,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.0454565217391307,
+      "long_net_bps": -3.9545434782608693,
+      "short_gross_bps": 3.2417608695652174,
+      "short_net_bps": -2.7582391304347826,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.8032181897682553,
+      "long_net_bps": -4.1967818102317445,
+      "short_gross_bps": 2.4601268036729342,
+      "short_net_bps": -3.5398731963270658,
+      "n_long": 2287,
+      "n_short": 2287,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.58603323857424,
+      "long_net_bps": -4.41396676142576,
+      "short_gross_bps": 2.1478241854362565,
+      "short_net_bps": -3.8521758145637435,
+      "n_long": 4573,
+      "n_short": 4573,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": 0.13347018510351003,
+    "is_t": 10.880392582544587,
+    "oos_mean_ic": 0.08998061317923646,
+    "oos_t": 12.828594993039882,
+    "retention": 0.6741626462078694,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.1930652173913043,
+      "long_net_bps": -4.806934782608696,
+      "short_gross_bps": 3.5373695652173915,
+      "short_net_bps": -2.4626304347826085,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.6376504172156348,
+      "long_net_bps": -4.362349582784365,
+      "short_gross_bps": 2.9867764602547213,
+      "short_net_bps": -3.0132235397452787,
+      "n_long": 2277,
+      "n_short": 2277,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.5419591478146277,
+      "long_net_bps": -4.4580408521853725,
+      "short_gross_bps": 2.5008939160992747,
+      "short_net_bps": -3.4991060839007253,
+      "n_long": 4553,
+      "n_short": 4553,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": true,
+    "is_mean_ic": 0.0651700118437489,
+    "is_t": 11.537878689440564,
+    "oos_mean_ic": 0.03590081696777204,
+    "oos_t": 14.710612052098922,
+    "retention": 0.5508793991605763,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.7747500000000005,
+      "long_net_bps": -2.2252499999999995,
+      "short_gross_bps": 2.4677499999999997,
+      "short_net_bps": -3.5322500000000003,
+      "n_long": 440,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.9610286754665456,
+      "long_net_bps": -3.0389713245334544,
+      "short_gross_bps": 2.2127992717341836,
+      "short_net_bps": -3.7872007282658164,
+      "n_long": 2197,
+      "n_short": 2197,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.162474391076713,
+      "long_net_bps": -3.837525608923287,
+      "short_gross_bps": 2.099160027316185,
+      "short_net_bps": -3.900839972683815,
+      "n_long": 4393,
+      "n_short": 4393,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.03672629001778506,
+    "is_t": 11.452859429362084,
+    "oos_mean_ic": 0.023328929004124126,
+    "oos_t": 9.505382242172752,
+    "retention": 0.6352106077914994,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 6.044275,
+      "long_net_bps": 0.04427499999999984,
+      "short_gross_bps": 2.7293,
+      "short_net_bps": -3.2707,
+      "n_long": 400,
+      "n_short": 400,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.2960190285428133,
+      "long_net_bps": -2.7039809714571867,
+      "short_gross_bps": 1.6327140711066597,
+      "short_net_bps": -4.36728592889334,
+      "n_long": 1997,
+      "n_short": 1997,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.0682243926872026,
+      "long_net_bps": -3.9317756073127974,
+      "short_gross_bps": 1.1022564487853739,
+      "short_net_bps": -4.897743551214626,
+      "n_long": 3993,
+      "n_short": 3993,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fbi_lead_x_oir_x_ofi_x_touchconc_zaccel_quad",
+  "family": "R12C",
+  "mechanism": "Curvature-confirmed reserve lead: the champion quad with its touch-concentration z-velocity leg REPLACED by the z-acceleration (second difference over successive 15s steps) -- the 15s deep-lead gap is emitted only when the oir regime, the z_300(ofi_15s) flow and the touch curvature all share the lead sign, weighted by all three magnitudes. The champion lineage has migrated up the kinematic order (velocity champion superseded by its curvature heir), so the natural fourth-leg question is whether the lead survives confirmation by COMPOUNDING executable commitment rather than merely arriving commitment: reserves that moved first while best-price piling is itself steepening mark the urgency-build case of the propagation chain. Predicted positive RankIC at 15-60s in the lead direction.",
+  "max_abs_corr_vs_panel": 0.207,
+  "panel_corr_factor": "microprice_dev",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.089737126911257,
+    "is_t": 29.282567440801323,
+    "oos_mean_ic": 0.07058671903386016,
+    "oos_t": 21.017406106613375,
+    "retention": 0.7865943725127829,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.4933695652173915,
+      "long_net_bps": -3.5066304347826085,
+      "short_gross_bps": 2.9401739130434783,
+      "short_net_bps": -3.0598260869565217,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.08292926124268976,
+      "long_net_bps": -5.91707073875731,
+      "short_gross_bps": 0.026955018854372424,
+      "short_net_bps": -5.973044981145628,
+      "n_long": 44629,
+      "n_short": 44552,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.08292926124268976,
+      "long_net_bps": -5.91707073875731,
+      "short_gross_bps": 0.026955018854372424,
+      "short_net_bps": -5.973044981145628,
+      "n_long": 44629,
+      "n_short": 44552,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.08853441269390046,
+    "is_t": 15.981265175048462,
+    "oos_mean_ic": 0.05780671146702872,
+    "oos_t": 13.092988118786797,
+    "retention": 0.6529292927812158,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.5228478260869567,
+      "long_net_bps": -3.4771521739130433,
+      "short_gross_bps": 3.1219347826086956,
+      "short_net_bps": -2.8780652173913044,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.10690448920927938,
+      "long_net_bps": -5.893095510790721,
+      "short_gross_bps": 0.012366065404165311,
+      "short_net_bps": -5.987633934595834,
+      "n_long": 44529,
+      "n_short": 44462,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.10690448920927938,
+      "long_net_bps": -5.893095510790721,
+      "short_gross_bps": 0.012366065404165311,
+      "short_net_bps": -5.987633934595834,
+      "n_long": 44529,
+      "n_short": 44462,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.08033475604610715,
+    "is_t": 6.895454623010449,
+    "oos_mean_ic": 0.033732036428457804,
+    "oos_t": 7.1520069846411625,
+    "retention": 0.41989343204201324,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.4863695652173912,
+      "long_net_bps": -4.513630434782609,
+      "short_gross_bps": 2.8945434782608697,
+      "short_net_bps": -3.1054565217391303,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.13644339197113212,
+      "long_net_bps": -5.863556608028868,
+      "short_gross_bps": -0.037444150798491144,
+      "short_net_bps": -6.037444150798491,
+      "n_long": 44340,
+      "n_short": 44271,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.13644339197113212,
+      "long_net_bps": -5.863556608028868,
+      "short_gross_bps": -0.037444150798491144,
+      "short_net_bps": -6.037444150798491,
+      "n_long": 44340,
+      "n_short": 44271,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.04802528108598879,
+    "is_t": 5.073814091165285,
+    "oos_mean_ic": 0.01175337436407606,
+    "oos_t": 3.022908171755737,
+    "retention": 0.24473306763226976,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.787318181818182,
+      "long_net_bps": -3.212681818181818,
+      "short_gross_bps": 1.7559999999999998,
+      "short_net_bps": -4.244,
+      "n_long": 440,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.39736998271108787,
+      "long_net_bps": -5.602630017288912,
+      "short_gross_bps": -0.3142799962548568,
+      "short_net_bps": -6.314279996254857,
+      "n_long": 42802,
+      "n_short": 42722,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.39736998271108787,
+      "long_net_bps": -5.602630017288912,
+      "short_gross_bps": -0.3142799962548568,
+      "short_net_bps": -6.314279996254857,
+      "n_long": 42802,
+      "n_short": 42722,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.033009838919461826,
+    "is_t": 3.7166785196404692,
+    "oos_mean_ic": 0.005557239149604369,
+    "oos_t": 1.1418291635747122,
+    "retention": 0.16835099265897815,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.7023,
+      "long_net_bps": -3.2977,
+      "short_gross_bps": 5.958,
+      "short_net_bps": -0.041999999999999815,
+      "n_long": 400,
+      "n_short": 400,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.9025260697590796,
+      "long_net_bps": -5.097473930240921,
+      "short_gross_bps": -0.7802173577131081,
+      "short_net_bps": -6.780217357713108,
+      "n_long": 38934,
+      "n_short": 38830,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.9025260697590796,
+      "long_net_bps": -5.097473930240921,
+      "short_gross_bps": -0.7802173577131081,
+      "short_net_bps": -6.780217357713108,
+      "n_long": 38934,
+      "n_short": 38830,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "touchconc_zext_persist_dur",
+  "family": "R12B",
+  "mechanism": "Extremity that persists is structure, not display: the trailing-300s share of rows where |z_300(touch-concentration asymmetry)| >= 1.5, signed by the current z-direction; warm-up null, never zero-filled. The admitted touch_conc_asym_1p5sig_revert_15s bets that an isolated, unconfirmed extreme is transient display that decays -- and it is right about ISOLATED extremes. But a touch that has stayed stretched beyond 1.5sigma for a large share of the last five minutes has survived hundreds of quote refreshes: real interest is being re-posted, not spoofed. Sustained one-sidedness at the executable price is a positioning regime, so the signed direction continues rather than reverts. Predicted positive RankIC at 15-900s.",
+  "max_abs_corr_vs_panel": 0.69,
+  "panel_corr_factor": "microprice_dev",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.2559070149306211,
+    "is_t": 19.947356750531892,
+    "oos_mean_ic": 0.18507960292084322,
+    "oos_t": 18.615330754727054,
+    "retention": 0.7232298925882126,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.3513043478260869,
+      "long_net_bps": -4.648695652173913,
+      "short_gross_bps": 1.1187662337662339,
+      "short_net_bps": -4.881233766233766,
+      "n_long": 575,
+      "n_short": 616,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.5880214313050134,
+      "long_net_bps": -4.411978568694987,
+      "short_gross_bps": 1.1803027950310558,
+      "short_net_bps": -4.819697204968945,
+      "n_long": 2613,
+      "n_short": 2576,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.5372805474095796,
+      "long_net_bps": -4.46271945259042,
+      "short_gross_bps": 1.3600494559841738,
+      "short_net_bps": -4.639950544015826,
+      "n_long": 5115,
+      "n_short": 5055,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.2474985561730683,
+    "is_t": 8.58339463119082,
+    "oos_mean_ic": 0.1376293066655554,
+    "oos_t": 12.339541877783466,
+    "retention": 0.5560812507096622,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.8795652173913046,
+      "long_net_bps": -5.120434782608696,
+      "short_gross_bps": 1.404675324675325,
+      "short_net_bps": -4.595324675324675,
+      "n_long": 575,
+      "n_short": 616,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.743950901419256,
+      "long_net_bps": -4.256049098580744,
+      "short_gross_bps": 1.2417711171662125,
+      "short_net_bps": -4.758228882833787,
+      "n_long": 2607,
+      "n_short": 2569,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.6974234889058912,
+      "long_net_bps": -4.3025765110941085,
+      "short_gross_bps": 1.4429242664551942,
+      "short_net_bps": -4.5570757335448056,
+      "n_long": 5228,
+      "n_short": 5044,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.2211064967400115,
+    "is_t": 5.169221281938478,
+    "oos_mean_ic": 0.10236168704326368,
+    "oos_t": 9.12289859448802,
+    "retention": 0.4629519645622438,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.1061391304347825,
+      "long_net_bps": -4.893860869565217,
+      "short_gross_bps": 2.098474025974026,
+      "short_net_bps": -3.901525974025974,
+      "n_long": 575,
+      "n_short": 616,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.671201848998459,
+      "long_net_bps": -4.328798151001541,
+      "short_gross_bps": 1.2968388106416275,
+      "short_net_bps": -4.703161189358372,
+      "n_long": 2596,
+      "n_short": 2556,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.9244077558072568,
+      "long_net_bps": -4.075592244192743,
+      "short_gross_bps": 1.4899641505676162,
+      "short_net_bps": -4.510035849432384,
+      "n_long": 5209,
+      "n_short": 5021,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.13388948038466114,
+    "is_t": 4.280379164266469,
+    "oos_mean_ic": 0.04148875713710455,
+    "oos_t": 3.6426624916145336,
+    "retention": 0.30987316567297435,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.16464285714285723,
+      "long_net_bps": -5.835357142857143,
+      "short_gross_bps": 3.016561338289963,
+      "short_net_bps": -2.983438661710037,
+      "n_long": 560,
+      "n_short": 538,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.3193486590038315,
+      "long_net_bps": -5.680651340996168,
+      "short_gross_bps": 3.4681986598344507,
+      "short_net_bps": -2.5318013401655493,
+      "n_long": 2349,
+      "n_short": 2537,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.997093982692695,
+      "long_net_bps": -5.002906017307305,
+      "short_gross_bps": 2.522887063655031,
+      "short_net_bps": -3.477112936344969,
+      "n_long": 4969,
+      "n_short": 4870,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.07361158491609726,
+    "is_t": 3.503934022044146,
+    "oos_mean_ic": 0.02567331319714261,
+    "oos_t": 2.7401453576878425,
+    "retention": 0.34876729289832764,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -6.77744990892532,
+      "long_net_bps": -12.77744990892532,
+      "short_gross_bps": 8.750954954954953,
+      "short_net_bps": 2.7509549549549526,
+      "n_long": 549,
+      "n_short": 555,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -1.9728251318101928,
+      "long_net_bps": -7.972825131810193,
+      "short_gross_bps": 3.743824195740825,
+      "short_net_bps": -2.256175804259175,
+      "n_long": 2276,
+      "n_short": 2207,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.06778159340659339,
+      "long_net_bps": -5.932218406593407,
+      "short_gross_bps": 1.7438260300850226,
+      "short_net_bps": -4.256173969914977,
+      "n_long": 4368,
+      "n_short": 4587,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "triple_odd_oir_dur_w_agree_max_abs",
+  "family": "R12A",
+  "mechanism": "Consensus-conviction-scaled resting odd-man dissent: the admitted triple_odd_oir_dur share (rows where the live ofi_15s z-sign and the executable touch-concentration z-velocity sign agree while the resting oir z-sign alone dissents, signed by the odd oir direction) multiplied by the MAX of |z_300(ofi_15s)| and |z_300(touch-conc velocity)| over the two AGREEING layers. Dissent against a conviction-concentrated two-layer consensus -- both the costliest live stream and the executable queue stretched far in the same direction -- should break harder than dissent against a lukewarm consensus, because the resting book must eventually re-quote into that pressure. Weighting by the opposing conviction therefore sharpens the stale-quote fade already present in the parent. Signed by the odd layer, the hypothesis is NEGATIVE RankIC. Warm-up null, never zero-filled.",
+  "max_abs_corr_vs_panel": 0.727,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.2748197842994687,
+    "is_t": 30.608646294355214,
+    "oos_mean_ic": 0.20034487021098157,
+    "oos_t": 17.73318457367327,
+    "retention": 0.7290045391807293,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.799891304347826,
+      "long_net_bps": -4.200108695652174,
+      "short_gross_bps": 2.760478260869565,
+      "short_net_bps": -3.239521739130435,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.6809364111498257,
+      "long_net_bps": -4.319063588850174,
+      "short_gross_bps": 1.9753310104529618,
+      "short_net_bps": -4.024668989547038,
+      "n_long": 2296,
+      "n_short": 2296,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.6294435958978832,
+      "long_net_bps": -4.370556404102117,
+      "short_gross_bps": 1.8668950469125027,
+      "short_net_bps": -4.133104953087497,
+      "n_long": 4583,
+      "n_short": 4583,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.2606135934252178,
+    "is_t": 11.005850379066144,
+    "oos_mean_ic": 0.14224035512006916,
+    "oos_t": 11.433110682893435,
+    "retention": 0.5457902377639583,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.7454347826086953,
+      "long_net_bps": -4.254565217391304,
+      "short_gross_bps": 2.763934782608696,
+      "short_net_bps": -3.236065217391304,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.704140795802361,
+      "long_net_bps": -4.2958592041976384,
+      "short_gross_bps": 1.9801399212942723,
+      "short_net_bps": -4.019860078705728,
+      "n_long": 2287,
+      "n_short": 2287,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.5718084408484583,
+      "long_net_bps": -4.428191559151542,
+      "short_gross_bps": 1.9538924119833807,
+      "short_net_bps": -4.0461075880166195,
+      "n_long": 4573,
+      "n_short": 4573,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.22874334012501124,
+    "is_t": 6.238504135686285,
+    "oos_mean_ic": 0.10454229306445732,
+    "oos_t": 9.936372487440776,
+    "retention": 0.4570287948375834,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.502913043478261,
+      "long_net_bps": -4.4970869565217395,
+      "short_gross_bps": 2.453217391304348,
+      "short_net_bps": -3.546782608695652,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.024936319718928,
+      "long_net_bps": -3.975063680281072,
+      "short_gross_bps": 1.5875669740887133,
+      "short_net_bps": -4.4124330259112865,
+      "n_long": 2277,
+      "n_short": 2277,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.6305754447616956,
+      "long_net_bps": -4.369424555238305,
+      "short_gross_bps": 1.8897957390731388,
+      "short_net_bps": -4.110204260926861,
+      "n_long": 4553,
+      "n_short": 4553,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.1338301045372883,
+    "is_t": 5.076647248343262,
+    "oos_mean_ic": 0.04198395724593514,
+    "oos_t": 4.8066726607596,
+    "retention": 0.31371086043078894,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -2.6763636363636367,
+      "long_net_bps": -8.676363636363636,
+      "short_gross_bps": 4.097295454545454,
+      "short_net_bps": -1.9027045454545464,
+      "n_long": 440,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.8320254893035959,
+      "long_net_bps": -5.167974510696404,
+      "short_gross_bps": 1.8930040964952206,
+      "short_net_bps": -4.10699590350478,
+      "n_long": 2197,
+      "n_short": 2197,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.1399635784202142,
+      "long_net_bps": -4.860036421579785,
+      "short_gross_bps": 1.466025495105851,
+      "short_net_bps": -4.533974504894149,
+      "n_long": 4393,
+      "n_short": 4393,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.08630544948419903,
+    "is_t": 4.678295003667451,
+    "oos_mean_ic": 0.037730312611358695,
+    "oos_t": 6.259186171089298,
+    "retention": 0.43717184531049147,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -2.6744000000000003,
+      "long_net_bps": -8.6744,
+      "short_gross_bps": 5.0764,
+      "short_net_bps": -0.9236000000000004,
+      "n_long": 400,
+      "n_short": 400,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.613184777165749,
+      "long_net_bps": -5.386815222834251,
+      "short_gross_bps": 2.057330996494742,
+      "short_net_bps": -3.942669003505258,
+      "n_long": 1997,
+      "n_short": 1997,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.4635812672176316,
+      "long_net_bps": -4.536418732782368,
+      "short_gross_bps": 0.9891059353869276,
+      "short_net_bps": -5.010894064613073,
+      "n_long": 3993,
+      "n_short": 3993,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "touch_conc_zaccel_x_ofi_agree",
+  "family": "R12B",
+  "mechanism": "Accelerating queue-piling under aggressor-flow confirmation: the second difference of the touch-concentration asymmetry z-score over successive 15s steps, weighted by |z_300(ofi_15s)| and emitted ONLY when fresh 15s order-flow imbalance shares the acceleration's sign; gate-failure rows are exactly zero. This is the single-leg decomposition of the admitted touch_conc_zaccel_x_oir_x_ofi_triple: it isolates what the aggressor-flow leg alone confirms when executable curvature is compounding. Steepening one-sided piling at the touch while real book-delta flow arrives on the SAME side is urgency being validated by actual order flow rather than display alone, so the pulse's impact continues in its sign direction. Predicted positive RankIC at 15-300s.",
+  "max_abs_corr_vs_panel": 0.203,
+  "panel_corr_factor": "ofi_60s",
+  "best_horizon_s": "30",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.1631216107605556,
+    "is_t": 16.756652351397346,
+    "oos_mean_ic": 0.11678882900419132,
+    "oos_t": 13.206312989765848,
+    "retention": 0.7159617199686947,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.8444680851063833,
+      "long_net_bps": -3.1555319148936167,
+      "short_gross_bps": 3.036936170212766,
+      "short_net_bps": -2.963063829787234,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.9940068346860313,
+      "long_net_bps": -4.005993165313969,
+      "short_gross_bps": 1.8679538658692867,
+      "short_net_bps": -4.1320461341307135,
+      "n_long": 2341,
+      "n_short": 2341,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.730793243532179,
+      "long_net_bps": -4.269206756467821,
+      "short_gross_bps": 1.6166666666666667,
+      "short_net_bps": -4.383333333333333,
+      "n_long": 4677,
+      "n_short": 4677,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.13920868052774454,
+    "is_t": 19.263062018732256,
+    "oos_mean_ic": 0.089935928803082,
+    "oos_t": 16.252021079468772,
+    "retention": 0.6460511547277945,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.2035106382978724,
+      "long_net_bps": -2.7964893617021276,
+      "short_gross_bps": 2.899595744680851,
+      "short_net_bps": -3.100404255319149,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.146155821917808,
+      "long_net_bps": -3.853844178082192,
+      "short_gross_bps": 1.8632234589041092,
+      "short_net_bps": -4.136776541095891,
+      "n_long": 2336,
+      "n_short": 2336,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.8946603814013285,
+      "long_net_bps": -4.105339618598672,
+      "short_gross_bps": 1.6388836511677738,
+      "short_net_bps": -4.361116348832226,
+      "n_long": 4667,
+      "n_short": 4667,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": 0.1188141162460962,
+    "is_t": 29.41411663907737,
+    "oos_mean_ic": 0.06103371206717225,
+    "oos_t": 8.856861473734908,
+    "retention": 0.5136907464829761,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 5.349872340425533,
+      "long_net_bps": -0.6501276595744674,
+      "short_gross_bps": 1.9022553191489364,
+      "short_net_bps": -4.097744680851063,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.5385468615649183,
+      "long_net_bps": -3.4614531384350817,
+      "short_gross_bps": 1.4795528804815135,
+      "short_net_bps": -4.5204471195184865,
+      "n_long": 2326,
+      "n_short": 2326,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.007886808693781,
+      "long_net_bps": -3.992113191306219,
+      "short_gross_bps": 1.6022293953088014,
+      "short_net_bps": -4.397770604691199,
+      "n_long": 4647,
+      "n_short": 4647,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.06182925007158658,
+    "is_t": 15.492072688373009,
+    "oos_mean_ic": 0.026700458192586384,
+    "oos_t": 3.943268610081494,
+    "retention": 0.4318418574003777,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 5.207733333333333,
+      "long_net_bps": -0.7922666666666673,
+      "short_gross_bps": 1.1528222222222222,
+      "short_net_bps": -4.847177777777778,
+      "n_long": 450,
+      "n_short": 450,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.9017097061442563,
+      "long_net_bps": -3.0982902938557437,
+      "short_gross_bps": 0.5465494211932328,
+      "short_net_bps": -5.453450578806767,
+      "n_long": 2246,
+      "n_short": 2246,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.048243815466904,
+      "long_net_bps": -3.951756184533096,
+      "short_gross_bps": 1.3050501448629375,
+      "short_net_bps": -4.694949855137063,
+      "n_long": 4487,
+      "n_short": 4487,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.04246740247759733,
+    "is_t": 9.118002032933475,
+    "oos_mean_ic": 0.012687872714009235,
+    "oos_t": 2.8621641010089185,
+    "retention": 0.2987673362104598,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.152365853658537,
+      "long_net_bps": -2.847634146341463,
+      "short_gross_bps": -1.9554634146341465,
+      "short_net_bps": -7.9554634146341465,
+      "n_long": 410,
+      "n_short": 410,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.576212121212122,
+      "long_net_bps": -2.423787878787878,
+      "short_gross_bps": -0.08369012707722362,
+      "short_net_bps": -6.083690127077223,
+      "n_long": 2046,
+      "n_short": 2046,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.7806459505749945,
+      "long_net_bps": -3.2193540494250055,
+      "short_gross_bps": 0.6610619035967699,
+      "short_net_bps": -5.33893809640323,
+      "n_long": 4087,
+      "n_short": 4087,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "touchconc_zaccel_ofi_agree_dur",
+  "family": "R12B",
+  "mechanism": "Sustained flow-validated compounding: the trailing-300s share of rows where the touch-concentration z-acceleration sign agrees with the ofi_15s z-sign, signed by the acceleration direction; warm-up null, never zero-filled. This is the two-layer duration cousin of the admitted triple's gate: it asks how long executable curvature has been compounding in the same direction that fresh aggressor flow keeps arriving. When that agreement persists for minutes, every successive 15s pulse of order flow is landing on a touch that is already bending its way -- a self-reinforcing arrival regime rather than isolated hits, so the signed direction continues. Predicted positive RankIC at 15-900s.",
+  "max_abs_corr_vs_panel": 0.119,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.08016673475540177,
+    "is_t": 14.67056848433402,
+    "oos_mean_ic": 0.06560386163993555,
+    "oos_t": 15.849691749741764,
+    "retention": 0.8183426933889814,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.5964147627416521,
+      "long_net_bps": -5.403585237258348,
+      "short_gross_bps": 1.6123731884057972,
+      "short_net_bps": -4.3876268115942025,
+      "n_long": 569,
+      "n_short": 552,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.20033162258191864,
+      "long_net_bps": -5.799668377418081,
+      "short_gross_bps": 0.9889477756286266,
+      "short_net_bps": -5.011052224371373,
+      "n_long": 2533,
+      "n_short": 2585,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.3720948540706605,
+      "long_net_bps": -5.62790514592934,
+      "short_gross_bps": 0.8777575996841689,
+      "short_net_bps": -5.122242400315831,
+      "n_long": 5208,
+      "n_short": 5066,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.06229630484474644,
+    "is_t": 19.591917182958667,
+    "oos_mean_ic": 0.046574886675442725,
+    "oos_t": 15.405028633920445,
+    "retention": 0.7476348202596557,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.1479255319148936,
+      "long_net_bps": -5.852074468085107,
+      "short_gross_bps": 2.14308957952468,
+      "short_net_bps": -3.85691042047532,
+      "n_long": 564,
+      "n_short": 547,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.2582406671961875,
+      "long_net_bps": -6.258240667196188,
+      "short_gross_bps": 1.389214007782101,
+      "short_net_bps": -4.610785992217899,
+      "n_long": 2518,
+      "n_short": 2570,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.32741804859236406,
+      "long_net_bps": -5.672581951407636,
+      "short_gross_bps": 1.0600217908082408,
+      "short_net_bps": -4.939978209191759,
+      "n_long": 5186,
+      "n_short": 5048,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": 0.05255285061855735,
+    "is_t": 21.19631790303405,
+    "oos_mean_ic": 0.037190820855642556,
+    "oos_t": 14.848994553910963,
+    "retention": 0.7076841773167261,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.9593428063943162,
+      "long_net_bps": -6.959342806394316,
+      "short_gross_bps": 2.995561797752809,
+      "short_net_bps": -3.004438202247191,
+      "n_long": 563,
+      "n_short": 534,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.3764840362633031,
+      "long_net_bps": -6.376484036263303,
+      "short_gross_bps": 1.7226042486231314,
+      "short_net_bps": -4.277395751376869,
+      "n_long": 2537,
+      "n_short": 2542,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.04276149815641362,
+      "long_net_bps": -6.0427614981564135,
+      "short_gross_bps": 1.59615629984051,
+      "short_net_bps": -4.40384370015949,
+      "n_long": 5153,
+      "n_short": 5016,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.026864650679191113,
+    "is_t": 10.805351484320909,
+    "oos_mean_ic": 0.018824079327826808,
+    "oos_t": 4.67950404193334,
+    "retention": 0.7007006922449064,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.5868190854870783,
+      "long_net_bps": -4.413180914512922,
+      "short_gross_bps": 1.4008720930232559,
+      "short_net_bps": -4.599127906976744,
+      "n_long": 503,
+      "n_short": 516,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -0.979506984387839,
+      "long_net_bps": -6.9795069843878395,
+      "short_gross_bps": 1.4748179611650485,
+      "short_net_bps": -4.525182038834951,
+      "n_long": 2434,
+      "n_short": 2472,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.7953456221198155,
+      "long_net_bps": -6.795345622119815,
+      "short_gross_bps": 1.6776242763026554,
+      "short_net_bps": -4.322375723697345,
+      "n_long": 4991,
+      "n_short": 5009,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.02139311139973857,
+    "is_t": 6.522199990767739,
+    "oos_mean_ic": 0.006622053127234265,
+    "oos_t": 3.112801371122328,
+    "retention": 0.3095413754221458,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -5.909962121212122,
+      "long_net_bps": -11.909962121212121,
+      "short_gross_bps": 7.376921487603303,
+      "short_net_bps": 1.376921487603303,
+      "n_long": 528,
+      "n_short": 484,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": -4.5958622222222205,
+      "long_net_bps": -10.59586222222222,
+      "short_gross_bps": 4.369338299737073,
+      "short_net_bps": -1.6306617002629267,
+      "n_long": 2250,
+      "n_short": 2282,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -4.896680952380954,
+      "long_net_bps": -10.896680952380954,
+      "short_gross_bps": 4.946524003623189,
+      "short_net_bps": -1.053475996376811,
+      "n_long": 4200,
+      "n_short": 4416,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "touch_conc_zaccel_x_zext_oir_agree",
+  "family": "R12B",
+  "mechanism": "Commitment burst: the touch-concentration z-acceleration (second difference over successive 15s steps) weighted by the stretched touch z-level and emitted ONLY when |z_300(touch-conc)| >= 1.5 AND z_300(oir) shares the ACCELERATION's sign; sub-threshold or conflicting rows are exactly zero. This crosses the two live touch axes -- extremity and curvature -- inside one event: an already-extreme one-sided touch whose curvature is STILL compounding in a direction the resting regime confirms is commitment piling on commitment, not a stretched display waiting to snap back. It is the dynamic complement of the admitted touch_conc_asym_1p5sig_revert_15s: that factor owns unconfirmed extremes reverting, this one owns confirmed extremes accelerating onward. Predicted positive RankIC at 15-300s.",
+  "max_abs_corr_vs_panel": 0.41,
+  "panel_corr_factor": "microprice_dev",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.186697138372783,
+    "is_t": 22.74479347849804,
+    "oos_mean_ic": 0.11842682252913858,
+    "oos_t": 15.503918786907224,
+    "retention": 0.6343258582393089,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.517042553191489,
+      "long_net_bps": -3.482957446808511,
+      "short_gross_bps": 2.721531914893617,
+      "short_net_bps": -3.278468085106383,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.3111532176265074,
+      "long_net_bps": -5.688846782373493,
+      "short_gross_bps": 2.558483554036736,
+      "short_net_bps": -3.441516445963264,
+      "n_long": 35492,
+      "n_short": 2341,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.2181745977404998,
+      "long_net_bps": -5.7818254022595,
+      "short_gross_bps": 0.05104235982404035,
+      "short_net_bps": -5.948957640175959,
+      "n_long": 43815,
+      "n_short": 44783,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": false,
+    "is_mean_ic": 0.16697691298968034,
+    "is_t": 9.665800033362727,
+    "oos_mean_ic": 0.08203263493374693,
+    "oos_t": 7.961317518756561,
+    "retention": 0.4912813003005798,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.4971489361702126,
+      "long_net_bps": -3.5028510638297874,
+      "short_gross_bps": 2.806446808510638,
+      "short_net_bps": -3.193553191489362,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.36413497105746145,
+      "long_net_bps": -5.635865028942539,
+      "short_gross_bps": 2.3646789383561644,
+      "short_net_bps": -3.6353210616438356,
+      "n_long": 35415,
+      "n_short": 2336,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.23753425284201377,
+      "long_net_bps": -5.762465747157986,
+      "short_gross_bps": 0.018256511232435317,
+      "short_net_bps": -5.981743488767565,
+      "n_long": 43719,
+      "n_short": 44692,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.1436736601729705,
+    "is_t": 5.808213868920778,
+    "oos_mean_ic": 0.057450035444396155,
+    "oos_t": 6.411812575619862,
+    "retention": 0.3998647725354205,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.292872340425532,
+      "long_net_bps": -4.707127659574468,
+      "short_gross_bps": 2.114148936170213,
+      "short_net_bps": -3.885851063829787,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.5200876272580325,
+      "long_net_bps": -5.479912372741968,
+      "short_gross_bps": 2.236358555460017,
+      "short_net_bps": -3.763641444539983,
+      "n_long": 35263,
+      "n_short": 2326,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.3050187231500839,
+      "long_net_bps": -5.694981276849916,
+      "short_gross_bps": -0.06811036714150898,
+      "short_net_bps": -6.068110367141509,
+      "n_long": 43529,
+      "n_short": 44506,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.08396506252295499,
+    "is_t": 4.838245265713866,
+    "oos_mean_ic": 0.015495174616993863,
+    "oos_t": 1.781805941107896,
+    "retention": 0.1845431200954287,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.1102444444444437,
+      "long_net_bps": -3.8897555555555563,
+      "short_gross_bps": 0.9238222222222222,
+      "short_net_bps": -5.076177777777778,
+      "n_long": 450,
+      "n_short": 450,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.5640289165123864,
+      "long_net_bps": -4.435971083487614,
+      "short_gross_bps": -0.03629563668744425,
+      "short_net_bps": -6.036295636687444,
+      "n_long": 34029,
+      "n_short": 2246,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.6193972576652067,
+      "long_net_bps": -5.380602742334793,
+      "short_gross_bps": -0.4996329891152664,
+      "short_net_bps": -6.499632989115266,
+      "n_long": 42008,
+      "n_short": 42996,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.05472287692826082,
+    "is_t": 3.935069290253527,
+    "oos_mean_ic": 0.01164746515437959,
+    "oos_t": 2.070394800045912,
+    "retention": 0.21284453245484303,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.7327317073170722,
+      "long_net_bps": -5.267268292682928,
+      "short_gross_bps": -0.4608780487804877,
+      "short_net_bps": -6.460878048780487,
+      "n_long": 410,
+      "n_short": 410,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.960065473310756,
+      "long_net_bps": -3.039934526689244,
+      "short_gross_bps": 1.5226735092864114,
+      "short_net_bps": -4.477326490713589,
+      "n_long": 31005,
+      "n_short": 2046,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.7391516830441145,
+      "long_net_bps": -5.260848316955886,
+      "short_gross_bps": -0.551040778285626,
+      "short_net_bps": -6.551040778285626,
+      "n_long": 38264,
+      "n_short": 39163,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "touch_conc_zvel_x_fbi_veldiff_agree",
+  "family": "R12B",
+  "mechanism": "Reserves racing with the pulse: the touch-concentration z-velocity (carrier) weighted by |z_300 of the CONTEMPORANEOUS divergence between the full-book imbalance z-velocity and the oir z-velocity|, emitted ONLY when that divergence shares the pulse's sign; gate-failure rows are exactly zero. This replaces the dead lagged deep-lead agree gate with a same-instant relative-speed condition: when an executable migration pulse coincides with deep reserves moving one-sided FASTER than the top-of-book regime, the whole book is repositioning in the pulse direction at once and the pulse continues. When the deep layer lags or opposes, the pulse is thin-backed and is dropped to zero. Predicted positive RankIC at 15-300s.",
+  "max_abs_corr_vs_panel": 0.108,
+  "panel_corr_factor": "wdi",
+  "best_horizon_s": "30",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.11459642838580458,
+    "is_t": 19.723473842545474,
+    "oos_mean_ic": 0.06872505524435667,
+    "oos_t": 11.082148659905634,
+    "retention": 0.5997137625701942,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.353173913043478,
+      "long_net_bps": -3.646826086956522,
+      "short_gross_bps": 1.859195652173913,
+      "short_net_bps": -4.140804347826087,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.5427874564459931,
+      "long_net_bps": -4.457212543554007,
+      "short_gross_bps": 1.802931184668989,
+      "short_net_bps": -4.197068815331011,
+      "n_long": 2296,
+      "n_short": 2296,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.607598600892534,
+      "long_net_bps": -5.392401399107466,
+      "short_gross_bps": 0.3517161855062704,
+      "short_net_bps": -5.6482838144937295,
+      "n_long": 8291,
+      "n_short": 11881,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.10340182944103421,
+    "is_t": 18.790332896787877,
+    "oos_mean_ic": 0.05929096332445392,
+    "oos_t": 14.804922747233524,
+    "retention": 0.5734034266605031,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.492195652173913,
+      "long_net_bps": -3.507804347826087,
+      "short_gross_bps": 3.079521739130435,
+      "short_net_bps": -2.920478260869565,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.0217096633143856,
+      "long_net_bps": -3.9782903366856144,
+      "short_gross_bps": 2.27792304328815,
+      "short_net_bps": -3.72207695671185,
+      "n_long": 2287,
+      "n_short": 2287,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.6829142995285871,
+      "long_net_bps": -5.317085700471413,
+      "short_gross_bps": 0.31666048080978487,
+      "short_net_bps": -5.683339519190215,
+      "n_long": 8273,
+      "n_short": 11855,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.08791209586637784,
+    "is_t": 9.920087629939998,
+    "oos_mean_ic": 0.042900383360371754,
+    "oos_t": 9.553339281597205,
+    "retention": 0.4879918165707057,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.1302826086956523,
+      "long_net_bps": -3.8697173913043477,
+      "short_gross_bps": 4.055239130434782,
+      "short_net_bps": -1.9447608695652177,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.298814229249012,
+      "long_net_bps": -3.701185770750988,
+      "short_gross_bps": 2.304866051822574,
+      "short_net_bps": -3.695133948177426,
+      "n_long": 2277,
+      "n_short": 2277,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.7165031568722682,
+      "long_net_bps": -5.283496843127732,
+      "short_gross_bps": 0.15476065407099873,
+      "short_net_bps": -5.845239345929001,
+      "n_long": 8236,
+      "n_short": 11803,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.04820644442448492,
+    "is_t": 9.309297178071164,
+    "oos_mean_ic": 0.020403858609854043,
+    "oos_t": 6.266024259537893,
+    "retention": 0.4232599780682135,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.1603863636363634,
+      "long_net_bps": -5.839613636363636,
+      "short_gross_bps": 5.777477272727273,
+      "short_net_bps": -0.22252272727272704,
+      "n_long": 440,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.6735457441966315,
+      "long_net_bps": -4.326454255803369,
+      "short_gross_bps": 2.0407191624943106,
+      "short_net_bps": -3.9592808375056894,
+      "n_long": 2197,
+      "n_short": 2197,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -0.1777486779148829,
+      "long_net_bps": -6.177748677914883,
+      "short_gross_bps": -0.3472955919726574,
+      "short_net_bps": -6.3472955919726575,
+      "n_long": 7942,
+      "n_short": 11411,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.03169387442993327,
+    "is_t": 7.0138269981642996,
+    "oos_mean_ic": 0.015441291683099235,
+    "oos_t": 2.847830838498988,
+    "retention": 0.4872011377856571,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.4994000000000003,
+      "long_net_bps": -5.5005999999999995,
+      "short_gross_bps": 3.9612999999999996,
+      "short_net_bps": -2.0387000000000004,
+      "n_long": 400,
+      "n_short": 400,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.398432648973461,
+      "long_net_bps": -3.601567351026539,
+      "short_gross_bps": 3.0889634451677503,
+      "short_net_bps": -2.9110365548322497,
+      "n_long": 1997,
+      "n_short": 1997,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": -4.000734173708269,
+      "long_net_bps": -10.000734173708269,
+      "short_gross_bps": 0.9911630151529772,
+      "short_net_bps": -5.008836984847023,
+      "n_long": 7219,
+      "n_short": 10361,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fbi_lead30_x_oir_x_ofi_x_touchconc_zaccel_quad",
+  "family": "R12C",
+  "mechanism": "Curvature-confirmed slow propagation: the 30s deep-lead gap emitted only when the oir regime, z_300(ofi_15s) flow AND the touch-concentration z-acceleration all share the lead sign, weighted by all three magnitudes. The combination is the slowest lead with the fastest kinematic order: a reserve program already half a minute old whose executable commitment is COMPOUNDING right now is late in its chain yet still steepening -- the least exhausted, most urgent form of slow propagation. If the 15s-lead curvature quad works, this tests whether the curvature confirmation transfers down the lag surface to programs with more elapsed runway; predicted positive RankIC at 15-300s in the lead direction.",
+  "max_abs_corr_vs_panel": 0.209,
+  "panel_corr_factor": "microprice_dev",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.09571812292178658,
+    "is_t": 22.1545009203191,
+    "oos_mean_ic": 0.06201347946581328,
+    "oos_t": 14.522213898332016,
+    "retention": 0.6478760507713454,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.2399347826086955,
+      "long_net_bps": -3.7600652173913045,
+      "short_gross_bps": 2.67545652173913,
+      "short_net_bps": -3.32454347826087,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.07200447828034034,
+      "long_net_bps": -5.92799552171966,
+      "short_gross_bps": 0.02150772127216084,
+      "short_net_bps": -5.978492278727839,
+      "n_long": 44660,
+      "n_short": 44617,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.07200447828034034,
+      "long_net_bps": -5.92799552171966,
+      "short_gross_bps": 0.02150772127216084,
+      "short_net_bps": -5.978492278727839,
+      "n_long": 44660,
+      "n_short": 44617,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.09428391360183129,
+    "is_t": 11.584542124867358,
+    "oos_mean_ic": 0.049546326259311976,
+    "oos_t": 9.804586316105325,
+    "retention": 0.5255013752245179,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.195673913043478,
+      "long_net_bps": -3.804326086956522,
+      "short_gross_bps": 3.4392391304347822,
+      "short_net_bps": -2.5607608695652178,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.0888200179533214,
+      "long_net_bps": -5.911179982046678,
+      "short_gross_bps": 0.011707097933512963,
+      "short_net_bps": -5.988292902066487,
+      "n_long": 44560,
+      "n_short": 44520,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.0888200179533214,
+      "long_net_bps": -5.911179982046678,
+      "short_gross_bps": 0.011707097933512963,
+      "short_net_bps": -5.988292902066487,
+      "n_long": 44560,
+      "n_short": 44520,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.08762515197570432,
+    "is_t": 6.283844480057111,
+    "oos_mean_ic": 0.03903029041692864,
+    "oos_t": 6.335095759336971,
+    "retention": 0.44542336916859787,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.9963695652173912,
+      "long_net_bps": -4.003630434782609,
+      "short_gross_bps": 4.83945652173913,
+      "short_net_bps": -1.1605434782608697,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.12953298622850326,
+      "long_net_bps": -5.8704670137714965,
+      "short_gross_bps": -0.023846830588766067,
+      "short_net_bps": -6.0238468305887665,
+      "n_long": 44367,
+      "n_short": 44330,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.12953298622850326,
+      "long_net_bps": -5.8704670137714965,
+      "short_gross_bps": -0.023846830588766067,
+      "short_net_bps": -6.0238468305887665,
+      "n_long": 44367,
+      "n_short": 44330,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.0513895547838925,
+    "is_t": 4.231513830241812,
+    "oos_mean_ic": 0.015399027017041652,
+    "oos_t": 2.597110442468306,
+    "retention": 0.2996528590644321,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.1656136363636365,
+      "long_net_bps": -4.834386363636364,
+      "short_gross_bps": 6.211863636363636,
+      "short_net_bps": 0.2118636363636357,
+      "n_long": 440,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.4444879757179547,
+      "long_net_bps": -5.555512024282045,
+      "short_gross_bps": -0.3278578108196565,
+      "short_net_bps": -6.327857810819657,
+      "n_long": 42830,
+      "n_short": 42774,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.4444879757179547,
+      "long_net_bps": -5.555512024282045,
+      "short_gross_bps": -0.3278578108196565,
+      "short_net_bps": -6.327857810819657,
+      "n_long": 42830,
+      "n_short": 42774,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.033466510908218,
+    "is_t": 3.539513881085019,
+    "oos_mean_ic": 0.010658288600100074,
+    "oos_t": 1.4325050489533822,
+    "retention": 0.31847624119916357,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.9330500000000002,
+      "long_net_bps": -4.06695,
+      "short_gross_bps": 9.486849999999999,
+      "short_net_bps": 3.4868499999999987,
+      "n_long": 400,
+      "n_short": 400,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.9221597739532499,
+      "long_net_bps": -5.07784022604675,
+      "short_gross_bps": -0.8199948555701323,
+      "short_net_bps": -6.819994855570132,
+      "n_long": 38930,
+      "n_short": 38877,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.9221597739532499,
+      "long_net_bps": -5.07784022604675,
+      "short_gross_bps": -0.8199948555701323,
+      "short_net_bps": -6.819994855570132,
+      "n_long": 38930,
+      "n_short": 38877,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "range_pos_vel_x_oir_x_touchzvel_triple_15s",
+  "family": "R12D",
+  "mechanism": "Book-regime and display-migration double-confirmed envelope travel: the 15s range-position velocity emitted only when BOTH z_300(oir) and the touch-concentration 15s z-velocity point the same way as the travel, weighted by both magnitudes. This is the display-leg swap of the admitted oir forms: the second confirming leg is not the raw flow of the admitted triple but the executable queue migration itself -- travel confirmed simultaneously by sustained quoting intent and by active size migration at the tradeable level is the highest-commitment continuation cell on the range anchor. The joined set (anchor velocity, oir regime, touch z-velocity) is not covered by any admitted anchor gate. Single-legged or conflicted rows are exactly zero; the value carries the travel direction. Predicted positive RankIC at 15-300s.",
+  "max_abs_corr_vs_panel": 0.19,
+  "panel_corr_factor": "oir",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.09041417541190333,
+    "is_t": 4.188997481634307,
+    "oos_mean_ic": 0.1134320856524822,
+    "oos_t": 13.258025148432111,
+    "retention": 1.2545829803315165,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.786702127659575,
+      "long_net_bps": -3.213297872340425,
+      "short_gross_bps": 3.7264893617021273,
+      "short_net_bps": -2.2735106382978727,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.30539891140872305,
+      "long_net_bps": -5.694601088591277,
+      "short_gross_bps": 0.07493594150365601,
+      "short_net_bps": -5.925064058496344,
+      "n_long": 27926,
+      "n_short": 32002,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.19255472982047725,
+      "long_net_bps": -5.807445270179523,
+      "short_gross_bps": 0.08893139723071392,
+      "short_net_bps": -5.911068602769286,
+      "n_long": 44674,
+      "n_short": 44488,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.07209887118086997,
+    "is_t": 3.246875030446169,
+    "oos_mean_ic": 0.08986293757221792,
+    "oos_t": 11.609807482251066,
+    "retention": 1.246384806036482,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.3362340425531904,
+      "long_net_bps": -2.6637659574468096,
+      "short_gross_bps": 2.886744680851064,
+      "short_net_bps": -3.113255319148936,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.39939451582800944,
+      "long_net_bps": -5.60060548417199,
+      "short_gross_bps": 0.00420505433250865,
+      "short_net_bps": -5.995794945667491,
+      "n_long": 27862,
+      "n_short": 31933,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.2329997307847624,
+      "long_net_bps": -5.767000269215238,
+      "short_gross_bps": 0.08945350513606055,
+      "short_net_bps": -5.910546494863939,
+      "n_long": 44574,
+      "n_short": 44392,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": 0.05382974008307718,
+    "is_t": 3.178155212167638,
+    "oos_mean_ic": 0.05928070446960783,
+    "oos_t": 5.92960221776116,
+    "retention": 1.1012630634685956,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 4.3905957446808515,
+      "long_net_bps": -1.6094042553191485,
+      "short_gross_bps": 2.086276595744681,
+      "short_net_bps": -3.913723404255319,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 0.5776070347412425,
+      "long_net_bps": -5.422392965258758,
+      "short_gross_bps": -0.2264563412179164,
+      "short_net_bps": -6.226456341217917,
+      "n_long": 27748,
+      "n_short": 31792,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.3035180804325785,
+      "long_net_bps": -5.696481919567422,
+      "short_gross_bps": 0.012505430355688275,
+      "short_net_bps": -5.987494569644312,
+      "n_long": 44385,
+      "n_short": 44196,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.022894672374703353,
+    "is_t": 3.690145707113448,
+    "oos_mean_ic": 0.016873536790280134,
+    "oos_t": 1.8655638883744723,
+    "retention": 0.737007130485254,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 2.516711111111112,
+      "long_net_bps": -3.483288888888888,
+      "short_gross_bps": -1.495911111111111,
+      "short_net_bps": -7.495911111111111,
+      "n_long": 450,
+      "n_short": 450,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.6595838314405258,
+      "long_net_bps": -4.340416168559474,
+      "short_gross_bps": -1.4265477172201817,
+      "short_net_bps": -7.426547717220181,
+      "n_long": 26768,
+      "n_short": 26678,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.6741731492512906,
+      "long_net_bps": -5.32582685074871,
+      "short_gross_bps": -0.4667086499671638,
+      "short_net_bps": -6.466708649967164,
+      "n_long": 42807,
+      "n_short": 42636,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.012920710073065573,
+    "is_t": 3.136244373006332,
+    "oos_mean_ic": 0.008920779835871816,
+    "oos_t": 1.3640533254214646,
+    "retention": 0.6904248903833865,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.7985121951219524,
+      "long_net_bps": -6.798512195121952,
+      "short_gross_bps": 1.0018780487804881,
+      "short_net_bps": -4.998121951219511,
+      "n_long": 410,
+      "n_short": 410,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 4.356314060446781,
+      "long_net_bps": -1.6436859395532188,
+      "short_gross_bps": -3.9973915550978383,
+      "short_net_bps": -9.997391555097838,
+      "n_long": 24352,
+      "n_short": 24275,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.9106721328329825,
+      "long_net_bps": -5.089327867167017,
+      "short_gross_bps": -0.6189360934237333,
+      "short_net_bps": -6.618936093423733,
+      "n_long": 38906,
+      "n_short": 38791,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "dev_open_vel_x_wdiz_agree_15s",
+  "family": "R12D",
+  "mechanism": "Whole-book-confirmed open-anchor stretch: the 30s velocity of the deviation from the opening consensus (bps) emitted only when the trailing-300s 5-level depth-imbalance regime z_300(wdi) leans the same way, weighted by the regime extremity. The admitted dev-open cells use the top-of-book oir lens; wdi widens the confirming book to all five visible levels, testing whether deep-book imbalance carries confirmation of the stretch that the touch alone does not. A stretch from the open still widening while the entire visible book stacks the same way is demand stacked behind the move (continuation); conflict rows are exactly zero. Honest risk: wdi is a known 0.86-0.90 oir surrogate, so a dedup kill against the admitted oir cell is the likely failure mode -- the stated falsifier. Predicted positive RankIC at 15-300s.",
+  "max_abs_corr_vs_panel": 0.343,
+  "panel_corr_factor": "ofi_60s",
+  "best_horizon_s": "15",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.11080857740720844,
+    "is_t": 4.3937427478185205,
+    "oos_mean_ic": 0.15328993056121698,
+    "oos_t": 11.835872692146875,
+    "retention": 1.3833760359353282,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 4.098404255319149,
+      "long_net_bps": -1.9015957446808507,
+      "short_gross_bps": 3.8778936170212766,
+      "short_net_bps": -2.1221063829787234,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.120144927536232,
+      "long_net_bps": -2.879855072463768,
+      "short_gross_bps": 3.0625021312872973,
+      "short_net_bps": -2.9374978687127027,
+      "n_long": 2346,
+      "n_short": 2346,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.3538234238545277,
+      "long_net_bps": -4.646176576145472,
+      "short_gross_bps": 0.6146778179053412,
+      "short_net_bps": -5.385322182094659,
+      "n_long": 8359,
+      "n_short": 15783,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.09481515383874897,
+    "is_t": 3.852841399133062,
+    "oos_mean_ic": 0.11619856221978919,
+    "oos_t": 8.755347227732786,
+    "retention": 1.2255273288635562,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 5.199723404255319,
+      "long_net_bps": -0.8002765957446814,
+      "short_gross_bps": 3.7469574468085103,
+      "short_net_bps": -2.2530425531914897,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.6791584792823584,
+      "long_net_bps": -2.3208415207176416,
+      "short_gross_bps": 3.177496796240922,
+      "short_net_bps": -2.822503203759078,
+      "n_long": 2341,
+      "n_short": 2341,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.5603381294964032,
+      "long_net_bps": -4.439661870503597,
+      "short_gross_bps": 0.6183939798056773,
+      "short_net_bps": -5.381606020194322,
+      "n_long": 8340,
+      "n_short": 15747,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": true,
+    "is_mean_ic": 0.07547141327144263,
+    "is_t": 3.254408871231007,
+    "oos_mean_ic": 0.0761880597988969,
+    "oos_t": 4.821418286617641,
+    "retention": 1.0094956023266286,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 5.862212765957446,
+      "long_net_bps": -0.13778723404255366,
+      "short_gross_bps": 2.8522553191489366,
+      "short_net_bps": -3.1477446808510634,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.4915143715143717,
+      "long_net_bps": -2.5084856284856283,
+      "short_gross_bps": 2.9278421278421276,
+      "short_net_bps": -3.0721578721578724,
+      "n_long": 2331,
+      "n_short": 2331,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.3374018308841245,
+      "long_net_bps": -4.662598169115876,
+      "short_gross_bps": 0.398761564473936,
+      "short_net_bps": -5.601238435526064,
+      "n_long": 8302,
+      "n_short": 15673,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": true,
+    "is_mean_ic": 0.036120390297386375,
+    "is_t": 6.51236910824154,
+    "oos_mean_ic": 0.0316718365668372,
+    "oos_t": 2.5020095803948936,
+    "retention": 0.8768409285192283,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 5.674061810154524,
+      "long_net_bps": -0.32593818984547607,
+      "short_gross_bps": 0.24918322295805773,
+      "short_net_bps": -5.750816777041942,
+      "n_long": 453,
+      "n_short": 453,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 4.43220346512661,
+      "long_net_bps": -1.5677965348733904,
+      "short_gross_bps": 1.3211594846734782,
+      "short_net_bps": -4.678840515326522,
+      "n_long": 2251,
+      "n_short": 2251,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.7015080454035172,
+      "long_net_bps": -5.298491954596483,
+      "short_gross_bps": -1.2872275599411407,
+      "short_net_bps": -7.28722755994114,
+      "n_long": 8017,
+      "n_short": 11553,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.017082448893880362,
+    "is_t": 3.8095112443244643,
+    "oos_mean_ic": 0.008063230092976326,
+    "oos_t": 0.5302296162529159,
+    "retention": 0.4720183940292605,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 3.5538014527845054,
+      "long_net_bps": -2.4461985472154946,
+      "short_gross_bps": -1.4750363196125906,
+      "short_net_bps": -7.475036319612591,
+      "n_long": 413,
+      "n_short": 413,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 4.786596782057533,
+      "long_net_bps": -1.2134032179424672,
+      "short_gross_bps": -0.713817649926865,
+      "short_net_bps": -6.713817649926865,
+      "n_long": 2051,
+      "n_short": 2051,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 5.877686111789115,
+      "long_net_bps": -0.1223138882108854,
+      "short_gross_bps": -6.3329683490162525,
+      "short_net_bps": -12.332968349016252,
+      "n_long": 4097,
+      "n_short": 10521,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "oir_ofi_agree_dur_w_ofi15_abs",
+  "family": "R12D",
+  "mechanism": "Flow-conviction-scaled dual-flow continuation: the admitted oir_ofi_agree_dur -- trailing-300s share of rows where the resting oir z-sign and the live ofi_15s z-sign agree, signed by the flow -- multiplied by |z_300(ofi_15s)|; algebraically the agreement share times the signed z_300 of flow. The continuation claim is the parent's (demand stacked on both the posted book and the live stream), scaled by the live stream's extremity: agreement during an extreme flow regime is trend-with-fuel, agreement during tepid flow is chop. This keeps the frequency share and scales rows (champion w_oir_abs recipe), explicitly NOT the round-11-dead oir_ofi_agree_ext_dur frequency-to-extremity reweighting of the aggregate pair share. Predicted positive RankIC at 15-900s; clone risk against the parent is the stated falsifier. Warm-up null, never zero-filled.",
+  "max_abs_corr_vs_panel": 0.348,
+  "panel_corr_factor": "ofi_60s",
+  "best_horizon_s": "30",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.16207834408687535,
+    "is_t": 15.66711438360693,
+    "oos_mean_ic": 0.10149754789518631,
+    "oos_t": 8.426395209979487,
+    "retention": 0.6262252274787726,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.4796956521739129,
+      "long_net_bps": -4.520304347826087,
+      "short_gross_bps": 1.1999782608695653,
+      "short_net_bps": -4.800021739130434,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.5939459930313589,
+      "long_net_bps": -4.406054006968641,
+      "short_gross_bps": 1.1108885017421601,
+      "short_net_bps": -4.88911149825784,
+      "n_long": 2296,
+      "n_short": 2296,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.4278616626663756,
+      "long_net_bps": -4.572138337333625,
+      "short_gross_bps": 0.9663037311804497,
+      "short_net_bps": -5.033696268819551,
+      "n_long": 4583,
+      "n_short": 4583,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.14700056265257846,
+    "is_t": 14.400279526525747,
+    "oos_mean_ic": 0.09284649261031179,
+    "oos_t": 8.718150829563404,
+    "retention": 0.6316063757507204,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.2560869565217392,
+      "long_net_bps": -4.743913043478261,
+      "short_gross_bps": 0.9186739130434782,
+      "short_net_bps": -5.081326086956522,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.0355312636641885,
+      "long_net_bps": -3.9644687363358115,
+      "short_gross_bps": 1.260935723655444,
+      "short_net_bps": -4.739064276344556,
+      "n_long": 2287,
+      "n_short": 2287,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.8100459217144105,
+      "long_net_bps": -4.18995407828559,
+      "short_gross_bps": 1.1379532035862674,
+      "short_net_bps": -4.862046796413733,
+      "n_long": 4573,
+      "n_short": 4573,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.12685513661327646,
+    "is_t": 20.937816514963583,
+    "oos_mean_ic": 0.054996317081570725,
+    "oos_t": 4.658281316849061,
+    "retention": 0.43353638291549396,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.9987826086956528,
+      "long_net_bps": -4.001217391304348,
+      "short_gross_bps": -0.8977391304347825,
+      "short_net_bps": -6.897739130434783,
+      "n_long": 460,
+      "n_short": 460,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 2.8457224418093987,
+      "long_net_bps": -3.1542775581906013,
+      "short_gross_bps": 0.5071936758893281,
+      "short_net_bps": -5.492806324110672,
+      "n_long": 2277,
+      "n_short": 2277,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.297067867340215,
+      "long_net_bps": -3.702932132659785,
+      "short_gross_bps": 0.7125345925763232,
+      "short_net_bps": -5.287465407423677,
+      "n_long": 4553,
+      "n_short": 4553,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.07033375476475741,
+    "is_t": 13.616204422282411,
+    "oos_mean_ic": 0.02808723038268852,
+    "oos_t": 2.920316498079261,
+    "retention": 0.39934211498633615,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.3745909090909098,
+      "long_net_bps": -6.37459090909091,
+      "short_gross_bps": -1.9293181818181822,
+      "short_net_bps": -7.929318181818182,
+      "n_long": 440,
+      "n_short": 440,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.566481565771507,
+      "long_net_bps": -4.433518434228493,
+      "short_gross_bps": 1.2333181611288122,
+      "short_net_bps": -4.766681838871188,
+      "n_long": 2197,
+      "n_short": 2197,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.5945845663555662,
+      "long_net_bps": -4.405415433644434,
+      "short_gross_bps": 1.3522012292283183,
+      "short_net_bps": -4.647798770771682,
+      "n_long": 4393,
+      "n_short": 4393,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.04416416252096857,
+    "is_t": 8.151308993865978,
+    "oos_mean_ic": 0.011802151641430152,
+    "oos_t": 1.5875090218466381,
+    "retention": 0.2672336792490211,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": -0.0992999999999997,
+      "long_net_bps": -6.0992999999999995,
+      "short_gross_bps": -3.3872750000000003,
+      "short_net_bps": -9.387275,
+      "n_long": 400,
+      "n_short": 400,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.648312468703055,
+      "long_net_bps": -2.351687531296945,
+      "short_gross_bps": 0.8596244366549824,
+      "short_net_bps": -5.140375563345017,
+      "n_long": 1997,
+      "n_short": 1997,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.7013122965189087,
+      "long_net_bps": -3.2986877034810913,
+      "short_gross_bps": 0.9549311294765845,
+      "short_net_bps": -5.045068870523416,
+      "n_long": 3993,
+      "n_short": 3993,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "dev_open_zaccel_x_ofi15z_agree_15s",
+  "family": "R12D",
+  "mechanism": "Flow-regime-confirmed curvature of the open-anchor stretch: the 15s z-acceleration of z_300(deviation-from-open bps), emitted only when the trailing-300s book-delta flow regime z_300(ofi_15s) leans the same way as the curvature, weighted by the regime extremity. The library holds the oir-gated parent (dev_open_zaccel_x_oir_agree_15s) and the oir+ofi double-flow triple; the single ofi leg completes the conditioner ladder, testing whether aggressor-flow conviction alone confirms the steepening stretch. Positive curvature of the open stretch with sustained bid-side book-delta flow is information still overcoming the opening anchor's pull (continuation); fade-signature rows are exactly zero for the divergence cell. The value carries the curvature sign; predicted positive RankIC at 15-300s.",
+  "max_abs_corr_vs_panel": 0.215,
+  "panel_corr_factor": "ofi_60s",
+  "best_horizon_s": "30",
+  "horizons": {
+   "15": {
+    "passed": true,
+    "is_mean_ic": 0.062338500080040944,
+    "is_t": 6.036018746259359,
+    "oos_mean_ic": 0.039517921763427034,
+    "oos_t": 4.29996922914865,
+    "retention": 0.633924809109733,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.7538723404255319,
+      "long_net_bps": -5.246127659574468,
+      "short_gross_bps": 0.3316808510638298,
+      "short_net_bps": -5.66831914893617,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.031490815890645,
+      "long_net_bps": -4.9685091841093545,
+      "short_gross_bps": 0.5650192225544639,
+      "short_net_bps": -5.434980777445536,
+      "n_long": 2341,
+      "n_short": 2341,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 0.6151614282659824,
+      "long_net_bps": -5.384838571734018,
+      "short_gross_bps": 0.7262839426983108,
+      "short_net_bps": -5.273716057301689,
+      "n_long": 4677,
+      "n_short": 4677,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "30": {
+    "passed": true,
+    "is_mean_ic": 0.05513648603951869,
+    "is_t": 4.314767616479831,
+    "oos_mean_ic": 0.04665140078019313,
+    "oos_t": 4.981455448435475,
+    "retention": 0.846107616411319,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 0.8135106382978724,
+      "long_net_bps": -5.186489361702128,
+      "short_gross_bps": 0.42640425531914905,
+      "short_net_bps": -5.573595744680851,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.5592294520547947,
+      "long_net_bps": -4.440770547945205,
+      "short_gross_bps": 0.8298416095890412,
+      "short_net_bps": -5.1701583904109585,
+      "n_long": 2336,
+      "n_short": 2336,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.055549603599743,
+      "long_net_bps": -4.944450396400257,
+      "short_gross_bps": 1.0263509749303619,
+      "short_net_bps": -4.973649025069638,
+      "n_long": 4667,
+      "n_short": 4667,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "60": {
+    "passed": false,
+    "is_mean_ic": 0.04352096354726516,
+    "is_t": 4.156960815477787,
+    "oos_mean_ic": 0.027952115307634716,
+    "oos_t": 2.8745579857713386,
+    "retention": 0.6422678412732711,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.0747872340425533,
+      "long_net_bps": -4.925212765957447,
+      "short_gross_bps": -0.5403404255319152,
+      "short_net_bps": -6.540340425531915,
+      "n_long": 470,
+      "n_short": 470,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 1.8591014617368873,
+      "long_net_bps": -4.140898538263112,
+      "short_gross_bps": 0.16440240756663793,
+      "short_net_bps": -5.835597592433362,
+      "n_long": 2326,
+      "n_short": 2326,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.2766365397030341,
+      "long_net_bps": -4.723363460296966,
+      "short_gross_bps": 0.5890983430170001,
+      "short_net_bps": -5.4109016569829995,
+      "n_long": 4647,
+      "n_short": 4647,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "300": {
+    "passed": false,
+    "is_mean_ic": 0.018269371668961004,
+    "is_t": 3.6202792481797963,
+    "oos_mean_ic": 0.00822813933089888,
+    "oos_t": 1.0360418022995335,
+    "retention": 0.4503788898705361,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 1.7152444444444446,
+      "long_net_bps": -4.284755555555556,
+      "short_gross_bps": -0.9666000000000007,
+      "short_net_bps": -6.966600000000001,
+      "n_long": 450,
+      "n_short": 450,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.125302760463045,
+      "long_net_bps": -2.874697239536955,
+      "short_gross_bps": -0.8127738201246666,
+      "short_net_bps": -6.812773820124667,
+      "n_long": 2246,
+      "n_short": 2246,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 2.0198997102741254,
+      "long_net_bps": -3.9801002897258746,
+      "short_gross_bps": 0.03514151994651228,
+      "short_net_bps": -5.964858480053488,
+      "n_long": 4487,
+      "n_short": 4487,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   },
+   "900": {
+    "passed": false,
+    "is_mean_ic": 0.006574185959901639,
+    "is_t": 1.5446958415498409,
+    "oos_mean_ic": 0.0011555750584101839,
+    "oos_t": 0.22404369830288892,
+    "retention": 0.1757746229660156,
+    "head_stats": [
+     {
+      "tau": 0.01,
+      "long_gross_bps": 5.67390243902439,
+      "long_net_bps": -0.3260975609756098,
+      "short_gross_bps": -4.570268292682927,
+      "short_net_bps": -10.570268292682927,
+      "n_long": 410,
+      "n_short": 410,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.05,
+      "long_gross_bps": 3.40035679374389,
+      "long_net_bps": -2.59964320625611,
+      "short_gross_bps": -0.8746187683284472,
+      "short_net_bps": -6.874618768328447,
+      "n_long": 2046,
+      "n_short": 2046,
+      "n_days_long": 10,
+      "n_days_short": 10
+     },
+     {
+      "tau": 0.1,
+      "long_gross_bps": 1.5528235869831168,
+      "long_net_bps": -4.447176413016884,
+      "short_gross_bps": 0.0841448495228771,
+      "short_net_bps": -5.915855150477123,
+      "n_long": 4087,
+      "n_short": 4087,
+      "n_days_long": 10,
+      "n_days_short": 10
+     }
+    ]
+   }
+  }
+ }
+]

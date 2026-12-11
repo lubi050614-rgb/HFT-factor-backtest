@@ -1,0 +1,565 @@
+{
+  "round": "iter003_round13",
+  "generated_at": "2026-08-10T22:02:42",
+  "summary": {
+    "screen_pass": 53,
+    "screen_fail": 3,
+    "dedup_killed": 51,
+    "admitted_new": 34,
+    "library_total": 331
+  },
+  "family_table": {
+    "R13A": {
+      "submitted": 14,
+      "pass": 14,
+      "admitted": 11
+    },
+    "R13B": {
+      "submitted": 14,
+      "pass": 13,
+      "admitted": 8
+    },
+    "R13C": {
+      "submitted": 14,
+      "pass": 14,
+      "admitted": 7
+    },
+    "R13D": {
+      "submitted": 14,
+      "pass": 12,
+      "admitted": 8
+    }
+  },
+  "admitted_top": [
+    {
+      "name": "fbi_lead_term_structure_x_oir_x_ofi_x_rangeposvel_quad",
+      "family": "R13A",
+      "best_horizon_s": "15",
+      "oos_t": 28.818377041481448,
+      "oos_mean_ic": 0.11701171551274892,
+      "n_passed": 3,
+      "mechanism": "Envelope-confirmed propagation speed: the admitted term-structure quad base (lead30 minus lead15, gated on oir and ofi_15s sharing the slope sign) with the touch-concentration leg REPLACED by the z-scored 15s velocity of the day-range position. The slope says the reserve edge is gathering steam as it propagates; the anchor leg says price is simultaneously travelling through the day's anchored envelope in the same direction. Together they mark the full chain: deep information building, AND its price expression already clearing anchor zones -- the case where propagation has reached the traded print, not just the book. Range-position velocity is near-orthogonal to the book cluster, so coverage should shift rather than nest inside the admitted touchconc quad. Predicted positive RankIC at 15-300s in the slope direction; conflict rows zero."
+    },
+    {
+      "name": "five_one_odd_consensus_dur",
+      "family": "R13C",
+      "best_horizon_s": "15",
+      "oos_t": 28.00666425072157,
+      "oos_mean_ic": 0.14740517975383835,
+      "n_passed": 2,
+      "mechanism": "Five-layer supermajority consensus: the trailing-300s share of rows where EXACTLY ONE of FIVE layer signs -- resting oir, live ofi_15s, executable touch-concentration z-velocity, iopv_velocity z and the 5-level depth imbalance wdi z -- dissents from the other four, signed by the four-layer consensus direction. Round 12's champion used four layers; this extends the clean-single-dissent aggregate to the full available layer set, spanning resting, live, executable, cross-market-arbitrage and DEEP-book views at once. A 4-vs-1 supermajority across every independent lens the panel offers is the market's most committed unambiguous state, and the lone dissenter is the queue with nowhere left to hide, so continuation follows the consensus: POSITIVE RankIC. The rarer state is expected to be sparser but cleaner than the four-layer parent. Warm-up null, never zero-filled."
+    },
+    {
+      "name": "touchconc_ofi_dual_zext_persist_dur",
+      "family": "R13D",
+      "best_horizon_s": "15",
+      "oos_t": 26.741895320335512,
+      "oos_mean_ic": 0.14350736526359353,
+      "n_passed": 2,
+      "mechanism": "Dual-extreme persistence is structure squared: the trailing-300s share of rows where BOTH the executable display (|z_300(touch-concentration)| >= 1.5) and the live aggressor stream (|z_300(ofi_15s)| >= 1.5) are stretched beyond the structural threshold AT ONCE with matching signs, signed by the shared direction. The admitted touchconc_zext_persist_dur proved single-layer extremity persistence is re-posted commitment, not spoofing; this combined-gate substrate intersects it with an independent layer: when the executable pile AND the flow feeding it are BOTH far out on the same tail for minutes, display and arrival jointly certify the one-sidedness -- the highest-certainty continuation regime, and rarer than either single-layer persist. Predicted positive RankIC at 15-900s; warm-up null, never zero-filled."
+    },
+    {
+      "name": "quad_one_odd_consensus_dur_w_consensus_mean_abs",
+      "family": "R13D",
+      "best_horizon_s": "15",
+      "oos_t": 26.137183357256145,
+      "oos_mean_ic": 0.12491867791922187,
+      "n_passed": 2,
+      "mechanism": "Conviction-scaled four-layer single-dissent consensus: the admitted quad_one_odd_consensus_dur (15s +0.1147, t 23.7, panel rho only 0.27 -- the most independent duration in the library cluster) -- trailing-300s share of rows where EXACTLY ONE of oir, ofi_15s, touch-conc z-velocity and iopv_velocity z dissents, signed by the three-layer consensus -- multiplied by the MEAN |z_300| of the three AGREEING layers. The parent asks how long the market spent in a clean one-against-three state; the weighting asks whether a consensus STRETCHED across all three agreeing layers -- resting, live and executable/arbitrage queues all far out on the same tail -- is the version the lone dissenter must concede hardest and fastest. New weighting functional (mean of agreeing magnitudes, dual of the admitted w_agree_max_abs recipe). Predicted positive RankIC like the parent at 15-900s; warm-up null."
+    },
+    {
+      "name": "oir_fbi_zvel_agree_meanrun_300s",
+      "family": "R13D",
+      "best_horizon_s": "30",
+      "oos_t": 25.956900878565065,
+      "oos_mean_ic": 0.08463070209160724,
+      "n_passed": 3,
+      "mechanism": "Episode quality of two-layer book coherence: the MEAN length of touch/deep velocity-agreement episodes inside the trailing 300s -- agree-row count divided by episode-start count, signed by the touch velocity. The admitted oir_fbi_zvel_agree_dur counts the raw share of rows where the oir z-velocity and the full-book z-velocity point the same way; a 60% share made of many two-row flickers is chop, while a 60% share made of episodes averaging 40 rows each is a persistent commitment of the whole book to one direction. Mean run length separates these regimes -- a new duration substrate (runs-per-window normalization) on an admitted gate. Predicted positive RankIC at 15-900s like the parent; warm-up null, never zero-filled."
+    },
+    {
+      "name": "fbi_lead_accel_x_oir_x_ofi_x_touchconc_quad_w_spreadz_abs",
+      "family": "R13A",
+      "best_horizon_s": "30",
+      "oos_t": 25.33104760903239,
+      "oos_mean_ic": 0.09376560102711835,
+      "n_passed": 3,
+      "mechanism": "Liquidity-state conviction on the acceleration quad: the admitted accel quad (15s acceleration of the deep-lead gap ratified by oir, ofi_15s and touch-concentration -- the R12 round t-champion at 42.0) multiplied once more by |z_300(quoted_spread_ticks)|. Four-layer agreement formed under UNUSUAL spread states carries extra information: a widened quote marks stressed, adverse-selection-prone quoting where committed one-sided agreement is expensive to maintain, an unusually tight quote marks competitive urgency -- both are non-routine liquidity backdrops, while constant-spread windows map to neutral zero and the signal concentrates in rare-spread episodes. Spread-z was the only live interaction dimension through R3/R4; this tests it as a continuous conviction weight at quad level rather than as a gate. Predicted positive RankIC at 15-60s in the acceleration direction; sparsity under the new |mean IC| >= 0.03 floor is the main death channel."
+    },
+    {
+      "name": "fbi_lead_x_oir_x_ofi_x_rangeposvel_quad",
+      "family": "R13A",
+      "best_horizon_s": "15",
+      "oos_t": 24.223506555737735,
+      "oos_mean_ic": 0.10246373095646089,
+      "n_passed": 2,
+      "mechanism": "Anchor-confirmed reserve lead: the champion-triple base (15s deep-lead gap gated on oir regime and ofi_15s flow, weighted by both magnitudes) with a fourth leg from the day-anchor family -- the z-scored 15s velocity of mid's position inside the intraday high-low envelope must share the lead sign, with its magnitude entering the weight. The range-position anchor family has been independent of the book-imbalance cluster since R1/R2; when reserves lead, regime and flow agree AND price is actively travelling through the anchored day range in the same direction, the move is a confirmed envelope breakout rather than mid-range churn -- stop-zone clearance with queued fuel behind it. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exactly zero."
+    },
+    {
+      "name": "fbi_lead_term_accel_hybrid_x_oir_x_ofi_x_touchconc_quad",
+      "family": "R13A",
+      "best_horizon_s": "15",
+      "oos_t": 23.262622612854464,
+      "oos_mean_ic": 0.12080997512096943,
+      "n_passed": 2,
+      "mechanism": "Kinematic hybrid base quad: the admitted term-structure slope (lead30 minus lead15: is the reserve edge gathering steam or burning out as it propagates?) SUMMED with the admitted building acceleration (15s acceleration of the lead: is the edge compounding right now?) into a single base, gated on oir, ofi_15s and touch-concentration sharing the hybrid sign, weighted by all three magnitudes. The two kinematic readings are different derivatives of the lag surface -- slope across lags versus curvature across time -- so their sum double-counts programs that are BOTH steepening toward the present and accelerating now, while mixed readings partially cancel toward zero. Both parents were R12 admissions (t 25.7 / t 42.0); the hybrid tests whether their intersection is stronger than either margin, or dedup-dead against both. Predicted positive RankIC at 15-60s in the hybrid direction."
+    }
+  ],
+  "dedup_killed": [
+    {
+      "name": "fbi_lead_x_oir_x_ofi_x_touchconc_zaccel_quad_w_agree_strength",
+      "against": "fbi_lead_x_oir_x_ofi_x_touchconc_zaccel_quad",
+      "rho": 0.9999971109001607,
+      "kill_oos_t": 21.02,
+      "kill_n_h": 2,
+      "killed_reason": "rho>=0.999 near-identical series; library precedence unless >20% stronger; kill |OOS t|=21.02 (2h)"
+    },
+    {
+      "name": "fbi_lead30_x_oir_x_ofi_x_touchconc_quad_w_touchzvel_abs",
+      "against": "fbi_lead30_x_oir_x_ofi_x_touchconc_quad_w_oir_abs",
+      "rho": 0.9995881620207591,
+      "kill_oos_t": 31.43,
+      "kill_n_h": 1,
+      "killed_reason": "rho>=0.999 near-identical series; library precedence unless >20% stronger; kill |OOS t|=31.43 (1h)"
+    },
+    {
+      "name": "fbi_lead_term_structure_x_oir_x_ofi_x_touchconc_quad_w_fbi_abs",
+      "against": "fbi_lead_term_structure_x_oir_x_ofi_x_touchconc_quad",
+      "rho": 0.9995451572409314,
+      "kill_oos_t": 25.56,
+      "kill_n_h": 2,
+      "killed_reason": "rho>=0.999 near-identical series; library precedence unless >20% stronger; kill |OOS t|=25.56 (2h)"
+    },
+    {
+      "name": "quad_one_odd_consensus_dur_w_mean_abs",
+      "against": "quad_one_odd_consensus_dur_w_consensus_mean_abs",
+      "rho": 0.9994027766158575,
+      "kill_oos_t": 26.13,
+      "kill_n_h": 2,
+      "killed_reason": "rho>=0.999 near-identical series; library precedence unless >20% stronger; kill |OOS t|=26.13 (2h)"
+    },
+    {
+      "name": "touch_conc_zext_x_oir_agree",
+      "against": "touchconc_zext_persist_dur_w_ext_depth",
+      "rho": 0.9983390044396154,
+      "kill_oos_t": 15.49,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=15.49 (3h)"
+    },
+    {
+      "name": "touchconc_zext_persist_dur_w_ext_depth",
+      "against": "touchconc_zext_spell_dur",
+      "rho": 0.9983177043468027,
+      "kill_oos_t": 16.16,
+      "kill_n_h": 1,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=16.16 (1h)"
+    },
+    {
+      "name": "quad_one_odd_consensus_dur_w_tri_max_abs",
+      "against": "quad_one_odd_consensus_dur_w_mean_abs",
+      "rho": 0.9976756926289329,
+      "kill_oos_t": 25.68,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=25.68 (2h)"
+    },
+    {
+      "name": "touch_conc_zext_x_oir_agree",
+      "against": "touchconc_zext_spell_dur",
+      "rho": 0.9972837247947941,
+      "kill_oos_t": 15.49,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=15.49 (3h)"
+    },
+    {
+      "name": "quad_one_odd_consensus_dur_w_tri_max_abs",
+      "against": "quad_one_odd_consensus_dur_w_consensus_mean_abs",
+      "rho": 0.9969044848281704,
+      "kill_oos_t": 25.68,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=25.68 (2h)"
+    },
+    {
+      "name": "touchconc_zext_persist_dur",
+      "against": "touchconc_zext_wdi_agree_dur",
+      "rho": 0.9925841160716005,
+      "kill_oos_t": 18.62,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=18.62 (2h)"
+    },
+    {
+      "name": "range_pos_vel_x_agree_dur_x_oir_abs_15s",
+      "against": "range_pos_vel_x_oir_x_touchzvel_triple_15s",
+      "rho": 0.9892333723182479,
+      "kill_oos_t": 13.16,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=13.16 (3h)"
+    },
+    {
+      "name": "touch_conc_zaccel_x_premium_agree",
+      "against": "touch_conc_zaccel_x_premium_vel_agree",
+      "rho": 0.9871446364037131,
+      "kill_oos_t": 6.92,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=6.92 (2h)"
+    },
+    {
+      "name": "quad_one_odd_consensus_dur",
+      "against": "quad_one_odd_consensus_dur_w_tri_max_abs",
+      "rho": 0.9778656438432877,
+      "kill_oos_t": 23.67,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=23.67 (2h)"
+    },
+    {
+      "name": "quad_one_odd_consensus_dur",
+      "against": "quad_one_odd_consensus_dur_w_mean_abs",
+      "rho": 0.9773730860216824,
+      "kill_oos_t": 23.67,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=23.67 (2h)"
+    },
+    {
+      "name": "quad_one_odd_consensus_dur",
+      "against": "quad_one_odd_consensus_dur_w_consensus_mean_abs",
+      "rho": 0.9762377000501733,
+      "kill_oos_t": 23.67,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=23.67 (2h)"
+    },
+    {
+      "name": "triple_odd_ofi_dur",
+      "against": "triple_odd_ofi_xwin_persist_dur",
+      "rho": 0.9753211673500762,
+      "kill_oos_t": 3.89,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=3.89 (3h)"
+    },
+    {
+      "name": "fbi_lead_oir_zvel_diff_15s",
+      "against": "fbi_lead_quad_dur_w_lead_abs",
+      "rho": 0.972671826536528,
+      "kill_oos_t": -18.13,
+      "kill_n_h": 5,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=-18.13 (5h)"
+    },
+    {
+      "name": "triple_odd_ofi_dur",
+      "against": "quad_two_two_flowarb_pair_dur",
+      "rho": 0.9682727886577432,
+      "kill_oos_t": 3.89,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=3.89 (3h)"
+    },
+    {
+      "name": "fbi_lead_term_structure_x_oir_x_ofi_triple",
+      "against": "fbi_lead_term_structure_x_oir_x_ofi_x_touchconc_quad_w_fbi_abs",
+      "rho": 0.966211533710682,
+      "kill_oos_t": 14.82,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=14.82 (2h)"
+    },
+    {
+      "name": "fbi_lead30_x_touchconc_x_ofi_triple",
+      "against": "fbi_lead30_x_oir_x_ofi_x_touchconc_quad_w_touchzvel_abs",
+      "rho": 0.9629005422094872,
+      "kill_oos_t": 13.43,
+      "kill_n_h": 1,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=13.43 (1h)"
+    },
+    {
+      "name": "triple_odd_ofi_dur_w_odd_abs",
+      "against": "oir_ofi_agree_dur_w_ofi15_abs",
+      "rho": 0.95510487385962,
+      "kill_oos_t": 7.85,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=7.85 (2h)"
+    },
+    {
+      "name": "touchconc_zext_persist_dur",
+      "against": "touchconc_zext_ofi_agree_dur",
+      "rho": 0.953937497411354,
+      "kill_oos_t": 18.62,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=18.62 (2h)"
+    },
+    {
+      "name": "touchconc_zext_wdi_agree_dur",
+      "against": "touchconc_zext_ofi_agree_dur",
+      "rho": 0.9486569708113068,
+      "kill_oos_t": 18.85,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=18.85 (2h)"
+    },
+    {
+      "name": "quad_two_two_flowarb_pair_dur",
+      "against": "triple_odd_ofi_xwin_persist_dur",
+      "rho": 0.935785377190997,
+      "kill_oos_t": 5.72,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=5.72 (2h)"
+    },
+    {
+      "name": "touchconc_zaccel_ofi_x_fbi_zvel_joint_dur",
+      "against": "touchconc_zaccel_ofi_agree_dur",
+      "rho": 0.9252464299135815,
+      "kill_oos_t": 15.18,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=15.18 (3h)"
+    },
+    {
+      "name": "touch_conc_zaccel_x_premium_vel_agree",
+      "against": "touch_conc_zaccel_x_premium_conc_agree",
+      "rho": 0.920178957750123,
+      "kill_oos_t": 7.03,
+      "kill_n_h": 1,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=7.03 (1h)"
+    },
+    {
+      "name": "triple_odd_touchconc_xwin_persist_dur",
+      "against": "triple_odd_touchconc_dur",
+      "rho": 0.9128912787358093,
+      "kill_oos_t": 19.96,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=19.96 (3h)"
+    },
+    {
+      "name": "quad_two_two_flowarb_pair_dur",
+      "against": "quad_two_two_ofi_pair_dur",
+      "rho": 0.912787744747181,
+      "kill_oos_t": 5.72,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=5.72 (2h)"
+    },
+    {
+      "name": "triple_odd_ofi_dur",
+      "against": "triple_odd_ofi_dur_w_agree_max_abs",
+      "rho": 0.9109655396631138,
+      "kill_oos_t": 3.89,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=3.89 (3h)"
+    },
+    {
+      "name": "touch_conc_zaccel_x_premium_agree",
+      "against": "touch_conc_zaccel_x_premium_conc_agree",
+      "rho": 0.9091172048298032,
+      "kill_oos_t": 6.92,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=6.92 (2h)"
+    },
+    {
+      "name": "touchconc_ofi_mismatch_dur",
+      "against": "triple_odd_touchconc_xwin_persist_dur",
+      "rho": 0.9045979965893621,
+      "kill_oos_t": 16.58,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=16.58 (4h)"
+    },
+    {
+      "name": "touchconc_zext_prem_vel_agree_dur",
+      "against": "touchconc_zext_ofi_agree_dur",
+      "rho": 0.9044661332959256,
+      "kill_oos_t": 17.9,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=17.90 (2h)"
+    },
+    {
+      "name": "touchconc_zext_persist_dur_600s",
+      "against": "touchconc_zext_persist_dur",
+      "rho": 0.9037298697423242,
+      "kill_oos_t": 15.81,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=15.81 (2h)"
+    },
+    {
+      "name": "touchconc_zext_prem_vel_agree_dur",
+      "against": "touchconc_zext_persist_dur",
+      "rho": 0.9034123001685578,
+      "kill_oos_t": 17.9,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=17.90 (2h)"
+    },
+    {
+      "name": "touchconc_zext_persist_dur_600s",
+      "against": "touchconc_zext_wdi_agree_dur",
+      "rho": 0.900538428654362,
+      "kill_oos_t": 15.81,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=15.81 (2h)"
+    },
+    {
+      "name": "touchconc_zext_prem_vel_agree_dur",
+      "against": "touchconc_zext_wdi_agree_dur",
+      "rho": 0.8957943100834526,
+      "kill_oos_t": 17.9,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=17.90 (2h)"
+    },
+    {
+      "name": "quad_two_two_flowarb_pair_dur",
+      "against": "triple_odd_ofi_dur_w_agree_max_abs",
+      "rho": 0.8937376485618677,
+      "kill_oos_t": 5.72,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=5.72 (2h)"
+    },
+    {
+      "name": "triple_odd_ofi_xwin_persist_dur",
+      "against": "triple_odd_ofi_dur_w_agree_max_abs",
+      "rho": 0.893672053904477,
+      "kill_oos_t": 6.64,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=6.64 (2h)"
+    },
+    {
+      "name": "touch_conc_zaccel_x_premium_conc_agree",
+      "against": "touch_conc_zvel_x_premium_agree",
+      "rho": 0.8906873078379504,
+      "kill_oos_t": 9.02,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=9.02 (2h)"
+    },
+    {
+      "name": "triple_odd_ofi_dur",
+      "against": "quad_two_two_ofi_pair_dur",
+      "rho": 0.8873230632736989,
+      "kill_oos_t": 3.89,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=3.89 (3h)"
+    },
+    {
+      "name": "touchconc_zext_persist_dur_600s",
+      "against": "touchconc_zext_ofi_agree_dur",
+      "rho": 0.8780207902954429,
+      "kill_oos_t": 15.81,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=15.81 (2h)"
+    },
+    {
+      "name": "ofi_15s_z_120s",
+      "against": "triple_odd_ofi_dur_w_odd_abs",
+      "rho": 0.8743313643059137,
+      "kill_oos_t": 5.33,
+      "kill_n_h": 5,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=5.33 (5h)"
+    },
+    {
+      "name": "triple_odd_ofi_dur",
+      "against": "triple_odd_ofi_dur_w_odd_abs",
+      "rho": 0.8729223935595432,
+      "kill_oos_t": 3.89,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=3.89 (3h)"
+    },
+    {
+      "name": "premium_vel_x_ofi15_x_oir_double_agree",
+      "against": "quad_allagree_dur_w_maxz_abs",
+      "rho": 0.872157906908833,
+      "kill_oos_t": 14.01,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=14.01 (2h)"
+    },
+    {
+      "name": "quad_two_two_ofi_pair_dur",
+      "against": "triple_odd_ofi_xwin_persist_dur",
+      "rho": 0.8651109132853365,
+      "kill_oos_t": 5.83,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=5.83 (2h)"
+    },
+    {
+      "name": "triple_odd_ofi_xwin_persist_dur",
+      "against": "triple_odd_ofi_dur_w_odd_abs",
+      "rho": 0.8648284455954043,
+      "kill_oos_t": 6.64,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=6.64 (2h)"
+    },
+    {
+      "name": "triple_odd_ofi_dur_w_odd_abs",
+      "against": "triple_odd_ofi_dur_w_agree_max_abs",
+      "rho": 0.8637526929589351,
+      "kill_oos_t": 7.85,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=7.85 (2h)"
+    },
+    {
+      "name": "touchconc_oir_ofi_agree_maxrun_300s",
+      "against": "touchconc_oir_ofi_agree_dur",
+      "rho": 0.8620576337396467,
+      "kill_oos_t": 21.12,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=21.12 (4h)"
+    },
+    {
+      "name": "quad_two_two_flowarb_pair_dur",
+      "against": "triple_odd_ofi_dur_w_odd_abs",
+      "rho": 0.8613005681252497,
+      "kill_oos_t": 5.72,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=5.72 (2h)"
+    },
+    {
+      "name": "oir_ofi_mismatch_dur",
+      "against": "quad_two_two_flowarb_pair_dur",
+      "rho": 0.857357645225819,
+      "kill_oos_t": 3.68,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=3.68 (3h)"
+    },
+    {
+      "name": "fbi_lead_ts_agree",
+      "against": "fbi_lead_quad_dur_w_lead_abs",
+      "rho": 0.8523827002441299,
+      "kill_oos_t": -18.69,
+      "kill_n_h": 5,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=-18.69 (5h)"
+    }
+  ],
+  "death_modes": {
+    "oos_collapse": 2,
+    "is_dead": 1
+  },
+  "death_by_family": {
+    "R13B/oos_collapse": [
+      "touch_conc_zaccel_x_dev_open_agree"
+    ],
+    "R13D/is_dead": [
+      "range_pos_vel_triple_agree_dur_w_vel_abs"
+    ],
+    "R13D/oos_collapse": [
+      "dev_open_vel_x_wdiz_agree_dur_w_vel_abs"
+    ]
+  },
+  "fail_detail_count": 3,
+  "n_rows_pooled": 314053,
+  "next_round_brief_seed": {
+    "strongest_clusters": [
+      "fbi_lead_term_structure_x_oir_x_ofi_x_rangeposvel_quad",
+      "five_one_odd_consensus_dur",
+      "touchconc_ofi_dual_zext_persist_dur",
+      "quad_one_odd_consensus_dur_w_consensus_mean_abs"
+    ],
+    "dead_dominant_modes": [
+      "oos_collapse",
+      "is_dead"
+    ],
+    "watchlist_subthreshold": [
+      "fbi_lead_x_oir_x_ofi_x_rangeposvel_quad x fbi_lead_x_oir_x_ofi_triple rho=+0.849",
+      "quad_allagree_dur_w_maxz_abs x touch_conc_zvel_x_premium_x_oir rho=+0.839",
+      "dev_open_vel_x_zext_dur_x_wdi_abs_15s x dev_open_vel_x_wdiz_agree_15s rho=+0.830",
+      "oir_fbi_zvel_agree_meanrun_300s x oir_fbi_zvel_resolved_dur rho=+0.830",
+      "dev_open_vel_x_zext_dur_x_wdi_abs_15s x dev_open_vel_x_oir_agree_15s rho=+0.825",
+      "triple_odd_ofi_dur_w_agree_max_abs x oir_ofi_mismatch_dur rho=+0.816",
+      "touchconc_zext_persist_dur_60s x touchconc_zext_fade_60s rho=-0.805",
+      "touchconc_zext_spell_dur x touch_conc_zaccel_x_zext_oir_agree rho=+0.800",
+      "fbi_lead_x_oir_x_ofi_x_premiumvel_quad x fbi_lead_x_oir_x_ofi_triple rho=+0.798",
+      "fbi_lead_x_oir_x_ofi_x_rangeposvel_quad x fbi_lead_x_oir_x_ofi_x_touchconc_quad rho=+0.796"
+    ]
+  },
+  "prose_to_fill": [
+    "trigger",
+    "pipeline_run",
+    "death_map.notes",
+    "lessons"
+  ],
+  "next_step": "fill prose in candidates.json['iter003_round13'] (trigger/pipeline_run/death_map.notes/lessons), then run `hftaf-explore round --stage render --round iter003_round13`, then commit as DracoMeowa"
+}

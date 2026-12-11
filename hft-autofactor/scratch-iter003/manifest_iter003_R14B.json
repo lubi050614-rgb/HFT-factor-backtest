@@ -1,0 +1,100 @@
+[
+  {
+    "name": "fbi_lead_premiumvel_quad_dur_w_lead_abs",
+    "family": "R14B",
+    "hypothesis": "Duration analog of the admitted premiumvel quad (R13 t 21.1): trailing-300s SHARE of rows where the 15s deep-lead gap sign is shared simultaneously by oir, ofi_15s and z_300(iopv_velocity), signed by the lead and weighted by |lead15|. Tests whether MINUTES of unbroken four-layer arbitrage-side-confirmed coherence is a structural propagation regime that AP creation absorbs only slowly, with conviction scaling by lead magnitude. Duration substrate on a freshly-admitted gate is the project's most reliable upgrade path. Predicted positive RankIC at 15-300s in the lead direction; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_premiumvel_quad_dur_w_term_abs",
+    "family": "R14B",
+    "hypothesis": "Duration analog of the admitted term-structure x premiumvel quad (R13 t 16.4): trailing-300s SHARE of rows where the lag-surface slope (lead30 minus lead15) is shared by oir, ofi_15s and z_300(iopv_velocity), signed by the slope and weighted by |term|. Minutes of unbroken propagation-speed-plus-premium-drift coherence mark a cross-market propagation regime, not pulse noise. Predicted positive RankIC at 15-300s in the slope direction; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_premiumlevel_quad_dur_w_lead_abs",
+    "family": "R14B",
+    "hypothesis": "Duration analog of the admitted premiumlevel quad (R13 t 14.4): trailing-300s SHARE of rows where the lead15 sign is shared by oir, ofi_15s AND the premium LEVEL z_300(iopv_premium), signed by the lead and weighted by |lead15|. The level leg is the slowest premium axis: a sustained backed-extension regime (reserves ahead while the gap stays stretched the same way) is built and absorbed over minutes by AP creation, so it should burn longer than any pulse. Predicted positive RankIC at 15-900s in the lead direction; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumvel_quad_w_spreadz_abs",
+    "family": "R14B",
+    "hypothesis": "Spread-z conviction-weighting port (direction b): the admitted premiumvel quad multiplied once more by |z_300(quoted_spread_ticks)|. Four-layer arbitrage-confirmed leads formed under UNUSUAL spread states (wide = stressed quoting, tight = competitive urgency) carry extra information; constant-spread windows map to neutral zero, concentrating the signal in rare-spread episodes. Spread-z is the ONLY live conviction weight (all other quad-base weights died rho >= 0.9995 clones); this is the exact R13 accel-quad winner recipe (rho 0.229 vs parent, retention 1.33) applied to the premiumvel base. Predicted positive RankIC at 15-300s; conflict rows zero; sparsity under the |mean IC| >= 0.03 floor is the main death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_velocity", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumlevel_quad_w_spreadz_abs",
+    "family": "R14B",
+    "hypothesis": "Spread-z conviction-weighting port (direction b): the admitted premiumlevel quad multiplied once more by |z_300(quoted_spread_ticks)|. A stretched gap backed by reserves, regime and aggressor flow under an unusual spread state is a non-routine displacement whose AP absorption path is conditioned on a rare liquidity backdrop; constant-spread windows map to neutral zero. Ports the R13 accel-quad winner recipe to the slow level leg, which should burn longer than the velocity-base port. Predicted positive RankIC at 15-900s; conflict rows zero; sparsity under the IC floor is the main death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_x_ofi_x_premiumvel_quad_w_spreadz_abs",
+    "family": "R14B",
+    "hypothesis": "Spread-z conviction-weighting port (direction b) on the slow-lag base: the admitted lead30 x premiumvel quad multiplied by |z_300(quoted_spread_ticks)|. The fbi_lead30 lineage responds best to conviction weighting (w_oir_abs upgraded it to t 32.1); here the slow arbitrage-axis quad is conditioned on quoting-state rarity. A half-minute-old program whose ETF-vs-NAV drift stays confirmed under an unusual spread state is a non-routine persistent placement. Predicted positive RankIC at 15-900s; conflict rows zero; sparsity under the IC floor is the main death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_velocity", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_x_premiumvel_quad_w_spreadz_abs",
+    "family": "R14B",
+    "hypothesis": "Spread-z conviction-weighting port (direction b) on the term-structure base: the admitted term x premiumvel quad multiplied by |z_300(quoted_spread_ticks)|. When the reserve edge steepens toward the present and the premium drifts the same way, an unusual spread state marks the propagation as non-routine; constant-spread windows map to neutral zero. Completes the spread-z port grid across the admitted premium quad bases. Predicted positive RankIC at 15-300s in the slope direction; conflict rows zero; sparsity under the IC floor is the main death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_velocity", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumhybrid_quad",
+    "family": "R14B",
+    "hypothesis": "LEVEL+VELOCITY hybrid premium leg, sum form (direction c): the champion-triple base with a fourth leg = z_300(iopv_premium) + z_300(iopv_velocity), the term_accel_hybrid summing trick applied to the premium axis. A gap BOTH stretched (level) AND still drifting (velocity) in the lead direction is a double-confirmed displacement with maximal queued AP interest, so creation/redemption absorbs it slowly and continuation follows; mixed readings cancel toward neutral and fail the gate. Predicted positive RankIC at 15-300s in the lead direction; conflict rows zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumlvprod_quad",
+    "family": "R14B",
+    "hypothesis": "LEVEL+VELOCITY hybrid premium leg, product form (direction c): the champion-triple base with a sign-agreed PRODUCT fourth leg = z_300(iopv_premium) x z_300(iopv_velocity). The product is positive and large ONLY when the stretched level and active drift both point the lead way; one weak axis kills the weight, opposed axes flip the sign and fail the gate. The strict double-confirmation cell, complement of the sum form (which can pass on one strong axis alone). Predicted positive RankIC at 15-300s; conflict rows zero; low coverage plus dedup vs the admitted premiumvel quad is the main death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead30_x_oir_x_ofi_x_premiumlevel_quad",
+    "family": "R14B",
+    "hypothesis": "MISSING pairing (direction d): the 30s-lag deep-lead gap gated on oir, ofi_15s AND z_300(iopv_premium) all sharing the lead sign, weighted by all three magnitudes. Slow lead x slow level axis -- a half-minute-old reserve program matched by an already-stretched gap is fundamental placement with queued AP commitment, not touch churn, and should propagate to the longest horizons. lead30 x premiumvel was admitted, lead30 x premiumlevel never tried. Predicted positive RankIC at 15-900s in the lead direction; conflict rows zero.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_x_oir_x_ofi_x_premiumlevel_quad",
+    "family": "R14B",
+    "hypothesis": "MISSING pairing (direction d): the propagation-speed slope (lead30 minus lead15) gated on oir, ofi_15s AND the premium LEVEL z_300(iopv_premium) sharing the slope sign. A gap already stretched in the slope direction means the propagation has accumulated real one-sided commitment that AP creation must absorb before the slope reverses -- the level-confirmed counterpart of the admitted premium-velocity leg. term x premiumvel was admitted, term x premiumlevel never tried. Predicted positive RankIC at 15-300s; conflict rows zero; dedup vs the velocity twin is the main death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_premiumlevel_quad_agree_meanrun_300s",
+    "family": "R14B",
+    "hypothesis": "Episode mean-run (direction e) on the premiumlevel gate: MEAN length of consecutive agreement episodes of the admitted premiumlevel quad inside the trailing 300s (agree-row count / episode-start count), signed by the lead. Because the level z moves slowly, long episodes are the natural signature of a genuinely queued backed-extension regime while flickers are touch churn briefly overlapping a static anchor; run length separates persistent backing from incidental overlap. Predicted positive RankIC at 15-900s in the lead direction; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumdiff60_quad",
+    "family": "R14B",
+    "hypothesis": "Alternative premium-velocity window (direction f): the champion-triple base with a fourth leg = z_300 of the 60s first-difference of iopv_premium INSTEAD of the engine iopv_velocity column. Isolates the gap's constructed drift from the engine column (which may mix IOPV basket revaluations with trade-driven moves) and uses a slower 60s integration horizon. If this matches or beats the admitted engine-column leg, the premium leg's information is the drift itself. Predicted positive RankIC at 15-300s; conflict rows zero; high rho against the admitted premiumvel parent is the main death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_term_premiumvel_quad_agree_meanrun_300s",
+    "family": "R14B",
+    "hypothesis": "Episode mean-run (direction e) on the term x premiumvel gate: MEAN length of consecutive agreement episodes of the admitted term-structure x premiumvel quad inside the trailing 300s, signed by the slope. LONG episodes mean the propagation speed and arbitrage-side drift stayed jointly confirmed for minutes (a committed cross-market program that AP creation keeps accommodating); short flickers are measurement noise on the lag surface. Predicted positive RankIC at 15-300s in the slope direction; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  }
+]

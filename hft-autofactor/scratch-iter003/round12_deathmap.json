@@ -1,0 +1,40 @@
+{
+ "by_family_dominant_mode": {
+  "R12A/is_dead": [
+   "odd_touchconc_resolved_dur",
+   "odd_ofi_resolved_dur"
+  ],
+  "R12A/oos_collapse": [
+   "odd_oir_resolved_with_dur",
+   "odd_oir_resolved_against_dur",
+   "odd_iopv_quad_dur",
+   "odd_layer_migration_dur"
+  ],
+  "R12A/panel_duplicate": [
+   "triple_odd_oir_dur_w_odd_abs"
+  ],
+  "R12A/retention_or_sign": [
+   "odd_oir_dur_short_contrast",
+   "odd_touchconc_dur_short_contrast"
+  ],
+  "R12B/oos_collapse": [
+   "touch_conc_zvel_x_zaccel_div",
+   "touch_conc_zaccel_x_fbi_veldiff_agree"
+  ],
+  "R12C/retention_or_sign": [
+   "fbi_lead_x_oir_x_ofi_x_touchconc_quad_x_oir_extreme1p5",
+   "fbi_lead_term_structure_x_oir_x_ofi_x_touchconc_quad_x_oir_extreme1p5"
+  ],
+  "R12D/is_dead": [
+   "range_pos_accel_x_ofi15z_agree_15s"
+  ],
+  "R12D/oos_collapse": [
+   "range_pos_vel_x_ofi15z_agree_15s",
+   "dev_open_x_range_pos_zvel_div_15s"
+  ],
+  "R12D/panel_duplicate": [
+   "triple_odd_oir_dur_w_oir_abs"
+  ]
+ },
+ "notes": []
+}

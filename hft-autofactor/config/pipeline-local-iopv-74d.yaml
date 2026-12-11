@@ -1,0 +1,10 @@
+# Local 74-day (4-month) Broad-Index ETF panel with 3s Synthetic IOPV (13 ETFs, 70 cols).
+data_roots:
+  sse: /mnt/nas/tickparquet/2026
+  szse: /mnt/nas/tickparquet/2026
+out_root: d:/Project/ETF/hft-autofactor/.local_out_iopv_74d
+engine_bin: build/cpp/hftaf-engine
+horizons: [15, 30, 60, 300, 900]
+factors: []
+max_workers: 4
+commission_scenarios: [institutional, retail_negotiated, retail_default]

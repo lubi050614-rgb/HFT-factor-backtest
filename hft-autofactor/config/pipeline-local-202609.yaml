@@ -1,0 +1,10 @@
+# Local pipeline config using ETFbacktest/202609 parquet data (READ-ONLY source).
+data_roots:
+  sse: d:/Project/ETF/ETFbacktest/202609
+  szse: d:/Project/ETF/ETFbacktest/202609
+out_root: d:/Project/ETF/hft-autofactor/.local_out_202609
+engine_bin: build/cpp/hftaf-engine
+horizons: [15, 30, 60, 300, 900]
+factors: []
+max_workers: 4
+commission_scenarios: [institutional, retail_negotiated, retail_default]

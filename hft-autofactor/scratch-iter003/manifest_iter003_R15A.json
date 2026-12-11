@@ -1,0 +1,100 @@
+[
+  {
+    "name": "fbi_lead_premiumlevel_quad_dur_x_spreadz_abs",
+    "family": "R15A",
+    "hypothesis": "Spread-z x duration composite on the negative-sign champion: the admitted premiumlevel duration base (trailing-300s SHARE of rows where the 15s deep-lead gap sign is shared by oir, ofi_15s and z_300(iopv_premium), signed by the lead and weighted by |lead15|) multiplied by |z_300(quoted_spread_ticks)|. The two live axes composed: duration substrates beat instantaneous products on this gate, and spread-z is the ONLY weighting axis that keeps strengthening OOS (retention 1.24-1.82 across all six R14 spread-z admissions). A minutes-long backed-extension regime persisting under an UNUSUAL spread state is non-routine, so the late-stage exhaustion/reversion against the lead sign should sharpen; constant-spread windows map to neutral zero. Predicted NEGATIVE RankIC at 15-900s; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_premiumlevel_quad_agree_meanrun_x_spreadz_abs",
+    "family": "R15A",
+    "hypothesis": "Spread-z x episode-quality composite on the premiumlevel gate: the admitted mean-run carrier (MEAN length of consecutive agreement episodes of the premiumlevel quad gate inside the trailing 300s, signed by the lead) multiplied by |z_300(quoted_spread_ticks)|. Episode quality and liquidity-state rarity composed: long unbroken backed-extension spells running under an UNUSUAL spread backdrop are the rarest, most committed configuration, where the negative-sign dur lineage's late-stage reversion against the lead sign should bite hardest. Windows without an episode start stay null, constant-spread windows weight neutral zero. Predicted NEGATIVE RankIC at 15-900s; warm-up null, never zero-filled.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "quoted_spread_ticks"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "five_one_odd_consensus_dur_premiumlevel_x_spreadz_abs",
+    "family": "R15A",
+    "hypothesis": "Spread-z x duration composite on the premiumlevel-LENS carrier: the admitted five-layer one-odd consensus duration with z_300(iopv_premium) as the fifth lens (R14 admission +0.1639, t 25.0) multiplied by |z_300(quoted_spread_ticks)|. The supermajority-with-one-dissenter structure says the lone dissenter is the queue that must concede, and the premium-LEVEL lens conditions it on a stretched cross-market gap STATE; composing with the only live weighting axis asks whether the concession regularity strengthens under an unusual spread backdrop. Constant-spread windows weight neutral zero, concentrating the carrier in rare-spread episodes. Predicted POSITIVE RankIC at 15-300s in the consensus direction; rows not in a clean one-odd state carry exact zero; sparsity under the |mean IC| >= 0.03 floor plus rho against the unweighted lens parent are the main death channels.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "iopv_premium", "quoted_spread_ticks", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_premiumlevel_quad_dur_150s_w_lead_abs",
+    "family": "R15A",
+    "hypothesis": "Duration window scan, FAST cell: the admitted premiumlevel duration base (trailing SHARE of rows where the 15s deep-lead gap sign is shared by oir, ofi_15s and z_300(iopv_premium), signed and |lead|-weighted) with the share window shortened from 100 rows (300s) to 50 rows (150s) while all z-scores keep the 300s normalization. The conviction relevant to short horizons is the RECENT density of four-layer coherence: a half-minute-to-minute window reacts faster to regime entry/exit. The negative-sign dur lineage says sustained backed extension exhausts into reversion against the lead sign; a freshly dense 150s coherence window should mark the exhaustion point earlier. Predicted NEGATIVE RankIC at 15-900s; warm-up null, never zero-filled. Dedup rho against the admitted 300s parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_premiumlevel_quad_dur_600s_w_lead_abs",
+    "family": "R15A",
+    "hypothesis": "Duration window scan, SLOW cell: the admitted premiumlevel duration base with the share window lengthened from 100 rows (300s) to 200 rows (600s) while all z-scores keep the 300s normalization. The premium LEVEL leg is the slowest premium axis and its natural integration horizon is minutes: ten minutes of majority four-layer coherence is the most structural backed-extension state, and the negative-sign dur lineage says such entrenched extension exhausts into reversion against the lead sign. The long window also targets the 300-900s horizons the 300s share underweights. Predicted NEGATIVE RankIC at 15-900s; warm-up null, never zero-filled. Dedup rho against the admitted 300s parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_premiumlevel_quad_spell_dur_w_lead_abs",
+    "family": "R15A",
+    "hypothesis": "Duration FORM scan, episode/spell cell: the length of the CURRENT unbroken spell of rows over which the premiumlevel quad agreement (lead sign shared by oir, ofi_15s and z_300(iopv_premium)) has held without a break, signed by the lead and weighted by |lead15|; zero outside an active spell. The admitted trailing-share twin mixes fresh with stale spells and intermittent with continuous agreement; the live spell age is the first-passage duration SINCE the backed-extension coherence began. On the slow level gate an actively lengthening spell is the regime being re-posted right now, and the negative-sign dur lineage says such entrenched coherence exhausts into reversion against the lead sign; a broken spell resets to zero exactly when the structure breaks. Predicted NEGATIVE RankIC at 15-900s; conflict rows exact zero. Dedup rho against the share-form parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumlevel_rangeposlevel_hybrid_quad",
+    "family": "R15A",
+    "hypothesis": "LEVEL+LEVEL hybrid fourth leg on the single-lag base: the admitted 15s deep-lead gap gated on oir and ofi_15s with the confirming leg the SUM of z_300(iopv_premium) (stretched gap level) and z_300 of the day-range position LEVEL (mid's residency in the anchored envelope) as ONE sign-and-weight leg. R14 established LEVEL as the richest premium representation and the rangepremiumvel hybrid showed a cross-axis sum beats the pure premiumvel leg, but that hybrid was vel+vel -- level+level is untested. Two slow state readings summed double-count rows where the gap is stretched AND price resides in the same-side envelope zone (a breakout built and held), while mixed readings cancel toward the gate. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exactly zero. Dedup rho against the premiumlevel quad parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumlevel_rangeposvel_hybrid_quad",
+    "family": "R15A",
+    "hypothesis": "LEVEL-x-VELOCITY cross-hybrid fourth leg on the single-lag base: the admitted 15s deep-lead gap gated on oir and ofi_15s with the confirming leg the SUM of z_300(iopv_premium) (stretched gap STATE) and the day-range-position VELOCITY z (envelope travel) as ONE sign-and-weight leg. The admitted rangepremiumvel hybrid mixed two velocity readings; this cell crosses a SLOW state axis with a FAST motion axis. The hybrid fires when the gap is ALREADY stretched in the lead direction AND price is actively travelling through the same-side anchored envelope -- a displacement both fundamental and technical at once; stretched-but-static or travelling-but-unstretched cancels toward the gate. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exactly zero. Dedup rho against the rangepremiumvel hybrid and premiumlevel quad parents is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumvel_rangeposlevel_hybrid_quad",
+    "family": "R15A",
+    "hypothesis": "VELOCITY-x-LEVEL mirror cross-hybrid fourth leg on the single-lag base: the admitted 15s deep-lead gap gated on oir and ofi_15s with the confirming leg the SUM of z_300(iopv_velocity) (gap drift) and z_300 of the day-range position LEVEL (envelope residency) as ONE sign-and-weight leg. This completes the premium x range-position hybrid matrix (vel+vel, level+level, level+vel and this vel+level). The mirror cross asks whether a gap actively DRIFTING in the lead direction while price HOLDS the same-side envelope zone -- motion with a settled technical anchor -- carries like the admitted vel+vel cell. R14 showed premiumvel survives only as a hybrid component and rangeposlevel was live but weaker than its velocity sibling. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exactly zero. Dedup rho against the rangepremiumvel hybrid parent is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_velocity", "mid_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "quad_wdi_one_odd_consensus_dur_x_premiumlevel_agree",
+    "family": "R15A",
+    "hypothesis": "Premiumlevel lens on the local-book consensus carrier: the admitted quad_wdi_one_odd_consensus_dur (trailing-300s share of rows where EXACTLY ONE of oir, ofi_15s, touch-concentration z-velocity and wdi z dissents, signed by the three-layer consensus) gated and belief-weighted by z_300(iopv_premium) AGREEING with the consensus direction: carrier x |premium level z| where the stretched cross-market gap leans the same way as the local supermajority. The wdi consensus carriers are live but never premium-weighted; R14 showed the premiumlevel lens works inside the five-layer supermajority and R8 law says premium only lives flow/book-conditioned. A lone queue dissenting while the arbitrage axis backs the majority is a dissenter with nowhere to hide. Predicted POSITIVE RankIC at 15-300s in the consensus direction; rows outside a clean one-odd state or with a conflicting premium lens carry exact zero; dedup rho against the unweighted carrier is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "iopv_premium", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "odd_wdi_quad_dur_x_premiumlevel_agree",
+    "family": "R15A",
+    "hypothesis": "Premiumlevel lens on the odd-depth dissenter carrier: the admitted odd_wdi_quad_dur (trailing-300s share of rows where oir, ofi_15s and touch-concentration z-velocity all agree while wdi ALONE dissents, signed by the odd depth direction) gated and belief-weighted by z_300(iopv_premium) AGREEING with the odd depth: carrier x |premium level z| where the stretched gap leans the same way as the lone deep dissenter. The odd-cell regularity across rounds 11-14 is that committed lone dissent continues in ITS OWN direction (the belief-weighted sibling hit +0.2064, the R14 IC high); when the arbitrage axis also leans with the lone depth, the dissent becomes a cross-market-confirmed iceberg the visible consensus must eventually concede. Predicted POSITIVE RankIC at 15-300s in the odd depth direction; rows with a conflicting premium lens carry exact zero; dedup rho against the unweighted odd_wdi carrier and the belief-weighted sibling is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "iopv_premium", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "odd_wdi_quad_dur_x_premiumlevel_div",
+    "family": "R15A",
+    "hypothesis": "Premiumlevel contrast lens on the odd-depth dissenter carrier: the admitted odd_wdi_quad_dur gated and belief-weighted by z_300(iopv_premium) pointing the OPPOSITE way to the odd depth -- the stretched cross-market gap sides with the visible three-layer majority. This partitions the odd rows complementarily to the agree sibling: here the lone deep queue is isolated twice over, against both the local visible consensus AND the arbitrage axis, the configuration of an oversized stale wall with no cross-market cover rather than quiet informed placement -- such a dissenter must concede fast, so price should continue AGAINST the odd depth direction. Predicted NEGATIVE RankIC at 15-300s when signed by the odd depth; rows where the premium lens agrees with the odd depth carry exact zero; dedup rho against the unweighted carrier and sign-flip confusion vs the agree sibling are the primary death channels.",
+    "columns_used": ["oir", "ofi_15s", "wdi", "iopv_premium", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumdiff15_quad",
+    "family": "R15A",
+    "hypothesis": "Premium-structure window scan, FAST cell: the champion-triple base (15s deep-lead gap gated on the oir regime and z_300(ofi_15s) flow, weighted by both magnitudes) with a fourth leg = z_300 of the 15s first difference of iopv_premium -- the fast sibling of the admitted premiumdiff60 quad (t 11.2). The constructed 15s drift is the fastest pure gap-move reading short of the engine iopv_velocity column: it catches the instantaneous trade-driven component of the ETF-vs-NAV gap before basket revaluation can contaminate it. A lead whose direction matches a gap moving RIGHT NOW has the tightest temporal coupling of any premium leg. Predicted positive RankIC at 15-300s in the lead direction; conflict rows exactly zero; dedup rho against the premiumdiff60 parent and the premiumvel quad is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_x_ofi_x_premiumdiff300_quad",
+    "family": "R15A",
+    "hypothesis": "Premium-structure window scan, SLOW cell: the champion-triple base with a fourth leg = z_300 of the 300s first difference of iopv_premium -- the slow sibling of the admitted premiumdiff60 quad (t 11.2). The five-minute constructed drift is the minutes-scale migration of the ETF-vs-NAV gap itself: it integrates out snapshot churn and isolates the sustained creation/redemption flow of the AP absorption path, matching the slow integration horizon of the lead's backing regime. A lead matching a gap drifting the same way for five minutes is the most structurally-confirmed displacement, shifting weight toward the 300-900s horizons. Predicted positive RankIC at 15-900s in the lead direction; conflict rows exactly zero; dedup rho against the premiumdiff60 parent and the premiumlevel quad is the primary death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_premium"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  }
+]

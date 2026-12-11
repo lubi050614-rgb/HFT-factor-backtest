@@ -1,0 +1,100 @@
+[
+  {
+    "name": "touchconc_oir_ofi_agree_meanrun_300s",
+    "family": "R14D",
+    "hypothesis": "MEANRUN PORT onto the champion triple gate: mean length of full-alignment episodes (touchconc z-velocity, oir z and ofi_15s z signs sharing one direction) in the trailing 300s as agree rows / episode starts, signed by the touch velocity. The admitted touchconc_oir_ofi_agree_dur measures frequency share; the same share made of long unbroken episodes is structural regime while flicker shares are chop. Mean run is the live run-length substrate (admitted on oir/fbi coherence, maxrun dead at rho 0.86); tests whether episode quality upgrades the triple gate the same way. Predicted positive RankIC at 15-900s; dedup vs the parent dur/share family is the main death channel.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "oir", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_premiumvel_quad_agree_meanrun_300s",
+    "family": "R14D",
+    "hypothesis": "MEANRUN PORT onto the premiumvel quad agreement rows: mean length of episodes where the 15s deep-reserve lead sign is shared simultaneously by z_300(oir), z_300(ofi_15s) and z_300(iopv_velocity), signed by the lead. Long quad-agreement episodes mean reserve propagation and arbitrage-side drift stayed jointly confirmed for minutes -- demand-driven ETF displacement that AP creation absorbs only slowly. Tests whether episode quality upgrades the creation-side confirmed gate with its external arbitrage axis. Predicted positive RankIC at 15-300s; dedup vs the premiumvel quad pulse family is the main death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "quad_one_odd_consensus_meanrun_300s",
+    "family": "R14D",
+    "hypothesis": "MEANRUN PORT onto the odd-consensus gate: mean length of episodes where EXACTLY ONE of the four layer signs (oir, ofi_15s, touchconc zvel, iopv_velocity z) dissents, signed by the three-layer consensus. The admitted quad_one_odd_consensus_dur measures share of one-odd rows; long unbroken one-against-three episodes are a sustained supermajority whose lone dissenter keeps failing to flip the majority, building concession pressure with episode age. Predicted positive RankIC at 15-300s in the consensus direction; dedup vs quad_one_odd_consensus_dur and its consensus-weighted version (both admitted) is the main death channel.",
+    "columns_used": ["oir", "ofi_15s", "iopv_velocity", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_persist_meanrun_300s",
+    "family": "R14D",
+    "hypothesis": "MEANRUN PORT onto the zext-persist state: mean length of episodes with |z_300(touch-conc asymmetry)| >= 1.5 inside the trailing 300s, signed by the current z-direction. The admitted persist family measures share of extreme rows; the same share made of long unbroken residency spells is interest re-posted across dozens of consecutive refreshes, while scattered one-row touches are probing. Predicted positive RankIC at 15-300s in the extremity's sign direction; dedup vs touchconc_zext_persist_dur (share form) is the main death channel.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "oir_fbi_zvel_agree_meanrun_150s",
+    "family": "R14D",
+    "hypothesis": "MEANRUN SCALE: the admitted oir_fbi_zvel_agree_meanrun carrier with the episode aggregation window shrunk to 150s (50 rows), regime z held at the standard 300s. Isolates the RECENT episode structure -- agreement currently unbroken or freshly broken rather than averaged over five minutes; forming commitment vs established regime. Predicted positive RankIC at 15-300s; rho vs the admitted 300s carrier is the main death channel.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "oir_fbi_zvel_agree_meanrun_600s",
+    "family": "R14D",
+    "hypothesis": "MEANRUN SCALE: the admitted oir_fbi_zvel_agree_meanrun carrier with the episode aggregation window stretched to 600s (200 rows), regime z held at the standard 300s -- a 600s aggregation window for an episode STATISTIC, explicitly allowed (the dead law is 600s extreme-state PERSIST shares). Measures episode MEMORY across regime shifts: coherence episodes that survive long enough to outlast the z-window that spawned them are structural commitments persisting through multiple quoting regimes. Predicted positive RankIC at 60-900s; rho vs the admitted carrier is the main death channel.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_fbi_zvel_agree_meanrun_w_oir_abs",
+    "family": "R14D",
+    "hypothesis": "MEANRUN BELIEF WEIGHTING: the admitted oir_fbi_zvel_agree_meanrun carrier multiplied once more by |z_300(oir)| -- regime-tilt magnitude. Long touch/deep coherence episodes under a strongly tilted resting regime are backed by the largest committed inventory; near-neutral regimes stay at reduced weight. Belief/consensus-magnitude weighting on duration bases is the live weighting law (only velocity-magnitude weighting is dead). Predicted positive RankIC at 15-900s; rho vs the admitted carrier and the mismatch_w_oir_abs lineage is the main death channel.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_quad_dur_w_term_abs",
+    "family": "R14D",
+    "hypothesis": "NEGATIVE-CHAIN PORT: duration analog of the admitted term-structure quad -- trailing-300s share of rows where the propagation-speed slope (lead30 minus lead15) sign is shared by oir, ofi_15s and touchconc, signed by the slope and weighted by |slope|. The champion-base sibling (fbi_lead_quad_dur_w_lead_abs) realized NEGATIVE RankIC (-0.1208 at 15s) replacing the negative fbi_lead_ts_agree: duration weighting purifies late-stage crowded propagation programs whose executable edge is mostly consumed, reverting against the slope. Predicted NEGATIVE RankIC at 15-300s; dedup vs the parent quad and the champion dur parent is the main death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_accel_quad_dur_w_accel_abs",
+    "family": "R14D",
+    "hypothesis": "NEGATIVE-CHAIN PORT: duration analog of the admitted accel quad -- trailing-300s share of rows where the building acceleration of the deep-lead gap sign is shared by oir, ofi_15s and touchconc, signed by the acceleration and weighted by |acceleration|. Same negative-sign lineage logic as the champion-base sibling (-0.1208 at 15s): minutes of unbroken four-layer agreement on a building lead mark a widening already front-run by every layer; the marginal builder is late and the episode reverts against the acceleration sign. Predicted NEGATIVE RankIC at 15-300s; dedup vs the parent quad and the accel triple is the main death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead30_quad_dur_w_lead_abs",
+    "family": "R14D",
+    "hypothesis": "NEGATIVE-CHAIN PORT: duration analog of the admitted 30s-lag quad -- trailing-300s share of rows where the 30s deep-lead gap sign is shared by oir, touchconc and ofi_15s, signed by the lead and weighted by |lead30|. The slow lag should sharpen the negative-sign effect: a program still quad-confirmed 30s after inception AND holding that confirmation for minutes is the most executed, most crowded cell of the propagation chain; continuation exhausts into reversion against the lead sign. Predicted NEGATIVE RankIC at 15-900s; dedup vs the parent quad and the champion dur parent is the main death channel.",
+    "columns_used": ["oir", "ofi_15s", "total_bid_vol", "total_ask_vol", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_zext_fade_30s",
+    "family": "R14D",
+    "hypothesis": "FADE CHAIN faster window: the drop of the current |z_300(touch-conc)| below its trailing-30s peak, signed OPPOSITE the current z-direction; fresh peaks emit zero. The admitted parent (touchconc_zext_fade_60s, realized negative -0.1277) integrates unwinding over one minute; the 30s peak window isolates the freshest withdrawal -- interest being pulled in real time, the fastest contrarian read. Predicted NEGATIVE RankIC at 15-60s under the opposite-sign convention; rho vs the admitted 60s parent is the main death channel.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s"]
+  },
+  {
+    "name": "touchconc_zext_fade_150s",
+    "family": "R14D",
+    "hypothesis": "FADE CHAIN slower window: the drop of the current |z_300(touch-conc)| below its trailing-150s peak, signed OPPOSITE the current z-direction; fresh peaks emit zero. The 150s peak window integrates unwinding across two and a half minutes -- a once-stretched executable wall systematically withdrawn across many quote refreshes, repricing of intent rather than a single fast pull, drifting against the pile's sign over matching slower horizons. Predicted NEGATIVE RankIC at 15-300s under the opposite-sign convention; rho vs the admitted 60s parent is the main death channel.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "ofi_zext_fade_60s",
+    "family": "R14D",
+    "hypothesis": "FADE CHAIN new base: the drop of the current |z_300(ofi_15s)| below its trailing-60s peak, signed OPPOSITE the current z-direction; fresh peaks emit zero. Ports the admitted contrarian fade construction from the touch-concentration carrier to the executed aggressor-flow layer: a stretched order-flow imbalance relaxing within the last minute marks the aggressive side running out of willing aggressors, and price drifts against the flow pile's sign. Predicted NEGATIVE RankIC at 15-60s; the |mean IC| >= 0.03 floor on a new base is the main death channel (low dedup risk).",
+    "columns_used": ["ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s"]
+  },
+  {
+    "name": "wdi_zext_fade_60s",
+    "family": "R14D",
+    "hypothesis": "FADE CHAIN new base: the drop of the current |z_300(wdi)| below its trailing-60s peak, signed OPPOSITE the current z-direction; fresh peaks emit zero. Ports the admitted contrarian fade construction to the 5-level depth-weighted imbalance carrier: a stretched depth imbalance relaxing within the last minute marks one-sided resting depth being pulled across the visible book, and price drifts against the pile's sign. wdi is a distinct depth carrier, testing fade generalization off the executable layer. Predicted NEGATIVE RankIC at 15-60s; the IC floor on a new base is the main death channel.",
+    "columns_used": ["wdi"],
+    "target_horizons": ["15s", "30s", "60s"]
+  }
+]

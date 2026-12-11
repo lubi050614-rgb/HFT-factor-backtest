@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 210" width="980" height="210" role="img" aria-label="ETFbacktest Two-Tier Screening and Dual-Engine Execution Architecture">
+  <defs>
+    <style>
+      .h { font: 700 14px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #0f172a; }
+      .p { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #334155; }
+      .m { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #0369a1; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 8; }
+      .card-hi { fill: #f0f9ff; stroke: #0284c7; stroke-width: 1.8; rx: 8; }
+      .arr { stroke: #64748b; stroke-width: 1.8; fill: none; marker-end: url(#ah); }
+    </style>
+    <marker id="ah" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="980" height="210" fill="#f8fafc" rx="12"/>
+  <text x="24" y="30" class="h">两级漏斗与双引擎架构（Step-0 微结构诊断 → Numba 精确主引擎，Python Session 做真值基准与原型沙箱）</text>
+
+  <rect x="24" y="50" width="285" height="136" class="card"/>
+  <text x="38" y="72" class="m">TIER 0 · MICROSTRUCTURE DIAGNOSIS</text>
+  <text x="38" y="94" class="h">Step-0 ARR v2 队列微结构诊断</text>
+  <text x="38" y="116" class="p">• 15s 影子探针 + 泊松到达率拟合</text>
+  <text x="38" y="135" class="p">• thin/thick 队列净边际差 (|ρ|≈0.72)</text>
+  <text x="38" y="154" class="p">• 仅做品种微结构诊断与淘汰，不批准策略</text>
+  <text x="38" y="173" class="m">fast_arr.py (0.045 s/日) / arr_screen.py</text>
+
+  <line x1="309" y1="118" x2="343" y2="118" class="arr"/>
+
+  <rect x="347" y="50" width="295" height="136" class="card-hi"/>
+  <text x="361" y="72" class="m">TIER 1 · NUMBA L3 FIFO (PRODUCTION)</text>
+  <text x="361" y="94" class="h">稳健档 Numba 精确 L3 FIFO 主引擎</text>
+  <text x="361" y="116" class="p">• 专用核 0.092 s/日 (6核 0.030 s/日)</text>
+  <text x="361" y="135" class="p">• 通用核 0.25 s/日 (64单 + GTX/LIMIT/IOC)</text>
+  <text x="361" y="154" class="p">• 零前视 L3+U1 + 1/2/2 ms + C9 100% 一致</text>
+  <text x="361" y="173" class="m">fast_engine.py (run_fast_day / run_fast_strategy)</text>
+
+  <line x1="642" y1="118" x2="676" y2="118" class="arr"/>
+
+  <rect x="680" y="50" width="276" height="136" class="card"/>
+  <text x="694" y="72" class="m">ORACLE &amp; SANDBOX · PYTHON SESSION</text>
+  <text x="694" y="94" class="h">Python Session 真值基准与沙箱</text>
+  <text x="694" y="116" class="p">• Decimal 账本 C9 逐笔一致性对拍基准</text>
+  <text x="694" y="135" class="p">• 实测 NPZ 延迟分布 / 概率队列 / 期货规则</text>
+  <text x="694" y="154" class="p">• 复杂 Python 策略原型 &amp; 完整审计落盘</text>
+  <text x="694" y="173" class="m">engine.py / hft-bt / review_pack.py</text>
+</svg>

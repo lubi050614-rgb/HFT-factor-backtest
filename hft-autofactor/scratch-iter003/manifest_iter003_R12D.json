@@ -1,0 +1,100 @@
+[
+  {
+    "name": "touchconc_ofi_mismatch_dur_w_touchzvel_abs",
+    "family": "R12D",
+    "hypothesis": "Admitted touch-vs-flow mismatch duration scaled row-wise by |z_300| of the touch-concentration z-velocity itself: the more extreme the executable migration during the split, the stronger the touch-signed resolution; share stays a plain frequency (champion w_oir_abs recipe). Predicted positive RankIC at 15-900s.",
+    "columns_used": ["ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_ofi_mismatch_dur_w_ofi15_abs",
+    "family": "R12D",
+    "hypothesis": "Admitted touch-vs-flow mismatch duration scaled row-wise by |z_300(ofi_15s)|: a touch posture held against an extreme aggressor-flow regime is a costlier, more informative stand; signed by the executable touch. Predicted positive RankIC at 15-900s; rho-clone risk vs parent is the falsifier.",
+    "columns_used": ["ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "triple_odd_oir_dur_w_oir_abs",
+    "family": "R12D",
+    "hypothesis": "Admitted oir-odd-man dissent duration scaled by |z_300(oir)|: an extreme resting tilt overruled by aligned flow and touch unwinds harder; value equals odd share times signed z_300(oir). Predicted negative RankIC (odd-layer-signed dissent fades) at 15-900s.",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "triple_odd_touchconc_dur_w_touchzvel_abs",
+    "family": "R12D",
+    "hypothesis": "Admitted touch-odd-man dissent duration scaled by |z_300| of the touch z-velocity: only extreme lone executable migrations against both slower layers carry the informed-posture continuation signal. Predicted positive RankIC like the parent at 15-900s.",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "triple_disagree_dur_w_maxz_abs",
+    "family": "R12D",
+    "hypothesis": "Admitted three-layer dissonance duration scaled by the max |z_300|-scale magnitude across premium-velocity, oir and touch-migration layers: dissonance with at least one layer far out on its tail resolves hardest toward the executable touch. Frequency share preserved (not the dead ext_dur reweighting). Predicted positive RankIC at 15-900s.",
+    "columns_used": ["iopv_velocity", "oir", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_oir_ofi_agree_dur_w_oir_abs",
+    "family": "R12D",
+    "hypothesis": "Admitted 5/5-horizon three-layer full-alignment duration scaled by |z_300(oir)|: minutes of alignment inside an extreme resting-quote regime are the structural, committed continuation version. Frequency share preserved. Predicted positive RankIC at 15-900s.",
+    "columns_used": ["oir", "ofi_15s", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_ofi_agree_dur_w_ofi15_abs",
+    "family": "R12D",
+    "hypothesis": "Admitted dual-flow agreement duration scaled by |z_300(ofi_15s)| (value = agree share times signed flow z): agreement during an extreme flow regime is trend-with-fuel, agreement during tepid flow is chop. Row scaling, explicitly not the round-11-dead ext_dur frequency-to-extremity reweighting. Predicted positive RankIC at 15-900s.",
+    "columns_used": ["oir", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "range_pos_vel_x_ofi15z_agree_15s",
+    "family": "R12D",
+    "hypothesis": "15s range-position velocity gated on z_300(ofi_15s) agreement and weighted by the flow-regime extremity: the missing single-flow leg of the anchor agree-gate family rebuilt in the regime-z idiom after the raw-ofi version died OOS-collapsed. Predicted positive RankIC at 15-300s.",
+    "columns_used": ["mid_px", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "range_pos_vel_x_oir_x_touchzvel_triple_15s",
+    "family": "R12D",
+    "hypothesis": "15s range-position velocity gated on BOTH z_300(oir) and the touch-concentration 15s z-velocity agreeing, weighted by both magnitudes: display-leg swap of the admitted oir forms; travel confirmed by quoting intent and active queue migration at once is the highest-commitment continuation cell. Predicted positive RankIC at 15-300s.",
+    "columns_used": ["mid_px", "oir", "bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "dev_open_vel_x_wdiz_agree_15s",
+    "family": "R12D",
+    "hypothesis": "30s open-anchor stretch velocity gated on z_300(wdi) agreement and weighted by the regime extremity: whole-book (5-level) confirmation of the stretch, widening the lens beyond the admitted top-of-book oir cells. Predicted positive RankIC at 15-300s; wdi-as-oir-surrogate dedup kill is the stated falsifier.",
+    "columns_used": ["mid_px", "open_px", "wdi"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "range_pos_accel_x_ofi15z_agree_15s",
+    "family": "R12D",
+    "hypothesis": "15s acceleration of day-range position gated on z_300(ofi_15s) agreement and weighted by the flow-regime extremity: curvature analog of the single-flow leg; convex envelope pushes with sustained book-delta flow are informed pressing toward stops. Predicted positive RankIC, strongest at 15-60s with the lineage's 900s tail.",
+    "columns_used": ["mid_px", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "dev_open_zaccel_x_ofi15z_agree_15s",
+    "family": "R12D",
+    "hypothesis": "15s z-acceleration of z_300(deviation-from-open) gated on z_300(ofi_15s) agreement and weighted by the flow-regime extremity: the single-ofi leg completes the conditioner ladder (oir leg and oir+ofi triple already admitted). Predicted positive RankIC at 15-300s.",
+    "columns_used": ["mid_px", "open_px", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "dev_open_x_range_pos_zvel_div_15s",
+    "family": "R12D",
+    "hypothesis": "Cross-anchor exhaustion: 15s z-velocity of deviation-from-open times |15s z-velocity of range position|, emitted only on sign DISAGREEMENT; the open anchor stretching while the envelope compresses is a move running on fumes that reverts toward the anchor. Signed by the dev-open leg; predicted negative RankIC at 15-300s.",
+    "columns_used": ["mid_px", "open_px"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "range_pos_vel_oir_agree_w_oir_abs_15s",
+    "family": "R12D",
+    "hypothesis": "Admitted round-8 champion range_pos_vel_oir_agree_15s multiplied by |z_300(oir)|: rows confirmed inside an extreme quoting regime dominate; merges the w_oir_abs magnitude recipe with the anchor-gate half of the family. Predicted positive RankIC at 15-300s; rho-clone degeneration vs parent is the falsifier.",
+    "columns_used": ["mid_px", "oir"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  }
+]

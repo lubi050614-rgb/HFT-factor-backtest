@@ -1,0 +1,26 @@
+{
+  "description": "需求说明第六节，单价 100 元的买单。时间单位为毫秒，数量单位为手。",
+  "inputs": {
+    "order_side": "buy",
+    "order_price": 100,
+    "order_qty": 20,
+    "order_arrival_ms": 3,
+    "queue_ahead_at_arrival": 30,
+    "accept_report_ms": 6,
+    "cancel_sent_ms": 8,
+    "sell_trade": {"exchange_ms": 9, "price": 100, "qty": 40},
+    "cancel_arrival_ms": 11,
+    "report_latency_ms": 3
+  },
+  "expected_exchange_events": [
+    {"ms": 3, "type": "accepted", "qty": 20},
+    {"ms": 9, "type": "filled", "qty": 10},
+    {"ms": 11, "type": "cancelled", "qty": 10}
+  ],
+  "expected_local_events": [
+    {"ms": 6, "type": "accepted", "qty": 20},
+    {"ms": 8, "type": "cancel_pending", "qty": 20},
+    {"ms": 12, "type": "filled", "qty": 10},
+    {"ms": 14, "type": "cancelled", "qty": 10}
+  ]
+}

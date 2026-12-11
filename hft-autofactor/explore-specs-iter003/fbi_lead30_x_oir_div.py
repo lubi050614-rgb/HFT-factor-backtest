@@ -1,0 +1,70 @@
+"""Explore-lane prototype spec (iter-003 R10, family R10B).
+
+fbi_lead30_x_oir_div: FADE cell at the 30s lag -- the deeper-lag lead
+emitted only AGAINST the slow oir regime (signs opposite), weighted by
+|z_300(oir)|. Mirror of fbi_lead_x_oir_div on the 30s lag.
+"""
+import polars as pl
+
+from hft_autofactor.explore import explore_prototype
+
+W = 100     # 100 x 3s rows = 300s trailing z window
+VEL = 5     # 5 x 3s rows = 15s velocity lookback
+LEAD = 10   # 10 x 3s rows = 30s lead/lag
+
+
+def _z(x: pl.Expr, w: int) -> pl.Expr:
+    """Trailing causal z-score; constant windows map to 0.0 (neutral)."""
+    m = x.rolling_mean(window_size=w, min_samples=w)
+    s = x.rolling_std(window_size=w, min_samples=w)
+    z = (x - m) / s
+    return pl.when(s.is_not_null() & (s == 0.0)).then(pl.lit(0.0)).otherwise(z)
+
+
+def _fullbook_imb() -> pl.Expr:
+    """(total_bid - total_ask)/(total_bid + total_ask); null on empty book."""
+    tb = pl.col("total_bid_vol").cast(pl.Float64)
+    ta = pl.col("total_ask_vol").cast(pl.Float64)
+    den = tb + ta
+    return (
+        pl.when(den > 0.0)
+        .then((tb - ta) / den)
+        .otherwise(pl.lit(None, dtype=pl.Float64))
+    )
+
+
+def compute(part: pl.DataFrame) -> pl.Series:
+    """lead30 * |zo| gated on OPPOSITE signs; conflict rows exactly 0.0."""
+    zo = _z(pl.col("oir"), W)
+    zf = _z(_fullbook_imb(), W)
+    vo = zo - zo.shift(VEL)                      # touch z-velocity now
+    vf_lag = (zf - zf.shift(VEL)).shift(LEAD)    # deep z-velocity 30s ago
+    lead30 = _z(vf_lag - vo, W)
+    div = (lead30.sign() == (-1.0 * zo.sign())).cast(pl.Float64)
+    return part.select((lead30 * zo.abs() * div).alias("value"))["value"]
+
+
+PROTOTYPE = explore_prototype(
+    name="fbi_lead30_x_oir_div",
+    mechanism=(
+        "The fade half of the deeper-lag lead: the 30s-lag deep-lead "
+        "gap emitted only where the sustained touch regime z_300(oir) "
+        "points AGAINST the lead, weighted by |z_300(oir)|. This is the "
+        "mirror of fbi_lead_x_oir_div at the 30s lag and the explicit "
+        "complement of fbi_lead30_x_oir_agree. A reserve program that "
+        "started half a minute ago and is STILL opposed by the slow "
+        "quoting regime is the most unbacked positioning available: it "
+        "had time to be validated and was not. Such stale, contradicted "
+        "depth is most plausibly passive absorption or abandoned intent "
+        "whose informational edge fully inverts. The cell predicts the "
+        "opposite RankIC sign to its agree twin: negative here, since "
+        "the agree twin is predicted positive (continuation when "
+        "validated), at 15-300s."
+    ),
+    info_set="oir, total_bid_vol, total_ask_vol",
+    inspiration=(
+        "iter-003 R10B family brief: 30s-lag fade cell (mirror of "
+        "fbi_lead_x_oir_div on the 30s lag)."
+    ),
+    compute=compute,
+)

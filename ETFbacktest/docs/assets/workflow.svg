@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 260" width="1080" height="260" role="img" aria-label="ETFbacktest Research and Backtesting Workflow">
+  <defs>
+    <style>
+      .title { font: 700 15px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #0f172a; }
+      .sub { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #475569; }
+      .tag { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1d4ed8; }
+      .box { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 10; }
+      .box-accent { fill: #eff6ff; stroke: #3b82f6; stroke-width: 1.8; rx: 10; }
+      .box-green { fill: #f0fdf4; stroke: #22c55e; stroke-width: 1.6; rx: 10; }
+      .arrow { stroke: #64748b; stroke-width: 1.8; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="1080" height="260" fill="#f8fafc" rx="12"/>
+  <text x="28" y="34" class="title">ETFbacktest — SZSE L3 Historical FIFO Research &amp; Backtesting Workflow</text>
+  <text x="28" y="53" class="sub">Zero-lookahead L3+U1 reconstruction · 2-tier funnel · Pluggable Numba L3 FIFO engine · Python Oracle C9 verification</text>
+
+  <!-- Stage 1: Raw Data & ETL -->
+  <rect x="28" y="76" width="180" height="154" class="box"/>
+  <text x="42" y="100" class="tag">01 · DATA &amp; ETL</text>
+  <text x="42" y="122" class="title">L3 逐笔数据与拆分</text>
+  <text x="42" y="144" class="sub">• order / trade / quote</text>
+  <text x="42" y="163" class="sub">• 流式按标的×日拆分</text>
+  <text x="42" y="182" class="sub">• 订单守恒与日终对账</text>
+  <text x="42" y="201" class="sub">• 剔除异常丢包日</text>
+  <text x="42" y="218" class="tag">etl.py / split_etf_data</text>
+
+  <line x1="208" y1="153" x2="236" y2="153" class="arrow"/>
+
+  <!-- Stage 2: Zero-Lookahead Book -->
+  <rect x="240" y="76" width="190" height="154" class="box"/>
+  <text x="254" y="100" class="tag">02 · CAUSAL BOOK</text>
+  <text x="254" y="122" class="title">零前视 L3+U1 订单簿</text>
+  <text x="254" y="144" class="sub">• 逐笔重构全档队列</text>
+  <text x="254" y="163" class="sub">• SZSE U/1 特殊单还原</text>
+  <text x="254" y="182" class="sub">• 100.00% 十档匹配</text>
+  <text x="254" y="201" class="sub">• 因果时钟 + 1/2/2 ms</text>
+  <text x="254" y="218" class="tag">fifo.py / replay_etf</text>
+
+  <line x1="430" y1="153" x2="458" y2="153" class="arrow"/>
+
+  <!-- Stage 3: 2-Tier Engine -->
+  <rect x="462" y="76" width="214" height="154" class="box-accent"/>
+  <text x="476" y="100" class="tag">03 · 2-TIER ENGINE</text>
+  <text x="476" y="122" class="title">微结构诊断与精确撮合</text>
+  <text x="476" y="144" class="sub">• Step-0 ARR v2 队列特征</text>
+  <text x="476" y="163" class="sub">• Numba 专用核 (0.092s/日)</text>
+  <text x="476" y="182" class="sub">• Numba 通用核 (64单/全TIF)</text>
+  <text x="476" y="201" class="sub">• Python Session 真值基准</text>
+  <text x="476" y="218" class="tag">arr_mc / fast_engine</text>
+
+  <line x1="676" y1="153" x2="704" y2="153" class="arrow"/>
+
+  <!-- Stage 4: Strategy & Risk -->
+  <rect x="708" y="76" width="166" height="154" class="box"/>
+  <text x="722" y="100" class="tag">04 · STRATEGY</text>
+  <text x="722" y="122" class="title">做市策略与风控</text>
+  <text x="722" y="144" class="sub">• @njit 策略回调接口</text>
+  <text x="722" y="163" class="sub">• ASOFIMM (OFI/L5/TFI)</text>
+  <text x="722" y="182" class="sub">• 定点数 / Decimal 账本</text>
+  <text x="722" y="201" class="sub">• 价差/深度/持仓熔断</text>
+  <text x="722" y="218" class="tag">mm_strategy / risk</text>
+
+  <line x1="874" y1="153" x2="902" y2="153" class="arrow"/>
+
+  <!-- Stage 5: Audit & Output -->
+  <rect x="906" y="76" width="146" height="154" class="box-green"/>
+  <text x="920" y="100" class="tag">05 · AUDIT &amp; OUT</text>
+  <text x="920" y="122" class="title">验收与产物归档</text>
+  <text x="920" y="144" class="sub">• C9 逐笔成交一致</text>
+  <text x="920" y="163" class="sub">• 样本外防泄漏切分</text>
+  <text x="920" y="182" class="sub">• Parquet / JSON</text>
+  <text x="920" y="201" class="sub">• Review Pack MD</text>
+  <text x="920" y="218" class="tag">review_pack.py</text>
+</svg>

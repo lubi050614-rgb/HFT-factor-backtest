@@ -1,0 +1,293 @@
+{
+  "round": "iter003_round11",
+  "generated_at": "2026-08-10T17:26:11",
+  "summary": {
+    "screen_pass": 55,
+    "screen_fail": 1,
+    "dedup_killed": 18,
+    "admitted_new": 47,
+    "library_total": 278
+  },
+  "family_table": {
+    "R11A": {
+      "submitted": 14,
+      "pass": 14,
+      "admitted": 13
+    },
+    "R11B": {
+      "submitted": 14,
+      "pass": 14,
+      "admitted": 8
+    },
+    "R11C": {
+      "submitted": 14,
+      "pass": 13,
+      "admitted": 13
+    },
+    "R11D": {
+      "submitted": 14,
+      "pass": 14,
+      "admitted": 13
+    }
+  },
+  "admitted_top": [
+    {
+      "name": "fbi_lead_x_oir_x_ofi_x_touchconc_quad",
+      "family": "R11A",
+      "best_horizon_s": "15",
+      "oos_t": 64.25942446768218,
+      "oos_mean_ic": 0.11601627113809891,
+      "n_passed": 2,
+      "mechanism": "Maximal four-layer confirmation of the reserve lead: the admitted champion triple (lead15 gated on oir regime and ofi flow sharing the gap sign) extended with BOTH fast legs simultaneously -- the touch-concentration display must ALSO share the sign, and the value is weighted by all three regime magnitudes. This is the strictest concentration available of the project's highest-conviction cell: deep reserves leading, quoting regime aligned, aggressor flow arriving, and best-price thickness piling in, all coherent at once. Coverage drops sharply (all three legs must agree), so the bet is that per-row conviction rises more than coverage falls; predicted positive RankIC at 15-60s like the parent, else dies cleanly in dedup as a strict subset of it."
+    },
+    {
+      "name": "triple_odd_oir_dur",
+      "family": "R11B",
+      "best_horizon_s": "60",
+      "oos_t": 59.44420533200574,
+      "oos_mean_ic": 0.1025536303475659,
+      "n_passed": 4,
+      "mechanism": "Which layer's dissent carries the information -- resting-book odd man: the trailing-300s SHARE of rows where ofi_15s z-sign and touch-concentration z-velocity sign AGREE with each other while the resting oir z-sign alone points the other way, signed by the odd (oir) direction. Here both the live order stream and the executable touch migration point one way and only the resting inventory dissents: with the two fastest, costliest-to-fake layers aligned, the resting book's opposite posture is stale quoting left behind by flow, and the resolution runs WITH flow/touch -- AGAINST the odd resting layer. The value is signed by the odd layer, so the hypothesis is NEGATIVE RankIC: sustained single-layer resting dissent fades in the opposite direction. Decomposes the admitted aggregate triple disagreement by WHICH layer dissents; warm-up null, never zero-filled."
+    },
+    {
+      "name": "triple_odd_touchconc_dur",
+      "family": "R11B",
+      "best_horizon_s": "30",
+      "oos_t": 37.11052453689306,
+      "oos_mean_ic": 0.08756865976467029,
+      "n_passed": 4,
+      "mechanism": "Which layer's dissent carries the information -- executable-touch odd man: the trailing-300s SHARE of rows where the resting oir z-sign and the live ofi_15s z-sign AGREE with each other while the touch-concentration 15s z-velocity sign alone points the other way, signed by the odd (touch) direction. In the admitted aggregate triple_disagree_dur the touch sign is the resolution anchor exactly because the executable queue is the costliest layer to maintain; this cell tests that claim in its purest form -- the touch migrating AGAINST both the resting regime and the live stream for minutes is committed, expensive, and therefore informed posture, not noise. If the executable layer leads resolution even when it stands alone, the value carries POSITIVE RankIC; a negative IC here would falsify the touch-anchoring premise of the whole cluster. Warm-up null, never zero-filled."
+    },
+    {
+      "name": "touchconc_ofi_mismatch_ext_dur",
+      "family": "R11B",
+      "best_horizon_s": "15",
+      "oos_t": 35.89034372298898,
+      "oos_mean_ic": 0.11423508882945951,
+      "n_passed": 5,
+      "mechanism": "Conviction-concentrated executable-vs-flow split: the trailing-300s share of rows where the touch-concentration 15s z-velocity sign and the ofi_15s z-sign disagree (as in the admitted touchconc_ofi_mismatch_dur), weighted by the SQUARED magnitude of the more extreme of the two layers on each row (Herfindahl-style conviction concentration). Weighting concentrates the average quadratically on the episodes where the displayed touch migration is far out on its own while live order deltas stream the other way -- the most unsupported, most pullable touch postures. The executable touch is the costliest layer to maintain and leads resolution, so the value keeps the touch sign. This measures the EXTREMITY of the touch-vs-flow split regime rather than its raw frequency, which is what the admitted parent counts. Predicted positive RankIC at 15-900s; warm-up null, never zero-filled."
+    },
+    {
+      "name": "fbi_lead_accel_x_oir_x_ofi_triple",
+      "family": "R11A",
+      "best_horizon_s": "30",
+      "oos_t": 35.34479813960595,
+      "oos_mean_ic": 0.1122191700479016,
+      "n_passed": 2,
+      "mechanism": "Flow-confirmed building lead: the admitted building-lead cell (15s acceleration of the deep-lead gap, weighted by |z_300(oir)|, gated on the oir regime sharing the acceleration sign) gains an independent third leg -- z_300(ofi_15s) must also share the acceleration's sign. An accelerating lead means the deep book's edge over the touch is widening right now: fresh reserve commitment arriving faster than the executable layer can respond. When that build is simultaneously backed by the quoting regime AND by executed aggressor urgency, all three layers point the same way at the moment the program is youngest, the configuration most likely to propagate; predicted positive RankIC at 15-60s, preserving the parent's direction."
+    },
+    {
+      "name": "touchconc_lead_agree_dur",
+      "family": "R11C",
+      "best_horizon_s": "30",
+      "oos_t": 32.76259757640762,
+      "oos_mean_ic": 0.08990253412897602,
+      "n_passed": 5,
+      "mechanism": "Sustained reserve-to-executable alignment: the trailing-300s share of rows where the touch-concentration 15s z-velocity sign agrees with the admitted deep-lead gap sign (full-book imbalance velocity 15s ago relative to oir velocity now), signed by the touch direction. This is the regime-DURATION form of R11C's deep-lead confirmation: instead of weighting a single pulse by the lead, it measures how long the reserves-that-moved-first have kept pointing the same way as the executable touch. Minutes of continuous reserve-to-touch alignment mark an intent propagation that is structural and still running, so the direction continues. Share form: a momentary agreement is noise, a multi-minute one is a regime. Predicted positive RankIC at 15-900s; warm-up null, never zero-filled."
+    },
+    {
+      "name": "oir_fbi_zvel_mismatch_dur_x_fbi_extreme1p5",
+      "family": "R11A",
+      "best_horizon_s": "15",
+      "oos_t": 29.8914394334881,
+      "oos_mean_ic": 0.07987762412659002,
+      "n_passed": 2,
+      "mechanism": "Deep-commitment layer decoupling: the admitted touch-vs-deep velocity-split duration (signed by the touch velocity) emitted ONLY when the DEEP layer's own regime is extreme, |z_300(fbi)| >= 1.5, else exactly zero. The claim differs from the touch-extremity sibling: a velocity split is most informative when the deep queue is strongly committed one way and the executable touch persistently races the OTHER way, because the deep side then holds a large, visible position it is failing to propagate -- the costliest conflict in the book. The touch is the layer that pays to maintain its stance, so the standoff resolves in the touch's direction; predicted positive RankIC (same direction as the admitted parent) over 15-300s."
+    },
+    {
+      "name": "touchconc_oir_ofi_agree_dur",
+      "family": "R11C",
+      "best_horizon_s": "30",
+      "oos_t": 27.511294141237585,
+      "oos_mean_ic": 0.09228013525779631,
+      "n_passed": 5,
+      "mechanism": "Sustained full alignment on the champion's layers: the trailing-300s share of rows where the touch-concentration 15s z-velocity sign agrees with BOTH the oir z-sign and the ofi_15s z-sign, signed by the touch direction. The project champion gates the instantaneous pulse on exactly these three layers; this is the regime-DURATION form -- minutes of coherent alignment rather than a single gated pulse, and the agree-side counterpart of triple_disagree_dur on a different layer set. When executable migration, quoting intent and aggressor flow have all pointed the same way for minutes, the alignment is structural, not a flicker: stacked interest keeps pushing the same direction. Share form: a momentary agreement is noise, a multi-minute one is a regime. Predicted positive RankIC at 15-900s; warm-up null, never zero-filled."
+    }
+  ],
+  "dedup_killed": [
+    {
+      "name": "premium_conc_mismatch_dur_x_stretch",
+      "against": "touchconc_ofi_mismatch_dur_x_prem_stretch",
+      "rho": 0.9981767177416887,
+      "kill_oos_t": 10.14,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=10.14 (3h)"
+    },
+    {
+      "name": "oir_zvel_1p5sig_extreme_15s",
+      "against": "oir_fbi_zvel_mismatch_dur_x_oir_extreme1p5",
+      "rho": 0.9980593889428461,
+      "kill_oos_t": 16.18,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=16.18 (4h)"
+    },
+    {
+      "name": "fbi_lead_accel_x_oir_x_touchconc_triple",
+      "against": "fbi_lead_accel_x_oir_agree",
+      "rho": 0.970533789506989,
+      "kill_oos_t": 16.46,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=16.46 (2h)"
+    },
+    {
+      "name": "fbi_lead_x_touchconc_agree",
+      "against": "fbi_lead_x_oir_x_touchconc_triple",
+      "rho": 0.962591254042373,
+      "kill_oos_t": 13.88,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=13.88 (2h)"
+    },
+    {
+      "name": "fbi_lead_x_oir_x_ofi_triple",
+      "against": "fbi_lead_x_oir_x_ofi_x_touchconc_quad",
+      "rho": 0.9564307776252872,
+      "kill_oos_t": 61.94,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=61.94 (2h)"
+    },
+    {
+      "name": "oir_ofi_mismatch_recency_dur",
+      "against": "oir_ofi_mismatch_dur",
+      "rho": 0.9358901293909967,
+      "kill_oos_t": 2.68,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=2.68 (4h)"
+    },
+    {
+      "name": "oir_fbi_zvel_agree_dur",
+      "against": "oir_fbi_zvel_resolved_dur",
+      "rho": 0.9178718566604375,
+      "kill_oos_t": 14.56,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=14.56 (4h)"
+    },
+    {
+      "name": "triple_disagree_ext_dur",
+      "against": "triple_disagree_dur",
+      "rho": 0.9130582480423857,
+      "kill_oos_t": 21.37,
+      "kill_n_h": 5,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=21.37 (5h)"
+    },
+    {
+      "name": "oir_ofi_mismatch_dur",
+      "against": "oir_ofi_mismatch_ext_dur",
+      "rho": 0.9086597769311325,
+      "kill_oos_t": 3.68,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=3.68 (3h)"
+    },
+    {
+      "name": "oir_ofi_agree_ext_dur",
+      "against": "oir_ofi_agree_dur",
+      "rho": 0.9086597769311325,
+      "kill_oos_t": 7.43,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=7.43 (4h)"
+    },
+    {
+      "name": "dev_open_vel_x_oir_x_premium_agree_15s",
+      "against": "dev_open_vel_x_oir_agree_15s",
+      "rho": 0.8911472138992176,
+      "kill_oos_t": 9.02,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=9.02 (3h)"
+    },
+    {
+      "name": "oir_fbi_zvel_mismatch_ext_dur",
+      "against": "oir_fbi_zvel_mismatch_dur",
+      "rho": 0.8759431796360173,
+      "kill_oos_t": 15.69,
+      "kill_n_h": 5,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=15.69 (5h)"
+    },
+    {
+      "name": "oir_ofi_mismatch_dur",
+      "against": "triple_odd_ofi_dur",
+      "rho": 0.8752799158074246,
+      "kill_oos_t": 3.68,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=3.68 (3h)"
+    },
+    {
+      "name": "oir_ofi_mismatch_recency_dur",
+      "against": "oir_ofi_mismatch_ext_dur",
+      "rho": 0.8747772688601603,
+      "kill_oos_t": 2.68,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=2.68 (4h)"
+    },
+    {
+      "name": "touchconc_ofi_mismatch_dur",
+      "against": "triple_odd_touchconc_dur",
+      "rho": 0.8696295008789747,
+      "kill_oos_t": 16.58,
+      "kill_n_h": 4,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=16.58 (4h)"
+    },
+    {
+      "name": "premium_conc_agree_dur",
+      "against": "triple_disagree_resolved_dur",
+      "rho": 0.8551132681335737,
+      "kill_oos_t": 14.51,
+      "kill_n_h": 5,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=14.51 (5h)"
+    },
+    {
+      "name": "oir_ofi_mismatch_ext_dur",
+      "against": "triple_odd_ofi_dur",
+      "rho": 0.8542151816167959,
+      "kill_oos_t": 3.8,
+      "kill_n_h": 3,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=3.80 (3h)"
+    },
+    {
+      "name": "touch_conc_zvel_x_oir_x_ofi_triple",
+      "against": "touch_conc_zaccel_x_oir_x_ofi_triple",
+      "rho": 0.8539063683900809,
+      "kill_oos_t": 16.94,
+      "kill_n_h": 2,
+      "killed_reason": "keep higher |OOS t| (rho in [0.85,0.999)); kill |OOS t|=16.94 (2h)"
+    }
+  ],
+  "death_modes": {
+    "oos_collapse": 1
+  },
+  "death_by_family": {
+    "R11C/oos_collapse": [
+      "touch_conc_zvel_x_fbi_lead30_agree"
+    ]
+  },
+  "fail_detail_count": 1,
+  "n_rows_pooled": 314053,
+  "next_round_brief_seed": {
+    "strongest_clusters": [
+      "fbi_lead_x_oir_x_ofi_x_touchconc_quad",
+      "triple_odd_oir_dur",
+      "triple_odd_touchconc_dur",
+      "touchconc_ofi_mismatch_ext_dur"
+    ],
+    "dead_dominant_modes": [
+      "oos_collapse"
+    ],
+    "watchlist_subthreshold": [
+      "touch_conc_zaccel_x_premium_x_oir x touch_conc_zvel_x_premium_x_oir rho=+0.843",
+      "touchconc_ofi_mismatch_stretch_dur x touchconc_ofi_mismatch_dur rho=+0.842",
+      "fbi_lead_x_oir_x_touchconc_triple x fbi_lead_x_oir_agree rho=+0.842",
+      "triple_disagree_resolved_dur x touchconc_oir_ofi_agree_dur rho=+0.838",
+      "touchconc_ofi_mismatch_ext_dur x touchconc_ofi_mismatch_dur rho=+0.827",
+      "touch_conc_zaccel_x_premium_agree x touch_conc_zvel_x_premium_agree rho=+0.827",
+      "touch_conc_zvel_x_premium_x_oir x premium_vel_x_oir_agree rho=+0.825",
+      "oir_fbi_zvel_mismatch_dur_w_oir_abs x oir_fbi_zvel_mismatch_dur rho=+0.824",
+      "touch_conc_zvel_x_premium_x_oir x touch_conc_zvel_x_premium_agree rho=+0.820",
+      "touch_conc_zvel_x_premium_x_oir x premium_vel_x_oir_x_touchconc_agree rho=+0.815"
+    ]
+  },
+  "prose_to_fill": [
+    "trigger",
+    "pipeline_run",
+    "death_map.notes",
+    "lessons"
+  ],
+  "next_step": "fill prose in candidates.json['iter003_round11'] (trigger/pipeline_run/death_map.notes/lessons), then run `hftaf-explore round --stage render --round iter003_round11`, then commit as DracoMeowa"
+}

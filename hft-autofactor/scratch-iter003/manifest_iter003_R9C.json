@@ -1,0 +1,100 @@
+[
+  {
+    "name": "fbi_lead30_oir_zvel_diff_15s",
+    "family": "R9C",
+    "hypothesis": "The admitted 15s cross-level lead re-measured at a 30s lag: full-book imbalance z-velocity from 30s AGO minus touch imbalance z-velocity NOW, regime-normalized. Maps the lag surface one notch deeper -- patient reserves rebuilding one-sided a half-minute before the executable tip, price following the deep side with a longer runway; negative = a long-unvalidated front-run prone to snap-back.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead60_oir_zvel_diff_15s",
+    "family": "R9C",
+    "hypothesis": "The cross-level lead at a patient 60s lag: full-book imbalance z-velocity from 60s AGO minus touch imbalance z-velocity NOW, regime-normalized. Slow, program-scale accumulation that begins a full minute before the touch wakes up; such long-fueled displacement tends to persist across minutes (300-900s), while a quiet-deep-book-60s-ago flags a fade.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_term_structure_15s",
+    "family": "R9C",
+    "hypothesis": "Term structure of the reserve lead: the 30s-lag lead factor minus the 15s-lag lead factor, both regime-normalized against the same current touch velocity. The slope across lags is a propagation-speed signal: a lead strengthening toward the present (15s dominating) marks still-arriving information/continuation, a lead that was stronger further back (30s dominating) is already being consumed and prone to fade.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lag_reversal_persist_60s",
+    "family": "R9C",
+    "hypothesis": "Persistence of a NEGATIVE lead: the negative tail of the 15s lead factor averaged over the trailing 60s and regime-normalized. A touch that keeps moving while the deep book stays quiet for a full minute is front-running without reserves -- the longer the non-validation persists, the more stretched and reversible the move, so this is the snap-back/reversal leg of the admitted lead factor.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_lead_fbi_zvel_15s",
+    "family": "R9C",
+    "hypothesis": "Reverse-layer lead on the touch/top-5 boundary: touch-concentration asymmetry z-velocity from 15s AGO minus full-book imbalance z-velocity NOW, regime-normalized. Head-piling at the executable level leading the broad rebuild -- urgent, costly queue placement front-running an expected depth move, with price continuing in the head's direction as depth catches up.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "oir_lead_fbi_zvel_diff_15s",
+    "family": "R9C",
+    "hypothesis": "Reversed bases of the admitted deep-lead: touch imbalance (oir) z-velocity from 15s AGO minus full-book imbalance z-velocity NOW, regime-normalized. Asks whether the touch imbalance itself leads the deep book -- urgency at the tradeable level pulling the depth behind it (consumption-led continuation), versus support still queued deep and not yet surfaced.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_x_oir_agree",
+    "family": "R9C",
+    "hypothesis": "The 15s deep-lead gated by current touch commitment: emitted only when the lead's sign matches the sign of the CURRENT oir, exactly zero on conflict. Reserves led AND the touch has now committed the same way = the highest-conviction continuation cell (deep side both first mover and current winner); disagreement means the deep signal is being faded/crossed and is zeroed.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_extreme_1p5sig_15s",
+    "family": "R9C",
+    "hypothesis": "Hard two-sided 1.5sigma extreme gate on the 15s deep-lead series: the lead is emitted only where its regime-normalized magnitude exceeds 1.5sigma, zero below threshold. Cross-level temporal order is noisy mid-distribution; the tails hold unmistakable reserve moves (forceful propagation or a badly overrun touch). Rounds 6-7 established 1.5sigma as the live gate (3sigma too sparse).",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_ts_agree",
+    "family": "R9C",
+    "hypothesis": "Multi-lag confirmation gate: the 15s-lag deep-lead amplified by the 60s-lag lead magnitude, emitted only when BOTH lags carry the same sign, zero on disagreement. Ports the round-7 timescale-agreement idea from the time axis to the lag axis -- a lead confirmed both 15s and 60s back is persistent, layered reserve positioning, not a one-snapshot artifact.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "deep_zvel_persistence_60s",
+    "family": "R9C",
+    "hypothesis": "Trailing-60s sign-persistence of the full-book imbalance z-velocity, regime-normalized: the mean of the signed deep velocity direction over a minute collapses to direction x consistency in [-1,1]. A deep book persistently one-sided is quiet, patient accumulation that tends to surface at the touch and carry price over minutes; an oscillating deep book is two-sided noise.",
+    "columns_used": ["total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "fbi_lead_x_premium_div",
+    "family": "R9C",
+    "hypothesis": "Deep-book lead against an unsupported premium drift: the 15s lead weighted by |z(iopv_velocity)|, emitted only when reserves lead OPPOSITE the premium direction, zero on agreement. A premium drifting without depth-side fuel is a stale-anchor/thin-quote artifact; with reserves already positioned for convergence, the restoration trade is one-sided and the ETF mid snaps back toward the lead (negative RankIC).",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol", "iopv_velocity"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touch_deep_veldiff_change_15s",
+    "family": "R9C",
+    "hypothesis": "Propagation acceleration between layers: the 15s CHANGE of the touch-minus-deep z-velocity difference (oir velocity minus full-book velocity), regime-normalized. The level says which layer is faster; its change says whether the cross-layer gap is widening or closing -- the second derivative of liquidity migration, reacting fastest and suiting the shortest horizons.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "fbi_lead_x_ofi15_agree",
+    "family": "R9C",
+    "hypothesis": "The 15s deep-lead confirmed by fast order flow: weighted by |z(ofi_15s)|, emitted only when the fast flow sign matches the lead direction, zero on conflict. Reserves led and the last 15s of aggressive tape flows the same way = slow positioning aligned with fast execution (immediate fuel); scaling by flow strength makes strong aligned bursts dominate. Conflict = deep side being crossed, zeroed.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "lead_regime_share_300s",
+    "family": "R9C",
+    "hypothesis": "Sustained reserve-led regime: the fraction of the trailing 300s of snapshots where the 15s deep-lead is positive (deep leading touch), regime-normalized. A high share over five minutes is a regime of repeated reserves-first positioning where deep-side continuation is the base case; z-scoring the share turns the level into a regime-onset signal. Slow-state, longer horizons.",
+    "columns_used": ["oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["60s", "300s", "900s"]
+  }
+]

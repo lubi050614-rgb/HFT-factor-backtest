@@ -1,0 +1,100 @@
+[
+  {
+    "name": "touch_conc_zaccel_x_oir_agree",
+    "family": "R12B",
+    "hypothesis": "Touch-concentration z-acceleration weighted by |z_300(oir)|, emitted only when the resting quoting regime shares the acceleration sign: the single oir leg of the admitted triple; confirmed compounding piling continues, predicted positive RankIC at 15-300s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "oir"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touch_conc_zaccel_x_ofi_agree",
+    "family": "R12B",
+    "hypothesis": "Touch-concentration z-acceleration weighted by |z_300(ofi_15s)|, emitted only when fresh book-delta flow shares the acceleration sign: the single ofi leg of the admitted triple; flow-validated compounding continues, predicted positive RankIC at 15-300s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touch_conc_zaccel_x_wdi_agree",
+    "family": "R12B",
+    "hypothesis": "Touch-concentration z-acceleration weighted by |z_300(wdi)|, emitted only when the 5-level depth-weighted imbalance shares the acceleration sign: near-book mass confirming compounding piling, predicted positive RankIC at 15-300s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "wdi"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touch_conc_zjerk_x_oir_agree",
+    "family": "R12B",
+    "hypothesis": "Third kinematic order: the 15s z-jerk (third difference) of the touch-concentration z weighted by |z_300(oir)|, emitted only when oir shares the jerk sign; a regime-confirmed sudden bend in curvature is the freshest urgency news and continues, predicted positive RankIC at 15-60s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "oir"],
+    "target_horizons": ["15s", "30s", "60s"]
+  },
+  {
+    "name": "touch_conc_zjerk_x_ofi_agree",
+    "family": "R12B",
+    "hypothesis": "The 15s z-jerk of the touch-concentration z weighted by |z_300(ofi_15s)|, emitted only when aggressor flow shares the jerk sign; a flow-backed sudden bend in executable curvature continues, predicted positive RankIC at 15-60s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s"]
+  },
+  {
+    "name": "touch_conc_zaccel_x_zext_oir_agree",
+    "family": "R12B",
+    "hypothesis": "Commitment burst: touch z-acceleration weighted by the stretched touch z-level, emitted only when |z_300(touch)| >= 1.5 AND oir shares the acceleration sign; an already-extreme touch still compounding in a confirmed direction is commitment on commitment and continues, predicted positive RankIC at 15-300s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "oir"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touch_conc_zvel_x_zaccel_div",
+    "family": "R12B",
+    "hypothesis": "Signed product of touch z-velocity and z-acceleration: same-sign cells are reinforcement (pulse compounds onward), opposite-sign cells are exhaustion (velocity rising while acceleration flips); velocity increments covary positively with velocity under persistence and both orders carry continuation, predicted positive RankIC at 15-60s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s"]
+  },
+  {
+    "name": "touchconc_zaccel_oir_ofi_agree_dur",
+    "family": "R12B",
+    "hypothesis": "Duration analog of the admitted zaccel triple: trailing-300s share of rows where touch z-acceleration sign agrees with both oir and ofi_15s signs, signed by the acceleration direction; minutes of three-layer compounding alignment is a structural urgency regime, predicted positive RankIC at 15-900s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "oir", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_zaccel_ofi_agree_dur",
+    "family": "R12B",
+    "hypothesis": "Trailing-300s share of rows where touch z-acceleration sign agrees with the ofi_15s z-sign, signed by the acceleration direction; sustained flow-validated compounding is a self-reinforcing arrival regime, predicted positive RankIC at 15-900s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "ofi_15s"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touchconc_zext_persist_dur",
+    "family": "R12B",
+    "hypothesis": "Trailing-300s share of rows with |z_300(touch-conc)| >= 1.5 signed by the current z-direction: an extremity that persists through many quote refreshes is real re-posted interest, not transient display, so it continues rather than reverts; predicted positive RankIC at 15-900s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  },
+  {
+    "name": "touch_conc_zaccel_x_fbi_veldiff_agree",
+    "family": "R12B",
+    "hypothesis": "Touch z-acceleration weighted by |z_300(fullbook z-velocity minus oir z-velocity)|, emitted only when that contemporaneous deep-vs-touch velocity divergence shares the acceleration sign; reserves racing with the curvature this instant is backing arriving under the pulse, predicted positive RankIC at 15-300s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touch_conc_zext_x_wdi_agree",
+    "family": "R12B",
+    "hypothesis": "Extreme touch-concentration level (|z_300| >= 1.5) carrying its own sign, weighted by |z_300(wdi)| and emitted only when the depth-weighted imbalance shares the extremity sign; queue mass leaning with an extreme touch marks committed interest, predicted positive RankIC at 15-300s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "wdi"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touch_conc_zvel_x_fbi_veldiff_agree",
+    "family": "R12B",
+    "hypothesis": "Touch z-velocity pulse weighted by |z_300(fullbook z-velocity minus oir z-velocity)|, emitted only when the contemporaneous divergence shares the pulse sign; deep reserves moving one-sided faster than the touch regime validates the pulse, predicted positive RankIC at 15-300s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "oir", "total_bid_vol", "total_ask_vol"],
+    "target_horizons": ["15s", "30s", "60s", "300s"]
+  },
+  {
+    "name": "touchconc_zext_oir_agree_dur",
+    "family": "R12B",
+    "hypothesis": "Trailing-300s share of rows where |z_300(touch)| >= 1.5 AND oir shares the extremity sign, signed by the extremity direction; minutes of flow-confirmed extremity cannot be a spoof cycle, so the signed direction continues, predicted positive RankIC at 15-900s.",
+    "columns_used": ["bid1_qty", "ask1_qty", "depth_bid5", "depth_ask5", "oir"],
+    "target_horizons": ["15s", "30s", "60s", "300s", "900s"]
+  }
+]
