@@ -1,0 +1,78 @@
+{
+  "tasks": 37807,
+  "scheduled": 37817,
+  "pairs": 120989,
+  "marked": 336,
+  "inflight": 50,
+  "train": [
+    "20260902",
+    "20260903",
+    "20260904",
+    "20260907"
+  ],
+  "comparison": [
+    "20260909",
+    "20260910",
+    "20260911",
+    "20260914"
+  ],
+  "main": [
+    2,
+    1,
+    10000
+  ],
+  "profiles": [
+    [
+      2,
+      1,
+      10000
+    ],
+    [
+      2,
+      5,
+      10000
+    ],
+    [
+      19,
+      1,
+      10000
+    ]
+  ],
+  "capacity": [
+    2,
+    1,
+    1000000
+  ],
+  "hashes": {
+    "taskbench/results/capacity.csv": "68ae184067da67d7f4a8a45ff852bdeb55e8b2adfeb02f1c29dea1b4e014c331",
+    "taskbench/results/continuous.csv": "f93734921593f593ddb7a35924e2b21a558090e8d4519e15aa4027b0e6fe4166",
+    "taskbench/results/controls.csv": "a92446f624939003939ecad2e23a634aba0cd57f3fb58f0d570e41bd7191badd",
+    "taskbench/results/creations.csv": "0755dd6d0455d6d7d104be838353859d5801f6d7627a7807600db055c534acd9",
+    "taskbench/results/focus.csv": "2c852c6860d8847b7352e919f6bee5722d35b3d4c1cd7124e8d313973d558289",
+    "taskbench/results/iopv_thresholds.csv": "fc87ba21e3b202073392b7503bf39c1533c530cc077978173339149c1d072b1d",
+    "taskbench/results/parity.csv": "1fb5d103cdcc9b37b4c0913994633ea109c4c9b21e3dba31eb353333a9d7fbdf",
+    "taskbench/results/scores.csv": "c10e82952b7f591d0a9cd9d546a986196b18ca6317e0c5a043bfb70d2ec3bb74",
+    "taskbench/results/stateful_summary.csv": "e84deed41b7210383bd1b884ed6c56d45a94ca65cb4917ad465d46dff05f2196",
+    "taskbench/results/sz_thresholds.csv": "6d5f7ecaa31cf29066a1661d3f88671b409de4f4ccfa3539f62375014fa50063",
+    "taskbench/results/inputs.json": "e16b973f5bf07bdc6faf986987cffac335f5bb05ed94191c26ae920db3561f44",
+    "taskbench/continuous.py": "ef4684a20339009dbc3e06518d6d020651a3eee23796ed2ec8e910f1e146506c",
+    "taskbench/parity.py": "09c2c0728fc9508cdf74f86d16e992e4694b4628dfaf2252ee0448be4f04f318",
+    "taskbench/recovery.py": "1c4d06ea7f5099e73d35e746bd9d4fec91998aec0c5859d7a4c1c3cec8363062",
+    "taskbench/recovery_report.py": "29bc9c2bfdd7edae9de4047fcb5c5212ac702aaac85b55a1e431269fd6fbaf82",
+    "taskbench/recovery_tests.py": "5f63e83ecaa603369a89a3d1add1dc6682be0c67f195e9159240a64814ad02bf",
+    "taskbench/scores.py": "c5b4fecb1561f37884fab68aaf7a97cb240ef09de62252ecb6affe73a8c1c25c",
+    "taskbench/split.py": "1baaf49bf4136e9edfd8c36ee0eb456a94caf81281a56133b7a47a6b11a15bc8",
+    "taskbench/split_flow.py": "cdbc451eb4b319ba2a32498a558578ec0b3b8d51f337dab753c5e6f09b46dc25",
+    "taskbench/split_report.py": "3ef05ba334a86f23cb1278e7ed9f4f4565f1c87ba1b08d080dd90b4ec25761ae",
+    "taskbench/split_tests.py": "0eafe4aeaa9c57db0d243b477b1f08d0f894b728ab4da0389792e6750486aabf",
+    "taskbench/tasks.py": "e4669a92616bb3dcd5645b2c1f7af72fcca0a2683e69005c523beb3d620641b1",
+    "taskbench/tests.py": "a5f78a4f8df9a1cb4b8f8a3b6250939ca794f9bd242354fa3e71c9ed798daea2",
+    "taskbench/verify.py": "70688221165dccdf1fc2540bd20135468c880a0c70665e13c7dc75ce86cf89be",
+    "taskbench/__init__.py": "7cadd70eb5b1582304dfe85b02acabf3331b54035e0661053e8b8ea436a18709",
+    "taskbench/__main__.py": "a7940e602b907e2ecdf1402240523dc55382c6f35fb0046ab5d5827637f4423f",
+    "microbench/execution.py": "4861cb71959a21211d3616096a647a1e7f9a96c77e794fd4c8380fce09cb5371",
+    "ETFbacktest/src/hft_platform/fast_engine.py": "ec642e75d4c7f3c6de83d650c742a954fc5c5bb437fe6b84b3e2543e4c610fc2",
+    ".bench-cache/arbbench/grid/base/p1_d1.json": "0859aff06036d701c79861490774a5f00de0f1def43b7d438424824bdcf641a5",
+    "validation/results/groups.csv": "c65e346d28d337a1de76eb9e377c3741bd72c85650c7bf18e8dc87ab8b94cc04"
+  }
+}

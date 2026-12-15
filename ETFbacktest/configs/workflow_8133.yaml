@@ -1,0 +1,36 @@
+# Three-tier workflow profile: NAS (cold lake + archive) + 8.133 (memory-capped compute) + Local (dev/review)
+server:
+  ssh_host: etf-srv                       # ~/.ssh/config alias for 192.0.2.10 (User: etfuser)
+  host_ip: 192.0.2.10
+  remote_repo: /home/etfuser/projects/ETFbacktest
+  remote_venv: /home/etfuser/projects/ETFbacktest/.venv
+  remote_tmp_disk: /home/etfuser/projects/ETFbacktest/.tmp_disk       # Local SSD (NEVER use /tmp tmpfs!)
+  remote_numba_cache: /home/etfuser/projects/ETFbacktest/.numba_cache # Local SSD (NEVER put on NAS!)
+
+nas:
+  mount_root: /mnt/nas
+  raw_tick_root: /mnt/nas/tickparquet2
+  raw_tick_legacy_root: /mnt/nas/tickparquet
+  ricequant_root: /mnt/nas/data/riceQuant
+  workspace_root: /mnt/nas/etfuser/etf_workspace
+  derived_split_dir: /mnt/nas/etfuser/etf_workspace/derived/etf_split
+  derived_baskets_dir: /mnt/nas/etfuser/etf_workspace/derived/arb_baskets
+  derived_labels_dir: /mnt/nas/etfuser/etf_workspace/derived/l3_labels
+  outputs_dir: /mnt/nas/etfuser/etf_workspace/outputs
+  logs_dir: /mnt/nas/etfuser/etf_workspace/logs
+
+limits:
+  memory_high: 3G                         # Soft throttle threshold (cgroup MemoryHigh)
+  memory_max: 4G                          # Hard OOM ceiling for experiment scope (cgroup MemoryMax)
+  cpu_quota: 400%                         # Max 4 of 16 vCPUs
+  nice_level: 19                          # Lowest CPU scheduling priority
+  ionice_class: 3                         # Idle I/O priority
+
+codex:
+  model: gpt-6.3-astra
+  reasoning_effort: high
+
+data_splits:
+  train_search: ["2026-07", "2026-08"]
+  validation_benchmark: ["2026-09"]
+  locked_holdout_oos: ["2026-10"]

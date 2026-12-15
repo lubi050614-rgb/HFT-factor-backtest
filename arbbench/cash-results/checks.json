@@ -1,0 +1,25 @@
+{
+  "original": {
+    "n": 30,
+    "adverse": 23,
+    "favorable": 6,
+    "corr": -0.6525273386276055,
+    "cash_effect": -870138.72,
+    "month_mean_component": 7778.305555555562,
+    "within_month_component": -877917.0255555555,
+    "omit_worst": -621500.1599999999
+  },
+  "original10": {
+    "n": 30,
+    "adverse": 16,
+    "favorable": 2,
+    "corr": -0.5855690519601516,
+    "cash_effect": -290916.66,
+    "month_mean_component": -95452.28444444446,
+    "within_month_component": -195464.3755555555,
+    "omit_worst": -210358.37999999998
+  },
+  "median_shortage": 420080.88164465,
+  "max_shortage": 1439877.3331476,
+  "prior_price_checks": 31
+}

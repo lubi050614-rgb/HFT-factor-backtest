@@ -9,7 +9,7 @@ from ..dev_audit import DevTestAuditLog
 from ...eval.gating import TrialLedger
 from ...eval.ic import label_column, spearman
 from ...ingest import load_panel
-from .ast_node import Node, to_expr_str
+from .ast_node import FactorRole, Node, accepts, allowed_root_types_for_role, to_expr_str
 from .daily_cs import (DailyCSPanel, PANEL_MODES, daily_cs_rank_target, register_daily_column_types,
                        select_daily_cs_subset)
 from .engine import GPResult, SearchBrief, _report_value
@@ -74,11 +74,14 @@ def run_pysr_search(cfg, dates, brief: SearchBrief, *, niterations=15, populatio
                     extra_library_arrays=None, search_mode: str = "atoms", parsimony: float | None = None, macro_operators=None,
                     panel_mode: str = "intraday", horizon_days: int | None = None, label_col: str | None = None,
                     warmup_days: int = 60, column_types: Mapping[str, ColType | str] | None = None,
-                    ledger: TrialLedger | None = None, dev_audit: DevTestAuditLog | None = None) -> GPResult:
+                    ledger: TrialLedger | None = None, dev_audit: DevTestAuditLog | None = None,
+                    target_role: str = "predictive") -> GPResult:
     """Mine the inner partitions. Daily extra library arrays follow (instrument, date) order."""
     if panel_mode not in PANEL_MODES:
         raise ValueError(f"unknown panel_mode {panel_mode!r}")
     daily = panel_mode == "daily_cs"
+    target_role = FactorRole(target_role).value
+    allow_mag_root = daily or accepts(allowed_root_types_for_role(target_role), ColType.MAG)
     if daily or column_types is not None:
         register_daily_column_types(column_types)
     h_days = None
@@ -173,7 +176,8 @@ def run_pysr_search(cfg, dates, brief: SearchBrief, *, niterations=15, populatio
         front = fit_native_ts_candidates(
             np.column_stack([x[rows] for x in train.env.values()]), target[rows], list(atoms),
             group_starts=starts, group_ends=ends, good_mask=good, lib_q=q,
-            feat_types=[COL_TYPE_CODES[COLUMN_TYPES[k]] for k in atoms], macros=macros, **fit_options)
+            feat_types=[COL_TYPE_CODES[COLUMN_TYPES[k]] for k in atoms], macros=macros,
+            allow_mag_root=allow_mag_root, **fit_options)
     else:
         front = fit_front(np.column_stack(list(train.env.values()))[train.good], target[train.good], list(atoms),
                           max_train_rows=max_train_rows, loss_mode=loss_mode, **fit_options)
@@ -202,7 +206,7 @@ def run_pysr_search(cfg, dates, brief: SearchBrief, *, niterations=15, populatio
     atom_types = {k: (COLUMN_TYPES[k] if native else atoms[k].out_type) for k in atoms}
     for record in front:
         expr = record["equation"]
-        if not check_ts_expr_types(expr, atom_types, macros, allow_mag_root=daily):
+        if not check_ts_expr_types(expr, atom_types, macros, allow_mag_root=allow_mag_root):
             diagnostics.append(dict(expression=expr, rejected="semantic type"))
             continue
         used = referenced_atoms(expr, atoms, macros)
@@ -252,7 +256,7 @@ def run_pysr_search(cfg, dates, brief: SearchBrief, *, niterations=15, populatio
         champions.append(PySRChampion(expr, {k: atoms[k] for k in used},
                                       None if scaling is None else {k: scaling[k] for k in used}, tuple(m.spec for m in macros)))
     trials = estimate_effective_trials(vectors)
-    report = dict(panel_mode=panel_mode, horizon_days=h_days, label_col=train.label, backend="pysr", loss_mode=loss_mode, target_mode=target_mode, brief=asdict(brief), split=asdict(split),
+    report = dict(panel_mode=panel_mode, horizon_days=h_days, label_col=train.label, backend="pysr", loss_mode=loss_mode, target_mode=target_mode, brief=brief.to_dict(), split=asdict(split),
                   search_mode=search_mode, parsimony=parsimony,
                   macros=[dict(m.spec.to_dict(), operator_complexity=m.operator_complexity,
                                micro_ops=m.micro_ops, ts_span=m.ts_span) for m in macros],

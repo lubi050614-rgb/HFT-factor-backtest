@@ -1,0 +1,204 @@
+{
+  "synthetic": {
+    "four_windows": {
+      "zero": {
+        "quotes_sent": 8,
+        "orders_sent": 8,
+        "cancels_sent": 6,
+        "fills": 0,
+        "turnover": 0.0,
+        "net_pnl": 0.0,
+        "max_abs_net_inv": 0
+      },
+      "entry_only": {
+        "quotes_sent": 4,
+        "orders_sent": 4,
+        "cancels_sent": 4,
+        "fills": 0,
+        "turnover": 0.0,
+        "net_pnl": 0.0,
+        "max_abs_net_inv": 0
+      },
+      "resp_only": {
+        "quotes_sent": 4,
+        "orders_sent": 4,
+        "cancels_sent": 4,
+        "fills": 0,
+        "turnover": 0.0,
+        "net_pnl": 0.0,
+        "max_abs_net_inv": 0
+      },
+      "benchmark": {
+        "quotes_sent": 4,
+        "orders_sent": 4,
+        "cancels_sent": 4,
+        "fills": 0,
+        "turnover": 0.0,
+        "net_pnl": 0.0,
+        "max_abs_net_inv": 0
+      },
+      "benchmark_with_delayed_refresh": {
+        "quotes_sent": 8,
+        "orders_sent": 8,
+        "cancels_sent": 6,
+        "fills": 0,
+        "turnover": 0.0,
+        "net_pnl": 0.0,
+        "max_abs_net_inv": 0
+      }
+    },
+    "future_size": [
+      {
+        "quote_at_plus_1": 10000,
+        "probes": 1,
+        "python_qty": 19900,
+        "numba_qty": 19900
+      },
+      {
+        "quote_at_plus_1": 9900,
+        "probes": 1,
+        "python_qty": 20000,
+        "numba_qty": 20000
+      }
+    ],
+    "cache_python": {
+      "old_semantics": true
+    },
+    "cache_numba": {
+      "old_semantics": true
+    }
+  },
+  "sample": {
+    "symbol": "159915.SZ",
+    "date": "20260901",
+    "data_hash": "75e88b51f0aa411f053ab8ced83b0946f722d88b55cbfb65c4f4a9a400087229",
+    "screen": {
+      "qty": 5800,
+      "sigma_gk": 0.00031183402488841054,
+      "B": {
+        "probe_count": 851,
+        "touch_count": 526,
+        "fill_count": 526,
+        "full_fill_count": 508,
+        "filled_qty_sum": 2990600,
+        "positive_fill_rate": 0.618096357226792,
+        "quantity_fill_rate": 0.6058997528262896,
+        "lam": 0.07172055707511016,
+        "marked_5s": 526
+      },
+      "S": {
+        "probe_count": 851,
+        "touch_count": 526,
+        "fill_count": 526,
+        "full_fill_count": 507,
+        "filled_qty_sum": 2994600,
+        "positive_fill_rate": 0.618096357226792,
+        "quantity_fill_rate": 0.6067101584342963,
+        "lam": 0.07304865651577348,
+        "marked_5s": 526
+      },
+      "formula_pnl_5s": -1800.7681973434248
+    },
+    "snapshot_with_special": {
+      "qty": 5800,
+      "sigma_gk": 0.00031183402488841054,
+      "B": {
+        "probe_count": 900,
+        "touch_count": 554,
+        "fill_count": 554,
+        "full_fill_count": 535,
+        "filled_qty_sum": 3149300,
+        "positive_fill_rate": 0.6155555555555555,
+        "quantity_fill_rate": 0.6033141762452108,
+        "lam": 0.07136453105516444,
+        "marked_5s": 554
+      },
+      "S": {
+        "probe_count": 900,
+        "touch_count": 559,
+        "fill_count": 559,
+        "full_fill_count": 539,
+        "filled_qty_sum": 3181800,
+        "positive_fill_rate": 0.6211111111111111,
+        "quantity_fill_rate": 0.6095402298850575,
+        "lam": 0.07358148326580687,
+        "marked_5s": 559
+      },
+      "formula_pnl_5s": -1959.592272472261
+    },
+    "comparison": {
+      "qty": 5800,
+      "sigma_gk": 0.0003560675049357926,
+      "B": {
+        "probe_count": 900,
+        "touch_count": 554,
+        "fill_count": 554,
+        "full_fill_count": 535,
+        "filled_qty_sum": 3149300,
+        "positive_fill_rate": 0.6155555555555555,
+        "quantity_fill_rate": 0.6033141762452108,
+        "lam": 0.07136453105516444,
+        "marked_5s": 554
+      },
+      "S": {
+        "probe_count": 900,
+        "touch_count": 559,
+        "fill_count": 559,
+        "full_fill_count": 539,
+        "filled_qty_sum": 3181800,
+        "positive_fill_rate": 0.6211111111111111,
+        "quantity_fill_rate": 0.6095402298850575,
+        "lam": 0.07358148326580687,
+        "marked_5s": 559
+      },
+      "formula_pnl_5s": -1874.9703054068225
+    },
+    "clock_comparison": {
+      "zero": {
+        "quotes_sent": 880,
+        "orders_sent": 880,
+        "cancels_sent": 621,
+        "fills": 716,
+        "turnover": 5303113.7,
+        "net_pnl": 528.513178,
+        "max_abs_net_inv": 28100
+      },
+      "entry_only": {
+        "quotes_sent": 759,
+        "orders_sent": 759,
+        "cancels_sent": 540,
+        "fills": 626,
+        "turnover": 4524868.3,
+        "net_pnl": 608.257902,
+        "max_abs_net_inv": 28100
+      },
+      "resp_only": {
+        "quotes_sent": 759,
+        "orders_sent": 759,
+        "cancels_sent": 589,
+        "fills": 626,
+        "turnover": 4524868.3,
+        "net_pnl": 608.257902,
+        "max_abs_net_inv": 28100
+      },
+      "benchmark": {
+        "quotes_sent": 761,
+        "orders_sent": 761,
+        "cancels_sent": 591,
+        "fills": 626,
+        "turnover": 4524868.3,
+        "net_pnl": 608.257902,
+        "max_abs_net_inv": 28100
+      },
+      "benchmark_with_delayed_refresh": {
+        "quotes_sent": 882,
+        "orders_sent": 882,
+        "cancels_sent": 681,
+        "fills": 716,
+        "turnover": 5303113.7,
+        "net_pnl": 528.513178,
+        "max_abs_net_inv": 28100
+      }
+    }
+  }
+}

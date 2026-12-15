@@ -1,0 +1,101 @@
+[
+  {
+    "symbol": "159915.SZ",
+    "identical": [
+      "orders",
+      "trades",
+      "cr_events",
+      "round_trips",
+      "equity_curve"
+    ],
+    "rounds": 0,
+    "net_pnl": 0.0,
+    "coverage": {
+      "callbacks": 828532,
+      "rows": 6748,
+      "counts": {
+        "True": {
+          "basket_incomplete|basket_incomplete": 100,
+          "negative|negative": 675727,
+          "etf_shortfall|etf_shortfall": 58970,
+          "below|below": 715,
+          "stale_basket|stale_basket": 70201,
+          "negative|cutoff": 22404,
+          "stale_basket|cutoff": 415
+        },
+        "False": {
+          "basket_incomplete|basket_incomplete": 100,
+          "unquoted_exit|unquoted_exit": 679902,
+          "etf_shortfall|etf_shortfall": 34605,
+          "negative|negative": 20905,
+          "stale_basket|stale_basket": 70201,
+          "unquoted_exit|cutoff": 17214,
+          "negative|cutoff": 4975,
+          "etf_shortfall|cutoff": 214,
+          "stale_basket|cutoff": 415,
+          "below|cutoff": 1
+        }
+      },
+      "episodes": {
+        "true": 12,
+        "false": 1
+      }
+    },
+    "account_diff": 0.0,
+    "trace_sha256": "fa56c93a27c1a0848ff68423a8ad3730abb22673be65543a3b4a7866728a5c2d",
+    "runs": [
+      "20261215_095801_578564_91c501a0",
+      "20261215_101204_631614_ad298e39"
+    ]
+  },
+  {
+    "symbol": "159919.SZ",
+    "identical": [
+      "orders",
+      "trades",
+      "cr_events",
+      "round_trips",
+      "equity_curve"
+    ],
+    "rounds": 0,
+    "net_pnl": 0.0,
+    "coverage": {
+      "callbacks": 1416252,
+      "rows": 4485,
+      "counts": {
+        "True": {
+          "no_etf|no_etf": 77,
+          "basket_incomplete|basket_incomplete": 386,
+          "etf_shortfall|etf_shortfall": 32356,
+          "cash_limit|cash_limit": 1295941,
+          "stale_basket|stale_basket": 45332,
+          "stale_etf|stale_etf": 77,
+          "cash_limit|cutoff": 31870,
+          "etf_shortfall|cutoff": 10213
+        },
+        "False": {
+          "no_etf|no_etf": 77,
+          "basket_incomplete|basket_incomplete": 386,
+          "etf_shortfall|etf_shortfall": 35936,
+          "unquoted_exit|unquoted_exit": 731886,
+          "negative|negative": 413391,
+          "below|below": 147084,
+          "stale_basket|stale_basket": 45332,
+          "stale_etf|stale_etf": 77,
+          "unquoted_exit|cutoff": 13957,
+          "negative|cutoff": 26101,
+          "etf_shortfall|cutoff": 2025
+        }
+      },
+      "episodes": {
+        "false": 471
+      }
+    },
+    "account_diff": 0.0,
+    "trace_sha256": "687d7c0384d10e5ad7df4635156c9b49f44ba29e7763613ec891681d2aabb7bb",
+    "runs": [
+      "20261215_100145_157992_08b02b76",
+      "20261215_101325_873849_e603c864"
+    ]
+  }
+]

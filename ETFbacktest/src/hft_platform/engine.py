@@ -148,11 +148,14 @@ class Session:
                      and i.offset in ("OPEN","CLOSE_TODAY","CLOSE_YD"))
             sign = 1 if i.side == "BUY" else -1
             pending = self.active.values()
-            reducing = -sign*self.p.position >= i.qty + sum(v.reported for v in pending if v.intent.side == i.side)
+            projected = sign*self.p.position + i.qty + sum(v.reported for v in pending if v.intent.side == i.side)
+            reducing = projected <= 0
             if (self.ended or not legal or self.state == "HALT_AND_PULL"
                 or (self.state == "REDUCE_ONLY" and not reducing)
                 or not self.p.eligible(i,self.rule,[(v.intent,v.reported,v.turnover) for v in pending],self.mark)):
                 reason = self.reason if self.state != "NORMAL" else "validation"
+            elif projected > self.risk["max_position"]:
+                reason = "max_position"
             else:
                 reason = None if reducing else self.rate_rejection()
                 self.rate_limit_rejects += int(reason is not None)
@@ -292,7 +295,7 @@ class Session:
                 through = o.intent.price != px
                 prior = o.ahead
                 executable = q if through else max(0,int(q-o.ahead))
-                o.ahead = 0 if through else max(0,o.ahead-q)
+                o.ahead = 0 if through else max(0,o.ahead-left)
                 take = min(left,o.remaining,executable)
                 if self.native and take:
                     take = min(take,max(0,self.native.filled(self.now,oid)-o.passive_filled))

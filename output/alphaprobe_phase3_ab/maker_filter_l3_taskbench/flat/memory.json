@@ -1,0 +1,495 @@
+{
+  "version": 2,
+  "total_effective_trials": 53.21137489310951,
+  "total_raw_evals": 448,
+  "rounds": [
+    {
+      "round_id": "camp_1",
+      "theme": "maker_filter microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 14.740069741090098,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "rv_60s",
+        "trade_imbalance_15s",
+        "ask1_px",
+        "ask1_qty",
+        "avg_trade_size_60s",
+        "bid1_px"
+      ],
+      "admitted": 0,
+      "vetoed": 0
+    },
+    {
+      "round_id": "camp_2",
+      "theme": "maker_filter microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 11.855928701970415,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "signed_cancel_imb_60s",
+        "bid1_px",
+        "bid1_qty",
+        "book_event_intensity_60s",
+        "book_slope",
+        "buy_vol_60s"
+      ],
+      "admitted": 0,
+      "vetoed": 0
+    },
+    {
+      "round_id": "camp_3",
+      "theme": "maker_filter microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 14.70977122105062,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "oir",
+        "trade_imbalance_15s",
+        "cancel_ratio_60s",
+        "cum_trade_vol",
+        "depth_ask5",
+        "depth_bid5"
+      ],
+      "admitted": 0,
+      "vetoed": 0
+    },
+    {
+      "round_id": "camp_4",
+      "theme": "maker_filter microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 11.905605228998372,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "rv_60s",
+        "trade_imbalance_15s",
+        "high_px",
+        "iopv_premium",
+        "large_trade_net_share_60s",
+        "large_trade_share_60s"
+      ],
+      "admitted": 0,
+      "vetoed": 0
+    }
+  ],
+  "admitted_factors": [
+    {
+      "name": "warm_oir",
+      "expression": "oir",
+      "columns": [
+        "oir"
+      ]
+    },
+    {
+      "name": "warm_rv60",
+      "expression": "rv_60s",
+      "columns": [
+        "rv_60s"
+      ]
+    },
+    {
+      "name": "warm_cancel60",
+      "expression": "signed_cancel_imb_60s",
+      "columns": [
+        "signed_cancel_imb_60s"
+      ]
+    }
+  ],
+  "rejected_patterns": [
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_rank(rv_60s, 40)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_rank(rv_60s, 20)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_delta(rv_60s, 20)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_rank(avg_trade_size_60s, 20)",
+      "columns": [
+        "avg_trade_size_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_rank(avg_trade_size_60s, 10)",
+      "columns": [
+        "avg_trade_size_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_rank(rv_60s, 5)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_rank(rv_60s, 10)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_delta(rv_60s, 10)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_rank(book_slope, 40)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_rank(book_slope, 20)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_rank(book_slope, 5)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_rank(book_slope, 10)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_rank(book_slope, 400)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_rank(signed_cancel_imb_60s, 20)",
+      "columns": [
+        "signed_cancel_imb_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_rank(signed_cancel_imb_60s, 10)",
+      "columns": [
+        "signed_cancel_imb_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_rank(signed_cancel_imb_60s, 5)",
+      "columns": [
+        "signed_cancel_imb_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_rank(cancel_ratio_60s, 40)",
+      "columns": [
+        "cancel_ratio_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_pos_frac(trade_imbalance_15s, 200)",
+      "columns": [
+        "trade_imbalance_15s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_mean(trade_imbalance_15s, 200)",
+      "columns": [
+        "trade_imbalance_15s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_rank(cancel_ratio_60s, 100)",
+      "columns": [
+        "cancel_ratio_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_pos_frac(oir, 200)",
+      "columns": [
+        "oir"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_pos_frac(trade_imbalance_15s, 100)",
+      "columns": [
+        "trade_imbalance_15s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_pos_frac(trade_imbalance_15s, 400)",
+      "columns": [
+        "trade_imbalance_15s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_mean(trade_imbalance_15s, 400)",
+      "columns": [
+        "trade_imbalance_15s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_rank(large_trade_share_60s, 5)",
+      "columns": [
+        "large_trade_share_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_rank(large_trade_share_60s, 10)",
+      "columns": [
+        "large_trade_share_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_delta(large_trade_share_60s, 100)",
+      "columns": [
+        "large_trade_share_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_rank(rv_60s, 5)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_delta(large_trade_share_60s, 10)",
+      "columns": [
+        "large_trade_share_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_rank(large_trade_share_60s, 20)",
+      "columns": [
+        "large_trade_share_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_rank(rv_60s, 10)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_delta(rv_60s, 10)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "sign_flip"
+    }
+  ],
+  "column_stats": {
+    "avg_trade_size_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 2
+    },
+    "trade_imbalance_15s": {
+      "explored": 3,
+      "admitted": 0,
+      "rejected": 5
+    },
+    "rv_60s": {
+      "explored": 2,
+      "admitted": 0,
+      "rejected": 9
+    },
+    "bid1_px": {
+      "explored": 2,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "ask1_px": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "ask1_qty": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "book_event_intensity_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "signed_cancel_imb_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 3
+    },
+    "buy_vol_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "bid1_qty": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "book_slope": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 5
+    },
+    "oir": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "depth_bid5": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "cancel_ratio_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 2
+    },
+    "cum_trade_vol": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "depth_ask5": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "iopv_premium": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "large_trade_share_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 5
+    },
+    "large_trade_net_share_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "high_px": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    }
+  },
+  "dag": {}
+}

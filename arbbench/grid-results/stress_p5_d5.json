@@ -1,0 +1,63 @@
+{
+  "summary": {
+    "run_name": "arb_159915",
+    "config_hash": "113190327d9f565649ba773fea41d9cec24121d27fd535083be83c4de4c76991",
+    "etf_symbol": "159915.SZ",
+    "trading_days": 1,
+    "daily": [
+      {
+        "trade_date": "2026-09-01",
+        "equity": "10000000.0",
+        "net_pnl": "0.0",
+        "daily_return": "0",
+        "trades": 0,
+        "orders": 0,
+        "settlements": 0,
+        "cr_count": 0,
+        "compliance": {
+          "orders_sent": 0,
+          "cancels_sent": 0,
+          "total_msgs": 0,
+          "peak_1s_msgs": 0,
+          "cancel_ratio": 0.0,
+          "fill_to_order_ratio": 0.0,
+          "rate_limit_rejects": 0,
+          "msg_fee_total": 0.0
+        }
+      }
+    ],
+    "initial_equity": "10000000.0",
+    "final_equity": "10000000.0",
+    "net_pnl": "0.0",
+    "total_return": "0",
+    "annualized_return": 0.0,
+    "orders": 0,
+    "trades": 0,
+    "fees": {
+      "commission": 0,
+      "transfer_fee": 0,
+      "stamp_duty": 0,
+      "create_fee": 0,
+      "redeem_fee": 0,
+      "message": 0
+    },
+    "fees_and_tax": "0",
+    "cr_count": 0,
+    "creates": 0,
+    "redeems": 0,
+    "cr_rejected": 0,
+    "settlements": 0,
+    "settlement_pnl": "0",
+    "pending_settlements": 0,
+    "pending_net_value": "0",
+    "residual_positions": {},
+    "iopv_stats": null,
+    "rounds": 0,
+    "round_pnl": "0",
+    "seed_position_pnl": "0.0",
+    "reconciliation_diff": "0.0",
+    "reconciliation_passed": true
+  },
+  "rounds": [],
+  "rejects": {}
+}

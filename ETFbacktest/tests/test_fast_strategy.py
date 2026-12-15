@@ -340,6 +340,8 @@ class StrategyParity(unittest.TestCase):
         return actual
 
     def test_multi_order_reservations(self):
+        capped = self.batch([(0, 10000, 100, 0)]*2,risk=dict(RISK,max_position=100))
+        self.assertEqual([t["order_id"] for t in capped["trades"]],[1])
         commands = [(0, 10000, 100, 0)] * 2 + [(1, 10010, 100, 0)] * 2
         for cash, ids in ((Decimal("200.012"), [1, 2]), (Decimal("200.011999999999"), [1])):
             actual = self.batch(commands, base=100, initial_cash=cash)

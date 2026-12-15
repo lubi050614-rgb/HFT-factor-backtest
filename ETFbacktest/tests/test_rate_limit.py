@@ -35,6 +35,12 @@ def make_session(rows, strategy, limits, *, base=500, entry=0, resp=MS, grid=5 *
 
 
 class RateLimits(unittest.TestCase):
+    def test_max_position_includes_inflight_until_cancel_ack(self):
+        s = self.direct(max_position=600)
+        s.submit([BUY, Cancel(1), BUY])
+        self.assertEqual(s.orders_sent,1)
+        self.assertEqual(s.history[-1]["reason"],"max_position")
+
     def direct(self, **risk):
         s = make_session(book_history(), BaseStrategy(), risk)
         s.state = "NORMAL"
@@ -160,10 +166,12 @@ class RateLimits(unittest.TestCase):
         result = aggregate_portfolio_compliance({"A": iter([SECOND, 0]), "B": [SECOND-1, 0], "C": []},
                                                 max_1s=3, max_daily=4)
         self.assertEqual(result, dict(daily_total_msgs=4, peak_1s_msgs=3, breached_1s=False,
+                                      reached_1s=True, reached_daily=True,
                                       breached_daily=False, per_symbol_msgs={"A": 2, "B": 2, "C": 0}))
         at_limit = aggregate_portfolio_compliance([[0] * 300, (n * SECOND for n in range(1, 19701))])
         self.assertEqual(at_limit["per_symbol_msgs"], {0: 300, 1: 19700})
         self.assertFalse(at_limit["breached_daily"] or at_limit["breached_1s"])
+        self.assertTrue(at_limit["reached_daily"] and at_limit["reached_1s"])
         over = aggregate_portfolio_compliance([[0] * 301, (n * SECOND for n in range(1, 19701))])
         self.assertTrue(over["breached_daily"] and over["breached_1s"])
         self.assertEqual(aggregate_portfolio_compliance({})["peak_1s_msgs"], 0)

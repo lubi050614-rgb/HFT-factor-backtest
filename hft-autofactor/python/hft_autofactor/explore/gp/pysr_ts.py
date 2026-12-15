@@ -217,6 +217,7 @@ const cs_starts = Ref(Int[])
 const cs_ends = Ref(Int[])
 const prev_rows = Ref(Int[])
 const min_cs = Ref(3)
+const allow_mag_root = Ref(false)
 const lag_groups = Ref(Int[])
 const feat_cols = Ref(Vector{Vector{Float64}}())
 const v_buf = Ref(Float64[])
@@ -236,8 +237,8 @@ const invalid = (empty_vals, false, NaN, Int8(-1), false)
 
 function set_ctx(starts, ends, good, q, types, lag, xcols=Vector{Vector{Float64}}(),
                  uk=UNARY_TABLE, bk=BINARY_TABLE, us=Int8[zeros(Int8,3); ones(Int8,9)],
-                 bs=zeros(Int8,4), um=Any[], bm=Any[]; rows=Int[], cs_lo=Int[], cs_hi=Int[], prev=Int[], min_n=3)
-    cs_rows[], cs_starts[], cs_ends[], prev_rows[], min_cs[] = rows, cs_lo, cs_hi, prev, min_n
+                 bs=zeros(Int8,4), um=Any[], bm=Any[]; rows=Int[], cs_lo=Int[], cs_hi=Int[], prev=Int[], min_n=3, allow_mag=false)
+    cs_rows[], cs_starts[], cs_ends[], prev_rows[], min_cs[], allow_mag_root[] = rows, cs_lo, cs_hi, prev, min_n, allow_mag
     unary_kind[], binary_kind[] = uk, bk
     unary_span[], binary_span[] = us, bs
     unary_macros[], binary_macros[] = um, bm
@@ -495,7 +496,7 @@ function hft_ts_loss(tree, dataset::Dataset{T,L}, options) where {T,L}
     size(dataset.X, 2) == length(good) || return L(Inf)
     daily = !isempty(cs_starts[])
     x, c, _, kind, ok = eval_ts_node(inner, dataset.X, starts, ends, feat_types[])
-    root_ok = (kind == 1) || (daily && kind == 2)
+    root_ok = (kind == 1) || ((daily || allow_mag_root[]) && kind == 2)
     (!ok || c || !root_ok) && return L(Inf)
 
     n_good = length(gidx)
@@ -672,7 +673,7 @@ def _macro_context(jl, jl_array, unary, binary):
 def fit_native_ts_candidates(matrix, target, names, *, group_starts, group_ends, good_mask, lib_q,
                              feat_types, seed, niterations, populations, population_size, maxsize,
                              parsimony=0.0005, macros=(), cs_rows=None, cs_starts=None, cs_ends=None,
-                             prev_rows=None, min_cs_size=3):
+                             prev_rows=None, min_cs_size=3, allow_mag_root=False):
     starts, ends = np.asarray(group_starts), np.asarray(group_ends)
     n, d = matrix.shape
     if (not n or len(starts) == 0 or starts.shape != ends.shape or starts[0] != 0 or ends[-1] != n
@@ -739,7 +740,8 @@ def fit_native_ts_candidates(matrix, target, names, *, group_starts, group_ends,
                                                          min_n=min_cs_size)
             ctx.set_ctx(*(jl_array(a) for a in (starts + 1, ends, np.asarray(good_mask, dtype=bool),
                                                 lib_q, np.asarray(feat_types, dtype=np.int8), lag)),
-                        jl_xcols, *(_macro_context(jl, jl_array, unary, binary) if macros else ()), **cs_options)
+                        jl_xcols, *(_macro_context(jl, jl_array, unary, binary) if macros else ()),
+                        allow_mag=bool(allow_mag_root), **cs_options)
             # Keep missing feature observations on the original grid. The objective
             # handles them per operator and masks non-finite targets in correlations.
             with config_context(assume_finite=True):

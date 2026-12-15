@@ -1,0 +1,16 @@
+name,delay,size,planned,submitted,filled,invalid_or_cross,engine_qty,mismatch
+conc_imb_z_300s,50,1000,946,942,55,4,52800,0
+conc_imb_z_300s,50,10000,946,942,55,4,419600,0
+conc_imb_z_300s,500,1000,946,942,54,1,51700,0
+dev_open_vel_x_oir_div_15s,50,1000,891,889,23,0,22300,0
+dev_open_vel_x_oir_div_15s,50,10000,891,889,23,0,179500,0
+dev_open_vel_x_oir_div_15s,500,1000,891,889,23,0,22300,0
+dev_open_vel_x_wdiz_agree_15s,50,1000,1048,1042,99,7,95300,0
+dev_open_vel_x_wdiz_agree_15s,50,10000,1048,1042,99,7,777900,0
+dev_open_vel_x_wdiz_agree_15s,500,1000,1048,1042,104,3,99600,0
+oir_fbi_zvel_diff_15s,50,1000,742,739,51,1,48300,0
+oir_fbi_zvel_diff_15s,50,10000,742,739,51,1,376600,0
+oir_fbi_zvel_diff_15s,500,1000,742,739,52,0,47500,0
+wdi_zvel_1p5sig_extreme_15s,50,1000,914,908,43,3,41000,0
+wdi_zvel_1p5sig_extreme_15s,50,10000,914,908,43,3,325300,0
+wdi_zvel_1p5sig_extreme_15s,500,1000,914,908,43,0,41000,0

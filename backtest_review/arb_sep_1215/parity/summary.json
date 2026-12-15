@@ -1,0 +1,72 @@
+{
+  "baseline": "arb1215_septemberb",
+  "latest": "arb_sep_1215_september",
+  "matched": {
+    "20260909": {
+      "screen": {
+        "count": 345,
+        "pnl": null
+      },
+      "original": {
+        "count": 8,
+        "pnl": "4328.36286160"
+      },
+      "strict": {
+        "count": 2,
+        "pnl": "4020.53213000"
+      },
+      "residual": {
+        "count": 4,
+        "pnl": "5571.30599200"
+      },
+      "factor": {
+        "count": 4,
+        "pnl": "5571.30599200"
+      }
+    },
+    "20260910": {
+      "screen": {
+        "count": 329,
+        "pnl": null
+      },
+      "original": {
+        "count": 7,
+        "pnl": "5734.09110000"
+      },
+      "strict": {
+        "count": 2,
+        "pnl": "6373.83062000"
+      },
+      "residual": {
+        "count": 2,
+        "pnl": "5711.71062000"
+      },
+      "factor": {
+        "count": 2,
+        "pnl": "5711.71062000"
+      }
+    },
+    "20260911": {
+      "screen": {
+        "count": 13711,
+        "pnl": null
+      },
+      "original": {
+        "count": 11,
+        "pnl": "-10083.08607400"
+      },
+      "strict": {
+        "count": 9,
+        "pnl": "-6982.77443600"
+      },
+      "residual": {
+        "count": 9,
+        "pnl": "-6982.77443600"
+      },
+      "factor": {
+        "count": 9,
+        "pnl": "-18651.96525400"
+      }
+    }
+  }
+}

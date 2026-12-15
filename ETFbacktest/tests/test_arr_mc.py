@@ -181,4 +181,6 @@ class ARR(unittest.TestCase):
         history.append((start+2*NS, 12, "trade", dict(trade_id=12, price=9990, volume=100,
                         bid_order_id=10, ask_order_id=11, bs_flag="S", trade_code="0")))
         b = estimate_day_arr(events[:3], history, qty=100)["offsets"][0]["B"]
-        self.assertEqual((b["fill_count"], b["alive_sec"], b["filled_qty_sum"]), (1, 2., 0))
+        self.assertEqual((b["touch_count"], b["touch_alive_sec"]), (1, 2.))
+        self.assertEqual((b["fill_count"], b["alive_sec"], b["filled_qty_sum"]), (0, 15., 0))
+        self.assertEqual(b["lam"], 0)

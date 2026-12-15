@@ -1,0 +1,10 @@
+{
+  "matching_rows": {
+    "orders": 4033,
+    "trades": 1482,
+    "cr_events": 12,
+    "round_trips": 12
+  },
+  "cell_sha256": "268d9a862194e879dda703e5432a3652bf40827c2e68ac15b249c2c820562b1a",
+  "inputs_sha256": "f4090da072e9c1bdb3dcccb17d48ea57d3416f90616456b1428492788ca26d20"
+}

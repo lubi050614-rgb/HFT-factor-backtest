@@ -1,0 +1,101 @@
+[
+  {
+    "date": "20260902",
+    "code": "159363",
+    "delay": 50,
+    "size": 1000,
+    "planned": 1892,
+    "submitted": 1888,
+    "mismatch": 0,
+    "fills": 218,
+    "volume": 202900
+  },
+  {
+    "date": "20260902",
+    "code": "159363",
+    "delay": 500,
+    "size": 1000,
+    "planned": 1892,
+    "submitted": 1888,
+    "mismatch": 0,
+    "fills": 217,
+    "volume": 200700
+  },
+  {
+    "date": "20260902",
+    "code": "159363",
+    "delay": 50,
+    "size": 10000,
+    "planned": 1892,
+    "submitted": 1888,
+    "mismatch": 0,
+    "fills": 218,
+    "volume": 1632200
+  },
+  {
+    "date": "20260902",
+    "code": "159937",
+    "delay": 50,
+    "size": 1000,
+    "planned": 1892,
+    "submitted": 1888,
+    "mismatch": 0,
+    "fills": 401,
+    "volume": 360100
+  },
+  {
+    "date": "20260902",
+    "code": "159937",
+    "delay": 500,
+    "size": 1000,
+    "planned": 1892,
+    "submitted": 1888,
+    "mismatch": 0,
+    "fills": 425,
+    "volume": 378700
+  },
+  {
+    "date": "20260902",
+    "code": "159937",
+    "delay": 50,
+    "size": 10000,
+    "planned": 1892,
+    "submitted": 1888,
+    "mismatch": 0,
+    "fills": 401,
+    "volume": 2519500
+  },
+  {
+    "date": "20260902",
+    "code": "159629",
+    "delay": 50,
+    "size": 1000,
+    "planned": 1892,
+    "submitted": 1888,
+    "mismatch": 0,
+    "fills": 162,
+    "volume": 149800
+  },
+  {
+    "date": "20260902",
+    "code": "159629",
+    "delay": 500,
+    "size": 1000,
+    "planned": 1892,
+    "submitted": 1888,
+    "mismatch": 0,
+    "fills": 160,
+    "volume": 147300
+  },
+  {
+    "date": "20260902",
+    "code": "159629",
+    "delay": 50,
+    "size": 10000,
+    "planned": 1892,
+    "submitted": 1888,
+    "mismatch": 0,
+    "fills": 162,
+    "volume": 1047800
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "accounts": 14,
+  "sales": 98,
+  "raw": {
+    "base_original": "5e07c76fbf8c142aafacf49776155c9cf55e4ce96bcb2ce72a15264e62af841b",
+    "base_retry": "50aff994119a98d56296fec8dd1d7aafffd051547c3faf87fcfaebab46f32837",
+    "base_half_wait": "103482cb2f937ffeb922894d487e37f2a9b0eaa89f37194c110a824f091334ab",
+    "base_half_post": "d28c8d1f73025953a32d826d61f147c96b324f58a17c8abcfd6fec056043b902",
+    "base_depth_wait": "6979bfa470f0eb26018011b24d98d658976c3ea6526f943fc1b0e03d86e999ec",
+    "base_depth_post": "efde1232bb17b4dd966206070355206856f5a0e22a302ceeb44ad6ab2bf994a2",
+    "base_gated_post": "3beb325494a1a7783b6cde2be6657765e40c4f820f5f8fe2bacaafe8e5218b51",
+    "depth_original": "7cb9f299731773d967172ae63ee73207154928e86d23bd05c82eebbb57b9c09b",
+    "depth_retry": "4975bef0aa4d147a22b39c1bbc31ea5fded17c7790a7af6592d2926a1a1adc6e",
+    "depth_half_wait": "9edfea20e8960bdbc1dd87dcc6c9cbf9e8bc90bd060395acf305d0d92e10f865",
+    "depth_half_post": "35f3cd9f77b2bbf4a9d04af2394b3a776da71584135ff916499e726beca83f16",
+    "depth_depth_wait": "58e85ce62eb409e1e23053945d5700bf055194558359b37e6623ff9dd5dcf453",
+    "depth_depth_post": "2f4e13d7c8e3b1bce6b0c510cd0ee4287b0919f7bfd8e5a3a36c59d01a8b4ec7",
+    "depth_gated_post": "979c9df183a2eacc4597cdacb1ca6041ad8aad5c60a71fbce45e03c06dbafb71"
+  },
+  "hashes": {
+    "creations.csv": "57083f3f0270fb21625eee0ce8e5e1cb88b30d74e073485d9ffff1c5fc181b2b",
+    "sell.py": "6a9e892b0dfcf6edc1dc2b4e0bb2e7209af818f639564d31bc39fce0743176a6",
+    "sell_report.py": "a2e76137a3e6020e8dbdab3be805858a5b6cf7515d6f62c7ab9efb9d290d82a7",
+    "accounts.csv": "ee8c12a97bf173959215c21f526d982e61e8e40c24ad2d0cd96c2f2fb3477bba",
+    "base_depth_post.json": "2752e75d59a0ea7d5e1e4a678c9300863e6edd59ae4b4f4ae432a72c45b9e18e",
+    "base_depth_wait.json": "bdd98bfd61727c9540c4a7e2dbde6fecad60033fb781ce76e55dc830b5b87846",
+    "base_gated_post.json": "b0d8c5ccebb3b79a0e0a877b5a52c21bfb08c2efdeba830e8e014c80e7e7fea9",
+    "base_half_post.json": "594b9585f7d08316b08fbf62d83414cb73540b12880583c8fc4c495d446fe1a4",
+    "base_half_wait.json": "8c3779f9ed28b832dd28902e405614a4b09def26c7078fbabf33f2c1909153df",
+    "base_original.json": "e3ed576da9245de4bfa7a91553d5f075f9e58c78a511c970e45feff71f77631f",
+    "base_retry.json": "4bfdaccb66a9a25bd3639f31ae2fe8ec3ef5aaaa196114d7e6735ad28c97082b",
+    "depth_depth_post.json": "93dbfa01e1209167235aa0219dcb2d55b8ecc05aa7aa6bed56d11db8736873d6",
+    "depth_depth_wait.json": "b126872f9b5bdf62af7049914650cf8c578a39d61ac110eb603e70b72ccb4620",
+    "depth_gated_post.json": "e7a5f9737c72e70a736c81c6b07cea4493d253e0e0f7de1cd8e5aefa31b9828c",
+    "depth_half_post.json": "e8f54a9902a0801e64d585873dba5ff934ec1ce321f940dacfcd0e532289bb84",
+    "depth_half_wait.json": "18c05579e33e79fbfb3b6ced1903fcdcb2843c6f5207ff9252756197de616afe",
+    "depth_original.json": "b6b50af71cc6ee0b593ececf5ae9c1615682c838139a4223f683a4c7ab4bf4e8",
+    "depth_retry.json": "92fc856c06a72b49ec815ea72364875bbed71e0809103ba0d3167b0c48205aa6",
+    "sales.csv": "1b625a8decc550d846879654558273d82f423229e3f88489f31bcea5656bff45"
+  }
+}

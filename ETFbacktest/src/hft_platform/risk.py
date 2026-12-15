@@ -55,5 +55,6 @@ def aggregate_portfolio_compliance(msg_timestamps_by_symbol, *, max_1s=300, max_
             head += 1
         peak = max(peak, index - head + 1)
     return dict(daily_total_msgs=len(timestamps), peak_1s_msgs=peak,
+                reached_1s=peak >= max_1s, reached_daily=len(timestamps) >= max_daily,
                 breached_1s=peak > max_1s, breached_daily=len(timestamps) > max_daily,
                 per_symbol_msgs=counts)

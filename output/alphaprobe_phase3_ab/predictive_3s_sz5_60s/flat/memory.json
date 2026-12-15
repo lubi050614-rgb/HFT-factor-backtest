@@ -1,0 +1,520 @@
+{
+  "version": 2,
+  "total_effective_trials": 37.01070169832734,
+  "total_raw_evals": 448,
+  "rounds": [
+    {
+      "round_id": "camp_1",
+      "theme": "predictive microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 11.653731642147516,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "wdi",
+        "trade_imbalance_15s",
+        "ask1_px",
+        "ask1_qty",
+        "avg_trade_size_60s",
+        "bid1_px"
+      ],
+      "admitted": 2,
+      "vetoed": 3
+    },
+    {
+      "round_id": "camp_2",
+      "theme": "predictive microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 11.364706047043624,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "wdi",
+        "bid1_px",
+        "bid1_qty",
+        "book_event_intensity_60s",
+        "book_slope",
+        "buy_vol_60s"
+      ],
+      "admitted": 2,
+      "vetoed": 3
+    },
+    {
+      "round_id": "camp_3",
+      "theme": "predictive microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 7.90905638764676,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "avg_trade_size_60s",
+        "wdi",
+        "bid1_px",
+        "cancel_ratio_60s",
+        "cum_trade_vol",
+        "depth_ask5"
+      ],
+      "admitted": 2,
+      "vetoed": 3
+    },
+    {
+      "round_id": "camp_4",
+      "theme": "predictive microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 6.083207621489438,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "wdi",
+        "depth_bid5",
+        "high_px",
+        "iopv_premium",
+        "large_trade_net_share_60s",
+        "large_trade_share_60s"
+      ],
+      "admitted": 2,
+      "vetoed": 3
+    }
+  ],
+  "admitted_factors": [
+    {
+      "name": "warm_oir",
+      "expression": "oir",
+      "columns": [
+        "oir"
+      ]
+    },
+    {
+      "name": "warm_wdi",
+      "expression": "wdi",
+      "columns": [
+        "wdi"
+      ]
+    },
+    {
+      "name": "warm_ofi60",
+      "expression": "ofi_60s",
+      "columns": [
+        "ofi_60s"
+      ]
+    },
+    {
+      "name": "gp_predictive_imbalance_0",
+      "expression": "imbalance(avg_trade_size_60s, neg_part(ts_rank(wdi, 10)))",
+      "columns": [
+        "avg_trade_size_60s",
+        "wdi"
+      ],
+      "mechanism": "Use imbalance(avg_trade_size_60s, neg_part(ts_rank(wdi, 10))) to measure book imbalance, trade flow as a directional signal for predictive.",
+      "validated_expression": "imbalance(avg_trade_size_60s, neg_part(ts_rank(wdi, 10)))",
+      "val_ic": 0.17427395965014775,
+      "val_icir": 2.3178448004684893,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\flat\\specs\\gp_predictive_imbalance_0.py",
+      "round_id": "camp_1",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_predictive_ts_delta_1",
+      "expression": "ts_delta(wdi, 10)",
+      "columns": [
+        "wdi"
+      ],
+      "mechanism": "Use ts_delta(wdi, 10) to measure book imbalance as a directional signal for predictive.",
+      "validated_expression": "ts_delta(wdi, 10)",
+      "val_ic": 0.1810789846544673,
+      "val_icir": 1.8503689813723265,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\flat\\specs\\gp_predictive_ts_delta_1.py",
+      "round_id": "camp_1",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_predictive_add_z_0",
+      "expression": "add_z(wdi, ts_log_ret(bid1_px, 400), 200)",
+      "columns": [
+        "bid1_px",
+        "wdi"
+      ],
+      "mechanism": "Use add_z(wdi, ts_log_ret(bid1_px, 400), 200) to measure book imbalance, price range as a directional signal for predictive.",
+      "validated_expression": "add_z(wdi, ts_log_ret(bid1_px, 400), 200)",
+      "val_ic": 0.09348388705990338,
+      "val_icir": 1.1340561900154726,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\flat\\specs\\gp_predictive_add_z_0.py",
+      "round_id": "camp_2",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_predictive_add_z_1",
+      "expression": "add_z(wdi, ts_range_pos(bid1_px, 200), 400)",
+      "columns": [
+        "bid1_px",
+        "wdi"
+      ],
+      "mechanism": "Use add_z(wdi, ts_range_pos(bid1_px, 200), 400) to measure book imbalance, price range as a directional signal for predictive.",
+      "validated_expression": "add_z(wdi, ts_range_pos(bid1_px, 200), 400)",
+      "val_ic": 0.07547698559225621,
+      "val_icir": 0.893251819928372,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\flat\\specs\\gp_predictive_add_z_1.py",
+      "round_id": "camp_2",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_predictive_log_ratio_0",
+      "expression": "log_ratio(depth_ask5, cancel_ratio_60s)",
+      "columns": [
+        "cancel_ratio_60s",
+        "depth_ask5"
+      ],
+      "mechanism": "Use log_ratio(depth_ask5, cancel_ratio_60s) to measure book imbalance, cancel sweep as a directional signal for predictive.",
+      "validated_expression": "log_ratio(depth_ask5, cancel_ratio_60s)",
+      "val_ic": -0.06754931360885894,
+      "val_icir": -0.7923489105117847,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\flat\\specs\\gp_predictive_log_ratio_0.py",
+      "round_id": "camp_3",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_predictive_gate_high_1",
+      "expression": "gate_high(gate_low(wdi, depth_ask5, 200), pos_part(wdi), 200)",
+      "columns": [
+        "depth_ask5",
+        "wdi"
+      ],
+      "mechanism": "Use gate_high(gate_low(wdi, depth_ask5, 200), pos_part(wdi), 200) to measure book imbalance as a directional signal for predictive.",
+      "validated_expression": "gate_high(gate_low(wdi, depth_ask5, 200), pos_part(wdi), 200)",
+      "val_ic": 0.18213460133710233,
+      "val_icir": 1.4717147526312855,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\flat\\specs\\gp_predictive_gate_high_1.py",
+      "round_id": "camp_3",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_predictive_ts_delta_0",
+      "expression": "ts_delta(wdi, 20)",
+      "columns": [
+        "wdi"
+      ],
+      "mechanism": "Use ts_delta(wdi, 20) to measure book imbalance as a directional signal for predictive.",
+      "validated_expression": "ts_delta(wdi, 20)",
+      "val_ic": 0.1865170587755649,
+      "val_icir": 1.8156798683101258,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\flat\\specs\\gp_predictive_ts_delta_0.py",
+      "round_id": "camp_4",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_predictive_ts_delta_1_2",
+      "expression": "ts_delta(wdi, 40)",
+      "columns": [
+        "wdi"
+      ],
+      "mechanism": "Use ts_delta(wdi, 40) to measure book imbalance as a directional signal for predictive.",
+      "validated_expression": "ts_delta(wdi, 40)",
+      "val_ic": 0.1728850550138867,
+      "val_icir": 1.6156464014216216,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\flat\\specs\\gp_predictive_ts_delta_1_2.py",
+      "round_id": "camp_4",
+      "backend": "typed_gp"
+    }
+  ],
+  "rejected_patterns": [
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_delta(ts_rank(wdi, 10), 10)",
+      "columns": [
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "add_z(trade_imbalance_15s, wdi, 5)",
+      "columns": [
+        "trade_imbalance_15s",
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_delta(ask1_qty, 10)",
+      "columns": [
+        "ask1_qty"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_mean(ts_delta(wdi, 5), 20)",
+      "columns": [
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_mean(ts_delta(wdi, 5), 10)",
+      "columns": [
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "add_z(wdi, book_slope, 400)",
+      "columns": [
+        "book_slope",
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "add_z(add_z(wdi, ts_log_ret(bid1_px, 400), 200), ts_range_pos(bid1_px, 400), 200)",
+      "columns": [
+        "bid1_px",
+        "wdi"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "add_z(ts_mean(ts_delta(wdi, 5), 20), ts_range_pos(bid1_px, 400), 400)",
+      "columns": [
+        "bid1_px",
+        "wdi"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "add_z(ts_mean(ts_delta(wdi, 10), 40), ts_range_pos(bid1_px, 400), 400)",
+      "columns": [
+        "bid1_px",
+        "wdi"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "gate_high(wdi, depth_ask5, 400)",
+      "columns": [
+        "depth_ask5",
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "mul_mag(mul_mag(wdi, avg_trade_size_60s), avg_trade_size_60s)",
+      "columns": [
+        "avg_trade_size_60s",
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_pos_frac(wdi, 5)",
+      "columns": [
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_delta(wdi, 200)",
+      "columns": [
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_rank(wdi, 200)",
+      "columns": [
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_rank(wdi, 20)",
+      "columns": [
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_log_ret(high_px, 200)",
+      "columns": [
+        "high_px"
+      ],
+      "reason": "quality_fail"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_log_ret(high_px, 100)",
+      "columns": [
+        "high_px"
+      ],
+      "reason": "quality_fail"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_ema_diff(large_trade_net_share_60s, 20, 400)",
+      "columns": [
+        "large_trade_net_share_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "gate_low(large_trade_net_share_60s, depth_bid5, 400)",
+      "columns": [
+        "depth_bid5",
+        "large_trade_net_share_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "large_trade_net_share_60s",
+      "columns": [
+        "large_trade_net_share_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "div_mag(large_trade_net_share_60s, pos_part(soft_gate(large_trade_net_share_60s, large_trade_share_60s, 5)))",
+      "columns": [
+        "large_trade_net_share_60s",
+        "large_trade_share_60s"
+      ],
+      "reason": "sign_flip"
+    }
+  ],
+  "column_stats": {
+    "avg_trade_size_60s": {
+      "explored": 2,
+      "admitted": 1,
+      "rejected": 1
+    },
+    "trade_imbalance_15s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "bid1_px": {
+      "explored": 3,
+      "admitted": 2,
+      "rejected": 3
+    },
+    "ask1_px": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "ask1_qty": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "wdi": {
+      "explored": 4,
+      "admitted": 7,
+      "rejected": 14
+    },
+    "book_event_intensity_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "buy_vol_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "bid1_qty": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "book_slope": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "cancel_ratio_60s": {
+      "explored": 1,
+      "admitted": 1,
+      "rejected": 0
+    },
+    "cum_trade_vol": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "depth_ask5": {
+      "explored": 1,
+      "admitted": 2,
+      "rejected": 1
+    },
+    "iopv_premium": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "large_trade_share_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "large_trade_net_share_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 4
+    },
+    "high_px": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 2
+    },
+    "depth_bid5": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    }
+  },
+  "dag": {}
+}

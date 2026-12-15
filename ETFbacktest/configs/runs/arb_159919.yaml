@@ -1,0 +1,25 @@
+run_name: arb_159919
+seed: 42
+data:
+  etf_symbol: 159919.SZ
+  dates: [2026-09-01]
+  basket_dir_template: "../../data/arb_baskets/{symbol}/{ymd}"
+  trading_calendar_path: ../../data/meta/trading_calendar_2026.parquet
+  etf_mode: l2_book
+strategy:
+  entry_point: hft_platform.arb.strategy:InstantArbStrategy
+  params:
+    baskets: 1
+    min_premium_bps: 10
+    min_discount_bps: 10
+    cross_market_cash: true
+execution:
+  initial_cash: 10000000
+  settle_at_eod: true
+  single_market_settlement_days: 1
+  cross_market_settlement_days: 2
+risk:
+  max_unhedged_notional: 5000000
+output:
+  dir: ../../outputs
+  check_iopv: true

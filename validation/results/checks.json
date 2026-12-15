@@ -1,0 +1,18 @@
+{
+  "days": 8,
+  "instruments": 13,
+  "probes": 98359,
+  "virtual_orders": 590154,
+  "max_residual": 2.7631543997319596e-08,
+  "unpriced_maker": 0,
+  "hashes": {
+    "code.csv": "abd809918a3048a0f4b9b0c285569bf29841dffe813835ae484818e8ab910446",
+    "comparisons.csv": "39df5a47a83ef81ff13a79f4d66f4caad98d074fc55ae0007e6115b1463a6298",
+    "cross_check.csv": "301871e32b1e2680aac6a1b6cc5fa31a9cf99b224a67ce6a78ea007759c19dfe",
+    "date.csv": "4234b99d410ba8fb12ff4d385d3e32dd0c6d724ee6ed407877f00481ec7e18d3",
+    "groups.csv": "c65e346d28d337a1de76eb9e377c3741bd72c85650c7bf18e8dc87ab8b94cc04",
+    "increments.csv": "02da6bdb6a3ef3ccc91bec74d1ba56dd0818077047aea6c36bf5f265239d56b1",
+    "singles.csv": "e74c4cc0a068b24907aeaa1feb5a5f155f34c9ffe4a56bb63ff9d3391ba40486",
+    "summary.csv": "5d3070b3e8cd36d51aad778db8ad3adc4687e73ec3871a5239b39a4d760bd90b"
+  }
+}

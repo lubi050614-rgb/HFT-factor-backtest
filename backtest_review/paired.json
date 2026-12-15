@@ -1,0 +1,538 @@
+{
+  "fifo": {
+    "all": {
+      "n": 474,
+      "rejected": 39,
+      "positive": 195,
+      "full": 180,
+      "filled": 993400,
+      "quantity_rate": 0.4167295914086752,
+      "mean_wait_ms": 3513.5331185826453,
+      "marked_qty": 993400,
+      "adverse_ticks_5s": 0.089238977249849
+    },
+    "side=BUY": {
+      "n": 237,
+      "rejected": 22,
+      "positive": 97,
+      "full": 89,
+      "filled": 486900,
+      "quantity_rate": 0.408507425119557,
+      "mean_wait_ms": 2939.1117272540564,
+      "marked_qty": 486900,
+      "adverse_ticks_5s": 0.06089546108030396
+    },
+    "qty=100": {
+      "n": 238,
+      "rejected": 24,
+      "positive": 89,
+      "full": 89,
+      "filled": 8900,
+      "quantity_rate": 0.3739495798319328,
+      "mean_wait_ms": 3360.9662921348313,
+      "marked_qty": 8900,
+      "adverse_ticks_5s": -0.011235955056179775
+    },
+    "age_ms=3": {
+      "n": 160,
+      "rejected": 0,
+      "positive": 80,
+      "full": 78,
+      "filled": 375400,
+      "quantity_rate": 0.46460396039603963,
+      "mean_wait_ms": 3153.2013851891315,
+      "marked_qty": 375400,
+      "adverse_ticks_5s": -0.04714970697922216
+    },
+    "session=am": {
+      "n": 240,
+      "rejected": 22,
+      "positive": 108,
+      "full": 98,
+      "filled": 570600,
+      "quantity_rate": 0.47079207920792077,
+      "mean_wait_ms": 3305.662635821942,
+      "marked_qty": 570600,
+      "adverse_ticks_5s": 0.1938310550297932
+    },
+    "spread=1tick": {
+      "n": 436,
+      "rejected": 38,
+      "positive": 181,
+      "full": 168,
+      "filled": 914000,
+      "quantity_rate": 0.4227176024419573,
+      "mean_wait_ms": 3392.716192560175,
+      "marked_qty": 914000,
+      "adverse_ticks_5s": 0.07456236323851204
+    },
+    "side=SELL": {
+      "n": 237,
+      "rejected": 17,
+      "positive": 98,
+      "full": 91,
+      "filled": 506500,
+      "quantity_rate": 0.4249517576977934,
+      "mean_wait_ms": 4065.726159921027,
+      "marked_qty": 506500,
+      "adverse_ticks_5s": 0.11648568608094768
+    },
+    "qty=10000": {
+      "n": 236,
+      "rejected": 15,
+      "positive": 106,
+      "full": 91,
+      "filled": 984500,
+      "quantity_rate": 0.41716101694915253,
+      "mean_wait_ms": 3514.912341289995,
+      "marked_qty": 984500,
+      "adverse_ticks_5s": 0.09014728288471305
+    },
+    "age_ms=1500": {
+      "n": 158,
+      "rejected": 12,
+      "positive": 60,
+      "full": 51,
+      "filled": 308000,
+      "quantity_rate": 0.39086294416243655,
+      "mean_wait_ms": 3859.4025974025976,
+      "marked_qty": 308000,
+      "adverse_ticks_5s": 0.19707792207792207
+    },
+    "spread=wide": {
+      "n": 38,
+      "rejected": 1,
+      "positive": 14,
+      "full": 12,
+      "filled": 79400,
+      "quantity_rate": 0.3583032490974729,
+      "mean_wait_ms": 4904.297229219143,
+      "marked_qty": 79400,
+      "adverse_ticks_5s": 0.25818639798488663
+    },
+    "age_ms=2999": {
+      "n": 156,
+      "rejected": 27,
+      "positive": 55,
+      "full": 51,
+      "filled": 310000,
+      "quantity_rate": 0.3935008885503935,
+      "mean_wait_ms": 3606.245161290323,
+      "marked_qty": 310000,
+      "adverse_ticks_5s": 0.14725806451612902
+    },
+    "session=pm": {
+      "n": 234,
+      "rejected": 17,
+      "positive": 87,
+      "full": 82,
+      "filled": 422800,
+      "quantity_rate": 0.36081242532855434,
+      "mean_wait_ms": 3794.0697729422895,
+      "marked_qty": 422800,
+      "adverse_ticks_5s": -0.051915799432355726
+    }
+  },
+  "strict": {
+    "all": {
+      "n": 474,
+      "rejected": 0,
+      "positive": 49,
+      "full": 47,
+      "filled": 258100,
+      "quantity_rate": 0.10827250608272507,
+      "mean_wait_ms": 4984.082913599381,
+      "marked_qty": 258100,
+      "adverse_ticks_5s": 1.8188686555598605
+    },
+    "side=BUY": {
+      "n": 237,
+      "rejected": 0,
+      "positive": 30,
+      "full": 29,
+      "filled": 146400,
+      "quantity_rate": 0.12282909640070476,
+      "mean_wait_ms": 4247.357923497268,
+      "marked_qty": 146400,
+      "adverse_ticks_5s": 2.2079918032786887
+    },
+    "qty=100": {
+      "n": 238,
+      "rejected": 0,
+      "positive": 22,
+      "full": 22,
+      "filled": 2200,
+      "quantity_rate": 0.09243697478991597,
+      "mean_wait_ms": 4839.5,
+      "marked_qty": 2200,
+      "adverse_ticks_5s": 2.0681818181818183
+    },
+    "age_ms=3": {
+      "n": 160,
+      "rejected": 0,
+      "positive": 20,
+      "full": 20,
+      "filled": 81200,
+      "quantity_rate": 0.1004950495049505,
+      "mean_wait_ms": 6735.916256157636,
+      "marked_qty": 81200,
+      "adverse_ticks_5s": 1.5104679802955665
+    },
+    "session=am": {
+      "n": 240,
+      "rejected": 0,
+      "positive": 31,
+      "full": 30,
+      "filled": 192100,
+      "quantity_rate": 0.1584983498349835,
+      "mean_wait_ms": 4252.882873503384,
+      "marked_qty": 192100,
+      "adverse_ticks_5s": 1.991410723581468
+    },
+    "spread=1tick": {
+      "n": 436,
+      "rejected": 0,
+      "positive": 45,
+      "full": 43,
+      "filled": 247800,
+      "quantity_rate": 0.11460549440384793,
+      "mean_wait_ms": 5065.303874092009,
+      "marked_qty": 247800,
+      "adverse_ticks_5s": 1.629136400322841
+    },
+    "side=SELL": {
+      "n": 237,
+      "rejected": 0,
+      "positive": 19,
+      "full": 18,
+      "filled": 111700,
+      "quantity_rate": 0.09371591576474536,
+      "mean_wait_ms": 5949.674127126231,
+      "marked_qty": 111700,
+      "adverse_ticks_5s": 1.3088630259623992
+    },
+    "qty=10000": {
+      "n": 236,
+      "rejected": 0,
+      "positive": 27,
+      "full": 25,
+      "filled": 255900,
+      "quantity_rate": 0.1084322033898305,
+      "mean_wait_ms": 4985.32590855803,
+      "marked_qty": 255900,
+      "adverse_ticks_5s": 1.8167252833137943
+    },
+    "age_ms=1500": {
+      "n": 158,
+      "rejected": 0,
+      "positive": 15,
+      "full": 14,
+      "filled": 91500,
+      "quantity_rate": 0.11611675126903553,
+      "mean_wait_ms": 5126.229508196721,
+      "marked_qty": 91500,
+      "adverse_ticks_5s": 1.487431693989071
+    },
+    "spread=wide": {
+      "n": 38,
+      "rejected": 0,
+      "positive": 4,
+      "full": 4,
+      "filled": 10300,
+      "quantity_rate": 0.04648014440433213,
+      "mean_wait_ms": 3030.0485436893205,
+      "marked_qty": 10300,
+      "adverse_ticks_5s": 6.383495145631068
+    },
+    "age_ms=2999": {
+      "n": 156,
+      "rejected": 0,
+      "positive": 14,
+      "full": 13,
+      "filled": 85400,
+      "quantity_rate": 0.1084031480071084,
+      "mean_wait_ms": 3166.105386416862,
+      "marked_qty": 85400,
+      "adverse_ticks_5s": 2.4672131147540983
+    },
+    "session=pm": {
+      "n": 234,
+      "rejected": 0,
+      "positive": 18,
+      "full": 17,
+      "filled": 66000,
+      "quantity_rate": 0.05632360471070148,
+      "mean_wait_ms": 7112.318181818182,
+      "marked_qty": 66000,
+      "adverse_ticks_5s": 1.3166666666666667
+    }
+  },
+  "conservative": {
+    "all": {
+      "n": 474,
+      "rejected": 0,
+      "positive": 97,
+      "full": 93,
+      "filled": 485000,
+      "quantity_rate": 0.2034566658276701,
+      "mean_wait_ms": 5267.238350515464,
+      "marked_qty": 485000,
+      "adverse_ticks_5s": 0.7758762886597939
+    },
+    "side=BUY": {
+      "n": 237,
+      "rejected": 0,
+      "positive": 57,
+      "full": 55,
+      "filled": 301000,
+      "quantity_rate": 0.2525379645943452,
+      "mean_wait_ms": 5042.631893687708,
+      "marked_qty": 301000,
+      "adverse_ticks_5s": 1.013455149501661
+    },
+    "qty=100": {
+      "n": 238,
+      "rejected": 0,
+      "positive": 46,
+      "full": 46,
+      "filled": 4600,
+      "quantity_rate": 0.19327731092436976,
+      "mean_wait_ms": 5412.0,
+      "marked_qty": 4600,
+      "adverse_ticks_5s": 1.1195652173913044
+    },
+    "age_ms=3": {
+      "n": 160,
+      "rejected": 0,
+      "positive": 34,
+      "full": 33,
+      "filled": 135500,
+      "quantity_rate": 0.1676980198019802,
+      "mean_wait_ms": 6891.464944649447,
+      "marked_qty": 135500,
+      "adverse_ticks_5s": 0.8859778597785978
+    },
+    "session=am": {
+      "n": 240,
+      "rejected": 0,
+      "positive": 54,
+      "full": 52,
+      "filled": 296800,
+      "quantity_rate": 0.2448844884488449,
+      "mean_wait_ms": 4768.453504043127,
+      "marked_qty": 296800,
+      "adverse_ticks_5s": 1.060478436657682
+    },
+    "spread=1tick": {
+      "n": 436,
+      "rejected": 0,
+      "positive": 91,
+      "full": 87,
+      "filled": 454700,
+      "quantity_rate": 0.21029506983627785,
+      "mean_wait_ms": 5285.641301957335,
+      "marked_qty": 454700,
+      "adverse_ticks_5s": 0.6609852650098966
+    },
+    "side=SELL": {
+      "n": 237,
+      "rejected": 0,
+      "positive": 40,
+      "full": 38,
+      "filled": 184000,
+      "quantity_rate": 0.15437536706099506,
+      "mean_wait_ms": 5634.665217391304,
+      "marked_qty": 184000,
+      "adverse_ticks_5s": 0.38722826086956524
+    },
+    "qty=10000": {
+      "n": 236,
+      "rejected": 0,
+      "positive": 51,
+      "full": 47,
+      "filled": 480400,
+      "quantity_rate": 0.20355932203389832,
+      "mean_wait_ms": 5265.852206494588,
+      "marked_qty": 480400,
+      "adverse_ticks_5s": 0.7725853455453788
+    },
+    "age_ms=1500": {
+      "n": 158,
+      "rejected": 0,
+      "positive": 28,
+      "full": 27,
+      "filled": 132400,
+      "quantity_rate": 0.16802030456852793,
+      "mean_wait_ms": 5168.429003021148,
+      "marked_qty": 132400,
+      "adverse_ticks_5s": 0.9154078549848943
+    },
+    "spread=wide": {
+      "n": 38,
+      "rejected": 0,
+      "positive": 6,
+      "full": 6,
+      "filled": 30300,
+      "quantity_rate": 0.13673285198555957,
+      "mean_wait_ms": 4991.072607260726,
+      "marked_qty": 30300,
+      "adverse_ticks_5s": 2.5
+    },
+    "age_ms=2999": {
+      "n": 156,
+      "rejected": 0,
+      "positive": 35,
+      "full": 33,
+      "filled": 217100,
+      "quantity_rate": 0.2755775577557756,
+      "mean_wait_ms": 4313.7590971902355,
+      "marked_qty": 217100,
+      "adverse_ticks_5s": 0.6220635651773376
+    },
+    "session=pm": {
+      "n": 234,
+      "rejected": 0,
+      "positive": 43,
+      "full": 41,
+      "filled": 188200,
+      "quantity_rate": 0.16060761222051545,
+      "mean_wait_ms": 6053.844845908608,
+      "marked_qty": 188200,
+      "adverse_ticks_5s": 0.32704569606801276
+    }
+  },
+  "optimistic": {
+    "all": {
+      "n": 474,
+      "rejected": 0,
+      "positive": 193,
+      "full": 189,
+      "filled": 888800,
+      "quantity_rate": 0.3728500713147076,
+      "mean_wait_ms": 2989.3933393339335,
+      "marked_qty": 888800,
+      "adverse_ticks_5s": 0.19486948694869488
+    },
+    "side=BUY": {
+      "n": 237,
+      "rejected": 0,
+      "positive": 101,
+      "full": 99,
+      "filled": 507100,
+      "quantity_rate": 0.4254551556338619,
+      "mean_wait_ms": 2794.7621770853875,
+      "marked_qty": 507100,
+      "adverse_ticks_5s": 0.2571484914218103
+    },
+    "qty=100": {
+      "n": 238,
+      "rejected": 0,
+      "positive": 103,
+      "full": 103,
+      "filled": 10300,
+      "quantity_rate": 0.4327731092436975,
+      "mean_wait_ms": 3043.0873786407765,
+      "marked_qty": 10300,
+      "adverse_ticks_5s": 0.07281553398058252
+    },
+    "age_ms=3": {
+      "n": 160,
+      "rejected": 0,
+      "positive": 60,
+      "full": 59,
+      "filled": 264300,
+      "quantity_rate": 0.3271039603960396,
+      "mean_wait_ms": 4577.022701475596,
+      "marked_qty": 264300,
+      "adverse_ticks_5s": 0.1343170639424896
+    },
+    "session=am": {
+      "n": 240,
+      "rejected": 0,
+      "positive": 106,
+      "full": 105,
+      "filled": 520900,
+      "quantity_rate": 0.42978547854785476,
+      "mean_wait_ms": 2771.7550393549623,
+      "marked_qty": 520900,
+      "adverse_ticks_5s": 0.3038971011710501
+    },
+    "spread=1tick": {
+      "n": 436,
+      "rejected": 0,
+      "positive": 183,
+      "full": 179,
+      "filled": 848200,
+      "quantity_rate": 0.39228563500138747,
+      "mean_wait_ms": 2971.873614713511,
+      "marked_qty": 848200,
+      "adverse_ticks_5s": 0.18633576986559774
+    },
+    "side=SELL": {
+      "n": 237,
+      "rejected": 0,
+      "positive": 92,
+      "full": 90,
+      "filled": 381700,
+      "quantity_rate": 0.3202449869955533,
+      "mean_wait_ms": 3247.966727796699,
+      "marked_qty": 381700,
+      "adverse_ticks_5s": 0.11212994498297092
+    },
+    "qty=10000": {
+      "n": 236,
+      "rejected": 0,
+      "positive": 90,
+      "full": 86,
+      "filled": 878500,
+      "quantity_rate": 0.3722457627118644,
+      "mean_wait_ms": 2988.7638019351166,
+      "marked_qty": 878500,
+      "adverse_ticks_5s": 0.19630051223676723
+    },
+    "age_ms=1500": {
+      "n": 158,
+      "rejected": 0,
+      "positive": 59,
+      "full": 58,
+      "filled": 258800,
+      "quantity_rate": 0.3284263959390863,
+      "mean_wait_ms": 2913.06027820711,
+      "marked_qty": 258800,
+      "adverse_ticks_5s": 0.15687789799072643
+    },
+    "spread=wide": {
+      "n": 38,
+      "rejected": 0,
+      "positive": 10,
+      "full": 10,
+      "filled": 40600,
+      "quantity_rate": 0.1832129963898917,
+      "mean_wait_ms": 3355.408866995074,
+      "marked_qty": 40600,
+      "adverse_ticks_5s": 0.3731527093596059
+    },
+    "age_ms=2999": {
+      "n": 156,
+      "rejected": 0,
+      "positive": 74,
+      "full": 72,
+      "filled": 365700,
+      "quantity_rate": 0.4642041127189642,
+      "mean_wait_ms": 1895.9958982772764,
+      "marked_qty": 365700,
+      "adverse_ticks_5s": 0.26551818430407437
+    },
+    "session=pm": {
+      "n": 234,
+      "rejected": 0,
+      "positive": 87,
+      "full": 84,
+      "filled": 367900,
+      "quantity_rate": 0.31396142686465267,
+      "mean_wait_ms": 3297.5417232943737,
+      "marked_qty": 367900,
+      "adverse_ticks_5s": 0.04050013590649633
+    }
+  }
+}

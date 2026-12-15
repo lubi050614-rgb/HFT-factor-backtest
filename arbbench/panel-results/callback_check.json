@@ -1,0 +1,25 @@
+{
+  "day": "20260615",
+  "hashes": {
+    "original10": [
+      "3f904173c9cc44b8e3f1e6e2b41eb54521a427d1d77eeab9219cb1bdf4bd156e",
+      "3f904173c9cc44b8e3f1e6e2b41eb54521a427d1d77eeab9219cb1bdf4bd156e"
+    ],
+    "original": [
+      "15f9fb500b9203c7f3a20ed2bfe0fae6c525256f6cdaf89adb504e28e8f524dc",
+      "15f9fb500b9203c7f3a20ed2bfe0fae6c525256f6cdaf89adb504e28e8f524dc"
+    ],
+    "retry": [
+      "6886389fd36df511847ae958c67e0712e127c02b42215c894017d32a86ef56ba",
+      "6886389fd36df511847ae958c67e0712e127c02b42215c894017d32a86ef56ba"
+    ],
+    "half_post": [
+      "58fbd9d08de3d1d8f1e505ea40fcb377cc6956ab5dd8a450f39ce78b1f7ec401",
+      "58fbd9d08de3d1d8f1e505ea40fcb377cc6956ab5dd8a450f39ce78b1f7ec401"
+    ],
+    "gated_post": [
+      "2dee09f876b094ab367de6af80fecf0853f135070b1a1c9f7d385e63fc859c41",
+      "2dee09f876b094ab367de6af80fecf0853f135070b1a1c9f7d385e63fc859c41"
+    ]
+  }
+}

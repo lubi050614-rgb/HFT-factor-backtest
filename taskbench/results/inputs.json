@@ -1,0 +1,562 @@
+[
+  {
+    "date": "20260902",
+    "code": "159915",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 4,
+    "scores": "f7fa8d57570693c0aadab3e572e74426b2460f4a4a89f526b688b60611ca8d3e",
+    "supplement": null,
+    "hashes": {
+      "features": "7c04385c3442a26cfeca08ade02012cfa9d8e23358b7c1b53d5fa08a2509e4ef",
+      "pairs": "0c1b3fae880751108f7f7db1221bedde5be36e6948a176ffb800106b9fcdef41",
+      "slices": "a996a608c1264838b5febd761cbe4cb5529cabf9aef8b35016a2cdfb7c11b922"
+    }
+  },
+  {
+    "date": "20260902",
+    "code": "159352",
+    "scheduled": 941,
+    "valid": 940,
+    "profiles": 3,
+    "scores": "7023235dc74121797d91a2637a2e1c5e5f2bf6cdc135221ce4d20bc0ca214f5d",
+    "supplement": null,
+    "hashes": {
+      "features": "7d3ac27f8eceac3878de44c5826b9cb4201171b840c33a60a318db18d730fe4b",
+      "pairs": "a400fa496d3361d35fcc43a4e35e2fe8972f8a03acf60c8158f91f8da7a98819",
+      "slices": "6949cbd806a9452b18f96b6a0e21a83b785e2fac26d54eead93693f9edb3d8ad"
+    }
+  },
+  {
+    "date": "20260902",
+    "code": "159338",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "a7c42e2deca0af2d5efac212a39df3e93049c462cfa4b7165fe3f4983b1af070",
+    "supplement": null,
+    "hashes": {
+      "features": "22c9fa8318c9726e791e3f8228d3f04e402ecc1713316cbb93a0673bfa9e6df1",
+      "pairs": "7897920d9fb89f14de56b949bbc1eca60475c383a94135602c79c333ec54b623",
+      "slices": "b502c5ac3737c9fe4735c99a4bd8459c42172945b8652c2287f0506f09c847ad"
+    }
+  },
+  {
+    "date": "20260902",
+    "code": "159516",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "b1375ac7834185f7a293df19816a13b89c32cdcad8a1a32a7833a2769d7d2290",
+    "supplement": null,
+    "hashes": {
+      "features": "a3e57eae63bafb6665fe051a4ff5b22cab5231eb97932f91d27926aeeff7609b",
+      "pairs": "d4d339b24b85c18bfbe3fbde2316bfc562db830afb75e0e05022a37fb6d04592",
+      "slices": "cd31751ec511981ac7592c0805cb5d17e0bc55bac74fddc60891104695f9c25e"
+    }
+  },
+  {
+    "date": "20260902",
+    "code": "159845",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "a5f612da8691de7852688dc2cc2779367cb3fe5121511e29ceb9d9546cf0fd8c",
+    "supplement": "cbd9c90e87e9304b24912a64e60b4822f367d381bb06b91da189610b2ae3d4bf",
+    "hashes": {
+      "features": "244bfc813d77f6bb33619cab96ec5eb68f74b7585a88533567cfb66fe368c978",
+      "pairs": "3c35729e2c580806bcb74f001fb3cd5a9bd4db7173370b4f642f1bde04e90700",
+      "slices": "d2c06c119615beb170e20547aee200b6fa36295e673e5619fde51e5c798d580f"
+    }
+  },
+  {
+    "date": "20260903",
+    "code": "159915",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 4,
+    "scores": "b39cef4c2a28c19e76d340852c5fe0e61ee9463985f0b18eefc4947e9515227b",
+    "supplement": null,
+    "hashes": {
+      "features": "d185e474c0369c361396dc1eafeeebbf59e3839ee8bea7797eb5a3118de47121",
+      "pairs": "a7a31e38177c02ed0920e6216c1802fa315c09a15d4291209f25cc69c28f54c7",
+      "slices": "c09e1517b410f990358760d7bceebeff480a170e26cda80cc627a036fe06df02"
+    }
+  },
+  {
+    "date": "20260903",
+    "code": "159352",
+    "scheduled": 942,
+    "valid": 941,
+    "profiles": 3,
+    "scores": "8baa1d922d70e9a71cdf22eb3f9dde0775d4a6bf6cd6cea1a6deb2471ca9147a",
+    "supplement": null,
+    "hashes": {
+      "features": "6b2202778603a5fe502c1e2778393f5371169148eb0c4123838ab4024dd1087c",
+      "pairs": "775917efd1b4d98dca011332a37a6c8824c95e891590808ec742cdd18c67dfb5",
+      "slices": "1b55844ff31d7d3fc94580ef22e1f05af802ae542bb0aa29c72cdea31401d1c6"
+    }
+  },
+  {
+    "date": "20260903",
+    "code": "159338",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "30e3c6120e712645111f250e58f490c8e59230382d3b0fd4369e534ecf4b122a",
+    "supplement": null,
+    "hashes": {
+      "features": "7d128884d3b1ed404ebe53f8df4a2c6ee7decf208233881f12385c2eb8023377",
+      "pairs": "30e1fca6741183312b34d177f771d41a29394c65f77b65fbf47856d381ec5b49",
+      "slices": "cb385bc1ab725b42d19fecff035774d0eed3629dede7a650e004d047199f1faf"
+    }
+  },
+  {
+    "date": "20260903",
+    "code": "159516",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "e33f22bc5b23e2318222a8960631293feabe7074a95eae38035f54f25c7a57a4",
+    "supplement": null,
+    "hashes": {
+      "features": "9c4d2761df08d79712d3e6b1ef5cb8fa2d27fbccd59ad60b962c7e0eb9087c82",
+      "pairs": "87eeb7239cbe4567ab1e3dfb87ceb35b52d50c961f0584d802520eb3e1fab143",
+      "slices": "94393ee136bc37cc4aa219b4b03b1442e5b922386e30a6cc873eaceaedbfa8f7"
+    }
+  },
+  {
+    "date": "20260903",
+    "code": "159845",
+    "scheduled": 946,
+    "valid": 945,
+    "profiles": 3,
+    "scores": "26c09ade3ebe246a3aa88211608070eb42708b9194a1a5db5bfa79d646fb841c",
+    "supplement": "e14418968a8ef527e66413fddf7fcf6e5a9a53f09957214793e0b9afeb38e42c",
+    "hashes": {
+      "features": "8a8a79ae352d742dfb457aaf935d20f37a85e37f52af3dcb10288d4d787ae7c7",
+      "pairs": "9d70b5f99c8f719de239bc01835c07b213a3bcf3199b35fb8a21531d371f351f",
+      "slices": "0d5fa3d5c68fa595f2d7af9c980afe932aaf4a62da4f5f9fe53f0d680e1c70da"
+    }
+  },
+  {
+    "date": "20260904",
+    "code": "159915",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 4,
+    "scores": "677c68303e29dc73106650c9112fa86dd2fb4dafa5224c1deff6c8848b885da1",
+    "supplement": null,
+    "hashes": {
+      "features": "9bd286263500821e11fc1693e0420ee2d08a3c388259c2962499e3980ed6fbcd",
+      "pairs": "3156aa2e06a35414926b8fe5e0d945727bef5ea1fdc63dcb35e8e5ae892b633b",
+      "slices": "16e6bf3484e45f0f44a8bc53d19e2dc834e50a7c20969a15ef8838840e6d91be"
+    }
+  },
+  {
+    "date": "20260904",
+    "code": "159352",
+    "scheduled": 944,
+    "valid": 944,
+    "profiles": 3,
+    "scores": "54ed35138dede85db43679295fdf46091b468ee5e90e10d23d3d34fa5194b257",
+    "supplement": null,
+    "hashes": {
+      "features": "48b2e6b8ddb6079af7aa91a6702ad4c0b37eae6f773561789da9bdfb89d13a3c",
+      "pairs": "f6b929583eeb2159f6064fa832e8bb98c8734b41b1c6e02faf7e59c07856c83e",
+      "slices": "c5834dd8adef3a8a73312f86577fe24ed7b9e9f88ecba1954281ff1c0392264e"
+    }
+  },
+  {
+    "date": "20260904",
+    "code": "159338",
+    "scheduled": 945,
+    "valid": 945,
+    "profiles": 3,
+    "scores": "4b03020de91f0b8e6b4c6f9947afeef8e44999596b126960443576bf466bdbf7",
+    "supplement": null,
+    "hashes": {
+      "features": "dc46dc8e8568416c864f4d74e2f6f4eb29a59adb9592c72a8a417442ba5805c6",
+      "pairs": "923b27d05867ac1d7758013202dd5f7632831b15e4a5ba8422fa0a1359ad1aa3",
+      "slices": "b90f360444c306d652a3659739d6367ed5bd91d26ecc670794fcdf8ce13e1c42"
+    }
+  },
+  {
+    "date": "20260904",
+    "code": "159516",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "900c8f2ab9c8c37d0376c8cb57b94893e8728e60ad6b8b6ffd48f0e9d459c12e",
+    "supplement": null,
+    "hashes": {
+      "features": "d773cc00a5957391fd74e9b5699977fcae08ec3c1c9dedfd851100fb325c8c37",
+      "pairs": "9332155411a497f5224616d5cd2d0878cdbf7cc04371a533b3850d122880bee5",
+      "slices": "babe4886b9cceb4fc96cebc9a1a8f2e218a8eff1b45a3276cdd5d94a1ac362a3"
+    }
+  },
+  {
+    "date": "20260904",
+    "code": "159845",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "2519b23106a0936d0342008b5a3fb6dad3213ef6aa4a55222d5accb961a7b191",
+    "supplement": "c224d1eefbd43b81f5dca3bc2726737fd26ea45bd597535ca06a29d02b982bdf",
+    "hashes": {
+      "features": "57d95a806752eb3c0be3157a2fa66ee9eaa5d622c34066159dd8d6e7530b8e7d",
+      "pairs": "2103b927a748b63b72f11e63680a9c8be05010a7b466b164326165eb3b966ffd",
+      "slices": "fce641dc5b5082814cffb4c88901200936c1cba0eec256a5079192d0e2b71f39"
+    }
+  },
+  {
+    "date": "20260907",
+    "code": "159915",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 4,
+    "scores": "364135794c4e92a36c1515b2cb639c7c461f9f3fdd2951366ba6c7276f7aee02",
+    "supplement": null,
+    "hashes": {
+      "features": "cda1674d70ff3622dc29801efe882cadb6f50b2634c9191d28185d212a87d149",
+      "pairs": "d59c776f468f8e31cc437207f8577219526d28fde7ec6dcee79e434198a7ad7d",
+      "slices": "190e036719d5da814a827a63955315025c4e28ee2e76aa194a71a6b94eb16a6d"
+    }
+  },
+  {
+    "date": "20260907",
+    "code": "159352",
+    "scheduled": 943,
+    "valid": 942,
+    "profiles": 3,
+    "scores": "e874346b3a66deba6d6631ac71fa58eda3abccb4d101ad64f479bbb99ea44525",
+    "supplement": null,
+    "hashes": {
+      "features": "31206969e6b147f85d1bca9c8ba7467009fdd3b1f0c34d1a5359ec88a015315c",
+      "pairs": "9e44d2ff392417bf8de3ab34dfff8c9db3eca9c883e9140f55e2ed8c57406943",
+      "slices": "2a64f72cea193e2bdfd1c3554f11373d53b3f96d58ccece87abfd38d74774d46"
+    }
+  },
+  {
+    "date": "20260907",
+    "code": "159338",
+    "scheduled": 946,
+    "valid": 945,
+    "profiles": 3,
+    "scores": "2b99566c08675dc4a1e6c67f5dc56b94771cc79da07ef834e20887c43fddb2bf",
+    "supplement": null,
+    "hashes": {
+      "features": "d479e113b2e898f549a583ab449ba5f8a439c2e91c43bb729cea30591c25a3c5",
+      "pairs": "1047e35f605df9a9394eb4ef17fe1165a4a7b9242ffd647774da90b012429567",
+      "slices": "21848f53976012fcfb1753b1df247f254027e106e175a0970f39d157b3175cbe"
+    }
+  },
+  {
+    "date": "20260907",
+    "code": "159516",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "832e912a3f438d61793f1f2c417c354d0f5c4cf6391bf475d5fec2e882beb467",
+    "supplement": null,
+    "hashes": {
+      "features": "c822f4df611c7e1fe236087b0f895d79a4dc0a512f7ef232ef7a9845e109c447",
+      "pairs": "093243fd8d8db41783880fca21bff0027a0e0cfa528e418420542d13a39422f5",
+      "slices": "56662b20222c0fa030ce3e43b8790cfdc03b9002392fae99ae1f195bef7d3611"
+    }
+  },
+  {
+    "date": "20260907",
+    "code": "159845",
+    "scheduled": 946,
+    "valid": 945,
+    "profiles": 3,
+    "scores": "9c88362c300a90e68ece0063ee769dcbd1ad81487d3a3688e3820ae8783e99dd",
+    "supplement": "e66164e65ca4ee659f30bc77848c39f1dc1dbb02cc148f13c48ad9a36bc01769",
+    "hashes": {
+      "features": "25c6673dfdaf54fc17e0d7abc62256760442d827446d521dabd985752a2a2525",
+      "pairs": "015cd376a34806068965c197e9941c4f9b255247be937d6e4c7a20151739fb43",
+      "slices": "15876928bb113e6fd4673760f44563415c018ad37f8132d0b222e94c9c1cec4a"
+    }
+  },
+  {
+    "date": "20260909",
+    "code": "159915",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 4,
+    "scores": "de1b08d481a9b852c2d406adbfeac80b9c0f88edc9fd02fff20b75b65fea6c27",
+    "supplement": null,
+    "hashes": {
+      "features": "ca466a1d98c7753ba534a3adbb28c36268b53e17cf08d16323a5a198fa996c38",
+      "pairs": "3c28d28b0146d3d3285df5c408e6fea7081279dda73085cd853e618ad5fd0975",
+      "slices": "0d158383981960668586794291ccb84943a6495dfca4350a831147aba1d632fd"
+    }
+  },
+  {
+    "date": "20260909",
+    "code": "159352",
+    "scheduled": 945,
+    "valid": 944,
+    "profiles": 3,
+    "scores": "b801cc01b64a800bcf5b812307c159adeb00f2aa9e279dadd43607022ecf88df",
+    "supplement": null,
+    "hashes": {
+      "features": "47f7e94cac0db122545367ce9dab62973def0af3342bcd8f42113c92f3f595b5",
+      "pairs": "ddad7a0b3a46e9d39f9495af65c8dbcadb82e4ae79ae6cfa55c9b28bc3a7cf5e",
+      "slices": "13d80cd54eb59e2f489eb3cb129f9855a671623dbef369b1a5759426a471698e"
+    }
+  },
+  {
+    "date": "20260909",
+    "code": "159338",
+    "scheduled": 945,
+    "valid": 945,
+    "profiles": 3,
+    "scores": "83173a4d24379349c9b08af4ee7296c8b0a485aec9da933b0b88e5c421d87fa2",
+    "supplement": null,
+    "hashes": {
+      "features": "ec6d250769998d9f774138f03cb857b5e7ac1bc5a6d8b19d2cbd709d968b1496",
+      "pairs": "416fc0967758031b8baccd890c94f12c41681c87cd5dd804de55d73deac50bd1",
+      "slices": "3e1c7079c8766f2a03a8802aeac60a0e13f1d9b38c31ea3eff644a8e2c2b5468"
+    }
+  },
+  {
+    "date": "20260909",
+    "code": "159516",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "a8dc823c98c6042d2ed9c26da24001aedde87e0a8ff067a54416218315ad5d4c",
+    "supplement": null,
+    "hashes": {
+      "features": "306c219a70d9f949df5a31adadcb9d8d65412612e29bd9fef23103aa5568b085",
+      "pairs": "e80e8b2166f8deb2411d648db60543621f1603f90c9270a326fa5a67d2822c65",
+      "slices": "947569a13fec8e25a8d2613f09d5115eb3ad2ff314e62700ab973f9326e0df0f"
+    }
+  },
+  {
+    "date": "20260909",
+    "code": "159845",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "1e6aa94f79890b6df40a7b770a95b6aec9afbc6b6c237921cdd7731bfd255463",
+    "supplement": "0bd045ec7a6472cd91c6ddc48cc118ba4ff7edf065219ea20645e7915d327b10",
+    "hashes": {
+      "features": "ecdb3b8f7ff9f2129ee5047a105872e7cae0d4ced6bfa9d245c63c9433c2f1fd",
+      "pairs": "8cbea7b63285a282981696cc0ba5116ca478eb63445590f12b3665cfc011987f",
+      "slices": "0650db8cf95424d117724264d24ee496efe5d7c4c8165c0fbe64916d002abf11"
+    }
+  },
+  {
+    "date": "20260910",
+    "code": "159915",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 4,
+    "scores": "d319fecc5be8c823d3ab575e2b7c3e997a492092dfb44fa91b583410de6cda27",
+    "supplement": null,
+    "hashes": {
+      "features": "ab1218c5a812cd8d65fe0e9d3c2a8f34829626452bb24796b3e5037ce6fca429",
+      "pairs": "8959bee899384ec78375ebbd989fde79dfecee74319cbe5d22de8e2ffc748146",
+      "slices": "9674053b65ae48936bd46b7256cc4adac7ae64faa126ea7b5e955ecc2030e25a"
+    }
+  },
+  {
+    "date": "20260910",
+    "code": "159352",
+    "scheduled": 944,
+    "valid": 944,
+    "profiles": 3,
+    "scores": "6f51cba5fe37bfe35e56be0c92b70a3a447fc4a6738c7e486cb827bcb10b5767",
+    "supplement": null,
+    "hashes": {
+      "features": "d10aad9a376370c95c4532e51f4c4cc2a9f2fe40bdb94a6f391ab0bbaeef41e0",
+      "pairs": "29b4700c5d9a719a8aaef8086d8df06f5f7d05bb6f07f9a7715ab39dbc9d85b2",
+      "slices": "263874e2a72b9753d45c7a18c504c24065a26a1aa08a8b8503b53a6eaec3e7c9"
+    }
+  },
+  {
+    "date": "20260910",
+    "code": "159338",
+    "scheduled": 946,
+    "valid": 945,
+    "profiles": 3,
+    "scores": "2a73b4a14dbcf0819e1359bd202096fd37fee4feb36da3fc605a39ec8454e1be",
+    "supplement": null,
+    "hashes": {
+      "features": "70de238dee48e889d9b4668d77bc9b4b29136cc9d62c4c8529f54e68eb4c5577",
+      "pairs": "437df532fcaf871eef0aaaf0df41a1f61d43d8da85cf26852efb7be2643c3a29",
+      "slices": "628d8bb60bb1f6b32f623664fe7b465c132a31ed17366d2e4abd88e63c3d18bd"
+    }
+  },
+  {
+    "date": "20260910",
+    "code": "159516",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "f3fed770287551cce2c32dd9c5f071e283ae45bbc200f0842bc1a005973658d2",
+    "supplement": null,
+    "hashes": {
+      "features": "a9f6f84c74d4b96a87cd5b2e3bf01a2b76c5a083b79284e93e32a544a4441c15",
+      "pairs": "858a1bc765976f02b786e9fa346c148ed8be157bbed2c388591bb772e25e4045",
+      "slices": "4c0d9e041f3db73d7ec2b2da73d9ae8ca24cfb65c5097f4853cd720906ec7b1a"
+    }
+  },
+  {
+    "date": "20260910",
+    "code": "159845",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "3bfec4ce48cd39756d1cb74d4c9b410e48c4f6c8a2da56f2559d20837b9d53c1",
+    "supplement": "6c8d870ba223ae2e4b6bd9c3abdab67d78c554b32b6d44764cb9ab2b88b07925",
+    "hashes": {
+      "features": "04f8caab1d8680b8c7e0e10db89fd6a792d3223af4a244149bbd6f18e2324364",
+      "pairs": "8693984c62fecd77314d2f027241885f869bc9757373139876653ec61fccc634",
+      "slices": "88a47dd6da0175d47a6c5a0fb6bccc4bc9cf60dac3483641d5bda248a0a705a1"
+    }
+  },
+  {
+    "date": "20260911",
+    "code": "159915",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 4,
+    "scores": "dfd49a64e7f39d9dc567239c9150b4f4d74b9785e480004f529bcffa230c9685",
+    "supplement": null,
+    "hashes": {
+      "features": "7b594c12d9b2d047dda9e21cbc128f48aa8075a146a7364410183ac0bf82a899",
+      "pairs": "8e5176b26e4ac0d5b1c952b329b8fbe9c74bb00c6fccca141287fe0c380eabd1",
+      "slices": "aa1689f35fa0540a1c83c8d7be5112d878663bcf5e5597b0fb71d4bee081ac16"
+    }
+  },
+  {
+    "date": "20260911",
+    "code": "159352",
+    "scheduled": 946,
+    "valid": 945,
+    "profiles": 3,
+    "scores": "43339ab2c719877d009c31b935641d20a71d6a5477a77c132fae2b42face002c",
+    "supplement": null,
+    "hashes": {
+      "features": "cbc5fd1c8fc53e4a13689e780bc317af6ff5e5fa551ffda35d68365461bb2751",
+      "pairs": "21b7fa7d5f90c04b841aaf7af27c1a85de77c688f6bbef35586b314d0f66e935",
+      "slices": "3679d3d61d5fe7f190ca10a2b2ae0b5933137ef038a4a60536edf7e65ebd06c3"
+    }
+  },
+  {
+    "date": "20260911",
+    "code": "159338",
+    "scheduled": 946,
+    "valid": 945,
+    "profiles": 3,
+    "scores": "4cf0117c0de3691bf6f4ff20f687a5e2cac267d9e28bbaf121da10baaf360da1",
+    "supplement": null,
+    "hashes": {
+      "features": "2574e615f4d951b3c87794a5b54da061227f32b5bc5677bb5c24c452b9643818",
+      "pairs": "c980cdcc22960c612dc050e975944f3e7a6b661aeb8b1c97021952ed95fad61a",
+      "slices": "fa0ed7a656b8eb694ac60189e1df219f4dc857a9568c9bbb094a4f92e20da8c6"
+    }
+  },
+  {
+    "date": "20260911",
+    "code": "159516",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "0d79f104db6e2eeceaf1266a55914519d4f934611e8dd06938b4b7a2328e50aa",
+    "supplement": null,
+    "hashes": {
+      "features": "1acb234de32eecb8eb24b710f8ecfe04404c68351fed1828ec143b391eb11170",
+      "pairs": "7635a7b687839cb892695dab84f6c9200edcf6bbb6b0390031c302c947670c2d",
+      "slices": "84748895e3982802bcf73779dfcf481d1be3d54a886ddb9c03a6da6da0ccae71"
+    }
+  },
+  {
+    "date": "20260911",
+    "code": "159845",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "cac4eb970c929d13ba94fa6edd4267f2c8df8c6a869542500958544280d7c03e",
+    "supplement": "2b1002a5194dad952f2abbcd01cde08985a42e0bf79f1cd46f16f71e3680a8c1",
+    "hashes": {
+      "features": "e0890b9b7d9e57154a51863580f8c260da0809a2c8fe8a95b1a1b7fd77db9fbd",
+      "pairs": "011e584d627918ecb23d0832b3c4f8aed05f084f9946a0e57be6fe49fa9591b0",
+      "slices": "4d72cbbbcb97b1cbf0a94062e88c4ef29169ffa80778a309fe93923a1d6cbdb7"
+    }
+  },
+  {
+    "date": "20260914",
+    "code": "159915",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 4,
+    "scores": "4006b1d594d75de18e38c067ea3782b964a28b82d7f09ad05e0efed092b3b17d",
+    "supplement": null,
+    "hashes": {
+      "features": "6c5a166691d3b93001abb141ebe17570a67cf94ce3f24e3364ed044810387e81",
+      "pairs": "9c38ffd0b1d153b3b7d42e847def2986a41a32a90bdddf324ddd1b5aaae74089",
+      "slices": "b4841591208840d8fdde523211edc1001e82bea65cc038950246ba392aac3136"
+    }
+  },
+  {
+    "date": "20260914",
+    "code": "159352",
+    "scheduled": 943,
+    "valid": 943,
+    "profiles": 3,
+    "scores": "c8af562f54702a23850ee59507ae0d554158b4273f054dce71582d466db72d62",
+    "supplement": null,
+    "hashes": {
+      "features": "fd8cc2eb05cfbc666966952424a9c6fe842582fe4bb6d12195c683901e7fc30b",
+      "pairs": "61ea99499f82bca5e0e5b3fb980002c96a440eadf265b1f74823bfb3859042d1",
+      "slices": "fbef0079a9055259d651d642380d9c5cc48592170d1c0d4cc389262bb9c1e6db"
+    }
+  },
+  {
+    "date": "20260914",
+    "code": "159338",
+    "scheduled": 945,
+    "valid": 945,
+    "profiles": 3,
+    "scores": "00a3d0035c2f1a7135e2f3ccad0ba53020731ac3b9d809c1366486665810a7f8",
+    "supplement": null,
+    "hashes": {
+      "features": "9ad89c67f08d11802685faaa8e1c8e80f41e0595974cadec45190e512d6b4827",
+      "pairs": "4c2ab7bcb78f51426b66e65e3430b74a90558319e0cb23772be2dc3a33e6a031",
+      "slices": "2b32bb6977c9b536e977f8b5be7c9b066a7c99793d16acacc39c352d9c1f0dae"
+    }
+  },
+  {
+    "date": "20260914",
+    "code": "159516",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "0c26cd397f952bf6b46b1f74c067094fda3fef87977bb29d55dc0bce7040ee0e",
+    "supplement": null,
+    "hashes": {
+      "features": "855c2dbdd2049432c165f4908c85d278b1dfbd697bce0076c562fbc635c324f8",
+      "pairs": "9a530b7400feb43c160ca75e2c52f7b98a8385da72e992bf41664e23ac07e1ef",
+      "slices": "fe8739889ae0138aa14ae2944a71ce883b84172b3a1f0aadf7978c125858b46c"
+    }
+  },
+  {
+    "date": "20260914",
+    "code": "159845",
+    "scheduled": 946,
+    "valid": 946,
+    "profiles": 3,
+    "scores": "06c2f6eb9a97bae1f3e92d23baf562d88a2794bb70993d886baad5f81f655711",
+    "supplement": "1d8e17597eec9806cb3858c2f0690668239c787d19ab3269e42497cd52ac81f6",
+    "hashes": {
+      "features": "65b4552051f80d8693c60425d892473e4b85a8b940be313f31b4a082fb446331",
+      "pairs": "20f6e4d57b036018110b91fc290c365a0be3189d953fb843c71ebd9d14cbba1a",
+      "slices": "e9f852c554518746db26251f3f3e06fac48ab2c3cbbe25722c0d6d340577aa44"
+    }
+  }
+]

@@ -1,0 +1,154 @@
+{
+  "target_role": "maker_fill_pred",
+  "target_horizon_s": 60,
+  "holdout_touched": false,
+  "train_evaluator": "ExternalProbeAdapter",
+  "dev_evaluator": "ExternalProbeAdapter",
+  "embargo_days": 1,
+  "holdout_days": 0,
+  "inner_train": [
+    "20260902",
+    "20260903",
+    "20260904",
+    "20260907"
+  ],
+  "inner_val": [
+    "20260909"
+  ],
+  "dev_test": [
+    "20260911",
+    "20260914"
+  ],
+  "budget": {
+    "rounds": 4,
+    "population_size": 28,
+    "generations": 4,
+    "seed": 42,
+    "relay_epochs": 2,
+    "max_cols_per_brief": 6,
+    "top_k": 5,
+    "max_admit_per_round": 2
+  },
+  "initial_admitted": [
+    "oir",
+    "rv_60s",
+    "depth_bid5"
+  ],
+  "equal_budget": true,
+  "arms": {
+    "flat": {
+      "arm": "flat",
+      "target_role": "maker_fill_pred",
+      "rounds": 4,
+      "seed": 42,
+      "population_size": 28,
+      "generations": 4,
+      "effective_trials": 59.26310435571328,
+      "ledger_total_weight": 272,
+      "raw_evals": 448,
+      "new_admitted_count": 8,
+      "yield_per_100_eff_trials": 13.49912409579799,
+      "tombstone_skips": 0,
+      "cross_round_duplicate_rate": 0.0,
+      "dag_max_depth": 0,
+      "dag_edges_count": 0,
+      "relative_trial_ratio": 1.0,
+      "n_admitted": 11,
+      "pool_health": {
+        "n_factors": 11,
+        "spectral_entropy": 0.9404,
+        "cond_number": 14.01,
+        "effective_rank": 9.535109419398323,
+        "mean_abs_corr": 0.0830611658383972,
+        "max_abs_corr": 0.8247696713353987
+      },
+      "action_overlap": {
+        "n_masked": 0,
+        "mean_action_jaccard": 0.0,
+        "max_action_jaccard": 0.0
+      },
+      "dev_eval": {
+        "mean_dev_qual": 0.0894926623722636,
+        "best_dev_qual": 0.21553764518907997,
+        "median_dev_qual": 0.07161929949458368,
+        "mean_dev_fill_auc": 0.5894926623722636
+      }
+    },
+    "dag_softmax": {
+      "arm": "dag_softmax",
+      "target_role": "maker_fill_pred",
+      "rounds": 4,
+      "seed": 42,
+      "population_size": 28,
+      "generations": 4,
+      "effective_trials": 45.691937066242076,
+      "ledger_total_weight": 239,
+      "raw_evals": 448,
+      "new_admitted_count": 8,
+      "yield_per_100_eff_trials": 17.50855952638201,
+      "tombstone_skips": 0,
+      "cross_round_duplicate_rate": 0.0,
+      "dag_max_depth": 3,
+      "dag_edges_count": 8,
+      "relative_trial_ratio": 0.7710014107932421,
+      "n_admitted": 11,
+      "pool_health": {
+        "n_factors": 11,
+        "spectral_entropy": 0.9289,
+        "cond_number": 10.31,
+        "effective_rank": 9.275763460462557,
+        "mean_abs_corr": 0.10326147884404045,
+        "max_abs_corr": 0.7568372719925699
+      },
+      "action_overlap": {
+        "n_masked": 0,
+        "mean_action_jaccard": 0.0,
+        "max_action_jaccard": 0.0
+      },
+      "dev_eval": {
+        "mean_dev_qual": 0.1148405201507264,
+        "best_dev_qual": 0.23247649496479816,
+        "median_dev_qual": 0.09170681089312671,
+        "mean_dev_fill_auc": 0.6148405201507264
+      }
+    },
+    "dag_top1_cross_pair": {
+      "arm": "dag_top1_cross_pair",
+      "target_role": "maker_fill_pred",
+      "rounds": 4,
+      "seed": 42,
+      "population_size": 28,
+      "generations": 4,
+      "effective_trials": 51.451531456322456,
+      "ledger_total_weight": 290,
+      "raw_evals": 448,
+      "new_admitted_count": 8,
+      "yield_per_100_eff_trials": 15.54861395484652,
+      "tombstone_skips": 0,
+      "cross_round_duplicate_rate": 0.0,
+      "dag_max_depth": 2,
+      "dag_edges_count": 8,
+      "relative_trial_ratio": 0.8681882600596884,
+      "n_admitted": 11,
+      "pool_health": {
+        "n_factors": 11,
+        "spectral_entropy": 0.9314,
+        "cond_number": 9.22,
+        "effective_rank": 9.331536238422034,
+        "mean_abs_corr": 0.10071732749108855,
+        "max_abs_corr": 0.7436085484605366
+      },
+      "action_overlap": {
+        "n_masked": 0,
+        "mean_action_jaccard": 0.0,
+        "max_action_jaccard": 0.0
+      },
+      "dev_eval": {
+        "mean_dev_qual": 0.10915327173819366,
+        "best_dev_qual": 0.21553764518907997,
+        "median_dev_qual": 0.10577524061894017,
+        "mean_dev_fill_auc": 0.6091532717381937
+      }
+    }
+  }
+}

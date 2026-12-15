@@ -1,0 +1,1188 @@
+{
+  "version": 2,
+  "total_effective_trials": 51.451531456322456,
+  "total_raw_evals": 448,
+  "rounds": [
+    {
+      "round_id": "camp_1",
+      "theme": "maker_fill_pred microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 15.89785602775302,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "rv_60s",
+        "ask1_px",
+        "ask1_qty",
+        "avg_trade_size_60s",
+        "bid1_px",
+        "bid1_qty"
+      ],
+      "admitted": 2,
+      "vetoed": 3,
+      "target_role": "maker_fill_pred",
+      "parent_ids": [
+        "warm_rv60"
+      ],
+      "retrieval_posterior": {
+        "warm_oir": 0.11431788561975281,
+        "warm_rv60": 0.49255681975098603,
+        "warm_depth5": 0.39312529462926116
+      }
+    },
+    {
+      "round_id": "camp_2",
+      "theme": "maker_fill_pred microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 11.728691153571583,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "depth_bid5",
+        "book_event_intensity_60s",
+        "book_slope",
+        "buy_vol_60s",
+        "cancel_ratio_60s",
+        "cum_trade_vol"
+      ],
+      "admitted": 2,
+      "vetoed": 3,
+      "target_role": "maker_fill_pred",
+      "parent_ids": [
+        "warm_depth5"
+      ],
+      "retrieval_posterior": {
+        "warm_oir": 0.15122032028331472,
+        "warm_rv60": 0.025541274862481325,
+        "warm_depth5": 0.7323652204961508,
+        "gp_maker_fill_pred_pos_part_0": 0.04940339912229293,
+        "gp_maker_fill_pred_ts_rank_1": 0.041469785235760157
+      }
+    },
+    {
+      "round_id": "camp_3",
+      "theme": "maker_fill_pred microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 8.385807496889829,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "book_slope",
+        "depth_ask5",
+        "high_px",
+        "iopv_premium",
+        "large_trade_net_share_60s",
+        "large_trade_share_60s"
+      ],
+      "admitted": 2,
+      "vetoed": 3,
+      "target_role": "maker_fill_pred",
+      "parent_ids": [
+        "gp_maker_fill_pred_ts_zscore_0"
+      ],
+      "retrieval_posterior": {
+        "warm_oir": 0.051855899891452124,
+        "warm_rv60": 0.011173799060143865,
+        "warm_depth5": 0.0774378206350528,
+        "gp_maker_fill_pred_pos_part_0": 0.02177504234287315,
+        "gp_maker_fill_pred_ts_rank_1": 0.017653838568583297,
+        "gp_maker_fill_pred_ts_zscore_0": 0.4832047550082235,
+        "gp_maker_fill_pred_ts_corr_1": 0.33689884449367125
+      }
+    },
+    {
+      "round_id": "camp_4",
+      "theme": "maker_fill_pred microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 15.43917677810802,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "book_slope",
+        "last_px",
+        "low_px",
+        "microprice_dev",
+        "mid_px",
+        "mkt_ofi_60s"
+      ],
+      "admitted": 2,
+      "vetoed": 3,
+      "target_role": "maker_fill_pred",
+      "parent_ids": [
+        "gp_maker_fill_pred_ts_corr_1"
+      ],
+      "retrieval_posterior": {
+        "warm_oir": 0.08473829643986201,
+        "warm_rv60": 0.015586916661489182,
+        "warm_depth5": 0.09793678257665273,
+        "gp_maker_fill_pred_pos_part_0": 0.030136204359712548,
+        "gp_maker_fill_pred_ts_rank_1": 0.025270589040903055,
+        "gp_maker_fill_pred_ts_zscore_0": 0.05849522462768932,
+        "gp_maker_fill_pred_ts_corr_1": 0.45371037194720315,
+        "gp_maker_fill_pred_pos_part_0_2": 0.034106709425661685,
+        "gp_maker_fill_pred_ts_rank_1_2": 0.2000189049208263
+      }
+    }
+  ],
+  "admitted_factors": [
+    {
+      "name": "warm_oir",
+      "expression": "oir",
+      "columns": [
+        "oir"
+      ]
+    },
+    {
+      "name": "warm_rv60",
+      "expression": "rv_60s",
+      "columns": [
+        "rv_60s"
+      ]
+    },
+    {
+      "name": "warm_depth5",
+      "expression": "depth_bid5",
+      "columns": [
+        "depth_bid5"
+      ]
+    },
+    {
+      "name": "gp_maker_fill_pred_pos_part_0",
+      "expression": "pos_part(ts_rank(rv_60s, 10))",
+      "columns": [
+        "rv_60s"
+      ],
+      "mechanism": "Use pos_part(ts_rank(rv_60s, 10)) to measure vol liq as a magnitude signal for maker_fill_pred.",
+      "validated_expression": "pos_part(ts_rank(rv_60s, 10))",
+      "val_ic": 0.011980367607718858,
+      "val_icir": 0.4420141169700187,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\dag_top1_cross_pair\\specs\\gp_maker_fill_pred_pos_part_0.py",
+      "round_id": "camp_1",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_maker_fill_pred_ts_rank_1",
+      "expression": "ts_rank(rv_60s, 5)",
+      "columns": [
+        "rv_60s"
+      ],
+      "mechanism": "Use ts_rank(rv_60s, 5) to measure vol liq as a directional signal for maker_fill_pred.",
+      "validated_expression": "ts_rank(rv_60s, 5)",
+      "val_ic": 0.008301464303947296,
+      "val_icir": 0.2763610816341918,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\dag_top1_cross_pair\\specs\\gp_maker_fill_pred_ts_rank_1.py",
+      "round_id": "camp_1",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_maker_fill_pred_ts_zscore_0",
+      "expression": "ts_zscore(book_slope, 200)",
+      "columns": [
+        "book_slope"
+      ],
+      "mechanism": "Use ts_zscore(book_slope, 200) to measure book imbalance as a directional signal for maker_fill_pred.",
+      "validated_expression": "ts_zscore(book_slope, 200)",
+      "val_ic": -0.01828344690859034,
+      "val_icir": -0.6735712528837786,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\dag_top1_cross_pair\\specs\\gp_maker_fill_pred_ts_zscore_0.py",
+      "round_id": "camp_2",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_maker_fill_pred_ts_corr_1",
+      "expression": "ts_corr(ts_rank(book_slope, 10), book_slope, 40)",
+      "columns": [
+        "book_slope"
+      ],
+      "mechanism": "Use ts_corr(ts_rank(book_slope, 10), book_slope, 40) to measure book imbalance as a directional signal for maker_fill_pred.",
+      "validated_expression": "ts_corr(ts_rank(book_slope, 10), book_slope, 40)",
+      "val_ic": 0.005019450814937719,
+      "val_icir": 0.08581380493269504,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\dag_top1_cross_pair\\specs\\gp_maker_fill_pred_ts_corr_1.py",
+      "round_id": "camp_2",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_maker_fill_pred_pos_part_0_2",
+      "expression": "pos_part(ts_pos_frac(large_trade_net_share_60s, 200))",
+      "columns": [
+        "large_trade_net_share_60s"
+      ],
+      "mechanism": "Use pos_part(ts_pos_frac(large_trade_net_share_60s, 200)) to measure trade flow as a magnitude signal for maker_fill_pred.",
+      "validated_expression": "pos_part(ts_pos_frac(large_trade_net_share_60s, 200))",
+      "val_ic": -0.0035685886804484443,
+      "val_icir": -0.06474290366924158,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\dag_top1_cross_pair\\specs\\gp_maker_fill_pred_pos_part_0_2.py",
+      "round_id": "camp_3",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_maker_fill_pred_ts_rank_1_2",
+      "expression": "ts_rank(pos_part(ts_pos_frac(large_trade_net_share_60s, 400)), 200)",
+      "columns": [
+        "large_trade_net_share_60s"
+      ],
+      "mechanism": "Use ts_rank(pos_part(ts_pos_frac(large_trade_net_share_60s, 400)), 200) to measure trade flow as a directional signal for maker_fill_pred.",
+      "validated_expression": "ts_rank(pos_part(ts_pos_frac(large_trade_net_share_60s, 400)), 200)",
+      "val_ic": 0.014110808823772109,
+      "val_icir": 0.30107816195129056,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\dag_top1_cross_pair\\specs\\gp_maker_fill_pred_ts_rank_1_2.py",
+      "round_id": "camp_3",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_maker_fill_pred_ts_pos_frac_0",
+      "expression": "ts_pos_frac(ts_rank(neg_part(microprice_dev), 10), 100)",
+      "columns": [
+        "microprice_dev"
+      ],
+      "mechanism": "Use ts_pos_frac(ts_rank(neg_part(microprice_dev), 10), 100) to measure book imbalance as a directional signal for maker_fill_pred.",
+      "validated_expression": "ts_pos_frac(ts_rank(neg_part(microprice_dev), 10), 100)",
+      "val_ic": -0.023082532895061292,
+      "val_icir": -0.3364326901447739,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\dag_top1_cross_pair\\specs\\gp_maker_fill_pred_ts_pos_frac_0.py",
+      "round_id": "camp_4",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_maker_fill_pred_ts_mean_1",
+      "expression": "ts_mean(microprice_dev, 200)",
+      "columns": [
+        "microprice_dev"
+      ],
+      "mechanism": "Use ts_mean(microprice_dev, 200) to measure book imbalance as a directional signal for maker_fill_pred.",
+      "validated_expression": "ts_mean(microprice_dev, 200)",
+      "val_ic": 0.0019533597349265935,
+      "val_icir": 0.031185917591572215,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\dag_top1_cross_pair\\specs\\gp_maker_fill_pred_ts_mean_1.py",
+      "round_id": "camp_4",
+      "backend": "typed_gp"
+    }
+  ],
+  "rejected_patterns": [
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_delta(rv_60s, 5)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_rank(rv_60s, 20)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "pos_part(div_mag(ts_rank(rv_60s, 100), bid1_qty))",
+      "columns": [
+        "bid1_qty",
+        "rv_60s"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "div_mag(ts_zscore(bid1_px, 400), ask1_qty)",
+      "columns": [
+        "ask1_qty",
+        "bid1_px"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_mean(tanh_clip(ts_log_ret(ask1_px, 5)), 400)",
+      "columns": [
+        "ask1_px"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "pos_part(sub_z(ts_rank(avg_trade_size_60s, 100), ts_range_pos(bid1_px, 10), 10))",
+      "columns": [
+        "avg_trade_size_60s",
+        "bid1_px"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_delta(book_slope, 400)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_corr(ts_rank(signed_log1p(book_slope), 5), book_slope, 20)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_corr(imbalance(sub_mag(buy_vol_60s, cum_trade_vol), pos_part(book_slope)), book_slope, 200)",
+      "columns": [
+        "book_slope",
+        "buy_vol_60s",
+        "cum_trade_vol"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_zscore(book_slope, 20)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_zscore(book_slope, 10)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_delta(book_slope, 40)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_rank(signed_log1p(book_slope), 10)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_rank(depth_bid5, 10)",
+      "columns": [
+        "depth_bid5"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "depth_ask5",
+      "columns": [
+        "depth_ask5"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "pos_part(ts_ema_diff(ts_pos_frac(large_trade_net_share_60s, 400), 20, 400))",
+      "columns": [
+        "large_trade_net_share_60s"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_rank(ts_pos_frac(large_trade_net_share_60s, 400), 10)",
+      "columns": [
+        "large_trade_net_share_60s"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_delta(book_slope, 5)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_delta(ts_zscore(book_slope, 400), 5)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_delta(ts_zscore(book_slope, 200), 5)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_delta(ts_zscore(book_slope, 100), 5)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "pos_part(ts_pos_frac(large_trade_net_share_60s, 400))",
+      "columns": [
+        "large_trade_net_share_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_rank(ts_zscore(book_slope, 200), 5)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_rank(ts_zscore(book_slope, 400), 5)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_rank(ts_zscore(book_slope, 100), 5)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "signed_log1p(ts_mean(microprice_dev, 400))",
+      "columns": [
+        "microprice_dev"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "neg_part(px_log_ratio(mid_px, last_px))",
+      "columns": [
+        "last_px",
+        "mid_px"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_pos_frac(mkt_ofi_60s, 100)",
+      "columns": [
+        "mkt_ofi_60s"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "px_log_ratio(mid_px, low_px)",
+      "columns": [
+        "low_px",
+        "mid_px"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "px_log_ratio(low_px, last_px)",
+      "columns": [
+        "last_px",
+        "low_px"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_pos_frac(book_slope, 100)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_pos_frac(px_log_ratio(mid_px, last_px), 100)",
+      "columns": [
+        "last_px",
+        "mid_px"
+      ],
+      "reason": "sign_flip"
+    }
+  ],
+  "column_stats": {
+    "avg_trade_size_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "bid1_qty": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "rv_60s": {
+      "explored": 1,
+      "admitted": 2,
+      "rejected": 3
+    },
+    "bid1_px": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 2
+    },
+    "ask1_px": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "ask1_qty": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "book_event_intensity_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "buy_vol_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "depth_bid5": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "cancel_ratio_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "book_slope": {
+      "explored": 3,
+      "admitted": 2,
+      "rejected": 15
+    },
+    "cum_trade_vol": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "iopv_premium": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "large_trade_share_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "large_trade_net_share_60s": {
+      "explored": 1,
+      "admitted": 2,
+      "rejected": 3
+    },
+    "high_px": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "depth_ask5": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "mkt_ofi_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "low_px": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 2
+    },
+    "microprice_dev": {
+      "explored": 1,
+      "admitted": 2,
+      "rejected": 1
+    },
+    "last_px": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 3
+    },
+    "mid_px": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 3
+    }
+  },
+  "dag": {
+    "nodes": {
+      "warm_oir": {
+        "node_id": "warm_oir",
+        "expression": "oir",
+        "canonical_key": "oir",
+        "root_type": "directional",
+        "columns": [
+          "oir"
+        ],
+        "domains": [
+          "book_imbalance"
+        ],
+        "depth": 0,
+        "origin_role": "predictive",
+        "parent_ids": [],
+        "role_scores": {
+          "maker_fill_pred": {
+            "qual_score": 0.01287613876054905,
+            "train_metrics": {
+              "auc": 0.512876138760549,
+              "raw_auc": 0.512876138760549,
+              "sign": 1.0,
+              "brier_skill": 5.938164492524933e-05,
+              "fill_rate": 0.030795280173554155
+            },
+            "div_mode": "residual_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {},
+        "role_failed_children": {}
+      },
+      "warm_rv60": {
+        "node_id": "warm_rv60",
+        "expression": "rv_60s",
+        "canonical_key": "rv_60s",
+        "root_type": "magnitude",
+        "columns": [
+          "rv_60s"
+        ],
+        "domains": [
+          "vol_liq"
+        ],
+        "depth": 0,
+        "origin_role": "predictive",
+        "parent_ids": [],
+        "role_scores": {
+          "maker_fill_pred": {
+            "qual_score": 0.136241811273211,
+            "train_metrics": {
+              "auc": 0.636241811273211,
+              "raw_auc": 0.636241811273211,
+              "sign": 1.0,
+              "brier_skill": 0.006420369282836069,
+              "fill_rate": 0.029525576464351975
+            },
+            "div_mode": "residual_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {
+          "maker_fill_pred": 1
+        },
+        "role_failed_children": {
+          "maker_fill_pred": [
+            {
+              "expression": "ts_delta(rv_60s, 5)",
+              "reason": "admit_cap",
+              "round_id": "camp_1"
+            },
+            {
+              "expression": "ts_rank(rv_60s, 20)",
+              "reason": "admit_cap",
+              "round_id": "camp_1"
+            },
+            {
+              "expression": "pos_part(div_mag(ts_rank(rv_60s, 100), bid1_qty))",
+              "reason": "admit_cap",
+              "round_id": "camp_1"
+            }
+          ]
+        }
+      },
+      "warm_depth5": {
+        "node_id": "warm_depth5",
+        "expression": "depth_bid5",
+        "canonical_key": "depth_bid5",
+        "root_type": "magnitude",
+        "columns": [
+          "depth_bid5"
+        ],
+        "domains": [
+          "book_imbalance"
+        ],
+        "depth": 0,
+        "origin_role": "predictive",
+        "parent_ids": [],
+        "role_scores": {
+          "maker_fill_pred": {
+            "qual_score": 0.24810421543316846,
+            "train_metrics": {
+              "auc": 0.7481042154331685,
+              "raw_auc": 0.25189578456683154,
+              "sign": -1.0,
+              "brier_skill": 0.023245876350819095,
+              "fill_rate": 0.030795280173554155
+            },
+            "div_mode": "residual_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {
+          "maker_fill_pred": 1
+        },
+        "role_failed_children": {
+          "maker_fill_pred": [
+            {
+              "expression": "ts_delta(book_slope, 400)",
+              "reason": "admit_cap",
+              "round_id": "camp_2"
+            },
+            {
+              "expression": "ts_corr(ts_rank(signed_log1p(book_slope), 5), book_slope, 20)",
+              "reason": "admit_cap",
+              "round_id": "camp_2"
+            },
+            {
+              "expression": "ts_corr(imbalance(sub_mag(buy_vol_60s, cum_trade_vol), pos_part(book_slope)), book_slope, 200)",
+              "reason": "admit_cap",
+              "round_id": "camp_2"
+            }
+          ]
+        }
+      },
+      "gp_maker_fill_pred_pos_part_0": {
+        "node_id": "gp_maker_fill_pred_pos_part_0",
+        "expression": "pos_part(ts_rank(rv_60s, 10))",
+        "canonical_key": "pos_part(ts_rank(rv_60s, 10))",
+        "root_type": "magnitude",
+        "columns": [
+          "rv_60s"
+        ],
+        "domains": [
+          "vol_liq"
+        ],
+        "depth": 1,
+        "origin_role": "maker_fill_pred",
+        "parent_ids": [
+          "warm_rv60"
+        ],
+        "role_scores": {
+          "maker_fill_pred": {
+            "qual_score": 0.14251773679943502,
+            "train_metrics": {
+              "auc": 0.642517736799435,
+              "raw_auc": 0.642517736799435,
+              "sign": 1.0,
+              "brier_skill": 0.009015951489683705,
+              "fill_rate": 0.029375830013280212
+            },
+            "div_mode": "residual_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {},
+        "role_failed_children": {}
+      },
+      "gp_maker_fill_pred_ts_rank_1": {
+        "node_id": "gp_maker_fill_pred_ts_rank_1",
+        "expression": "ts_rank(rv_60s, 5)",
+        "canonical_key": "ts_rank(rv_60s, 5)",
+        "root_type": "directional",
+        "columns": [
+          "rv_60s"
+        ],
+        "domains": [
+          "vol_liq"
+        ],
+        "depth": 1,
+        "origin_role": "maker_fill_pred",
+        "parent_ids": [
+          "warm_rv60"
+        ],
+        "role_scores": {
+          "maker_fill_pred": {
+            "qual_score": 0.11659739843546824,
+            "train_metrics": {
+              "auc": 0.6165973984354682,
+              "raw_auc": 0.6165973984354682,
+              "sign": 1.0,
+              "brier_skill": 0.0050387446220452325,
+              "fill_rate": 0.029525576464351975
+            },
+            "div_mode": "residual_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {},
+        "role_failed_children": {}
+      },
+      "gp_maker_fill_pred_ts_zscore_0": {
+        "node_id": "gp_maker_fill_pred_ts_zscore_0",
+        "expression": "ts_zscore(book_slope, 200)",
+        "canonical_key": "ts_zscore(book_slope, 200)",
+        "root_type": "directional",
+        "columns": [
+          "book_slope"
+        ],
+        "domains": [
+          "book_imbalance"
+        ],
+        "depth": 1,
+        "origin_role": "maker_fill_pred",
+        "parent_ids": [
+          "warm_depth5"
+        ],
+        "role_scores": {
+          "maker_fill_pred": {
+            "qual_score": 0.1252474220477432,
+            "train_metrics": {
+              "auc": 0.6252474220477432,
+              "raw_auc": 0.6252474220477432,
+              "sign": 1.0,
+              "brier_skill": 0.005015776198156741,
+              "fill_rate": 0.027395747031206848
+            },
+            "div_mode": "residual_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {
+          "maker_fill_pred": 1
+        },
+        "role_failed_children": {
+          "maker_fill_pred": [
+            {
+              "expression": "depth_ask5",
+              "reason": "admit_cap",
+              "round_id": "camp_3"
+            },
+            {
+              "expression": "pos_part(ts_ema_diff(ts_pos_frac(large_trade_net_share_60s, 400), 20, 400))",
+              "reason": "admit_cap",
+              "round_id": "camp_3"
+            },
+            {
+              "expression": "ts_rank(ts_pos_frac(large_trade_net_share_60s, 400), 10)",
+              "reason": "admit_cap",
+              "round_id": "camp_3"
+            }
+          ]
+        }
+      },
+      "gp_maker_fill_pred_ts_corr_1": {
+        "node_id": "gp_maker_fill_pred_ts_corr_1",
+        "expression": "ts_corr(ts_rank(book_slope, 10), book_slope, 40)",
+        "canonical_key": "ts_corr(book_slope, ts_rank(book_slope, 10), 40)",
+        "root_type": "directional",
+        "columns": [
+          "book_slope"
+        ],
+        "domains": [
+          "book_imbalance"
+        ],
+        "depth": 1,
+        "origin_role": "maker_fill_pred",
+        "parent_ids": [
+          "warm_depth5"
+        ],
+        "role_scores": {
+          "maker_fill_pred": {
+            "qual_score": 0.16587669518000936,
+            "train_metrics": {
+              "auc": 0.6658766951800094,
+              "raw_auc": 0.6658766951800094,
+              "sign": 1.0,
+              "brier_skill": 0.009373286866326658,
+              "fill_rate": 0.029243517775995723
+            },
+            "div_mode": "residual_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {
+          "maker_fill_pred": 1
+        },
+        "role_failed_children": {
+          "maker_fill_pred": [
+            {
+              "expression": "signed_log1p(ts_mean(microprice_dev, 400))",
+              "reason": "admit_cap",
+              "round_id": "camp_4"
+            },
+            {
+              "expression": "neg_part(px_log_ratio(mid_px, last_px))",
+              "reason": "admit_cap",
+              "round_id": "camp_4"
+            },
+            {
+              "expression": "ts_pos_frac(mkt_ofi_60s, 100)",
+              "reason": "admit_cap",
+              "round_id": "camp_4"
+            }
+          ]
+        }
+      },
+      "gp_maker_fill_pred_pos_part_0_2": {
+        "node_id": "gp_maker_fill_pred_pos_part_0_2",
+        "expression": "pos_part(ts_pos_frac(large_trade_net_share_60s, 200))",
+        "canonical_key": "pos_part(ts_pos_frac(large_trade_net_share_60s, 200))",
+        "root_type": "magnitude",
+        "columns": [
+          "large_trade_net_share_60s"
+        ],
+        "domains": [
+          "trade_flow"
+        ],
+        "depth": 2,
+        "origin_role": "maker_fill_pred",
+        "parent_ids": [
+          "gp_maker_fill_pred_ts_zscore_0"
+        ],
+        "role_scores": {
+          "maker_fill_pred": {
+            "qual_score": 0.05501846476841632,
+            "train_metrics": {
+              "auc": 0.5550184647684163,
+              "raw_auc": 0.5550184647684163,
+              "sign": 1.0,
+              "brier_skill": 0.0012031668072971513,
+              "fill_rate": 0.028640747973252854
+            },
+            "div_mode": "residual_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {},
+        "role_failed_children": {}
+      },
+      "gp_maker_fill_pred_ts_rank_1_2": {
+        "node_id": "gp_maker_fill_pred_ts_rank_1_2",
+        "expression": "ts_rank(pos_part(ts_pos_frac(large_trade_net_share_60s, 400)), 200)",
+        "canonical_key": "ts_rank(pos_part(ts_pos_frac(large_trade_net_share_60s, 400)), 200)",
+        "root_type": "directional",
+        "columns": [
+          "large_trade_net_share_60s"
+        ],
+        "domains": [
+          "trade_flow"
+        ],
+        "depth": 2,
+        "origin_role": "maker_fill_pred",
+        "parent_ids": [
+          "gp_maker_fill_pred_ts_zscore_0"
+        ],
+        "role_scores": {
+          "maker_fill_pred": {
+            "qual_score": 0.04917324761284936,
+            "train_metrics": {
+              "auc": 0.5491732476128494,
+              "raw_auc": 0.5491732476128494,
+              "sign": 1.0,
+              "brier_skill": 0.0008351963669799289,
+              "fill_rate": 0.028546397021245527
+            },
+            "div_mode": "residual_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {},
+        "role_failed_children": {}
+      },
+      "gp_maker_fill_pred_ts_pos_frac_0": {
+        "node_id": "gp_maker_fill_pred_ts_pos_frac_0",
+        "expression": "ts_pos_frac(ts_rank(neg_part(microprice_dev), 10), 100)",
+        "canonical_key": "ts_pos_frac(ts_rank(neg_part(microprice_dev), 10), 100)",
+        "root_type": "directional",
+        "columns": [
+          "microprice_dev"
+        ],
+        "domains": [
+          "book_imbalance"
+        ],
+        "depth": 2,
+        "origin_role": "maker_fill_pred",
+        "parent_ids": [
+          "gp_maker_fill_pred_ts_corr_1"
+        ],
+        "role_scores": {
+          "maker_fill_pred": {
+            "qual_score": 0.12349639679849689,
+            "train_metrics": {
+              "auc": 0.6234963967984969,
+              "raw_auc": 0.6234963967984969,
+              "sign": 1.0,
+              "brier_skill": 0.0050523713942624005,
+              "fill_rate": 0.028378012455997834
+            },
+            "div_mode": "residual_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {},
+        "role_failed_children": {}
+      },
+      "gp_maker_fill_pred_ts_mean_1": {
+        "node_id": "gp_maker_fill_pred_ts_mean_1",
+        "expression": "ts_mean(microprice_dev, 200)",
+        "canonical_key": "ts_mean(microprice_dev, 200)",
+        "root_type": "directional",
+        "columns": [
+          "microprice_dev"
+        ],
+        "domains": [
+          "book_imbalance"
+        ],
+        "depth": 2,
+        "origin_role": "maker_fill_pred",
+        "parent_ids": [
+          "gp_maker_fill_pred_ts_corr_1"
+        ],
+        "role_scores": {
+          "maker_fill_pred": {
+            "qual_score": 0.06162263065624435,
+            "train_metrics": {
+              "auc": 0.5616226306562444,
+              "raw_auc": 0.43837736934375565,
+              "sign": -1.0,
+              "brier_skill": 0.0012141742763993602,
+              "fill_rate": 0.027395747031206848
+            },
+            "div_mode": "residual_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {},
+        "role_failed_children": {}
+      }
+    },
+    "edges": [
+      {
+        "parent_id": "warm_rv60",
+        "child_id": "gp_maker_fill_pred_pos_part_0",
+        "role": "maker_fill_pred",
+        "round_id": "camp_1",
+        "op_summary": "",
+        "delta_qual": 0.006275925526224024
+      },
+      {
+        "parent_id": "warm_rv60",
+        "child_id": "gp_maker_fill_pred_ts_rank_1",
+        "role": "maker_fill_pred",
+        "round_id": "camp_1",
+        "op_summary": "",
+        "delta_qual": -0.019644412837742764
+      },
+      {
+        "parent_id": "warm_depth5",
+        "child_id": "gp_maker_fill_pred_ts_zscore_0",
+        "role": "maker_fill_pred",
+        "round_id": "camp_2",
+        "op_summary": "",
+        "delta_qual": -0.12285679338542527
+      },
+      {
+        "parent_id": "warm_depth5",
+        "child_id": "gp_maker_fill_pred_ts_corr_1",
+        "role": "maker_fill_pred",
+        "round_id": "camp_2",
+        "op_summary": "",
+        "delta_qual": -0.0822275202531591
+      },
+      {
+        "parent_id": "gp_maker_fill_pred_ts_zscore_0",
+        "child_id": "gp_maker_fill_pred_pos_part_0_2",
+        "role": "maker_fill_pred",
+        "round_id": "camp_3",
+        "op_summary": "",
+        "delta_qual": -0.07022895727932688
+      },
+      {
+        "parent_id": "gp_maker_fill_pred_ts_zscore_0",
+        "child_id": "gp_maker_fill_pred_ts_rank_1_2",
+        "role": "maker_fill_pred",
+        "round_id": "camp_3",
+        "op_summary": "",
+        "delta_qual": -0.07607417443489384
+      },
+      {
+        "parent_id": "gp_maker_fill_pred_ts_corr_1",
+        "child_id": "gp_maker_fill_pred_ts_pos_frac_0",
+        "role": "maker_fill_pred",
+        "round_id": "camp_4",
+        "op_summary": "",
+        "delta_qual": -0.04238029838151247
+      },
+      {
+        "parent_id": "gp_maker_fill_pred_ts_corr_1",
+        "child_id": "gp_maker_fill_pred_ts_mean_1",
+        "role": "maker_fill_pred",
+        "round_id": "camp_4",
+        "op_summary": "",
+        "delta_qual": -0.10425406452376501
+      }
+    ]
+  }
+}

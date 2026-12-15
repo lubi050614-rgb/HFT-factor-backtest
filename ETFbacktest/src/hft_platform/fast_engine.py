@@ -778,6 +778,7 @@ def _run(d, c, flags, fields, start, last):
                         ended
                         or not legal
                         or risk == 2
+                        or sign * position + reported[s] + c.qty > c.max_pos
                         or (risk == 1 and not reducing)
                         or not affordable
                         or (not reducing and _rate_rejected(now, window, audit, c.limits))
@@ -1358,6 +1359,7 @@ def _strategy_loop(d, c, flags, fields, start, last, strategy_fn, state, params,
                 or not len(free)
                 or not affordable
                 or risk == 2
+                or (1 - 2 * s) * position + qty + (buy_qty if buy else sell_qty) > c.max_pos
                 or (not buy and position < sell_qty + qty)
                 or (risk == 1 and not reducing)
                 or (not reducing and _rate_rejected(now, window, audit, c.limits))

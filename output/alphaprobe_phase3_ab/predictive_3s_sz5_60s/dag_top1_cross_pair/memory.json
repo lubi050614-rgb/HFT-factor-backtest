@@ -1,0 +1,1102 @@
+{
+  "version": 2,
+  "total_effective_trials": 40.519970252280814,
+  "total_raw_evals": 448,
+  "rounds": [
+    {
+      "round_id": "camp_1",
+      "theme": "predictive microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 8.6104996359816,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "wdi",
+        "ofi_60s",
+        "ask1_px",
+        "ask1_qty",
+        "avg_trade_size_60s",
+        "bid1_px"
+      ],
+      "admitted": 2,
+      "vetoed": 3,
+      "target_role": "predictive",
+      "parent_ids": [
+        "warm_wdi",
+        "warm_ofi60"
+      ],
+      "retrieval_posterior": {
+        "warm_oir": 0.24887264041430607,
+        "warm_wdi": 0.4139683724079873,
+        "warm_ofi60": 0.33715898717770665
+      }
+    },
+    {
+      "round_id": "camp_2",
+      "theme": "predictive microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 9.388274806357273,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "ofi_60s",
+        "wdi",
+        "bid1_qty",
+        "book_event_intensity_60s",
+        "book_slope",
+        "buy_vol_60s"
+      ],
+      "admitted": 2,
+      "vetoed": 3,
+      "target_role": "predictive",
+      "parent_ids": [
+        "gp_predictive_sub_z_0"
+      ],
+      "retrieval_posterior": {
+        "warm_oir": 0.24913826444002005,
+        "warm_wdi": 0.07029724615624192,
+        "warm_ofi60": 0.055896718721888,
+        "gp_predictive_sub_z_0": 0.3738396731198847,
+        "gp_predictive_agree_gate_1": 0.25082809756196534
+      }
+    },
+    {
+      "round_id": "camp_3",
+      "theme": "predictive microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 12.846776208754827,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "book_event_intensity_60s",
+        "ofi_60s",
+        "book_slope",
+        "wdi",
+        "cancel_ratio_60s",
+        "cum_trade_vol"
+      ],
+      "admitted": 2,
+      "vetoed": 3,
+      "target_role": "predictive",
+      "parent_ids": [
+        "gp_predictive_imbalance_0",
+        "warm_ofi60"
+      ],
+      "retrieval_posterior": {
+        "warm_oir": 0.1967620723255436,
+        "warm_wdi": 0.06461822328022236,
+        "warm_ofi60": 0.0271093369164587,
+        "gp_predictive_sub_z_0": 0.05789488804579027,
+        "gp_predictive_agree_gate_1": 0.23245130128079364,
+        "gp_predictive_imbalance_0": 0.2801986613056119,
+        "gp_predictive_add_z_1": 0.14096551684557962
+      }
+    },
+    {
+      "round_id": "camp_4",
+      "theme": "predictive microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 9.674419601187113,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "avg_trade_size_60s",
+        "ofi_60s",
+        "wdi",
+        "depth_ask5",
+        "depth_bid5",
+        "high_px"
+      ],
+      "admitted": 2,
+      "vetoed": 3,
+      "target_role": "predictive",
+      "parent_ids": [
+        "gp_predictive_agree_gate_1"
+      ],
+      "retrieval_posterior": {
+        "warm_oir": 0.23759931599271508,
+        "warm_wdi": 0.08695013238734464,
+        "warm_ofi60": 0.014251349435887,
+        "gp_predictive_sub_z_0": 0.07642851143095501,
+        "gp_predictive_agree_gate_1": 0.316258278741285,
+        "gp_predictive_imbalance_0": 0.08369826917848651,
+        "gp_predictive_add_z_1": 0.18481414282608613,
+        "gp_predictive_ts_zscore_0": 3.620299404389293e-12,
+        "gp_predictive_ts_decay_lin_1": 3.620299404389293e-12
+      }
+    }
+  ],
+  "admitted_factors": [
+    {
+      "name": "warm_oir",
+      "expression": "oir",
+      "columns": [
+        "oir"
+      ]
+    },
+    {
+      "name": "warm_wdi",
+      "expression": "wdi",
+      "columns": [
+        "wdi"
+      ]
+    },
+    {
+      "name": "warm_ofi60",
+      "expression": "ofi_60s",
+      "columns": [
+        "ofi_60s"
+      ]
+    },
+    {
+      "name": "gp_predictive_sub_z_0",
+      "expression": "sub_z(wdi, ofi_60s, 20)",
+      "columns": [
+        "ofi_60s",
+        "wdi"
+      ],
+      "mechanism": "Use sub_z(wdi, ofi_60s, 20) to measure book imbalance, trade flow as a directional signal for predictive.",
+      "validated_expression": "sub_z(wdi, ofi_60s, 20)",
+      "val_ic": 0.1383675985285454,
+      "val_icir": 2.5256111765907687,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\dag_top1_cross_pair\\specs\\gp_predictive_sub_z_0.py",
+      "round_id": "camp_1",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_predictive_agree_gate_1",
+      "expression": "agree_gate(wdi, mul_mag(ts_mean(ofi_60s, 20), avg_trade_size_60s))",
+      "columns": [
+        "avg_trade_size_60s",
+        "ofi_60s",
+        "wdi"
+      ],
+      "mechanism": "Use agree_gate(wdi, mul_mag(ts_mean(ofi_60s, 20), avg_trade_size_60s)) to measure book imbalance, trade flow as a directional signal for predictive.",
+      "validated_expression": "agree_gate(wdi, mul_mag(ts_mean(ofi_60s, 20), avg_trade_size_60s))",
+      "val_ic": 0.11390318927325056,
+      "val_icir": 1.187131849963499,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\dag_top1_cross_pair\\specs\\gp_predictive_agree_gate_1.py",
+      "round_id": "camp_1",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_predictive_imbalance_0",
+      "expression": "imbalance(book_event_intensity_60s, neg_part(sub_z(book_slope, wdi, 200)))",
+      "columns": [
+        "book_event_intensity_60s",
+        "book_slope",
+        "wdi"
+      ],
+      "mechanism": "Use imbalance(book_event_intensity_60s, neg_part(sub_z(book_slope, wdi, 200))) to measure book imbalance, vol liq as a directional signal for predictive.",
+      "validated_expression": "imbalance(book_event_intensity_60s, neg_part(sub_z(book_slope, wdi, 200)))",
+      "val_ic": -0.1527137272667754,
+      "val_icir": -1.9460085530814875,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\dag_top1_cross_pair\\specs\\gp_predictive_imbalance_0.py",
+      "round_id": "camp_2",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_predictive_add_z_1",
+      "expression": "add_z(wdi, ofi_60s, 200)",
+      "columns": [
+        "ofi_60s",
+        "wdi"
+      ],
+      "mechanism": "Use add_z(wdi, ofi_60s, 200) to measure book imbalance, trade flow as a directional signal for predictive.",
+      "validated_expression": "add_z(wdi, ofi_60s, 200)",
+      "val_ic": 0.19152498989002628,
+      "val_icir": 1.3789984510873476,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\dag_top1_cross_pair\\specs\\gp_predictive_add_z_1.py",
+      "round_id": "camp_2",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_predictive_ts_zscore_0",
+      "expression": "ts_zscore(ts_decay_lin(ts_zscore(wdi, 40), 5), 400)",
+      "columns": [
+        "wdi"
+      ],
+      "mechanism": "Use ts_zscore(ts_decay_lin(ts_zscore(wdi, 40), 5), 400) to measure book imbalance as a directional signal for predictive.",
+      "validated_expression": "ts_zscore(ts_decay_lin(ts_zscore(wdi, 40), 5), 400)",
+      "val_ic": 0.20458089236192648,
+      "val_icir": 1.7581339868586072,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\dag_top1_cross_pair\\specs\\gp_predictive_ts_zscore_0.py",
+      "round_id": "camp_3",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_predictive_ts_decay_lin_1",
+      "expression": "ts_decay_lin(ts_zscore(wdi, 20), 20)",
+      "columns": [
+        "wdi"
+      ],
+      "mechanism": "Use ts_decay_lin(ts_zscore(wdi, 20), 20) to measure book imbalance as a directional signal for predictive.",
+      "validated_expression": "ts_decay_lin(ts_zscore(wdi, 20), 20)",
+      "val_ic": 0.13372629012554182,
+      "val_icir": 1.571480250107909,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\dag_top1_cross_pair\\specs\\gp_predictive_ts_decay_lin_1.py",
+      "round_id": "camp_3",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_predictive_ts_ema_diff_0",
+      "expression": "ts_ema_diff(tanh_clip(ts_zscore(wdi, 20)), 5, 10)",
+      "columns": [
+        "wdi"
+      ],
+      "mechanism": "Use ts_ema_diff(tanh_clip(ts_zscore(wdi, 20)), 5, 10) to measure book imbalance as a directional signal for predictive.",
+      "validated_expression": "ts_ema_diff(tanh_clip(ts_zscore(wdi, 20)), 5, 10)",
+      "val_ic": 0.17765913177927095,
+      "val_icir": 2.049475613961434,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\dag_top1_cross_pair\\specs\\gp_predictive_ts_ema_diff_0.py",
+      "round_id": "camp_4",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_predictive_ts_rank_1",
+      "expression": "ts_rank(depth_ask5, 20)",
+      "columns": [
+        "depth_ask5"
+      ],
+      "mechanism": "Use ts_rank(depth_ask5, 20) to measure book imbalance as a directional signal for predictive.",
+      "validated_expression": "ts_rank(depth_ask5, 20)",
+      "val_ic": -0.14746213758319865,
+      "val_icir": -1.9901417848774554,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\predictive_3s_sz5_60s\\dag_top1_cross_pair\\specs\\gp_predictive_ts_rank_1.py",
+      "round_id": "camp_4",
+      "backend": "typed_gp"
+    }
+  ],
+  "rejected_patterns": [
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_delta(wdi, 10)",
+      "columns": [
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "agree_gate(wdi, ofi_60s)",
+      "columns": [
+        "ofi_60s",
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "add_z(wdi, ofi_60s, 10)",
+      "columns": [
+        "ofi_60s",
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "add_z(wdi, ofi_60s, 10)",
+      "columns": [
+        "ofi_60s",
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "add_z(wdi, ts_corr(ts_delta(book_slope, 40), wdi, 20), 100)",
+      "columns": [
+        "book_slope",
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "sub_z(wdi, book_slope, 20)",
+      "columns": [
+        "book_slope",
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_decay_lin(ts_zscore(wdi, 20), 400)",
+      "columns": [
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "gate_low(wdi, book_event_intensity_60s, 100)",
+      "columns": [
+        "book_event_intensity_60s",
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_zscore(ts_delta(pos_part(wdi), 200), 20)",
+      "columns": [
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_ema_diff(ofi_60s, 200, 400)",
+      "columns": [
+        "ofi_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "tanh_clip(ts_delta(pos_part(ofi_60s), 400))",
+      "columns": [
+        "ofi_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_delta(log_ratio(pos_part(wdi), sub_mag(depth_ask5, avg_trade_size_60s)), 100)",
+      "columns": [
+        "avg_trade_size_60s",
+        "depth_ask5",
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_ema_diff(wdi, 10, 200)",
+      "columns": [
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_ema_diff(mul_mag(wdi, avg_trade_size_60s), 10, 200)",
+      "columns": [
+        "avg_trade_size_60s",
+        "wdi"
+      ],
+      "reason": "llm_veto: admit_cap"
+    }
+  ],
+  "column_stats": {
+    "avg_trade_size_60s": {
+      "explored": 2,
+      "admitted": 1,
+      "rejected": 2
+    },
+    "ofi_60s": {
+      "explored": 4,
+      "admitted": 3,
+      "rejected": 5
+    },
+    "bid1_px": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "ask1_px": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "ask1_qty": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "wdi": {
+      "explored": 4,
+      "admitted": 7,
+      "rejected": 12
+    },
+    "book_event_intensity_60s": {
+      "explored": 2,
+      "admitted": 1,
+      "rejected": 1
+    },
+    "buy_vol_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "bid1_qty": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "book_slope": {
+      "explored": 2,
+      "admitted": 1,
+      "rejected": 2
+    },
+    "cancel_ratio_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "cum_trade_vol": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "high_px": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "depth_bid5": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "depth_ask5": {
+      "explored": 1,
+      "admitted": 1,
+      "rejected": 1
+    }
+  },
+  "dag": {
+    "nodes": {
+      "warm_oir": {
+        "node_id": "warm_oir",
+        "expression": "oir",
+        "canonical_key": "oir",
+        "root_type": "directional",
+        "columns": [
+          "oir"
+        ],
+        "domains": [
+          "book_imbalance"
+        ],
+        "depth": 0,
+        "origin_role": "predictive",
+        "parent_ids": [],
+        "role_scores": {
+          "predictive": {
+            "qual_score": 0.663305646594685,
+            "train_metrics": {
+              "mean_ic": 0.2465620589475977,
+              "icir": 1.976936942064666,
+              "ic_lag1": 0.1473576635435343,
+              "lag1_ret": 0.5976493633935742,
+              "ac1": 0.5273389244964771,
+              "turn_match": 0.5614025955716315,
+              "sign_agree": 1.0
+            },
+            "div_mode": "value_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {},
+        "role_failed_children": {}
+      },
+      "warm_wdi": {
+        "node_id": "warm_wdi",
+        "expression": "wdi",
+        "canonical_key": "wdi",
+        "root_type": "directional",
+        "columns": [
+          "wdi"
+        ],
+        "domains": [
+          "book_imbalance"
+        ],
+        "depth": 0,
+        "origin_role": "predictive",
+        "parent_ids": [],
+        "role_scores": {
+          "predictive": {
+            "qual_score": 1.0902455196955492,
+            "train_metrics": {
+              "mean_ic": 0.214814229496972,
+              "icir": 2.173466745458036,
+              "ic_lag1": 0.13821936050693964,
+              "lag1_ret": 0.6434366773385523,
+              "ac1": 0.7455249613649133,
+              "turn_match": 0.7795886324400677,
+              "sign_agree": 1.0
+            },
+            "div_mode": "value_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {
+          "predictive": 1
+        },
+        "role_failed_children": {
+          "predictive": [
+            {
+              "expression": "ts_delta(wdi, 10)",
+              "reason": "admit_cap",
+              "round_id": "camp_1"
+            },
+            {
+              "expression": "agree_gate(wdi, ofi_60s)",
+              "reason": "admit_cap",
+              "round_id": "camp_1"
+            },
+            {
+              "expression": "add_z(wdi, ofi_60s, 10)",
+              "reason": "admit_cap",
+              "round_id": "camp_1"
+            }
+          ]
+        }
+      },
+      "warm_ofi60": {
+        "node_id": "warm_ofi60",
+        "expression": "ofi_60s",
+        "canonical_key": "ofi_60s",
+        "root_type": "directional",
+        "columns": [
+          "ofi_60s"
+        ],
+        "domains": [
+          "trade_flow"
+        ],
+        "depth": 0,
+        "origin_role": "predictive",
+        "parent_ids": [],
+        "role_scores": {
+          "predictive": {
+            "qual_score": 0.3450353704369338,
+            "train_metrics": {
+              "mean_ic": 0.038749142193639355,
+              "icir": 0.6136518655906313,
+              "ic_lag1": 0.027471327684447766,
+              "lag1_ret": 0.7089529997241375,
+              "ac1": 0.9573025741983947,
+              "turn_match": 0.9913662452735491,
+              "sign_agree": 0.8
+            },
+            "div_mode": "value_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {
+          "predictive": 2
+        },
+        "role_failed_children": {
+          "predictive": [
+            {
+              "expression": "ts_delta(wdi, 10)",
+              "reason": "admit_cap",
+              "round_id": "camp_1"
+            },
+            {
+              "expression": "agree_gate(wdi, ofi_60s)",
+              "reason": "admit_cap",
+              "round_id": "camp_1"
+            },
+            {
+              "expression": "add_z(wdi, ofi_60s, 10)",
+              "reason": "admit_cap",
+              "round_id": "camp_1"
+            },
+            {
+              "expression": "ts_decay_lin(ts_zscore(wdi, 20), 400)",
+              "reason": "admit_cap",
+              "round_id": "camp_3"
+            },
+            {
+              "expression": "gate_low(wdi, book_event_intensity_60s, 100)",
+              "reason": "admit_cap",
+              "round_id": "camp_3"
+            },
+            {
+              "expression": "ts_zscore(ts_delta(pos_part(wdi), 200), 20)",
+              "reason": "admit_cap",
+              "round_id": "camp_3"
+            }
+          ]
+        }
+      },
+      "gp_predictive_sub_z_0": {
+        "node_id": "gp_predictive_sub_z_0",
+        "expression": "sub_z(wdi, ofi_60s, 20)",
+        "canonical_key": "sub_z(wdi, ofi_60s, 20)",
+        "root_type": "directional",
+        "columns": [
+          "ofi_60s",
+          "wdi"
+        ],
+        "domains": [
+          "book_imbalance",
+          "trade_flow"
+        ],
+        "depth": 1,
+        "origin_role": "predictive",
+        "parent_ids": [
+          "warm_wdi",
+          "warm_ofi60"
+        ],
+        "role_scores": {
+          "predictive": {
+            "qual_score": 1.004504490755415,
+            "train_metrics": {
+              "mean_ic": 0.1374382896491533,
+              "icir": 1.855423551304723,
+              "ic_lag1": 0.09282399024799143,
+              "lag1_ret": 0.675386631564481,
+              "ac1": 0.7675338356306893,
+              "turn_match": 0.8015975067058437,
+              "sign_agree": 1.0
+            },
+            "div_mode": "value_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {
+          "predictive": 1
+        },
+        "role_failed_children": {
+          "predictive": [
+            {
+              "expression": "add_z(wdi, ofi_60s, 10)",
+              "reason": "admit_cap",
+              "round_id": "camp_2"
+            },
+            {
+              "expression": "add_z(wdi, ts_corr(ts_delta(book_slope, 40), wdi, 20), 100)",
+              "reason": "admit_cap",
+              "round_id": "camp_2"
+            },
+            {
+              "expression": "sub_z(wdi, book_slope, 20)",
+              "reason": "admit_cap",
+              "round_id": "camp_2"
+            }
+          ]
+        }
+      },
+      "gp_predictive_agree_gate_1": {
+        "node_id": "gp_predictive_agree_gate_1",
+        "expression": "agree_gate(wdi, mul_mag(ts_mean(ofi_60s, 20), avg_trade_size_60s))",
+        "canonical_key": "agree_gate(wdi, mul_mag(ts_mean(ofi_60s, 20), avg_trade_size_60s))",
+        "root_type": "directional",
+        "columns": [
+          "avg_trade_size_60s",
+          "ofi_60s",
+          "wdi"
+        ],
+        "domains": [
+          "book_imbalance",
+          "trade_flow"
+        ],
+        "depth": 1,
+        "origin_role": "predictive",
+        "parent_ids": [
+          "warm_wdi",
+          "warm_ofi60"
+        ],
+        "role_scores": {
+          "predictive": {
+            "qual_score": 1.1464837065769824,
+            "train_metrics": {
+              "mean_ic": 0.13071574719948048,
+              "icir": 2.0373748066345154,
+              "ic_lag1": 0.08797044078646035,
+              "lag1_ret": 0.672990331626293,
+              "ac1": 0.8020939076543385,
+              "turn_match": 0.8361575787294929,
+              "sign_agree": 1.0
+            },
+            "div_mode": "value_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {
+          "predictive": 1
+        },
+        "role_failed_children": {
+          "predictive": [
+            {
+              "expression": "ts_delta(log_ratio(pos_part(wdi), sub_mag(depth_ask5, avg_trade_size_60s)), 100)",
+              "reason": "admit_cap",
+              "round_id": "camp_4"
+            },
+            {
+              "expression": "ts_ema_diff(wdi, 10, 200)",
+              "reason": "admit_cap",
+              "round_id": "camp_4"
+            },
+            {
+              "expression": "ts_ema_diff(mul_mag(wdi, avg_trade_size_60s), 10, 200)",
+              "reason": "admit_cap",
+              "round_id": "camp_4"
+            }
+          ]
+        }
+      },
+      "gp_predictive_imbalance_0": {
+        "node_id": "gp_predictive_imbalance_0",
+        "expression": "imbalance(book_event_intensity_60s, neg_part(sub_z(book_slope, wdi, 200)))",
+        "canonical_key": "imbalance(book_event_intensity_60s, neg_part(sub_z(book_slope, wdi, 200)))",
+        "root_type": "directional",
+        "columns": [
+          "book_event_intensity_60s",
+          "book_slope",
+          "wdi"
+        ],
+        "domains": [
+          "book_imbalance",
+          "vol_liq"
+        ],
+        "depth": 2,
+        "origin_role": "predictive",
+        "parent_ids": [
+          "gp_predictive_sub_z_0"
+        ],
+        "role_scores": {
+          "predictive": {
+            "qual_score": 0.9630033872492464,
+            "train_metrics": {
+              "mean_ic": -0.13994334628199062,
+              "icir": -1.9520778025472234,
+              "ic_lag1": -0.09301643704207957,
+              "lag1_ret": 0.6646720467004399,
+              "ac1": 0.7081403058857096,
+              "turn_match": 0.742203976960864,
+              "sign_agree": 1.0
+            },
+            "div_mode": "value_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {
+          "predictive": 1
+        },
+        "role_failed_children": {
+          "predictive": [
+            {
+              "expression": "ts_decay_lin(ts_zscore(wdi, 20), 400)",
+              "reason": "admit_cap",
+              "round_id": "camp_3"
+            },
+            {
+              "expression": "gate_low(wdi, book_event_intensity_60s, 100)",
+              "reason": "admit_cap",
+              "round_id": "camp_3"
+            },
+            {
+              "expression": "ts_zscore(ts_delta(pos_part(wdi), 200), 20)",
+              "reason": "admit_cap",
+              "round_id": "camp_3"
+            }
+          ]
+        }
+      },
+      "gp_predictive_add_z_1": {
+        "node_id": "gp_predictive_add_z_1",
+        "expression": "add_z(wdi, ofi_60s, 200)",
+        "canonical_key": "add_z(ofi_60s, wdi, 200)",
+        "root_type": "directional",
+        "columns": [
+          "ofi_60s",
+          "wdi"
+        ],
+        "domains": [
+          "book_imbalance",
+          "trade_flow"
+        ],
+        "depth": 2,
+        "origin_role": "predictive",
+        "parent_ids": [
+          "gp_predictive_sub_z_0"
+        ],
+        "role_scores": {
+          "predictive": {
+            "qual_score": 0.9759782684788575,
+            "train_metrics": {
+              "mean_ic": 0.18039945528436013,
+              "icir": 1.7938331001278742,
+              "ic_lag1": 0.11471727200335635,
+              "lag1_ret": 0.635906940314539,
+              "ac1": 0.8215240619436498,
+              "turn_match": 0.8555877330188042,
+              "sign_agree": 1.0
+            },
+            "div_mode": "value_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {},
+        "role_failed_children": {}
+      },
+      "gp_predictive_ts_zscore_0": {
+        "node_id": "gp_predictive_ts_zscore_0",
+        "expression": "ts_zscore(ts_decay_lin(ts_zscore(wdi, 40), 5), 400)",
+        "canonical_key": "ts_zscore(ts_decay_lin(ts_zscore(wdi, 40), 5), 400)",
+        "root_type": "directional",
+        "columns": [
+          "wdi"
+        ],
+        "domains": [
+          "book_imbalance"
+        ],
+        "depth": 3,
+        "origin_role": "predictive",
+        "parent_ids": [
+          "gp_predictive_imbalance_0",
+          "warm_ofi60"
+        ],
+        "role_scores": {
+          "predictive": {
+            "qual_score": 1.1918977172978844,
+            "train_metrics": {
+              "mean_ic": 0.1852527649483481,
+              "icir": 1.85085463092804,
+              "ic_lag1": 0.12430586534846946,
+              "lag1_ret": 0.6710067656645264,
+              "ac1": 0.9256457961295134,
+              "turn_match": 0.9597094672046678,
+              "sign_agree": 1.0
+            },
+            "div_mode": "value_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {},
+        "role_failed_children": {}
+      },
+      "gp_predictive_ts_decay_lin_1": {
+        "node_id": "gp_predictive_ts_decay_lin_1",
+        "expression": "ts_decay_lin(ts_zscore(wdi, 20), 20)",
+        "canonical_key": "ts_decay_lin(ts_zscore(wdi, 20), 20)",
+        "root_type": "directional",
+        "columns": [
+          "wdi"
+        ],
+        "domains": [
+          "book_imbalance"
+        ],
+        "depth": 3,
+        "origin_role": "predictive",
+        "parent_ids": [
+          "gp_predictive_imbalance_0",
+          "warm_ofi60"
+        ],
+        "role_scores": {
+          "predictive": {
+            "qual_score": 1.0912084459663733,
+            "train_metrics": {
+              "mean_ic": 0.12060465065523267,
+              "icir": 1.5880400518155628,
+              "ic_lag1": 0.083767275674239,
+              "lag1_ret": 0.6945608504608366,
+              "ac1": 0.976618201102142,
+              "turn_match": 0.9893181278227036,
+              "sign_agree": 1.0
+            },
+            "div_mode": "value_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {},
+        "role_failed_children": {}
+      },
+      "gp_predictive_ts_ema_diff_0": {
+        "node_id": "gp_predictive_ts_ema_diff_0",
+        "expression": "ts_ema_diff(tanh_clip(ts_zscore(wdi, 20)), 5, 10)",
+        "canonical_key": "ts_ema_diff(tanh_clip(ts_zscore(wdi, 20)), 5, 10)",
+        "root_type": "directional",
+        "columns": [
+          "wdi"
+        ],
+        "domains": [
+          "book_imbalance"
+        ],
+        "depth": 2,
+        "origin_role": "predictive",
+        "parent_ids": [
+          "gp_predictive_agree_gate_1"
+        ],
+        "role_scores": {
+          "predictive": {
+            "qual_score": 1.2913311437057515,
+            "train_metrics": {
+              "mean_ic": 0.16791386255023283,
+              "icir": 2.3320863117532085,
+              "ic_lag1": 0.1056523219634496,
+              "lag1_ret": 0.6292054394245647,
+              "ac1": 0.8459725287668569,
+              "turn_match": 0.8800361998420113,
+              "sign_agree": 1.0
+            },
+            "div_mode": "value_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {},
+        "role_failed_children": {}
+      },
+      "gp_predictive_ts_rank_1": {
+        "node_id": "gp_predictive_ts_rank_1",
+        "expression": "ts_rank(depth_ask5, 20)",
+        "canonical_key": "ts_rank(depth_ask5, 20)",
+        "root_type": "directional",
+        "columns": [
+          "depth_ask5"
+        ],
+        "domains": [
+          "book_imbalance"
+        ],
+        "depth": 2,
+        "origin_role": "predictive",
+        "parent_ids": [
+          "gp_predictive_agree_gate_1"
+        ],
+        "role_scores": {
+          "predictive": {
+            "qual_score": 1.076717790314678,
+            "train_metrics": {
+              "mean_ic": -0.11858381400887583,
+              "icir": -2.57446101448445,
+              "ic_lag1": -0.0747779935959162,
+              "lag1_ret": 0.630591855347144,
+              "ac1": 0.6291709860731882,
+              "turn_match": 0.6632346571483426,
+              "sign_agree": 1.0
+            },
+            "div_mode": "value_corr",
+            "slice_bonus": 0.5
+          }
+        },
+        "role_retrieval_counts": {},
+        "role_failed_children": {}
+      }
+    },
+    "edges": [
+      {
+        "parent_id": "warm_wdi",
+        "child_id": "gp_predictive_sub_z_0",
+        "role": "predictive",
+        "round_id": "camp_1",
+        "op_summary": "",
+        "delta_qual": -0.08574102894013413
+      },
+      {
+        "parent_id": "warm_ofi60",
+        "child_id": "gp_predictive_sub_z_0",
+        "role": "predictive",
+        "round_id": "camp_1",
+        "op_summary": "",
+        "delta_qual": 0.6594691203184813
+      },
+      {
+        "parent_id": "warm_wdi",
+        "child_id": "gp_predictive_agree_gate_1",
+        "role": "predictive",
+        "round_id": "camp_1",
+        "op_summary": "",
+        "delta_qual": 0.05623818688143323
+      },
+      {
+        "parent_id": "warm_ofi60",
+        "child_id": "gp_predictive_agree_gate_1",
+        "role": "predictive",
+        "round_id": "camp_1",
+        "op_summary": "",
+        "delta_qual": 0.8014483361400486
+      },
+      {
+        "parent_id": "gp_predictive_sub_z_0",
+        "child_id": "gp_predictive_imbalance_0",
+        "role": "predictive",
+        "round_id": "camp_2",
+        "op_summary": "",
+        "delta_qual": -0.041501103506168646
+      },
+      {
+        "parent_id": "gp_predictive_sub_z_0",
+        "child_id": "gp_predictive_add_z_1",
+        "role": "predictive",
+        "round_id": "camp_2",
+        "op_summary": "",
+        "delta_qual": -0.028526222276557545
+      },
+      {
+        "parent_id": "gp_predictive_imbalance_0",
+        "child_id": "gp_predictive_ts_zscore_0",
+        "role": "predictive",
+        "round_id": "camp_3",
+        "op_summary": "",
+        "delta_qual": 0.22889433004863802
+      },
+      {
+        "parent_id": "warm_ofi60",
+        "child_id": "gp_predictive_ts_zscore_0",
+        "role": "predictive",
+        "round_id": "camp_3",
+        "op_summary": "",
+        "delta_qual": 0.8468623468609506
+      },
+      {
+        "parent_id": "gp_predictive_imbalance_0",
+        "child_id": "gp_predictive_ts_decay_lin_1",
+        "role": "predictive",
+        "round_id": "camp_3",
+        "op_summary": "",
+        "delta_qual": 0.12820505871712695
+      },
+      {
+        "parent_id": "warm_ofi60",
+        "child_id": "gp_predictive_ts_decay_lin_1",
+        "role": "predictive",
+        "round_id": "camp_3",
+        "op_summary": "",
+        "delta_qual": 0.7461730755294396
+      },
+      {
+        "parent_id": "gp_predictive_agree_gate_1",
+        "child_id": "gp_predictive_ts_ema_diff_0",
+        "role": "predictive",
+        "round_id": "camp_4",
+        "op_summary": "",
+        "delta_qual": 0.14484743712876913
+      },
+      {
+        "parent_id": "gp_predictive_agree_gate_1",
+        "child_id": "gp_predictive_ts_rank_1",
+        "role": "predictive",
+        "round_id": "camp_4",
+        "op_summary": "",
+        "delta_qual": -0.06976591626230433
+      }
+    ]
+  }
+}

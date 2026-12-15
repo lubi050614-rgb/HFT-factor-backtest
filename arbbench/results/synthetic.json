@@ -1,0 +1,302 @@
+[
+  {
+    "mode": "A",
+    "rounds": [
+      {
+        "arb_id": "ARB-0001",
+        "direction": "PREMIUM",
+        "start_ts": 100,
+        "end_ts": 125,
+        "baskets": 1,
+        "etf_shares": 1000,
+        "theoretical_edge": "98.00000",
+        "etf_slippage": "10.00",
+        "basket_slippage": "0",
+        "cash_sub_pnl": "-1",
+        "legging_pnl": "0.00",
+        "fees_and_tax": "0.2954000",
+        "net_pnl": "86.7046000",
+        "etf_cash_flow": "1090.00",
+        "stock_cash_flow": "-1000",
+        "cr_cash_flow": "-2",
+        "settlement_cash_flow": "-1",
+        "residual_mark_value": "0",
+        "pending_value": "0",
+        "message_fee": "0.02"
+      }
+    ],
+    "trades": [
+      {
+        "ts": 110,
+        "order_id": 1,
+        "symbol": "300001.SZ",
+        "side": "BUY",
+        "price": "10",
+        "tif": "IOC",
+        "qty": 100,
+        "status": "FILLED",
+        "tag": "ARB-0001:BASKET_BUY",
+        "arrival_ts": 105,
+        "exchange_ts": 105,
+        "reason": "",
+        "liquidity": "TAKER",
+        "value": "1000",
+        "fee": "0.11000",
+        "fees": {
+          "commission": "0.1000",
+          "transfer_fee": "0.01000",
+          "stamp_duty": "0",
+          "total": "0.11000"
+        }
+      },
+      {
+        "ts": 125,
+        "order_id": 2,
+        "symbol": "159915.SZ",
+        "side": "SELL",
+        "price": "1.09",
+        "tif": "IOC",
+        "qty": 1000,
+        "status": "FILLED",
+        "tag": "ARB-0001:ETF_SELL",
+        "arrival_ts": 120,
+        "exchange_ts": 120,
+        "reason": "",
+        "liquidity": "TAKER",
+        "value": "1090.00",
+        "fee": "0.0654000",
+        "fees": {
+          "commission": "0.0654000",
+          "transfer_fee": "0",
+          "stamp_duty": "0",
+          "total": "0.0654000"
+        }
+      }
+    ]
+  },
+  {
+    "mode": "B",
+    "rounds": [
+      {
+        "arb_id": "ARB-0001",
+        "direction": "DISCOUNT",
+        "start_ts": 100,
+        "end_ts": 125,
+        "baskets": 1,
+        "etf_shares": 1000,
+        "theoretical_edge": "101.0000000",
+        "etf_slippage": "0.0",
+        "basket_slippage": "1.00",
+        "cash_sub_pnl": "1",
+        "legging_pnl": "0.00",
+        "fees_and_tax": "0.7827800",
+        "net_pnl": "100.2172200",
+        "etf_cash_flow": "-900.0",
+        "stock_cash_flow": "998.00",
+        "cr_cash_flow": "2",
+        "settlement_cash_flow": "1",
+        "residual_mark_value": "0",
+        "pending_value": "0",
+        "message_fee": "0.02"
+      }
+    ],
+    "trades": [
+      {
+        "ts": 110,
+        "order_id": 1,
+        "symbol": "159915.SZ",
+        "side": "BUY",
+        "price": "0.9",
+        "tif": "IOC",
+        "qty": 1000,
+        "status": "FILLED",
+        "tag": "ARB-0001:ETF_BUY",
+        "arrival_ts": 105,
+        "exchange_ts": 105,
+        "reason": "",
+        "liquidity": "TAKER",
+        "value": "900.0",
+        "fee": "0.054000",
+        "fees": {
+          "commission": "0.054000",
+          "transfer_fee": "0",
+          "stamp_duty": "0",
+          "total": "0.054000"
+        }
+      },
+      {
+        "ts": 125,
+        "order_id": 2,
+        "symbol": "300001.SZ",
+        "side": "SELL",
+        "price": "9.98",
+        "tif": "IOC",
+        "qty": 100,
+        "status": "FILLED",
+        "tag": "ARB-0001:BASKET_SELL",
+        "arrival_ts": 120,
+        "exchange_ts": 120,
+        "reason": "",
+        "liquidity": "TAKER",
+        "value": "998.00",
+        "fee": "0.6087800",
+        "fees": {
+          "commission": "0.099800",
+          "transfer_fee": "0.0099800",
+          "stamp_duty": "0.499000",
+          "total": "0.6087800"
+        }
+      }
+    ]
+  },
+  {
+    "mode": "C",
+    "rounds": [
+      {
+        "arb_id": "ARB-0001",
+        "direction": "PREMIUM",
+        "start_ts": 100,
+        "end_ts": 115,
+        "baskets": 1,
+        "etf_shares": 1000,
+        "theoretical_edge": "98.00000",
+        "etf_slippage": "0.00",
+        "basket_slippage": "0",
+        "cash_sub_pnl": "-1",
+        "legging_pnl": "0.00",
+        "fees_and_tax": "0.2960000",
+        "net_pnl": "96.7040000",
+        "etf_cash_flow": "1100.00",
+        "stock_cash_flow": "-1000",
+        "cr_cash_flow": "-2",
+        "settlement_cash_flow": "-1",
+        "residual_mark_value": "0",
+        "pending_value": "0",
+        "message_fee": "0.02"
+      }
+    ],
+    "trades": [
+      {
+        "ts": 110,
+        "order_id": 1,
+        "symbol": "300001.SZ",
+        "side": "BUY",
+        "price": "10",
+        "tif": "IOC",
+        "qty": 100,
+        "status": "FILLED",
+        "tag": "ARB-0001:BASKET_BUY",
+        "arrival_ts": 105,
+        "exchange_ts": 105,
+        "reason": "",
+        "liquidity": "TAKER",
+        "value": "1000",
+        "fee": "0.11000",
+        "fees": {
+          "commission": "0.1000",
+          "transfer_fee": "0.01000",
+          "stamp_duty": "0",
+          "total": "0.11000"
+        }
+      },
+      {
+        "ts": 110,
+        "order_id": 2,
+        "symbol": "159915.SZ",
+        "side": "SELL",
+        "price": "1.10",
+        "tif": "IOC",
+        "qty": 1000,
+        "status": "FILLED",
+        "tag": "ARB-0001:ETF_SELL",
+        "arrival_ts": 105,
+        "exchange_ts": 105,
+        "reason": "",
+        "liquidity": "TAKER",
+        "value": "1100.00",
+        "fee": "0.0660000",
+        "fees": {
+          "commission": "0.0660000",
+          "transfer_fee": "0",
+          "stamp_duty": "0",
+          "total": "0.0660000"
+        }
+      }
+    ]
+  },
+  {
+    "mode": "D",
+    "rounds": [
+      {
+        "arb_id": "ARB-0001",
+        "direction": "DISCOUNT",
+        "start_ts": 100,
+        "end_ts": 115,
+        "baskets": 1,
+        "etf_shares": 1000,
+        "theoretical_edge": "101.0000000",
+        "etf_slippage": "0.0",
+        "basket_slippage": "0.00",
+        "cash_sub_pnl": "1",
+        "legging_pnl": "0.00",
+        "fees_and_tax": "0.7833900",
+        "net_pnl": "101.2166100",
+        "etf_cash_flow": "-900.0",
+        "stock_cash_flow": "999.00",
+        "cr_cash_flow": "2",
+        "settlement_cash_flow": "1",
+        "residual_mark_value": "0",
+        "pending_value": "0",
+        "message_fee": "0.02"
+      }
+    ],
+    "trades": [
+      {
+        "ts": 110,
+        "order_id": 1,
+        "symbol": "159915.SZ",
+        "side": "BUY",
+        "price": "0.9",
+        "tif": "IOC",
+        "qty": 1000,
+        "status": "FILLED",
+        "tag": "ARB-0001:ETF_BUY",
+        "arrival_ts": 105,
+        "exchange_ts": 105,
+        "reason": "",
+        "liquidity": "TAKER",
+        "value": "900.0",
+        "fee": "0.054000",
+        "fees": {
+          "commission": "0.054000",
+          "transfer_fee": "0",
+          "stamp_duty": "0",
+          "total": "0.054000"
+        }
+      },
+      {
+        "ts": 110,
+        "order_id": 2,
+        "symbol": "300001.SZ",
+        "side": "SELL",
+        "price": "9.99",
+        "tif": "IOC",
+        "qty": 100,
+        "status": "FILLED",
+        "tag": "ARB-0001:BASKET_SELL",
+        "arrival_ts": 105,
+        "exchange_ts": 105,
+        "reason": "",
+        "liquidity": "TAKER",
+        "value": "999.00",
+        "fee": "0.6093900",
+        "fees": {
+          "commission": "0.099900",
+          "transfer_fee": "0.0099900",
+          "stamp_duty": "0.499500",
+          "total": "0.6093900"
+        }
+      }
+    ]
+  }
+]

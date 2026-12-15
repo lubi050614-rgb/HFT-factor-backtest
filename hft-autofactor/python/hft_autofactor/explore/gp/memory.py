@@ -5,7 +5,7 @@ import os
 from pathlib import Path
 import re
 from tempfile import NamedTemporaryFile
-from typing import Sequence
+from typing import TYPE_CHECKING, Sequence
 
 import numpy as np
 import polars as pl
@@ -13,6 +13,9 @@ import polars as pl
 from ...eval.ic import spearman
 from ..layout import sanitize_for_json
 from .fitness import _sample, _unit_vector
+
+if TYPE_CHECKING:
+    from .dag_retriever import FactorDAG
 
 
 MAP_REWARD_DIMS: tuple[str, ...] = ("r_pred", "r_stab", "r_pfs", "r_div", "r_health")
@@ -156,19 +159,34 @@ def _write_json_atomic(path: Path, data) -> None:
 
 @dataclass
 class ResearchMemory:
-    version: int = 1
+    version: int = 2
     total_effective_trials: float = 0.0
     total_raw_evals: int = 0
     rounds: list[dict] = field(default_factory=list)
     admitted_factors: list[dict] = field(default_factory=list)
     rejected_patterns: list[dict] = field(default_factory=list)
     column_stats: dict[str, dict] = field(default_factory=dict)
+    dag: dict = field(default_factory=dict)
 
     @classmethod
     def load(cls, path: Path):
         if not path.exists():
             return cls()
-        return cls(**json.loads(path.read_text(encoding="utf-8")))
+        memory = cls(**json.loads(path.read_text(encoding="utf-8")))
+        if memory.version == 1:
+            memory.set_dag(memory.get_dag())
+        return memory
+
+    def get_dag(self) -> "FactorDAG":
+        from .dag_retriever import FactorDAG
+
+        if not self.dag:
+            return FactorDAG.from_admitted_factors(self.admitted_factors)
+        return FactorDAG.from_dict(self.dag)
+
+    def set_dag(self, dag: "FactorDAG") -> None:
+        self.version = 2
+        self.dag = dag.to_dict()
 
     def save(self, path: Path) -> None:
         _write_json_atomic(path, asdict(self))

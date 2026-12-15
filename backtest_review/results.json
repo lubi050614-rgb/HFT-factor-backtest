@@ -1,0 +1,182 @@
+﻿{
+  "diagnostics": {
+    "noon_arrivals_ms": [
+      1.0
+    ],
+    "arb_limit_50_ending_notional": "1000.00",
+    "single_limit_50_ending_qty": 100,
+    "exit": {
+      "shown": 100,
+      "valued_qty": 1000,
+      "value": "9990.00"
+    },
+    "l2_last_ms_fill_qty": 100,
+    "sweep70": {
+      "100": 0,
+      "200": 100,
+      "1000": 700
+    },
+    "pending": {
+      "risk": "0",
+      "pnl_for_price_plus_one": "-100.00000",
+      "due": [
+        [
+          "CASH_COMPONENT_DIFF",
+          "2026-09-02"
+        ],
+        [
+          "CREATE_CASH_SUB",
+          "2026-09-02"
+        ]
+      ]
+    },
+    "late": [
+      {
+        "kind": "CREATE_CASH_SUB",
+        "cash_delta": "-100.0",
+        "pnl": "-200"
+      }
+    ],
+    "cash_after_settlement": "-1",
+    "oversize_etf_reject_reason": null,
+    "stock_cage_reject_reason": null,
+    "missing_l3": {
+      "events": [
+        "quote"
+      ],
+      "fills": 100
+    },
+    "win_rate_same_pnl_minus800": [
+      0.5,
+      0.9090909090909091
+    ]
+  },
+  "panel": {
+    "identities": {
+      "same_row": 0,
+      "aligned": 30
+    },
+    "original10": {
+      "days": 30,
+      "rounds": 108,
+      "raw": "201533.84397508",
+      "close_position_delta": "128.60000",
+      "max_abs_day_mark_change": "1088.90000",
+      "est": "376512.34397508",
+      "aligned": "85595.68397508",
+      "date_delta": "-115938.16000000",
+      "excluding_best": "-1105.69755642",
+      "best": "86701.38153150",
+      "winning_days": 11,
+      "accepted": 105,
+      "entry_flips": 23,
+      "discount": 20,
+      "discount_short": 20,
+      "discount_short_accepted": 20,
+      "sign_changes": 22,
+      "discount_accepted": 20,
+      "est_sign_changes": 34
+    },
+    "original": {
+      "days": 30,
+      "rounds": 573,
+      "raw": "28592.88226014",
+      "close_position_delta": "-1871.85000",
+      "max_abs_day_mark_change": "4524.00000",
+      "est": "364896.88226014",
+      "aligned": "-505241.83773986",
+      "date_delta": "-533834.72000000",
+      "excluding_best": "-683967.29030586",
+      "best": "178725.45256600",
+      "winning_days": 17,
+      "accepted": 548,
+      "entry_flips": 363,
+      "discount": 314,
+      "discount_short": 311,
+      "discount_short_accepted": 304,
+      "sign_changes": 223,
+      "discount_accepted": 307,
+      "est_sign_changes": 212
+    },
+    "retry": {
+      "days": 30,
+      "rounds": 559,
+      "raw": "378676.90710364",
+      "close_position_delta": "-1432.05000",
+      "max_abs_day_mark_change": "4524.00000",
+      "est": "498194.65710364",
+      "aligned": "-334172.65289636",
+      "date_delta": "-712849.56000000",
+      "excluding_best": "-512898.10546236",
+      "best": "178725.45256600",
+      "winning_days": 16,
+      "accepted": 537,
+      "entry_flips": 352,
+      "discount": 314,
+      "discount_short": 311,
+      "discount_short_accepted": 304,
+      "sign_changes": 224,
+      "discount_accepted": 307,
+      "est_sign_changes": 209
+    },
+    "half_post": {
+      "days": 30,
+      "rounds": 454,
+      "raw": "-374680.20905548",
+      "close_position_delta": "523.75000",
+      "max_abs_day_mark_change": "4524.00000",
+      "est": "205682.54094452",
+      "aligned": "-405596.55905548",
+      "date_delta": "-30916.35000000",
+      "excluding_best": "-587540.21851748",
+      "best": "181943.65946200",
+      "winning_days": 15,
+      "accepted": 444,
+      "entry_flips": 276,
+      "discount": 285,
+      "discount_short": 282,
+      "discount_short_accepted": 278,
+      "sign_changes": 191,
+      "discount_accepted": 281,
+      "est_sign_changes": 180
+    },
+    "gated_post": {
+      "days": 30,
+      "rounds": 455,
+      "raw": "-420081.41957548",
+      "close_position_delta": "367.75000",
+      "max_abs_day_mark_change": "4524.00000",
+      "est": "170413.33042452",
+      "aligned": "-444110.10957548",
+      "date_delta": "-24028.69000000",
+      "excluding_best": "-626053.76903748",
+      "best": "181943.65946200",
+      "winning_days": 14,
+      "accepted": 446,
+      "entry_flips": 277,
+      "discount": 286,
+      "discount_short": 283,
+      "discount_short_accepted": 279,
+      "sign_changes": 195,
+      "discount_accepted": 282,
+      "est_sign_changes": 183
+    },
+    "cross": {
+      "unit": 900000,
+      "cap": "1763676.300",
+      "remote_allow": 182,
+      "summary": {
+        "stock_code": "159900",
+        "stock_amount": 0,
+        "cash_substitute": "必须",
+        "cash_substitute_proportion": "0.0",
+        "fixed_cash_substitute": "2931506.6",
+        "redeem_cash_substitute": "1865504.2"
+      },
+      "preclose": "2665006.00",
+      "allow_with_premium": "2931506.600",
+      "must_create": "0.0",
+      "must_redeem": "0.0"
+    }
+  }
+}

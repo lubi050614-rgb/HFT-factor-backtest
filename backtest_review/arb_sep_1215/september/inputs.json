@@ -1,0 +1,28 @@
+{
+  "calendar": "b51aa6d53ede69e5d7dd735e5c3ab29fc55903181b044546cb1bb5f0facc7c09",
+  "strategy": "e84bce75a60003ce46187737b67ae0ace66154a9952291e437f4eb2be1d25c16",
+  "20260909": {
+    "pcf.json": "227d41d0e55fcb81a7995469aa994c3b349eb02c5370889948726af8cbe49cd0",
+    "basket_quotes.parquet": "e1df48e134c5d2c09c79fae93732e06f51aa1d47e939ed09cab4e56b15c58eb6",
+    "etf_order.parquet": "3d7ded49308c3c5a13baf6f9e92f4fcb8e19245f7a45ce89790f05f085842d39",
+    "etf_trade.parquet": "77e1964a34add52f5c319e2f7aaf1ba2b67f748539c32a661159af343dba6a9b"
+  },
+  "20260910": {
+    "pcf.json": "39a51565b35a8fe9f6002bcf593125c2115663cd8d19aeb365650b8ca42430e6",
+    "basket_quotes.parquet": "e35eaf16acabce0bab493d2ff1694d796f81dbf65c7baf5975854061017b2232",
+    "etf_order.parquet": "7d097ad00583b6e1a641ab520c8a55be60225b5b64e50dad27d4d825719d0aec",
+    "etf_trade.parquet": "6f78c1432d9a29d576c9d3c8ae1787097c1d7dcaf0a563f48d61711ed311869d"
+  },
+  "20260911": {
+    "pcf.json": "4524c7461fabe99f525632c3fdec18a276ed375a242b86e570d5c0fda710223d",
+    "basket_quotes.parquet": "2b96b4b30aa6ab50b7f2bf3bc3f0e07ed1c2b65ea8dab8e01f4f4bc437d32b1d",
+    "etf_order.parquet": "0703accc7670eab4e63cf0999d37ce1593f6b15e1df92e1feb085c2ddf77b2f7",
+    "etf_trade.parquet": "bb6e0f2e1146854fd48cc5df4390611fce57dd35f0ddb46879cd62d55f780f83"
+  },
+  "20260914": {
+    "pcf.json": "35d53392c931898dfac1fae1e6b9965059d4d5ccc70388e89d1addd99b392c51",
+    "basket_quotes.parquet": "c09118d5a55c719d52587628a6cdad3cbc279ea0d2a6d670e61b8fee6ecfa6cd",
+    "etf_order.parquet": "2b716de814318cde564d41092ce27a3e62a7bf915c74623e5b2beeaae31222c1",
+    "etf_trade.parquet": "71be866acfc7d572de7c3ec58574d47d225d1caafd543d18fcc5a5f1cfc32135"
+  }
+}

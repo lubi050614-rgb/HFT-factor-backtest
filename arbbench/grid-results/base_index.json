@@ -1,0 +1,88 @@
+{
+  "callbacks": 828532,
+  "1_1": {
+    "run": "p1_d1",
+    "premium": 478,
+    "discount": 391
+  },
+  "1_2": {
+    "run": "p1_d2",
+    "premium": 478,
+    "discount": 125
+  },
+  "1_3": {
+    "run": "p1_d3",
+    "premium": 478,
+    "discount": 96
+  },
+  "1_5": {
+    "run": "p1_d5",
+    "premium": 478,
+    "discount": 0
+  },
+  "2_1": {
+    "run": "p2_d1",
+    "premium": 315,
+    "discount": 391
+  },
+  "2_2": {
+    "run": "p2_d2",
+    "premium": 315,
+    "discount": 125
+  },
+  "2_3": {
+    "run": "p2_d3",
+    "premium": 315,
+    "discount": 96
+  },
+  "2_5": {
+    "run": "p2_d5",
+    "premium": 315,
+    "discount": 0
+  },
+  "3_1": {
+    "run": "p3_d1",
+    "premium": 155,
+    "discount": 391
+  },
+  "3_2": {
+    "run": "p3_d2",
+    "premium": 155,
+    "discount": 125
+  },
+  "3_3": {
+    "run": "p3_d3",
+    "premium": 155,
+    "discount": 96
+  },
+  "3_5": {
+    "run": "p3_d5",
+    "premium": 155,
+    "discount": 0
+  },
+  "5_1": {
+    "run": "p5_d1",
+    "premium": 0,
+    "discount": 391
+  },
+  "5_2": {
+    "run": "p5_d2",
+    "premium": 0,
+    "discount": 125
+  },
+  "5_3": {
+    "run": "p5_d3",
+    "premium": 0,
+    "discount": 96
+  },
+  "5_5": {
+    "run": "p5_d5",
+    "premium": 0,
+    "discount": 0
+  },
+  "10_10": {
+    "run": "p5_d5",
+    "premium": 0,
+    "discount": 0
+  }
+}

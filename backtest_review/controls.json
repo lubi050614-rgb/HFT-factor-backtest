@@ -1,0 +1,59 @@
+{
+  "inventory": {
+    "ok,ok,ok": 31,
+    "footer_invalid,footer_invalid,footer_invalid": 44
+  },
+  "gap": {
+    "old_decision_buffer": "61200.25253250",
+    "old_shortfall": "298113.30463750",
+    "preclose_shortfall": "127922.82463750",
+    "delta": "-170190.48000000",
+    "mode": "fixed historical path"
+  },
+  "cross": {
+    "create": {
+      "default_status": "REJECTED",
+      "default_terms": "SUMMARY_MATCH",
+      "default_reason": "max_cash_ratio_exceeded",
+      "local_scope": "ACCEPTED",
+      "numerator": "2665006.00",
+      "cap": "1763676.300",
+      "cap_minus_numerator": {
+        "-1": "REJECTED",
+        "0": "ACCEPTED",
+        "1": "ACCEPTED"
+      },
+      "remote_summary": "2931506.6",
+      "calculated": "2931506.600",
+      "sensitivity": "redemption discount .30, both directions capped"
+    },
+    "redeem": {
+      "default_status": "ACCEPTED",
+      "default_terms": "UNVERIFIED",
+      "default_reason": "",
+      "local_scope": "ACCEPTED",
+      "numerator": "2665006.00",
+      "cap": "1763676.300",
+      "cap_minus_numerator": {
+        "-1": "REJECTED",
+        "0": "ACCEPTED",
+        "1": "ACCEPTED"
+      },
+      "remote_summary": "1865504.2",
+      "calculated": "1865504.200",
+      "sensitivity": "redemption discount .30, both directions capped"
+    }
+  },
+  "cash": {
+    "nav_matches": 30,
+    "fixed_accounts": 150,
+    "obligations": 2080,
+    "restated": {
+      "original10": "85595.68397508",
+      "original": "-505241.83773986",
+      "retry": "-334172.65289636",
+      "half_post": "-405596.55905548",
+      "gated_post": "-444110.10957548"
+    }
+  }
+}

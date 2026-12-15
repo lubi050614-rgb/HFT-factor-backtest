@@ -108,7 +108,7 @@ def estimate_day_arr(events, history, offsets=(0, 1), tick=.001, ttl_s=15, probe
     variances = {name: [] for name, _, _ in INTRADAY_BUCKETS}
     outcomes = {key: [] for key in cells}
     for c in cells.values():
-        c.update(probe_count=0, filled_qty_sum=0, full_fill_count=0,
+        c.update(probe_count=0, filled_qty_sum=0, full_fill_count=0, touch_count=0, touch_alive_sec=0.,
                  post_fill_as_px=dict.fromkeys(HORIZONS, 0.), post_marks=dict.fromkeys(HORIZONS, 0),
                  queue_regimes={state: _window_stats() for state in states},
                  intraday={name: _window_stats() for name in variances})
@@ -181,17 +181,20 @@ def estimate_day_arr(events, history, offsets=(0, 1), tick=.001, ttl_s=15, probe
                                 (head is not None and book.rank[head]<=cutoff))):
                             continue
                         c = cells[key]
-                        first_fill = key not in touched
+                        if key not in touched:
+                            touched.add(key)
+                            c["touch_count"] += 1
+                            c["touch_alive_sec"] += (ts-t)/NS
                         # Legacy first-touch accepts a through print. A FIFO allocation
                         # additionally requires all older orders at our limit to be gone.
                         ahead = head is not None and book.rank[head] <= cutoff
                         size = 0 if ahead else min(probe_qty - volumes[key], row["volume"])
-                        if not size and not first_fill:
+                        if not size:
                             continue
+                        first_fill = volumes[key] == 0
                         volumes[key] += size
                         edge = sign*(mid0-limit/10000)
                         if first_fill:
-                            touched.add(key)
                             c["fill_count"] += 1
                             c["alive_sec"] += (ts-t)/NS
                             c["half_edge"] += edge
@@ -222,6 +225,8 @@ def estimate_day_arr(events, history, offsets=(0, 1), tick=.001, ttl_s=15, probe
                 c["filled_qty_sum"] += size
                 c["full_fill_count"] += size == probe_qty
                 if key not in touched:
+                    c["touch_alive_sec"] += ttl_s
+                if not size:
                     c["alive_sec"] += ttl_s
                 outcomes[key].append((bucket, t, int(size > 0)))
     if not mids:
@@ -236,7 +241,9 @@ def _finish_day(cells, outcomes, offsets, probe_qty, ttl_s, probe_interval_s, in
     for key, c in cells.items():
         n = c["probe_count"]
         p = c["filled_qty_sum"] / max(1, n*probe_qty)
-        c.update(fill_prob=p, eff_lam=_hazard(p, ttl_s))
+        c.update(fill_prob=p, quantity_fill_rate=p, eff_lam=_hazard(p, ttl_s),
+                 positive_fill_rate=c["fill_count"]/max(1,n),
+                 touch_rate=c["touch_count"]/max(1,n), full_fill_rate=c["full_fill_count"]/max(1,n))
         z = 1.959963984540054
         center = n*p + z*z/2
         margin = z*math.sqrt(n*p*(1-p) + z*z/4)

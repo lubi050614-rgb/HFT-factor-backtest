@@ -11,6 +11,8 @@ from tempfile import TemporaryDirectory
 import numpy as np
 import polars as pl
 
+from .ast_node import FactorRole, accepts, allowed_root_types_for_role
+from .dag_retriever import _NON_TRAIN, train_metrics_only
 from .pysr_compiler import TS_UNARY_OPS
 from .types import COLUMN_TYPES, ColType
 
@@ -270,10 +272,58 @@ def filter_valid_macros(specs: Iterable, *, check_julia: bool = False) -> tuple[
     return accepted, rejected
 
 
+def diagnose_parent_weaknesses(lineage_context: Mapping | None, target_role: str = "predictive") -> dict:
+    """Project lineage to training diagnostics and failed expressions, never free-text reviews."""
+    role = FactorRole(target_role).value
+    # These are prompt hints, not search gates.
+    floors = {
+        "predictive": {"lag1_ret": .5, "turn_match": .5, "sign_agree": .6, "icir": .5},
+        "taker": {"net_edge_bps": 0., "t_stat": 1., "daily_positive_rate": .5, "coverage_penalty": .8},
+        "maker_filter": {"quality_gain_bps": 0., "admission_rate": .05},
+        "maker_fill_pred": {"auc": .55, "brier_skill": 0.},
+        "maker_toxicity": {"avoidance_gain_bps": 0.},
+        "arb_risk": {"avoidance_gain_bps": 0.},
+    }[role]
+    context = lineage_context or {}
+    selected = list(context.get("selected_parents", []))
+    if context.get("suggested_cross_partner"):
+        selected.append(context["suggested_cross_partner"])
+    parents, failed = [], []
+    for parent in selected:
+        metrics = train_metrics_only(parent.get("train_metrics", {}))
+        weak = [k for k, floor in floors.items() if k in metrics and
+                (abs(metrics[k]) if k == "icir" else metrics[k]) <= floor]
+        if role == "maker_filter":
+            weak.extend(k for k in ("incomplete_rate", "extra_incomplete_rate") if metrics.get(k, 0) > 0)
+        if role in ("maker_toxicity", "arb_risk") and abs(metrics.get("alert_rate", .1) - .1) > .02:
+            weak.append("alert_rate")
+        parents.append(dict(node_id=parent.get("node_id"), expression=parent.get("expression"),
+                            train_metrics=metrics, bottlenecks=weak))
+        for item in parent.get("failed_siblings", []):
+            expr = item.get("expression") if isinstance(item, Mapping) else item
+            if isinstance(expr, str) and expr not in failed:
+                failed.append(expr)
+    return dict(target_role=role, parents=parents, failed_siblings=failed)
+
+
+def _training_context(value):
+    """Apply the DAG partition exclusions to caller-supplied diagnostics too."""
+    if isinstance(value, Mapping):
+        return {k: train_metrics_only(v) if k == "train_metrics" else _training_context(v)
+                for k, v in value.items() if not _NON_TRAIN.search(k)}
+    if isinstance(value, (list, tuple)):
+        return [_training_context(item) for item in value]
+    return value
+
+
 def build_macro_synthesis_prompt(theme: str, allowed_columns: Sequence[str], column_types: Mapping[str, ColType], *,
                                  slice_ic_blindspots: Mapping | None = None, existing_macros: Sequence[str] = (),
-                                 max_proposals: int = 4) -> str:
-    return (f"Theme {theme}. Propose up to {max_proposals} macros as JSON "
+                                 max_proposals: int = 4, lineage_context: Mapping | None = None,
+                                 target_role: str = "predictive", parent_weaknesses: Mapping | None = None) -> str:
+    targeted = lineage_context is not None or parent_weaknesses is not None or target_role != "predictive"
+    if targeted:
+        slice_ic_blindspots = _training_context(slice_ic_blindspots)
+    prompt = (f"Theme {theme}. Propose up to {max_proposals} macros as JSON "
             '{"macros":[{"name":"...", "params":["x"], "arg_types":["DIR"], "return_type":"DIR", '
             '"body":"tanh(x)", "rationale":"..."}]}. '
             "Name MUST match ^[a-z][a-z0-9_]{1,23}$ (max 24 chars, short snake_case). "
@@ -284,6 +334,16 @@ def build_macro_synthesis_prompt(theme: str, allowed_columns: Sequence[str], col
             "Use PX only in delta or zscore. Return DIR or MAG. "
             f"Columns {[(c, column_types[c].name) for c in allowed_columns]}. "
             f"Existing names {list(existing_macros)}. Slice IC blindspots {slice_ic_blindspots}.")
+    if not targeted:
+        return prompt
+    roots = "DIR|MAG" if accepts(allowed_root_types_for_role(target_role), ColType.MAG) else "DIR"
+    prompt = prompt.replace("Return DIR or MAG.", f"Return {roots} only.")
+    if parent_weaknesses is None:
+        parent_weaknesses = diagnose_parent_weaknesses(lineage_context, target_role)
+    else:
+        parent_weaknesses = _training_context(parent_weaknesses)
+    return (prompt + f" Target role {FactorRole(target_role).value}. Address parent bottlenecks and avoid "
+            "failed siblings. Training diagnostics " + json.dumps(parent_weaknesses, sort_keys=True, allow_nan=False))
 
 
 def parse_llm_macro_proposals(payload: str | Mapping | Sequence, *,

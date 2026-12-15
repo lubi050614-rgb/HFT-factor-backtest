@@ -1,0 +1,104 @@
+{
+  "sample": {
+    "exchange": "SZSE",
+    "symbol": "159919.SZ",
+    "type": "etf",
+    "effective": "2025-01-01",
+    "tick": 0.001,
+    "lot": 100,
+    "multiplier": 1,
+    "t_plus": 0,
+    "commission": 0.0001,
+    "minimum": 0
+  },
+  "path": "rules_sz4.yaml",
+  "hash": "98f329cf2b890daf3a9fab669dae2923c3ccb601685574323ca2056074a137c4",
+  "single_asset_risk": {
+    "spread_warn_ticks": 3,
+    "spread_burst_ticks": 8,
+    "depth_crit_ratio": 0.2,
+    "max_position": 100000,
+    "stale_ns": 10000000000,
+    "cooldown_ns": 1000000000
+  },
+  "risk_hash": "2b8d18ebfd262cda4349684e87635c544ab0098568f58b67c3f4c83b9c0f6c96",
+  "pcf_equal": true,
+  "unit": 900000,
+  "max_cash_amount": 1763676.3,
+  "cross_market_allowed": 182,
+  "original_fees": {
+    "etf_commission_rate": "0.00006",
+    "etf_min_commission": "0",
+    "stock_commission_rate": "0.0001",
+    "stock_min_commission": "0",
+    "stock_transfer_fee_rate": "0.00001",
+    "stock_stamp_duty_rate": "0.0005",
+    "create_fee_rate": "0",
+    "redeem_fee_rate": "0",
+    "cr_fixed_fee": "0"
+  },
+  "execution": {
+    "initial_cash": 10000000.0,
+    "t_plus_etf": 1,
+    "entry_latency_ns": 2000000,
+    "resp_latency_ns": 2000000,
+    "cr_latency_ns": 5000000,
+    "latency_model": "constant",
+    "latency_path": null,
+    "jitter_sigma": 0.0,
+    "jitter_min_ratio": 0.5,
+    "exchange_entry_latency_ns": {},
+    "exchange_resp_latency_ns": {},
+    "basket_order_spacing_ns": 0,
+    "l2_sweep_fill_ratio": "1",
+    "max_quote_age_ns": null,
+    "l2_queue_model": "conservative",
+    "impact_half_life_ns": 0,
+    "equity_grid_ns": 1000000000,
+    "settle_at_eod": true,
+    "settle_slippage_bps": 0.0,
+    "cross_market_create_cash": true,
+    "cross_market_redeem_cash": true,
+    "allow_created_etf_redeem": false,
+    "single_market_settlement_days": 1,
+    "cross_market_settlement_days": 2,
+    "max_cash_ratio_enforce": true,
+    "fees": {},
+    "seed_positions": {}
+  },
+  "risk": {
+    "max_unhedged_notional": "5000000",
+    "max_stale_weight_ratio": "0.05",
+    "stale_ns": 10000000000,
+    "max_msgs_per_sec": 300,
+    "max_daily_msgs": 20000,
+    "max_cancel_ratio": 0.8,
+    "min_orders_for_cancel_ratio": 200,
+    "msg_fee": "0"
+  },
+  "uncalibrated": [
+    "live_latency_distribution",
+    "creation_redemption_latency_and_cash_adjustments",
+    "negotiated_fees_rebates_and_traffic_costs"
+  ],
+  "stats": {
+    "premium": {
+      "full_depth_updates": 1295941,
+      "model_cap_block": 1295941,
+      "remote_alone_exceeds_cap": 1295941,
+      "local_only_sensitivity_eligible": 1295941,
+      "local_only_sensitivity_base_max_bp": 5.237665413217271,
+      "local_only_sensitivity_base_above": 0,
+      "local_only_sensitivity_sample_max_bp": 4.837431892589504,
+      "local_only_sensitivity_sample_above": 0
+    },
+    "discount": {
+      "full_depth_updates": 560475,
+      "original_eligible": 560475,
+      "original_base_max_bp": 7.260092193343058,
+      "original_base_above": 0,
+      "original_sample_max_bp": 6.860406578167702,
+      "original_sample_above": 0
+    }
+  }
+}

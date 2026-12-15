@@ -1,0 +1,93 @@
+date,state,prior_validation_entries,logs,transfer
+20260601,unassigned,0,{},names_present_only
+20260602,unassigned,0,{},names_present_only
+20260603,unassigned,0,{},names_present_only
+20260604,unassigned,0,{},names_present_only
+20260605,unassigned,0,{},names_present_only
+20260608,unassigned,0,{},names_present_only
+20260609,unassigned,0,{},partial
+20260610,unassigned,0,{},partial
+20260611,unassigned,0,{},names_present_only
+20260612,unassigned,0,{},names_present_only
+20260615,unassigned,0,{},partial
+20260616,unassigned,0,{},names_present_only
+20260617,unassigned,0,{},names_present_only
+20260618,unassigned,0,{},names_present_only
+20260622,unassigned,0,{},partial
+20260623,unassigned,0,{},partial
+20260624,unassigned,0,{},names_present_only
+20260625,unassigned,0,{},partial
+20260701,unassigned,0,{},names_present_only
+20260702,unassigned,0,{},names_present_only
+20260703,unassigned,0,{},names_present_only
+20260706,unassigned,0,{},names_present_only
+20260707,unassigned,0,{},names_present_only
+20260708,unassigned,0,{},names_present_only
+20260709,unassigned,0,{},names_present_only
+20260710,unassigned,0,{},names_present_only
+20260713,unassigned,0,{},names_present_only
+20260714,unassigned,0,{},names_present_only
+20260715,unassigned,0,{},names_present_only
+20260716,unassigned,0,{},names_present_only
+20260717,unassigned,0,{},names_present_only
+20260720,unassigned,0,{},names_present_only
+20260721,unassigned,0,{},names_present_only
+20260722,unassigned,0,{},names_present_only
+20260723,unassigned,0,{},names_present_only
+20260724,unassigned,0,{},names_present_only
+20260727,unassigned,0,{},names_present_only
+20260728,unassigned,0,{},names_present_only
+20260729,unassigned,0,{},names_present_only
+20260730,unassigned,0,{},names_present_only
+20260731,unassigned,0,{},names_present_only
+20260803,unassigned,0,{},names_present_only
+20260804,unassigned,0,{},names_present_only
+20260805,unassigned,0,{},names_present_only
+20260806,unassigned,0,{},names_present_only
+20260807,unassigned,0,{},names_present_only
+20260810,unassigned,0,{},names_present_only
+20260811,unassigned,0,{},names_present_only
+20260812,unassigned,0,{},names_present_only
+20260813,unassigned,0,{},names_present_only
+20260814,unassigned,0,{},names_present_only
+20260817,unassigned,0,{},names_present_only
+20260818,unassigned,0,{},names_present_only
+20260819,unassigned,0,{},names_present_only
+20260820,unassigned,0,{},names_present_only
+20260821,unassigned,0,{},names_present_only
+20260824,unassigned,0,{},names_present_only
+20260825,unassigned,0,{},names_present_only
+20260826,unassigned,0,{},names_present_only
+20260827,unassigned,0,{},names_present_only
+20260828,unassigned,0,{},names_present_only
+20260831,unassigned,0,{},names_present_only
+20260901,reference,12,"{""hft-autofactor\\.local_out_202609_top25\\explore\\dev_test_audit.jsonl"": 4, ""hft-autofactor\\.local_out_iopv_74d\\explore\\dev_test_audit.jsonl"": 8}",names_present_only
+20260902,legacy,16,"{""hft-autofactor\\.local_out_202609_top25\\explore\\dev_test_audit.jsonl"": 4, ""hft-autofactor\\.local_out_iopv_74d\\explore\\dev_test_audit.jsonl"": 8, ""validation\\results\\audit.jsonl"": 4}",names_present_only
+20260903,legacy,16,"{""hft-autofactor\\.local_out_202609_top25\\explore\\dev_test_audit.jsonl"": 4, ""hft-autofactor\\.local_out_iopv_74d\\explore\\dev_test_audit.jsonl"": 8, ""validation\\results\\audit.jsonl"": 4}",names_present_only
+20260904,legacy,16,"{""hft-autofactor\\.local_out_202609_top25\\explore\\dev_test_audit.jsonl"": 4, ""hft-autofactor\\.local_out_iopv_74d\\explore\\dev_test_audit.jsonl"": 8, ""validation\\results\\audit.jsonl"": 4}",names_present_only
+20260907,legacy,16,"{""hft-autofactor\\.local_out_202609_top25\\explore\\dev_test_audit.jsonl"": 4, ""hft-autofactor\\.local_out_iopv_74d\\explore\\dev_test_audit.jsonl"": 8, ""validation\\results\\audit.jsonl"": 4}",names_present_only
+20260908,unassigned,12,"{""hft-autofactor\\.local_out_202609_top25\\explore\\dev_test_audit.jsonl"": 4, ""hft-autofactor\\.local_out_iopv_74d\\explore\\dev_test_audit.jsonl"": 8}",names_present_only
+20260909,legacy,23,"{""hft-autofactor\\.local_out_202609_top25\\explore\\dev_test_audit.jsonl"": 4, ""hft-autofactor\\.local_out_iopv_74d\\explore\\dev_test_audit.jsonl"": 8, ""microbench\\results\\dev_test_audit.jsonl"": 7, ""validation\\results\\audit.jsonl"": 4}",names_present_only
+20260910,legacy,23,"{""hft-autofactor\\.local_out_202609_top25\\explore\\dev_test_audit.jsonl"": 4, ""hft-autofactor\\.local_out_iopv_74d\\explore\\dev_test_audit.jsonl"": 8, ""microbench\\results\\dev_test_audit.jsonl"": 7, ""validation\\results\\audit.jsonl"": 4}",names_present_only
+20260911,legacy,23,"{""hft-autofactor\\.local_out_202609_top25\\explore\\dev_test_audit.jsonl"": 4, ""hft-autofactor\\.local_out_iopv_74d\\explore\\dev_test_audit.jsonl"": 8, ""microbench\\results\\dev_test_audit.jsonl"": 7, ""validation\\results\\audit.jsonl"": 4}",names_present_only
+20260914,legacy,23,"{""hft-autofactor\\.local_out_202609_top25\\explore\\dev_test_audit.jsonl"": 4, ""hft-autofactor\\.local_out_iopv_74d\\explore\\dev_test_audit.jsonl"": 8, ""microbench\\results\\dev_test_audit.jsonl"": 7, ""validation\\results\\audit.jsonl"": 4}",names_present_only
+20260915,locked,0,{},not_inspected
+20260916,locked,0,{},not_inspected
+20260917,locked,2,"{""hft-autofactor\\.local_out_202609\\explore\\dev_test_audit.jsonl"": 2}",not_inspected
+20260918,locked,2,"{""hft-autofactor\\.local_out_202609\\explore\\dev_test_audit.jsonl"": 2}",not_inspected
+20260921,locked,2,"{""hft-autofactor\\.local_out_202609\\explore\\dev_test_audit.jsonl"": 2}",not_inspected
+20260922,locked,2,"{""hft-autofactor\\.local_out_202609\\explore\\dev_test_audit.jsonl"": 2}",not_inspected
+20260923,locked,2,"{""hft-autofactor\\.local_out_202609\\explore\\dev_test_audit.jsonl"": 2}",not_inspected
+20260924,locked,0,{},not_inspected
+20260928,locked,0,{},not_inspected
+20260929,locked,0,{},not_inspected
+20260930,locked,0,{},not_inspected
+20261008,locked,0,{},not_inspected
+20261009,locked,0,{},not_inspected
+20261012,locked,0,{},not_inspected
+20261013,locked,0,{},not_inspected
+20261014,locked,0,{},not_inspected
+20261015,locked,0,{},not_inspected
+20261016,locked,0,{},not_inspected
+20261019,locked,0,{},not_inspected
+20261020,locked,0,{},not_inspected

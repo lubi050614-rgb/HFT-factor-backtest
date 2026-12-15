@@ -13,7 +13,7 @@ from .fast_engine import RawDay, _apply, _book, _feed
 
 # Group indices 0..2 are queue regimes and 3..6 are intraday buckets.
 Group = namedtuple("Group", "probes volume edge cost marks")
-Cell = namedtuple("Cell", "touches alive edge cost marks post post_marks volume full")
+Cell = namedtuple("Cell", "touches alive edge cost marks post post_marks volume full positive touch_alive")
 
 
 def _accumulators(n):
@@ -26,7 +26,7 @@ def _accumulators(n):
     nh = len(HORIZONS)
     ng = 3 + len(INTRADAY_BUCKETS)
     return (Cell(counts(), sums(), sums(), sums(nh), counts(nh), sums(nh), counts(nh),
-                 counts(), counts()),
+                 counts(), counts(), counts(), sums()),
             Group(counts(ng), counts(ng), sums(ng), sums(ng, nh), counts(ng, nh)))
 
 
@@ -142,14 +142,17 @@ def _probes(raw, book, idx, rank, special, offsets, visits, tick, qty, first, hi
                     if through < 0 or (through == 0 and (passive < cutoff or ahead)):
                         continue
                     size = 0 if ahead else min(qty-volume[s,k], raw.volume[idx])
-                    first_fill = not touched[s,k]
-                    if not size and not first_fill:
+                    if not touched[s,k]:
+                        touched[s,k] = True
+                        cell.touches[s,k] += 1
+                        cell.touch_alive[s,k] += (ts-t)/NS
+                    if not size:
                         continue
+                    first_fill = volume[s,k] == 0
                     volume[s,k] += size
                     edge = sign*(mid0-limit/10000)
                     if first_fill:
-                        touched[s,k] = True
-                        cell.touches[s,k] += 1
+                        cell.positive[s,k] += 1
                         cell.alive[s,k] += (ts-t)/NS
                         cell.edge[s,k] += edge
                     groups = regimes[s], 3+bucket
@@ -182,6 +185,8 @@ def _probes(raw, book, idx, rank, special, offsets, visits, tick, qty, first, hi
                 cell.volume[s,k] += volume[s,k]
                 cell.full[s,k] += volume[s,k] == qty
                 if not touched[s,k]:
+                    cell.touch_alive[s,k] += ttl_s
+                if not volume[s,k]:
                     cell.alive[s,k] += ttl_s
         observations.append((bucket, t, volume > 0))
     return idx, rank, observations
@@ -199,7 +204,8 @@ def _cells(cell, group, offsets, observations):
                                  half_edge=group.edge[s,k,g], as_px=horizons(group.cost[s,k,g]),
                                  marks=horizons(group.marks[s,k,g])) for g, name in enumerate(names)}
             cells[side, offset] = dict(
-                fill_count=int(cell.touches[s,k]), alive_sec=cell.alive[s,k],
+                touch_count=int(cell.touches[s,k]), touch_alive_sec=cell.touch_alive[s,k],
+                fill_count=int(cell.positive[s,k]), alive_sec=cell.alive[s,k],
                 half_edge=cell.edge[s,k], as_px=horizons(cell.cost[s,k]),
                 marks=horizons(cell.marks[s,k]), post_fill_as_px=horizons(cell.post[s,k]),
                 post_marks=horizons(cell.post_marks[s,k]), probe_count=len(observations),

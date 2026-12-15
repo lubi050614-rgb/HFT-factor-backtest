@@ -1,0 +1,66 @@
+{
+  "nav_matches": 30,
+  "fixed_accounts": 150,
+  "obligations": 2080,
+  "restated": {
+    "original10": "85595.68397508",
+    "original": "-505241.83773986",
+    "retry": "-334172.65289636",
+    "half_post": "-405596.55905548",
+    "gated_post": "-444110.10957548"
+  },
+  "replays": {
+    "20260615": {
+      "original": {
+        "orders": 1532,
+        "accepted": 14,
+        "rejected": 1,
+        "old_book": "-499701.65463750",
+        "old_path_estimate": "-147185.15463750",
+        "new_book": "-147185.15463750",
+        "same_round_keys": true,
+        "available": "1163397.40536250",
+        "unannounced": 14,
+        "reconciliation_diff": "0E-8"
+      },
+      "original10": {
+        "orders": 2104,
+        "accepted": 15,
+        "rejected": 1,
+        "old_book": "-430532.31729370",
+        "old_path_estimate": "-52836.06729370",
+        "new_book": "-52836.06729370",
+        "same_round_keys": true,
+        "available": "733191.72770630",
+        "unannounced": 15,
+        "reconciliation_diff": "0E-8"
+      }
+    },
+    "20260901": {
+      "original": {
+        "orders": 1244,
+        "accepted": 12,
+        "rejected": 0,
+        "old_book": "-10232.47684730",
+        "old_path_estimate": "-10232.47684730",
+        "new_book": "-10232.47684730",
+        "same_round_keys": true,
+        "available": "8441377.46815270",
+        "unannounced": 12,
+        "reconciliation_diff": "0E-8"
+      },
+      "original10": {
+        "orders": 0,
+        "accepted": 0,
+        "rejected": 0,
+        "old_book": "0.0",
+        "old_path_estimate": "0.00",
+        "new_book": "0.0",
+        "same_round_keys": true,
+        "available": "10000000.0",
+        "unannounced": 0,
+        "reconciliation_diff": "0.0"
+      }
+    }
+  }
+}

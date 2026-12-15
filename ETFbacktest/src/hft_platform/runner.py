@@ -41,9 +41,9 @@ def pick_rule(rows, data, date):
     return max(matches,key=lambda r:(r["symbol"]==symbol,str(r["effective"])))
 
 
-def win_rate(trades):
+def win_rate(trades, *, quantity_weighted=False):
     lots = deque()
-    results = []
+    wins = total = 0
     for row in trades:
         sign = 1 if row["side"]=="BUY" else -1
         qty = row["qty"]
@@ -51,13 +51,15 @@ def win_rate(trades):
         while qty and lots and lots[0][0] != sign:
             s,old,entry = lots.popleft()
             n = min(qty,old)
-            results.append((unit-entry)*s > 0)
+            weight = n if quantity_weighted else 1
+            wins += weight * ((unit-entry)*s > 0)
+            total += weight
             qty -= n
             if old > n:
                 lots.appendleft((s,old-n,entry))
         if qty:
             lots.append((sign,qty,unit))
-    return sum(results)/len(results) if results else None
+    return wins/total if total else None
 
 
 def audited_events(events,audit):
@@ -203,20 +205,28 @@ def run(path):
         daily_values = np.array([initial,*daily])
         ret = np.diff(daily_values)/daily_values[:-1]
         neg = np.sqrt(np.mean(np.minimum(ret,0)**2))
+        annualize = len(ret) >= 252 and np.all(daily_values > 0)
         summary["models"][model] = dict(net_pnl=float(equity-dec(initial)),gross_pnl=float(equity-dec(initial)+fees),
             ending_equity=float(equity),fees=float(fees),fee_breakdown={k:float(v) for k,v in portfolio.fees.items()},
             compliance=compliance_metrics(orders_sent, cancels_sent, peak_msgs, rate_rejects, len(trades), msg_fee),
             reconciliation_difference=float(residual),daily_mean_trades=len(trades)/len(dates),
             turnover=sum(r["value"] for r in trades)/initial,win_rate=win_rate(trades),
+            win_rate_basis="fifo_fragment",fifo_quantity_win_rate=win_rate(trades,quantity_weighted=True),
+            day_win_rate=float(np.mean(ret > 0)), worst_daily_pnl=float(np.min(np.diff(daily_values))),
             max_drawdown=float(np.max(1-values/np.maximum.accumulate(values))),
-            sharpe=float(np.mean(ret)/np.std(ret,ddof=1)*np.sqrt(252)) if len(ret)>1 and np.std(ret)>0 else None,
-            sortino=float(np.mean(ret)/neg*np.sqrt(252)) if neg and len(ret)>1 else None,
+            sharpe=float(np.mean(ret)/np.std(ret,ddof=1)*np.sqrt(252)) if annualize and np.std(ret)>0 else None,
+            sortino=float(np.mean(ret)/neg*np.sqrt(252)) if annualize and neg else None,
             halt_triggers=dict(triggers),halt_count=sum(triggers.values()))
         summary["coverage"][model] = dict(invalid_ns=invalid,span_ns=duration)
         orders = [r for r in tables["orders"] if r["model"]==model]
         accepted = sum(r["qty"] for r in orders if r["status"]=="ACCEPTED")
         cancels = {(r["date"],r["order_id"]):r["ts"] for r in orders if r["status"]=="PENDING_CANCEL"}
         filled = sum(r["qty"] for r in trades)
+        positive_orders = {(r["date"],r["order_id"]) for r in tables["trades"] if r["model"]==model}
+        complete_orders = {(r["date"],r["order_id"]) for r in orders if r["status"]=="FILLED"}
+        summary["models"][model].update(
+            positive_order_rate=len(positive_orders)/orders_sent if orders_sent else None,
+            full_order_rate=len(complete_orders)/orders_sent if orders_sent else None)
         summary["models"][model].update(filled_qty=filled,fill_rate=filled/accepted if accepted else None,
             mean_wait_ns=sum(r["wait_ns"]*r["qty"] for r in trades)/filled if filled else None,
             cancel_requests=len(cancels),qty_filled_before_cancel_request=sum(r["qty"] for r in tables["trades"]

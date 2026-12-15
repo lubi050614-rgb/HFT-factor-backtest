@@ -1,0 +1,749 @@
+{
+  "inputs": {
+    "20260902": "0ca9d798a53352c9594676fbd491b119cb2ca2dd62dc322671e7db9a0f2e86c2",
+    "20260903": "438399700321d88dd1f5e49f26935dcc611389deb6c1f091013c0643dfbf6adb",
+    "20260904": "54252af150c18d3286ac6d2de14b618eb449ee1ecf27ca051de3cd642345e1d5",
+    "20260907": "1a2d78afe98e0c7847d68ff9556e3c9f3619078d2007ec2489cc91ce50038531",
+    "20260909": "eaba30695911b9943393b298756d2e8d6ae958c94b9df51070d661e153e01e3f",
+    "20260910": "2313b93670abfec80d9c998ee2d6b46d864476bc435e85758a82e0c9ba295f5c",
+    "20260911": "c5d216f11495ec6ce83b42e1f6389a795b9830367b03f7afdb57e361ba93856b",
+    "20260914": "ce43156472379dced676de3e3d0bdc5b5b1e2e326aa2d3a519c364b5991a81fd"
+  },
+  "factors": {
+    "iopv_vel_z_300s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/iopv_vel_z_300s.py",
+      "sha256": "10274e153e2b80a45949dfffaa671892fcf4485816196cf6932e80f8e576d6c7"
+    },
+    "iopv_vel_drift_300s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/iopv_vel_drift_300s.py",
+      "sha256": "de41178d3d43e8154617f0574cfb9afc4795b04124c31f3812c80c9dc116137b"
+    },
+    "iopv_velz_x_spread_z": {
+      "origin": "library",
+      "source": "explore-specs-iter003/iopv_velz_x_spread_z.py",
+      "sha256": "a894f3af9a86c3ad811d0a977a369ca7a821a5558d59788e4126bc3fe251b61b"
+    },
+    "iopv_drift_wide_gate": {
+      "origin": "library",
+      "source": "explore-specs-iter003/iopv_drift_wide_gate.py",
+      "sha256": "ff5bb12e60186613933f7dcb565e59f2ba0cd0fcdc8f5bfb34644f52a044523b"
+    },
+    "iopv_prem_z_cross_vel_15s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/iopv_prem_z_cross_vel_15s.py",
+      "sha256": "a21ca5166a2beb0b7a5c9978a573728c3c249bd14781546e5d2d63330557ccc6"
+    },
+    "premium_vel_x_oir_div": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_x_oir_div.py",
+      "sha256": "7b02db7ddb5969670dddd53fbe166653261e2283df1a52a061117a1f3a9ba539"
+    },
+    "premium_vel_x_ofi15_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_x_ofi15_agree.py",
+      "sha256": "698c075a31e9fe4f93f0122b3c97ab2c6a199bd7bc0b38106c4503c7dea2adf6"
+    },
+    "premium_vel_x_oir_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_x_oir_agree.py",
+      "sha256": "fa7e2973d1567735112e1faafd7ee94e9fdee52893cfde8717e81ca5589790c1"
+    },
+    "premium_zaccel_ts_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_zaccel_ts_agree.py",
+      "sha256": "f610af269045a40c3d79b1c7bade47a74d7c1223da98827844add098ba9fae1d"
+    },
+    "premium_vel_x_ti15_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_x_ti15_agree.py",
+      "sha256": "fdf70eca21d89075403e24daf302aac30d302274f3dcb811bc00dd05635cfa91"
+    },
+    "premium_zaccel_x_ofi15_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_zaccel_x_ofi15_agree.py",
+      "sha256": "abc86211b7d0876b5a0f8aa3848dfc10a0f765567d9fbca778198c0dd9da228b"
+    },
+    "premium_vel_ts_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_ts_agree.py",
+      "sha256": "703ae288031f8b311d15f94aadadc4645660e2a7c62f53e4a821aafc2ea722c8"
+    },
+    "premium_vel_15x60_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_15x60_agree.py",
+      "sha256": "a1ca4302b4e13eafe13ad5daadfba60ce14cc175ea7828ce94e9d30c69303a5c"
+    },
+    "premium_flow_zgap_60s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_flow_zgap_60s.py",
+      "sha256": "a9210edc841e99832fa8545aba3626adffe1d216121b7b32d1c89f6d9671ecdb"
+    },
+    "premium_conc_mismatch_dur": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_conc_mismatch_dur.py",
+      "sha256": "04d3a47a82ac4fbc0df6e3c3c4e5078dd4766e6c19eb9e3e90cd49dff52cbab8"
+    },
+    "premium_zaccel_x_oir_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_zaccel_x_oir_agree.py",
+      "sha256": "0a41c002e606f49f236d9cb51c244fba823fa0628aee76e22f6986ef3d193cd9"
+    },
+    "premium_vel_x_ofi15_x_oir_double_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_x_ofi15_x_oir_double_agree.py",
+      "sha256": "011e4f818270f30c822cfad11500e965b0eccebe32478de73ca515f911759a9e"
+    },
+    "premium_x_touchconc_vel_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_x_touchconc_vel_agree.py",
+      "sha256": "b64e91fc44fc87ab3fad92e2219fedcd58097eb70d4dbf984c9448fbe47672a0"
+    },
+    "premium_div_x_touchconc_extreme": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_div_x_touchconc_extreme.py",
+      "sha256": "b39552b3d38dde9d18b5432e1a8d4aa13825e9c95e725c6c1184411d3d70a698"
+    },
+    "iopv_premium_zext_x_touchconc_asym_z": {
+      "origin": "library",
+      "source": "explore-specs-iter003/iopv_premium_zext_x_touchconc_asym_z.py",
+      "sha256": "98f2e7ab9fdfc7104c2532d28978267775dee75157a43a92e1e19e0aa5a89f9a"
+    },
+    "premium_vel_x_oir_x_touchconc_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_x_oir_x_touchconc_agree.py",
+      "sha256": "347be095abd081cd83614a514587b60e43a38a209d7015de14df16766817a784"
+    },
+    "premium_vel_x_oir_agree_fbi_div": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_x_oir_agree_fbi_div.py",
+      "sha256": "2dd997fff1764e764dc8ccebc12a70c19bd9460d0cd0924f842c38aac16e6a22"
+    },
+    "premium_div_x_slope_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_div_x_slope_agree.py",
+      "sha256": "aacf876d4f982715a58aaf3047120056aed460412bfb668d50935639d0b3f9b3"
+    },
+    "premium_momentum_x_oir_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_momentum_x_oir_agree.py",
+      "sha256": "2317b15f3bb6b395ff1e797bdbf7f7a8779637bbcc99d3a987605275068de462"
+    },
+    "premium_vel_x_touchwall_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_x_touchwall_agree.py",
+      "sha256": "d069bca6d3f01b883584916d44166ef32e026766a443d740482a4b6f79e0b07f"
+    },
+    "premium_vel_x_totalvol_imb_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_x_totalvol_imb_agree.py",
+      "sha256": "86166930527eb18190fe9700157a17285230c3347c9594ed163d449808f2ae60"
+    },
+    "fbi_lead_x_premium_div": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_premium_div.py",
+      "sha256": "3f80373653913812001dd99d94e15d284e5261639579cc9e238960435ce1468c"
+    },
+    "premium_vel_extreme_1p5sig_x_oir_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_extreme_1p5sig_x_oir_agree.py",
+      "sha256": "99bf4464ed663efd82568a39bdacaab4333b2afc1c7c220811e0163597e9d015"
+    },
+    "premium_vel_x_fbi_zvel_diff_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_x_fbi_zvel_diff_agree.py",
+      "sha256": "7dc0132a32b77f71e4f18ec0e3c61678eeb974f6680b08d1960a00be63cac7f1"
+    },
+    "premium_vel_x_fbi_lead_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_x_fbi_lead_agree.py",
+      "sha256": "90c568a64647f3a221acc0dcba09abc039eea295b2fa71c003aa86042964cfb6"
+    },
+    "premium_stretch_conc_revert": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_stretch_conc_revert.py",
+      "sha256": "4bf188209417bcecfadff39ed31b42e7f6202adfe02ba652bfc08993f75935b0"
+    },
+    "premium_vel_x_oir_agree_decay": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_x_oir_agree_decay.py",
+      "sha256": "af2d8a6cf372fec2d5d4ef667f4e9c834021b28dc8bbcb2440b6b6ae3cb8979d"
+    },
+    "premium_flow_backing_depth": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_flow_backing_depth.py",
+      "sha256": "75f680d8dd175f2bd43376819bec949b600278b3231232c6185ed3790badbc5b"
+    },
+    "premium_vel_x_ti30_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_x_ti30_agree.py",
+      "sha256": "afd5246f68175f0e84b8ba4d215910eed6bb134c6d0c0980bcdd761292118f5b"
+    },
+    "premium_vel_3scale_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_3scale_agree.py",
+      "sha256": "6c3b5a143d5664cbabf9f17813d399df032854baa98ff6091363a5079b0a334a"
+    },
+    "premium_vel_accel_div_15s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_accel_div_15s.py",
+      "sha256": "212026e07ac4c9d5b76d52e93ae2fda48da86c7c28ada108fb2f2bdbcf03ef4f"
+    },
+    "triple_disagree_dur": {
+      "origin": "library",
+      "source": "explore-specs-iter003/triple_disagree_dur.py",
+      "sha256": "63f6d8bec9b22cb3424a0be9a3e0f143f843cc76cb5c68f8e91f78797f791504"
+    },
+    "premium_momentum_x_oir_x_ofi_triple": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_momentum_x_oir_x_ofi_triple.py",
+      "sha256": "c75fe74dfd1d08e04bcaaec0ce8b03098b542df645e8fea6562597c398b37aa8"
+    },
+    "premium_zaccel_x_oir_x_touchconc_triple": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_zaccel_x_oir_x_touchconc_triple.py",
+      "sha256": "2c0c97b55b060288d2cf7e70f4245330b6c746266e1a63af276fddd9228f995e"
+    },
+    "premium_conc_agree_dur": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_conc_agree_dur.py",
+      "sha256": "d032b36834054f90d695f53cc240fee19da93541cc081f242720e97641923d8b"
+    },
+    "fbi_lead_x_premium_stretch": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_premium_stretch.py",
+      "sha256": "59a636fbf5ca2fd38edf2af4a33def57df7f6725dbdaaef4ed8db496babca648"
+    },
+    "premium_momentum_x_ofi15_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_momentum_x_ofi15_agree.py",
+      "sha256": "55b6ee036bb8e30744b51b5d4faa5124279cdf2e6c1f8524ef7331995ad22994"
+    },
+    "premium_conc_mismatch_dur_x_stretch": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_conc_mismatch_dur_x_stretch.py",
+      "sha256": "c75594739d2ecae9f564fc87d17d2bc2f55fb41821950e75146410d34a8dc521"
+    },
+    "touch_conc_zvel_x_premium_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/touch_conc_zvel_x_premium_agree.py",
+      "sha256": "9d44d4379b9d1ad4692070f64313defbefdfb09f9de8e65d5ade5ae96b404596"
+    },
+    "premium_vel_x_touchwall_x_oir_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_vel_x_touchwall_x_oir_agree.py",
+      "sha256": "2d472685d25779821321e7c14556bf0e58d7c5f6276f87a700a3cc42a883ea61"
+    },
+    "premium_momentum_x_oir_x_touchconc_triple": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_momentum_x_oir_x_touchconc_triple.py",
+      "sha256": "aa65b6ad99d4d8561682de0eea6fbf45e16021c1017d4eb7e7829011ba77a7ea"
+    },
+    "fbi_lead_ts_agree_x_premium_div": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_ts_agree_x_premium_div.py",
+      "sha256": "21e55612d82742864220f498a5ecc4db531a7e4b67e0ce0b41498ae92eeb540b"
+    },
+    "fbi_lead30_x_premium_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead30_x_premium_agree.py",
+      "sha256": "f673faa824f74d4fa6dad16c20973691958e0fc601d816d336c0a411e2050274"
+    },
+    "fbi_lead30_x_premium_stretch": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead30_x_premium_stretch.py",
+      "sha256": "fccb7234ff3c4cc6289b0ccd4828ab8ab529bca24c9b176eab26ecc25fa7de57"
+    },
+    "fbi_lead_ts_agree_x_premium_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_ts_agree_x_premium_agree.py",
+      "sha256": "8164a66cef345aad29727fe37d7b9d24d0eb5e7b9a50414ae37e9d6fe13447ef"
+    },
+    "fbi_lead30_x_premium_div": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead30_x_premium_div.py",
+      "sha256": "1d8e340412fcc3e13c4d0b3ce94783b764363140550eafb6a589b8a5b5e18da1"
+    },
+    "oir_lead_x_premium_div": {
+      "origin": "library",
+      "source": "explore-specs-iter003/oir_lead_x_premium_div.py",
+      "sha256": "e39acbe0a4fdfbaf4b6d0d45cc610415f10746d2c7fb7835d1606e8e391890ae"
+    },
+    "fbi_lead_x_premium_momentum_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_premium_momentum_agree.py",
+      "sha256": "7f21c5a2873e4fecbb4af0989c97affe22fad84de40b1d75f0485217460911f0"
+    },
+    "premium_oir_mismatch_dur_ext": {
+      "origin": "library",
+      "source": "explore-specs-iter003/premium_oir_mismatch_dur_ext.py",
+      "sha256": "a468a5ed3c4c6d997cffb2d98801297df9e670acdb831d4d7ad9d3a303a70803"
+    },
+    "oir_ofi_mismatch_dur_x_premium_stretch": {
+      "origin": "library",
+      "source": "explore-specs-iter003/oir_ofi_mismatch_dur_x_premium_stretch.py",
+      "sha256": "094e0bec95427118c02a6f9278855696b91dcc51582c5f819a0ab8fa87a9a5ca"
+    },
+    "touch_conc_zext_x_premium_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/touch_conc_zext_x_premium_agree.py",
+      "sha256": "23bd45d92e17c59821a70ff0503444ff60b8e6283c4add3af5b9536e4d7cc8ba"
+    },
+    "touchconc_ofi_mismatch_stretch_dur": {
+      "origin": "library",
+      "source": "explore-specs-iter003/touchconc_ofi_mismatch_stretch_dur.py",
+      "sha256": "83ddb0bdadf2cbea83cfea4f3eaa6149cfc9b0aab5ab70cea7bf85ba0bb35326"
+    },
+    "triple_disagree_resolved_dur": {
+      "origin": "library",
+      "source": "explore-specs-iter003/triple_disagree_resolved_dur.py",
+      "sha256": "93b53c730d87ce02c7c03402cfcd590a75e529aeaad453d5d7c834d1c921ba59"
+    },
+    "touch_conc_zvel_x_premium_x_oir": {
+      "origin": "library",
+      "source": "explore-specs-iter003/touch_conc_zvel_x_premium_x_oir.py",
+      "sha256": "868d1cc1adfa3bb78f641387344e7d12902191ff9d2c0bac74cc25fcf1ef669a"
+    },
+    "touchconc_ofi_mismatch_dur_x_prem_stretch": {
+      "origin": "library",
+      "source": "explore-specs-iter003/touchconc_ofi_mismatch_dur_x_prem_stretch.py",
+      "sha256": "efdb35a3bb447ff42724a853bf41a4a8b1927cae3e7269a58aaeafe1e0050256"
+    },
+    "touch_conc_zaccel_x_premium_x_oir": {
+      "origin": "library",
+      "source": "explore-specs-iter003/touch_conc_zaccel_x_premium_x_oir.py",
+      "sha256": "50d00cf31a3205722356ad6fe150eafe23561b66780b418c8f8fa0952091e0e6"
+    },
+    "range_pos_vel_x_oir_x_premium_agree_15s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/range_pos_vel_x_oir_x_premium_agree_15s.py",
+      "sha256": "100f9c8c3ab6a6a67f990450127f66d2dd3094ca8558f00f8e156c14c80a62f5"
+    },
+    "dev_open_zaccel_x_oir_x_premium_div_15s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/dev_open_zaccel_x_oir_x_premium_div_15s.py",
+      "sha256": "89de047b28bc7e93ee7cec1574e38ac970441225a036b05586ed2eb177451764"
+    },
+    "touch_conc_zaccel_x_premium_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/touch_conc_zaccel_x_premium_agree.py",
+      "sha256": "3ef7fbbfe9ce51528a6e542d0ee63c0a27b59686bb73dcb7795f1da5c2a66a3d"
+    },
+    "dev_open_vel_x_oir_x_premium_zext_agree_15s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/dev_open_vel_x_oir_x_premium_zext_agree_15s.py",
+      "sha256": "4d01b2b8554b9f0cb23f60cb2009e21fa0520db586ad9c12def1f08155f73896"
+    },
+    "range_pos_accel_x_oir_x_premium_div_15s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/range_pos_accel_x_oir_x_premium_div_15s.py",
+      "sha256": "229bd929bd2b723b7f89cee57dde301f6b13b7ed15557b3a194409f36033852c"
+    },
+    "dev_open_zaccel_x_oir_x_premium_agree_15s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/dev_open_zaccel_x_oir_x_premium_agree_15s.py",
+      "sha256": "76d4208a298c25a047c9fbc748cb6f75f10a6feb383dd70a1b864915281e560c"
+    },
+    "range_pos_accel_x_oir_x_premium_mom_div_15s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/range_pos_accel_x_oir_x_premium_mom_div_15s.py",
+      "sha256": "bba84837be0144f16e72107d6c4687d239d21dc1828c7ef391740de8097e64f0"
+    },
+    "dev_open_vel_x_oir_x_premium_mom_div_15s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/dev_open_vel_x_oir_x_premium_mom_div_15s.py",
+      "sha256": "45d90418007356a19a90c46b1e37ad8d349f2b076b8f0323f524fc853bc7ac47"
+    },
+    "range_pos_vel_x_oir_x_premium_zext_agree_15s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/range_pos_vel_x_oir_x_premium_zext_agree_15s.py",
+      "sha256": "ad1af8a3577f9c3bfa419b34872a2f806c91c7ea480243cbb43686702a4800af"
+    },
+    "range_pos_accel_x_oir_x_premium_agree_15s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/range_pos_accel_x_oir_x_premium_agree_15s.py",
+      "sha256": "6e1398bcfd34afb779f5b7f5692792d92ded6f15138b85383d5d9b813c7494c9"
+    },
+    "range_pos_vel_x_oir_x_premium_mom_div_15s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/range_pos_vel_x_oir_x_premium_mom_div_15s.py",
+      "sha256": "f5a0eeae9aa12268e24b1897cbccb20d5e8f90f33922e44dc7d7429aed6e9b66"
+    },
+    "dev_open_vel_x_oir_x_premium_div_15s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/dev_open_vel_x_oir_x_premium_div_15s.py",
+      "sha256": "11637ba0ea4909a60cd3df06de7f91193fde8ce758ac32d1381a25ad4282bfec"
+    },
+    "range_pos_accel_x_oir_x_premium_zext_agree_15s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/range_pos_accel_x_oir_x_premium_zext_agree_15s.py",
+      "sha256": "625f85f6aaed10016de7efad4996feba55add4c7004d1dc40017548ba7c8b5cb"
+    },
+    "range_pos_vel_x_oir_x_premium_div_15s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/range_pos_vel_x_oir_x_premium_div_15s.py",
+      "sha256": "984e5c226b71200ad2b8c325a69973c8fdaa4e2c4eaccae5bb8b67437355c9c3"
+    },
+    "quad_one_odd_consensus_dur": {
+      "origin": "library",
+      "source": "explore-specs-iter003/quad_one_odd_consensus_dur.py",
+      "sha256": "98109efc76f301e1acedfb40dc7790b7f5bd29c442bddd54160a36d0396e7584"
+    },
+    "five_one_odd_consensus_dur": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur.py",
+      "sha256": "0fdedfe38df02573bb752b148c4eb36b8a021e3e0a0e1148cb7c9f1b53cad396"
+    },
+    "quad_one_odd_consensus_dur_w_consensus_mean_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/quad_one_odd_consensus_dur_w_consensus_mean_abs.py",
+      "sha256": "53f8a993e82aabab4a9c78a9b6ae2e2771e84c43a103c2309882e0eb901d4692"
+    },
+    "quad_consensus_xwin_persist_dur": {
+      "origin": "library",
+      "source": "explore-specs-iter003/quad_consensus_xwin_persist_dur.py",
+      "sha256": "8ad3fbfb96c0aeee94f2e8c0b09c81bf145dded97ce5a579bde1759706f97129"
+    },
+    "fbi_lead_x_oir_x_ofi_x_premiumvel_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_oir_x_ofi_x_premiumvel_quad.py",
+      "sha256": "2079fd8f11aaf665fa664e03774cabc30e259df25986a988752602cd29db1800"
+    },
+    "quad_allagree_dur_w_maxz_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/quad_allagree_dur_w_maxz_abs.py",
+      "sha256": "a8aefc68e03645a5a7024bde8194a5b20ae8d11eed6636b35cfb7f81ee58f24e"
+    },
+    "fbi_lead30_x_oir_x_ofi_x_premiumvel_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead30_x_oir_x_ofi_x_premiumvel_quad.py",
+      "sha256": "7f9cf7d2921c45d0db8b7bf16a1033afe50f1ba45f6b991c64d7ef842bfee58d"
+    },
+    "fbi_lead_term_structure_x_oir_x_ofi_x_premiumvel_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_term_structure_x_oir_x_ofi_x_premiumvel_quad.py",
+      "sha256": "c33df33614a50eea60ac8d591ce987366257a8e014b98975d64d01449982ea63"
+    },
+    "fbi_lead_x_oir_x_ofi_x_premiumlevel_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_oir_x_ofi_x_premiumlevel_quad.py",
+      "sha256": "8df82a4a981ecc9f6e15b5f8f16862bb764d65928a28613ce3ff061280491ca7"
+    },
+    "fbi_lead_term_accel_hybrid_x_oir_x_ofi_x_premiumvel_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_term_accel_hybrid_x_oir_x_ofi_x_premiumvel_quad.py",
+      "sha256": "bac65712ad3899cdd110e8cef62a831a05f514ee78c94f7ba0d00a19e73c03b3"
+    },
+    "quad_two_two_fast_pair_dur": {
+      "origin": "library",
+      "source": "explore-specs-iter003/quad_two_two_fast_pair_dur.py",
+      "sha256": "ef8b2d109addfd93326eb2f29c95e1ac3390f8a0f9a01abc6107c1a1824ee6ba"
+    },
+    "touch_conc_zvel_x_premium_veldiff_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/touch_conc_zvel_x_premium_veldiff_agree.py",
+      "sha256": "1c5105ee2f47be613b5c6d50022e965601c5adc2e1f94161092b647dcad8a842"
+    },
+    "five_one_consensus_xwin_persist_dur": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_consensus_xwin_persist_dur.py",
+      "sha256": "61c481bfb86a8a40415ac62b734c63fff9cf2e157bbee3c6f5b7de650279aa6b"
+    },
+    "five_one_odd_consensus_dur_w_agree_max_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_w_agree_max_abs.py",
+      "sha256": "80480e7dbf46aab86986cf9b4d02e3241a69e114d3954541d5810fe07ea4e314"
+    },
+    "five_one_odd_consensus_dur_w_consensus_mean_abs_x_spreadz_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_w_consensus_mean_abs_x_spreadz_abs.py",
+      "sha256": "24c087dc34fd1c74bcb73c405e1742fbe24f73a634e2fc4050f91dfbb1f2ca21"
+    },
+    "fbi_lead_premiumlevel_quad_dur_w_lead_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_premiumlevel_quad_dur_w_lead_abs.py",
+      "sha256": "a97ecfb99de765d4e36a952433f6e4fbf59d40868475a0c1650833152f4b5666"
+    },
+    "five_one_odd_consensus_dur_premiumlevel": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_premiumlevel.py",
+      "sha256": "149d2d711e503e038ac2d959c7dcd8414c680c1198773ee24bd99c86c86c3ad6"
+    },
+    "fbi_lead_x_oir_x_ofi_x_rangepremiumvel_hybrid_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_oir_x_ofi_x_rangepremiumvel_hybrid_quad.py",
+      "sha256": "c917bedb445a5afd6645efd2d9b08bb4f201e098bf21ddbcef5be38e983572d2"
+    },
+    "fbi_lead_premiumlevel_quad_agree_meanrun_300s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_premiumlevel_quad_agree_meanrun_300s.py",
+      "sha256": "376dab24dc86b54e14ba8b41f30b328cc9ccde9f3e8710a2480e746cb01e97a3"
+    },
+    "fbi_lead_term_structure_x_oir_x_ofi_x_premiumlevel_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_term_structure_x_oir_x_ofi_x_premiumlevel_quad.py",
+      "sha256": "6c28942f0589d58de1d5843c07e180e7ed34fd9f108df3da7d827e3d5dfbd519"
+    },
+    "five_one_odd_consensus_dur_bookslope": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_bookslope.py",
+      "sha256": "dc329797d1146161e9bde1f4b5483d855b0a366facbf89e5e1803afd46e9484f"
+    },
+    "fbi_lead_term_structure_x_oir_x_ofi_x_premiumvel_quad_w_spreadz_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_term_structure_x_oir_x_ofi_x_premiumvel_quad_w_spreadz_abs.py",
+      "sha256": "9b570689c426164e447eb3bad2870381c98c54b78b48d7893eda082ced189d96"
+    },
+    "fbi_lead30_x_oir_x_ofi_x_premiumvel_quad_w_spreadz_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead30_x_oir_x_ofi_x_premiumvel_quad_w_spreadz_abs.py",
+      "sha256": "6f6144953097820ed1a4ec995293c81dffcac346e65965572a7389631cbec2ca"
+    },
+    "fbi_lead_x_oir_x_ofi_x_premiumvel_quad_w_spreadz_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_oir_x_ofi_x_premiumvel_quad_w_spreadz_abs.py",
+      "sha256": "bab39ae94a8912f12017a8c5730739977086bf9c4fdd792d4f2be8e4a9435e3f"
+    },
+    "fbi_lead_x_oir_x_ofi_x_premiumhybrid_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_oir_x_ofi_x_premiumhybrid_quad.py",
+      "sha256": "c451823680d15d2f1597a519da1fbde05cb3f538a85fe8cd18059b443ea592dd"
+    },
+    "fbi_lead_x_oir_x_ofi_x_premiumlvprod_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_oir_x_ofi_x_premiumlvprod_quad.py",
+      "sha256": "07870e7b0330fb3705ba8c27105243ddf5580c0976e4954301e0800c731bb244"
+    },
+    "fbi_lead_term_structure_x_oir_x_ofi_x_rangepremiumvel_hybrid_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_term_structure_x_oir_x_ofi_x_rangepremiumvel_hybrid_quad.py",
+      "sha256": "47f34be7ecced668f078ede7145e0f007dc5d92f62cf010b558b62a2ad424446"
+    },
+    "fbi_lead_premiumvel_quad_agree_meanrun_300s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_premiumvel_quad_agree_meanrun_300s.py",
+      "sha256": "8ea3469aabf8de5c0a0f3bea96d8358d0d75e20f959d7b66244bfe7453990082"
+    },
+    "fbi_lead30_x_oir_x_ofi_x_premiumlevel_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead30_x_oir_x_ofi_x_premiumlevel_quad.py",
+      "sha256": "a5ed3798a0ae33313f74304df4b0dacf60f8a07ea51c3abcb4bf4a47e614ee75"
+    },
+    "fbi_lead_x_oir_x_ofi_x_premiumdiff60_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_oir_x_ofi_x_premiumdiff60_quad.py",
+      "sha256": "8e3928fb5806cdb7e760c8592cb918c35b4e2b86d432e9934724e0124419425b"
+    },
+    "fbi_lead_x_oir_x_ofi_x_premiumlevel_quad_w_spreadz_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_oir_x_ofi_x_premiumlevel_quad_w_spreadz_abs.py",
+      "sha256": "748db47916424a5b71597e4db3d3e0aca3a09cd16e6fd2098c3b8b0940ce5f9a"
+    },
+    "five_one_odd_consensus_dur_tradeimb": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_tradeimb.py",
+      "sha256": "49bb44b90880f439f150622908af5aeb7e5549a5cb01d19c7a84e1af9c154b83"
+    },
+    "five_one_consensus_xwin_persist_dur_w_agree_max_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_consensus_xwin_persist_dur_w_agree_max_abs.py",
+      "sha256": "aae27e71fac9b89ddd0ed9ebc6abb1114889812670a888ce2a7cfeccc956ecda"
+    },
+    "five_one_consensus_xwin_persist_dur_f30s": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_consensus_xwin_persist_dur_f30s.py",
+      "sha256": "c2321e561b22aaca4588fb7d3373e4fefbee33e47d66064bd1fa041f87db8e6a"
+    },
+    "five_one_odd_consensus_dur_tradesize": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_tradesize.py",
+      "sha256": "91a0d9652377c64ff6fbbcec9eee71031273cad2d60a3598e3a0c44d96596ba0"
+    },
+    "five_one_odd_consensus_dur_premiumlevel_x_spreadz_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_premiumlevel_x_spreadz_abs.py",
+      "sha256": "17180170017880ef0cc981f6c935bf895a81420d2e78e29ffd9f17e5836ad297"
+    },
+    "five_one_consensus_xwin_persist_dur_x_spreadz_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_consensus_xwin_persist_dur_x_spreadz_abs.py",
+      "sha256": "12b519181b24e7dbf643c1a76b8a77dc5886f0e69560153301b9d9b4fd71c323"
+    },
+    "fbi_lead_x_oir_x_ofi_x_premiumlevel_rangeposvel_hybrid_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_oir_x_ofi_x_premiumlevel_rangeposvel_hybrid_quad.py",
+      "sha256": "c886f1bc371325bc9c66d546b8789ea0bffa8eb7d312f75fa9d649ab35f9b004"
+    },
+    "five_one_odd_consensus_dur_volregime": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_volregime.py",
+      "sha256": "90c3031b13b0ab8899e67d8345ee59aa433adb9bef73de9dbf32ececc61ec53c"
+    },
+    "fbi_lead_x_oir_x_ofi_x_premiumdiff15_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_oir_x_ofi_x_premiumdiff15_quad.py",
+      "sha256": "eae499f0a6ea5708dbc6447638ea877af37f237e3306095f4b7138e420a42bab"
+    },
+    "fbi_lead_x_oir_x_ofi_x_premiumlevel_rangeposlevel_hybrid_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_oir_x_ofi_x_premiumlevel_rangeposlevel_hybrid_quad.py",
+      "sha256": "91572f440c76649edc6e64871b3332a0f37fb49390b9282e601b41e20d55a704"
+    },
+    "quad_wdi_one_odd_consensus_dur_x_premiumlevel_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/quad_wdi_one_odd_consensus_dur_x_premiumlevel_agree.py",
+      "sha256": "a44d208dcdfa1b0bec9c6b67a47e2a3e86d865f246f8e9de1ac2bf258bb529a1"
+    },
+    "odd_wdi_quad_dur_x_premiumlevel_div": {
+      "origin": "library",
+      "source": "explore-specs-iter003/odd_wdi_quad_dur_x_premiumlevel_div.py",
+      "sha256": "2986bb4f4ef3b04b0154a12fdea4c2ea1a2d5d902613e78d5f8a0a9c47484dca"
+    },
+    "fbi_lead_x_oir_x_ofi_x_premiumdiff300_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_oir_x_ofi_x_premiumdiff300_quad.py",
+      "sha256": "6f72a249f921cd5d663d71d276d80b40a8dfe4ac106f79438b591acce0249052"
+    },
+    "odd_wdi_quad_dur_x_premiumlevel_agree": {
+      "origin": "library",
+      "source": "explore-specs-iter003/odd_wdi_quad_dur_x_premiumlevel_agree.py",
+      "sha256": "29922446ad037b185399627adf5e8727a396917a48faeeb97b47b812d3443049"
+    },
+    "fbi_lead_x_oir_x_ofi_x_premiumvel_rangeposlevel_hybrid_quad": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_oir_x_ofi_x_premiumvel_rangeposlevel_hybrid_quad.py",
+      "sha256": "c349bb2d103d1b2d404993a1f7526bf63fca4f7d76f5a3190f4c47e66d8e2670"
+    },
+    "fbi_lead_premiumlevel_quad_dur_x_spreadz_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_premiumlevel_quad_dur_x_spreadz_abs.py",
+      "sha256": "616b1d9e26c2ee505c265b52e049d01a5bb2076875a99d900114547581fdbffa"
+    },
+    "five_one_odd_consensus_dur_zext_gate": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_zext_gate.py",
+      "sha256": "d6776f0fb74602002936ed79676da52e5433f5602210b83196fd1d7e09699127"
+    },
+    "five_one_consensus_xwin_persist_dur_w_ltns_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_consensus_xwin_persist_dur_w_ltns_abs.py",
+      "sha256": "9ec3be803f14df6e202459aeedf8d05fd509c2a8d80ac134ce03ff6b630feaee"
+    },
+    "fbi_lead_premiumlevel_quad_dur_x_volregime_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_premiumlevel_quad_dur_x_volregime_abs.py",
+      "sha256": "6bd06b82cb4280ce703cd8c8d69f7d8fe8d711c4f0851f4ddb29611fbfadad33"
+    },
+    "five_one_odd_consensus_dur_premiumlevel_w_agree_max_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_premiumlevel_w_agree_max_abs.py",
+      "sha256": "78fff339506fb28dfb5b4052689557df0165b3880cdfa4be26cc97d15c992583"
+    },
+    "five_one_odd_consensus_dur_ltshare": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_ltshare.py",
+      "sha256": "4892dcef035e2779a09b092e012be61c1a4b586b2102bd23f934985c27d8b46f"
+    },
+    "five_one_odd_consensus_dur_tradegap": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_tradegap.py",
+      "sha256": "5fbcc768dee463fc537bacc58169949957758bafafc8fe0e70ec09caf44b8357"
+    },
+    "five_one_odd_consensus_dur_ntrades": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_ntrades.py",
+      "sha256": "69a81e19d1939b76bc299bede7a3c26ca8858da6ec1a1d8c4e78192855f0ba3b"
+    },
+    "fbi_lead_premiumlevel_quad_dur_x_spreadz_abs_w_ltshare_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_premiumlevel_quad_dur_x_spreadz_abs_w_ltshare_abs.py",
+      "sha256": "6e35dcd8b6c5f4609105ba5a1548bb33336f618c53b419cf258f4532e536bdb6"
+    },
+    "fbi_lead_x_oir_x_ofi_x_premiumdiff15_quad_w_spreadz_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_x_oir_x_ofi_x_premiumdiff15_quad_w_spreadz_abs.py",
+      "sha256": "47559f52acc066cde84773b9e0e55144fb7eaee168e3ed0e3afd02d65445546d"
+    },
+    "five_one_consensus_xwin_persist_dur_tradegap_gate": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_consensus_xwin_persist_dur_tradegap_gate.py",
+      "sha256": "70a370fa6078aef29ca3cc5e34c829fad25fdec4317e8ec1335aa2e9252ad851"
+    },
+    "five_one_consensus_xwin_persist_dur_x_volregime_abs": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_consensus_xwin_persist_dur_x_volregime_abs.py",
+      "sha256": "4254339c183197618ff1fbb688fdd1141562a5f07de2d89a469cf0812a608aec"
+    },
+    "five_one_odd_consensus_dur_ltns_gate": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_ltns_gate.py",
+      "sha256": "4f04990dcc8eeef45ce30559fcf2a6fe632280be5ebcfd157ed0c88bacae834d"
+    },
+    "five_one_odd_consensus_dur_tradegap_gate": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_tradegap_gate.py",
+      "sha256": "b1059c68e2bf38ed29bd7f361fb703afef384322b840db94815a492ddae21285"
+    },
+    "five_one_odd_consensus_dur_ltshare_ntrades_gate": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_odd_consensus_dur_ltshare_ntrades_gate.py",
+      "sha256": "2a90598f5b69b2240c8f2ffd4370d112ba54838403609c2a8db3df402b529628"
+    },
+    "five_one_consensus_xwin_persist_dur_ltns_gate": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_consensus_xwin_persist_dur_ltns_gate.py",
+      "sha256": "cebc0e423bb272ac0e5937efd84dfc9bad0226430237ddf0ef64d1127df44d7a"
+    },
+    "fbi_lead_premiumlevel_quad_dur_ltns_gate": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_premiumlevel_quad_dur_ltns_gate.py",
+      "sha256": "04de431b8dae497734954571f2c1e63134a0bd29576ceb472f270873bcf4c1e5"
+    },
+    "five_one_consensus_xwin_persist_dur_ltshare_gate": {
+      "origin": "library",
+      "source": "explore-specs-iter003/five_one_consensus_xwin_persist_dur_ltshare_gate.py",
+      "sha256": "2d7444d31a16e703681f61aefde86541d3bcbc85d81b96452d02beb89680a778"
+    },
+    "fbi_lead_premiumlevel_quad_dur_ltshare_gate": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_premiumlevel_quad_dur_ltshare_gate.py",
+      "sha256": "d75f5d6ac0200c587fea3e458e3f3141341320398d9c1166092e7656eafc0bc2"
+    },
+    "fbi_lead_premiumlevel_quad_dur_x_spreadz_abs_volregime_gate": {
+      "origin": "library",
+      "source": "explore-specs-iter003/fbi_lead_premiumlevel_quad_dur_x_spreadz_abs_volregime_gate.py",
+      "sha256": "9c50d3c81d174302a7af554f591212107ba286953889303d64848d480a5034e5"
+    },
+    "iopv_lead300_x_rv300": {
+      "origin": "v3",
+      "source": "explore-specs-v3-r4/iopv_lead300_x_rv300.py",
+      "sha256": "d04e2596276a2b78da5cbca0b6c4e3385aabb04664ce537ed9983ee8f55357c1"
+    },
+    "iopv_lead_300s_sm": {
+      "origin": "v3",
+      "source": "explore-specs-v3-r4/iopv_lead_300s_sm.py",
+      "sha256": "d7690bfcb8efc58123c91b611639db2dec02f04347538520e71706e30c639d9b"
+    },
+    "iopv_lead_60s_sm": {
+      "origin": "v3",
+      "source": "explore-specs-v3-r4/iopv_lead_60s_sm.py",
+      "sha256": "03b2b4d7d86191c1ad863bfe964d3719160815900a46fb6bc5242317713df30c"
+    },
+    "iopv_prem_demean_day": {
+      "origin": "v3",
+      "source": "explore-specs-v3-r4/iopv_prem_demean_day.py",
+      "sha256": "7524e1f6f370061f34b3fcc241fcd5b742cb7f65340baf0853e6cced75ade0bb"
+    },
+    "iopv_prem_z300": {
+      "origin": "v3",
+      "source": "explore-specs-v3-r4/iopv_prem_z300.py",
+      "sha256": "47cf61e146e9b89d9625aeeaf8e46ad5e63ffe312eda4c4802903230053db2fc"
+    },
+    "iopv_vel_persist_300s": {
+      "origin": "v3",
+      "source": "explore-specs-v3-r4/iopv_vel_persist_300s.py",
+      "sha256": "90cef193827136abae37ed733dcbdf8284f437fd55bc79c598e7ccfd5a74d323"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "absolute_ic": [
+    "top5_book_div_z_300s",
+    1
+  ],
+  "train_best": [
+    "top5_book_div_z_300s",
+    1
+  ],
+  "maker": [
+    "conc_imb_z_300s",
+    1
+  ],
+  "maker_gain": [
+    "quad_wdi_one_odd_consensus_dur_w_consensus_mean_abs",
+    1
+  ]
+}

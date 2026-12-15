@@ -1,0 +1,648 @@
+{
+  "version": 2,
+  "total_effective_trials": 59.26310435571328,
+  "total_raw_evals": 448,
+  "rounds": [
+    {
+      "round_id": "camp_1",
+      "theme": "maker_fill_pred microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 13.35441262715731,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "rv_60s",
+        "trade_imbalance_15s",
+        "ask1_px",
+        "ask1_qty",
+        "avg_trade_size_60s",
+        "bid1_px"
+      ],
+      "admitted": 2,
+      "vetoed": 3
+    },
+    {
+      "round_id": "camp_2",
+      "theme": "maker_fill_pred microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 13.88484915895239,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "rv_60s",
+        "bid1_px",
+        "bid1_qty",
+        "book_event_intensity_60s",
+        "book_slope",
+        "buy_vol_60s"
+      ],
+      "admitted": 2,
+      "vetoed": 3
+    },
+    {
+      "round_id": "camp_3",
+      "theme": "maker_fill_pred microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 20.961806120644333,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "rv_60s",
+        "bid1_px",
+        "cancel_ratio_60s",
+        "cum_trade_vol",
+        "depth_ask5",
+        "depth_bid5"
+      ],
+      "admitted": 2,
+      "vetoed": 3
+    },
+    {
+      "round_id": "camp_4",
+      "theme": "maker_fill_pred microstructure",
+      "backend": "typed_gp",
+      "lessons": "Keep distinct expressions with positive training quality.",
+      "effective_trials": 11.062036448959246,
+      "raw_evals": 112,
+      "allowed_columns": [
+        "rv_60s",
+        "high_px",
+        "iopv_premium",
+        "large_trade_net_share_60s",
+        "large_trade_share_60s",
+        "last_px"
+      ],
+      "admitted": 2,
+      "vetoed": 3
+    }
+  ],
+  "admitted_factors": [
+    {
+      "name": "warm_oir",
+      "expression": "oir",
+      "columns": [
+        "oir"
+      ]
+    },
+    {
+      "name": "warm_rv60",
+      "expression": "rv_60s",
+      "columns": [
+        "rv_60s"
+      ]
+    },
+    {
+      "name": "warm_depth5",
+      "expression": "depth_bid5",
+      "columns": [
+        "depth_bid5"
+      ]
+    },
+    {
+      "name": "gp_maker_fill_pred_pos_part_0",
+      "expression": "pos_part(ts_rank(rv_60s, 5))",
+      "columns": [
+        "rv_60s"
+      ],
+      "mechanism": "Use pos_part(ts_rank(rv_60s, 5)) to measure vol liq as a magnitude signal for maker_fill_pred.",
+      "validated_expression": "pos_part(ts_rank(rv_60s, 5))",
+      "val_ic": 0.002732171200884273,
+      "val_icir": 0.1094799406435184,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\flat\\specs\\gp_maker_fill_pred_pos_part_0.py",
+      "round_id": "camp_1",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_maker_fill_pred_pos_part_1",
+      "expression": "pos_part(ts_rank(rv_60s, 10))",
+      "columns": [
+        "rv_60s"
+      ],
+      "mechanism": "Use pos_part(ts_rank(rv_60s, 10)) to measure vol liq as a magnitude signal for maker_fill_pred.",
+      "validated_expression": "pos_part(ts_rank(rv_60s, 10))",
+      "val_ic": 0.011980367607718858,
+      "val_icir": 0.4420141169700187,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\flat\\specs\\gp_maker_fill_pred_pos_part_1.py",
+      "round_id": "camp_1",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_maker_fill_pred_ts_delta_0",
+      "expression": "ts_delta(book_slope, 400)",
+      "columns": [
+        "book_slope"
+      ],
+      "mechanism": "Use ts_delta(book_slope, 400) to measure book imbalance as a directional signal for maker_fill_pred.",
+      "validated_expression": "ts_delta(book_slope, 400)",
+      "val_ic": -0.007500929180941214,
+      "val_icir": -0.25129476603008233,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\flat\\specs\\gp_maker_fill_pred_ts_delta_0.py",
+      "round_id": "camp_2",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_maker_fill_pred_ts_range_pos_1",
+      "expression": "ts_range_pos(bid1_px, 400)",
+      "columns": [
+        "bid1_px"
+      ],
+      "mechanism": "Use ts_range_pos(bid1_px, 400) to measure price range as a directional signal for maker_fill_pred.",
+      "validated_expression": "ts_range_pos(bid1_px, 400)",
+      "val_ic": -0.1498578558096044,
+      "val_icir": -4.146587829856638,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\flat\\specs\\gp_maker_fill_pred_ts_range_pos_1.py",
+      "round_id": "camp_2",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_maker_fill_pred_ts_delta_0_2",
+      "expression": "ts_delta(cancel_ratio_60s, 200)",
+      "columns": [
+        "cancel_ratio_60s"
+      ],
+      "mechanism": "Use ts_delta(cancel_ratio_60s, 200) to measure cancel sweep as a directional signal for maker_fill_pred.",
+      "validated_expression": "ts_delta(cancel_ratio_60s, 200)",
+      "val_ic": -0.04966264241944842,
+      "val_icir": -1.1283715027362544,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\flat\\specs\\gp_maker_fill_pred_ts_delta_0_2.py",
+      "round_id": "camp_3",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_maker_fill_pred_ts_rank_1",
+      "expression": "ts_rank(pos_part(ts_rank(rv_60s, 200)), 5)",
+      "columns": [
+        "rv_60s"
+      ],
+      "mechanism": "Use ts_rank(pos_part(ts_rank(rv_60s, 200)), 5) to measure vol liq as a directional signal for maker_fill_pred.",
+      "validated_expression": "ts_rank(pos_part(ts_rank(rv_60s, 200)), 5)",
+      "val_ic": 0.0009782225241258785,
+      "val_icir": 0.03456915128121842,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\flat\\specs\\gp_maker_fill_pred_ts_rank_1.py",
+      "round_id": "camp_3",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_maker_fill_pred_ts_log_ret_0",
+      "expression": "ts_log_ret(last_px, 40)",
+      "columns": [
+        "last_px"
+      ],
+      "mechanism": "Use ts_log_ret(last_px, 40) to measure price range as a directional signal for maker_fill_pred.",
+      "validated_expression": "ts_log_ret(last_px, 40)",
+      "val_ic": -0.041094714719628854,
+      "val_icir": -1.7523729772199053,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\flat\\specs\\gp_maker_fill_pred_ts_log_ret_0.py",
+      "round_id": "camp_4",
+      "backend": "typed_gp"
+    },
+    {
+      "name": "gp_maker_fill_pred_ts_rank_1_2",
+      "expression": "ts_rank(large_trade_share_60s, 10)",
+      "columns": [
+        "large_trade_share_60s"
+      ],
+      "mechanism": "Use ts_rank(large_trade_share_60s, 10) to measure trade flow as a directional signal for maker_fill_pred.",
+      "validated_expression": "ts_rank(large_trade_share_60s, 10)",
+      "val_ic": 0.009355276331551945,
+      "val_icir": 0.27881216875418685,
+      "screen_passed": null,
+      "spec_path": "D:\\Project\\ETF\\output\\alphaprobe_phase3_ab\\maker_fill_pred_l3_taskbench\\flat\\specs\\gp_maker_fill_pred_ts_rank_1_2.py",
+      "round_id": "camp_4",
+      "backend": "typed_gp"
+    }
+  ],
+  "rejected_patterns": [
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_delta(rv_60s, 5)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_rank(rv_60s, 20)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_delta(rv_60s, 20)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_rank(ask1_qty, 10)",
+      "columns": [
+        "ask1_qty"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_zscore(bid1_px, 5)",
+      "columns": [
+        "bid1_px"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_rank(ts_pos_frac(trade_imbalance_15s, 5), 20)",
+      "columns": [
+        "trade_imbalance_15s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "pos_part(ts_corr(trade_imbalance_15s, ts_rank(rv_60s, 10), 5))",
+      "columns": [
+        "rv_60s",
+        "trade_imbalance_15s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_1",
+      "backend": "typed_gp",
+      "expression": "ts_rank(ask1_qty, 20)",
+      "columns": [
+        "ask1_qty"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "pos_part(ts_log_ret(bid1_px, 400))",
+      "columns": [
+        "bid1_px"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_pos_frac(ts_delta(book_slope, 10), 5)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_rank(neg_part(ts_rank(rv_60s, 10)), 20)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_delta(book_slope, 20)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_rank(book_slope, 10)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_delta(book_slope, 10)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_rank(book_slope, 5)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_log_ret(bid1_px, 400)",
+      "columns": [
+        "bid1_px"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_pos_frac(book_slope, 20)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_pos_frac(book_slope, 10)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_2",
+      "backend": "typed_gp",
+      "expression": "ts_pos_frac(book_slope, 400)",
+      "columns": [
+        "book_slope"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_rank(pos_part(ts_rank(rv_60s, 5)), 5)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_rank(pos_part(ts_rank(rv_60s, 200)), 200)",
+      "columns": [
+        "rv_60s"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_rank(depth_ask5, 10)",
+      "columns": [
+        "depth_ask5"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_delta(cancel_ratio_60s, 10)",
+      "columns": [
+        "cancel_ratio_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "pos_part(ts_delta(cancel_ratio_60s, 10))",
+      "columns": [
+        "cancel_ratio_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "pos_part(ts_delta(sub_mag(depth_ask5, depth_bid5), 200))",
+      "columns": [
+        "depth_ask5",
+        "depth_bid5"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_3",
+      "backend": "typed_gp",
+      "expression": "ts_zscore(signed_log1p(ts_log_ret(bid1_px, 5)), 200)",
+      "columns": [
+        "bid1_px"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_delta(ts_zscore(last_px, 400), 200)",
+      "columns": [
+        "last_px"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_delta(large_trade_share_60s, 10)",
+      "columns": [
+        "large_trade_share_60s"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_range_pos(last_px, 40)",
+      "columns": [
+        "last_px"
+      ],
+      "reason": "llm_veto: admit_cap"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_range_pos(last_px, 20)",
+      "columns": [
+        "last_px"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_range_pos(last_px, 10)",
+      "columns": [
+        "last_px"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_log_ret(high_px, 400)",
+      "columns": [
+        "high_px"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_log_ret(high_px, 100)",
+      "columns": [
+        "high_px"
+      ],
+      "reason": "quality_fail"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_log_ret(high_px, 200)",
+      "columns": [
+        "high_px"
+      ],
+      "reason": "quality_fail"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_delta(pos_part(large_trade_net_share_60s), 20)",
+      "columns": [
+        "large_trade_net_share_60s"
+      ],
+      "reason": "sign_flip"
+    },
+    {
+      "round_id": "camp_4",
+      "backend": "typed_gp",
+      "expression": "ts_log_ret(last_px, 400)",
+      "columns": [
+        "last_px"
+      ],
+      "reason": "sign_flip"
+    }
+  ],
+  "column_stats": {
+    "avg_trade_size_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "trade_imbalance_15s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 2
+    },
+    "rv_60s": {
+      "explored": 4,
+      "admitted": 3,
+      "rejected": 7
+    },
+    "bid1_px": {
+      "explored": 3,
+      "admitted": 1,
+      "rejected": 4
+    },
+    "ask1_px": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "ask1_qty": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 2
+    },
+    "book_event_intensity_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "buy_vol_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "bid1_qty": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "book_slope": {
+      "explored": 1,
+      "admitted": 1,
+      "rejected": 8
+    },
+    "cancel_ratio_60s": {
+      "explored": 1,
+      "admitted": 1,
+      "rejected": 2
+    },
+    "cum_trade_vol": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "depth_bid5": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "depth_ask5": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 2
+    },
+    "iopv_premium": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 0
+    },
+    "large_trade_share_60s": {
+      "explored": 1,
+      "admitted": 1,
+      "rejected": 1
+    },
+    "large_trade_net_share_60s": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 1
+    },
+    "high_px": {
+      "explored": 1,
+      "admitted": 0,
+      "rejected": 3
+    },
+    "last_px": {
+      "explored": 1,
+      "admitted": 1,
+      "rejected": 5
+    }
+  },
+  "dag": {}
+}

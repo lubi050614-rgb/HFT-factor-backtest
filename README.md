@@ -6,3 +6,13 @@ End-to-end Chinese A-share ETF high-frequency factor mining & L3 FIFO backtestin
 - **`ETFbacktest/`**: Zero-lookahead `L3+U1` full-depth SZSE ETF FIFO orderbook replay and Numba `@njit` market-making backtest engine (`0.092s/day` dedicated kernel, `0.25s/day` pluggable strategy kernel, 100% C9 fill parity with Python `Session`).
 
 > Raw L2/L3 Parquet market data, local feature panels (`.local_*`), caches, and Python virtual environments are excluded via `.gitignore`.
+
+## Research workspace
+
+- [Handoff](HANDOFF.md) and [research plan](research-plan/ROADMAP.md)
+- [Microstructure](microbench/README.md), [validation](validation/README.md), [execution](taskbench/README.md) and [ETF arbitrage](arbbench/README.md)
+- [Arbitrage regression checks](backtest_review/STAGES.md) and [ARR review](backtest_review/ARR_REVIEW.md)
+
+The public copy uses example server settings (192.0.2.10 and etfuser).
+Configure your own SSH alias and storage paths before running remote jobs.
+Historical checksums refer to the original experiment environment.

@@ -1,0 +1,113 @@
+{
+  "data": {
+    "trade_date": "2026-09-01",
+    "etf_symbol": "159919.SZ",
+    "component_count": 300,
+    "covered_components": 300,
+    "component_coverage": 1.0,
+    "missing_quote_symbols": [],
+    "etf_quote_present": true,
+    "row_counts": {
+      "quote": 1470915
+    },
+    "include_l3_etf": false,
+    "include_l3_stocks": false,
+    "unit_shares": 900000,
+    "timezone": "Asia/Shanghai",
+    "hashes": {
+      "basket_quotes.parquet": "c5de7990c405a9be75d49111124f9be9b10a4a1e8851a8b1f9be74b3603ecc40",
+      "pcf.json": "f7f8eec10d6508e9f6dd8cd8b944ddc61623baff5c7a34daced23280cdc5d263",
+      "manifest.json": "e0a6e3b796361b57f506ec341388b3878f1ed54fe9b2b9fec30db28594175821"
+    }
+  },
+  "config": {
+    "run_name": "arb_159919",
+    "seed": 42,
+    "data": {
+      "etf_symbol": "159919.SZ",
+      "dates": [
+        "2026-09-01"
+      ],
+      "basket_dir_template": "D:\\Project\\ETF\\.bench-cache\\arbbench\\input\\159919.SZ\\20260901",
+      "etf_mode": "l2_book",
+      "feed_latency_ns": 1000000,
+      "l3_symbols": [],
+      "exchange_feed_latency_ns": {},
+      "price_special_orders": true,
+      "trading_hours_only": true,
+      "trading_calendar_path": "D:\\Project\\ETF\\.bench-cache\\arbbench\\input\\trading_calendar_2026.parquet"
+    },
+    "strategy": {
+      "entry_point": "hft_platform.arb.strategy:InstantArbStrategy",
+      "params": {
+        "baskets": 1,
+        "min_premium_bps": 10,
+        "min_discount_bps": 10,
+        "cross_market_cash": true
+      }
+    },
+    "execution": {
+      "initial_cash": 10000000.0,
+      "t_plus_etf": 1,
+      "entry_latency_ns": 2000000,
+      "resp_latency_ns": 2000000,
+      "cr_latency_ns": 5000000,
+      "latency_model": "constant",
+      "latency_path": null,
+      "jitter_sigma": 0.0,
+      "jitter_min_ratio": 0.5,
+      "exchange_entry_latency_ns": {},
+      "exchange_resp_latency_ns": {},
+      "basket_order_spacing_ns": 0,
+      "l2_sweep_fill_ratio": "1",
+      "max_quote_age_ns": null,
+      "l2_queue_model": "conservative",
+      "impact_half_life_ns": 0,
+      "equity_grid_ns": 1000000000,
+      "settle_at_eod": true,
+      "settle_slippage_bps": 0.0,
+      "cross_market_create_cash": true,
+      "cross_market_redeem_cash": true,
+      "allow_created_etf_redeem": false,
+      "single_market_settlement_days": 1,
+      "cross_market_settlement_days": 2,
+      "max_cash_ratio_enforce": true,
+      "fees": {},
+      "seed_positions": {}
+    },
+    "risk": {
+      "max_unhedged_notional": "5000000",
+      "max_stale_weight_ratio": "0.05",
+      "stale_ns": 10000000000,
+      "max_msgs_per_sec": 300,
+      "max_daily_msgs": 20000,
+      "max_cancel_ratio": 0.8,
+      "min_orders_for_cancel_ratio": 200,
+      "msg_fee": "0"
+    },
+    "output": {
+      "dir": "D:\\Project\\ETF\\.bench-cache\\arbbench\\runs\\20260901\\159919.SZ\\original",
+      "save_orders": true,
+      "save_trades": true,
+      "save_cr_events": true,
+      "save_round_trips": true,
+      "save_equity_curve": true,
+      "save_report": true,
+      "check_iopv": true
+    }
+  },
+  "reference_yaml": "66771aa3924b6642020f8847cfdaac01463ea5588c69f932be22dca5cbaa8ea8",
+  "calendar": "b51aa6d53ede69e5d7dd735e5c3ab29fc55903181b044546cb1bb5f0facc7c09",
+  "fees": {
+    "etf_commission_rate": "0.00006",
+    "etf_min_commission": "0",
+    "stock_commission_rate": "0.0001",
+    "stock_min_commission": "0",
+    "stock_transfer_fee_rate": "0.00001",
+    "stock_stamp_duty_rate": "0.0005",
+    "create_fee_rate": "0",
+    "redeem_fee_rate": "0",
+    "cr_fixed_fee": "0"
+  },
+  "calibrated": false
+}

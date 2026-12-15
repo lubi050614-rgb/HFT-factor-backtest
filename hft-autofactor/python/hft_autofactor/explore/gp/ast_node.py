@@ -1,5 +1,6 @@
 """Validated expression grammar, typed variation and standalone prototype rendering."""
 from dataclasses import dataclass, replace
+from enum import Enum
 from functools import cached_property
 import ast
 import inspect
@@ -12,6 +13,21 @@ from .types import ALLOWED_WINDOWS, COLUMN_TYPES, ColType
 
 DISTINCT_OPERANDS = {"imbalance", "log_ratio", "sub_mag", "px_log_ratio", "sub_z",
                      "add_z", "agree_gate", "ts_corr"}
+
+
+class FactorRole(str, Enum):
+    PREDICTIVE = "predictive"
+    TAKER = "taker"
+    MAKER_FILTER = "maker_filter"
+    MAKER_FILL_PRED = "maker_fill_pred"
+    MAKER_TOXICITY = "maker_toxicity"
+    ARB_RISK = "arb_risk"
+
+
+def allowed_root_types_for_role(role: str | FactorRole) -> ColType | frozenset[ColType]:
+    if FactorRole(role) in (FactorRole.PREDICTIVE, FactorRole.TAKER):
+        return ColType.DIR
+    return frozenset((ColType.DIR, ColType.MAG))
 
 
 def accepts(required, actual):
@@ -151,8 +167,8 @@ def _choice(rng, seq):
     return seq[int(rng.integers(len(seq)))]
 
 
-def random_tree(rng, target_type, allowed_cols, allowed_ops=None, max_depth=4,
-                max_nodes=12, max_cols=4):
+def random_tree(rng, target_type: ColType | frozenset[ColType] = ColType.DIR,
+                allowed_cols=COLUMN_TYPES, allowed_ops=None, max_depth=4, max_nodes=12, max_cols=4):
     ops = [OPERATORS[k] for k in sorted(OPERATORS if allowed_ops is None else allowed_ops)]
     cols = sorted(allowed_cols)
 
@@ -200,8 +216,18 @@ def random_tree(rng, target_type, allowed_cols, allowed_ops=None, max_depth=4,
             return Node(kind, col=_choice(rng, terminals))
         raise ValueError(f"no feasible {kind.name} expression under these constraints")
 
-    return validate(grow(target_type, max_depth, max_nodes, set()), max_depth, max_nodes,
-                    max_cols, target_type)
+    if isinstance(target_type, ColType):
+        return validate(grow(target_type, max_depth, max_nodes, set()), max_depth, max_nodes,
+                        max_cols, target_type)
+    roots = [kind for kind in ColType if kind in target_type]
+    rng.shuffle(roots)
+    for kind in roots:
+        try:
+            return validate(grow(kind, max_depth, max_nodes, set()), max_depth, max_nodes,
+                            max_cols, target_type)
+        except ValueError:
+            continue
+    raise ValueError("no feasible root under these constraints")
 
 
 def window_neighbors(node):
@@ -211,7 +237,8 @@ def window_neighbors(node):
 
 
 def mutate_tree(rng, node, allowed_cols, allowed_ops=None, max_depth=4, max_nodes=12,
-                max_cols=4):
+                max_cols=4, target_type: ColType | frozenset[ColType] = ColType.DIR):
+    validate(node, max_depth, max_nodes, max_cols, target_type)
     paths = list(walk(node))
     ops = sorted(OPERATORS if allowed_ops is None else allowed_ops)
     for _ in range(16):
@@ -228,30 +255,33 @@ def mutate_tree(rng, node, allowed_cols, allowed_ops=None, max_depth=4, max_node
                 new = replace(old, op=_choice(rng, choices))
             else:
                 depth = 1 if old.col and rng.random() < 0.5 else max_depth - len(path)
-                new = random_tree(rng, old.out_type, allowed_cols, ops, depth,
+                new = random_tree(rng, old.out_type if path else target_type, allowed_cols, ops, depth,
                                   max_nodes - node.size + old.size, max_cols)
             if new != old:
-                return validate(substitute(node, path, new), max_depth, max_nodes, max_cols)
+                return validate(substitute(node, path, new), max_depth, max_nodes, max_cols, target_type)
         except ValueError:
             continue
-    return validate(node, max_depth, max_nodes, max_cols)
+    return node
 
 
-def crossover_trees(rng, parent_a, parent_b, max_depth=4, max_nodes=12, max_cols=4):
+def crossover_trees(rng, parent_a, parent_b, max_depth=4, max_nodes=12, max_cols=4,
+                    target_type: ColType | frozenset[ColType] = ColType.DIR):
+    validate(parent_a, max_depth, max_nodes, max_cols, target_type)
+    validate(parent_b, max_depth, max_nodes, max_cols, target_type)
     pairs = [(p, b) for p, a in walk(parent_a) for _, b in walk(parent_b)
-             if a.out_type == b.out_type and a != b]
+             if a != b and (a.out_type == b.out_type if p else accepts(target_type, b.out_type))]
     rng.shuffle(pairs)
     for path, child in pairs:
         try:
-            return validate(substitute(parent_a, path, child), max_depth, max_nodes, max_cols)
+            return validate(substitute(parent_a, path, child), max_depth, max_nodes, max_cols, target_type)
         except ValueError:
             continue
-    return validate(parent_a, max_depth, max_nodes, max_cols)
+    return parent_a
 
 
 def compile_to_prototype_source(node: Node, *, name: str, mechanism: str, inspiration: str,
-                                max_depth=4, max_nodes=12, max_cols=4) -> str:
-    validate(node, max_depth, max_nodes, max_cols)
+                                max_depth=4, max_nodes=12, max_cols=4, target_type=ColType.DIR) -> str:
+    validate(node, max_depth, max_nodes, max_cols, target_type)
     helpers = {finite: None}
     lines = []
     bindings = {}
