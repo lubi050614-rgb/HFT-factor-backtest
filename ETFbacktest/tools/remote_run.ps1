@@ -26,8 +26,8 @@ param(
     [string]$Action,
 
     [string]$SshHost = 'etf-srv',
-    [string]$RemoteRepo = '/home/etfuser/projects/ETFbacktest',
-    [string]$NasWorkspace = '/mnt/nas/etfuser/etf_workspace',
+    [string]$RemoteRepo = '',
+    [string]$NasWorkspace = '',
     [string]$MemoryHigh = '3G',
     [string]$MemoryMax = '4G',
     [string]$CpuQuota = '400%',
@@ -40,6 +40,17 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
+
+# The published profile uses a placeholder account. Honor explicit overrides.
+if (-not $RemoteRepo -or -not $NasWorkspace) {
+    $userLine = & ssh -G $SshHost | Where-Object { $_ -match '^user ' }
+    if ($LASTEXITCODE -ne 0 -or $userLine -notmatch '^user ([A-Za-z0-9_-]+)$') {
+        throw "Cannot resolve SSH account for $SshHost. Set -RemoteRepo and -NasWorkspace explicitly."
+    }
+    $account = $userLine.Substring(5)
+    if (-not $RemoteRepo) { $RemoteRepo = "/home/$account/projects/ETFbacktest" }
+    if (-not $NasWorkspace) { $NasWorkspace = "/mnt/nas/$account/etf_workspace" }
+}
 
 function Invoke-Ssh([string]$Script) {
     $clean = $Script -replace "`r`n", "`n"

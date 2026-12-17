@@ -23,6 +23,13 @@ def order_qty(mid):
     return max(100, int(20000 // (mid * 100)) * 100)
 
 
+def probe_offsets(offsets):
+    values = tuple(offsets)
+    if not values or len(set(values)) != len(values):
+        raise ValueError("expected nonempty, unique probe offsets")
+    return values
+
+
 def _window_stats():
     return dict(probes=0, volume=0, half_edge=0., as_px=dict.fromkeys(HORIZONS, 0.),
                 marks=dict.fromkeys(HORIZONS, 0))
@@ -93,6 +100,8 @@ def estimate_day_arr(events, history, offsets=(0, 1), tick=.001, ttl_s=15, probe
     """Track first-touch hazards and capped FIFO volume on the same shadow orders."""
     if qty is not None and (isinstance(qty, bool) or not isinstance(qty, Integral) or qty <= 0):
         raise ValueError("qty must be a positive integer")
+    offsets = probe_offsets(offsets)
+    probe_mid = None
     start = min(e.exch for e in events)
     midnight = start - (start + 28800 * NS) % (86400 * NS)
     end = max(e.exch for e in events)
@@ -125,8 +134,6 @@ def estimate_day_arr(events, history, offsets=(0, 1), tick=.001, ttl_s=15, probe
         if not rows:
             continue
         times, mid, spread = zip(*rows)
-        if not mids:
-            probe_qty = int(qty) if qty is not None else order_qty(mid[0])
         for name, left, right in INTRADAY_BUCKETS:
             if begin <= left < finish:
                 variances[name] = _minute_variances(times, mid, midnight + left*NS, min(hi, midnight + right*NS))
@@ -147,6 +154,9 @@ def estimate_day_arr(events, history, offsets=(0, 1), tick=.001, ttl_s=15, probe
                 continue
             seconds += ttl_s
             mid0 = (bid+ask)/20000
+            if probe_mid is None:
+                probe_mid = mid0
+                probe_qty = int(qty) if qty is not None else order_qty(probe_mid)
             cutoff = len(book.rank)
             live = {(s,d): bid-d*tick_int if s=="B" else ask+d*tick_int for s,d in cells}
             bucket = next(name for name, left, right in INTRADAY_BUCKETS
@@ -231,12 +241,14 @@ def estimate_day_arr(events, history, offsets=(0, 1), tick=.001, ttl_s=15, probe
                 outcomes[key].append((bucket, t, int(size > 0)))
     if not mids:
         raise ValueError("no valid active quotes")
-    return _finish_day(cells, outcomes, offsets, probe_qty, ttl_s, probe_interval_s, interval,
+    if probe_mid is None:
+        raise ValueError("no valid active probes")
+    return _finish_day(cells, outcomes, offsets, probe_qty, probe_mid, ttl_s, probe_interval_s, interval,
                        changes, variances, mids, spreads, tick_int, seconds,
                        *_trade_metrics(history, midnight))
 
 
-def _finish_day(cells, outcomes, offsets, probe_qty, ttl_s, probe_interval_s, interval,
+def _finish_day(cells, outcomes, offsets, probe_qty, probe_mid, ttl_s, probe_interval_s, interval,
                 changes, variances, mids, spreads, tick_int, seconds, eta, sign_ac1):
     for key, c in cells.items():
         n = c["probe_count"]
@@ -274,7 +286,7 @@ def _finish_day(cells, outcomes, offsets, probe_qty, ttl_s, probe_interval_s, in
                 sigma_gk_px=gk, sig_noise_ratio=sigma/max(gk, 1e-12), eta=eta, sign_ac1=sign_ac1,
                 intraday_sigma_px={k: math.sqrt(np.mean(v)) if v else gk for k, v in variances.items()},
                 cross_fill_corr=cross, mean_mid=float(np.mean(mids)), mean_half_spread_px=float(np.mean(spreads)/2),
-                ref_mid=mids[0], trading_seconds=seconds, sigma_px=sigma,
+                ref_mid=probe_mid, trading_seconds=seconds, sigma_px=sigma,
                 lock_1tick_ratio=float(np.mean(np.rint(np.array(spreads)*10000)==tick_int)),
                 offsets={d:{s:cells[s,d] for s in ("B","S")} for d in offsets})
 
@@ -392,13 +404,14 @@ def simulate_vectorized_mc(lam_buy, lam_sell, half_edge_buy, half_edge_sell, as_
 
 
 class SymmetricMM(BaseStrategy):
-    """Refresh both GTX quotes after the last same-timestamp cancel report."""
+    """Refresh once after the prior generation's terminal reports."""
     def __init__(self, qty, cap, base_inventory, offset, tick, ttl_s=15):
         self.qty, self.cap, self.base = qty, cap, base_inventory
         self.delta = round(offset*tick*10000)
         self.period = round(ttl_s*NS)
         self.depth = None
         self.refresh = None
+        self.waiting = set()
 
     def on_market(self, ctx, depth, trades):
         self.depth = depth
@@ -420,14 +433,21 @@ class SymmetricMM(BaseStrategy):
     def on_timer(self, ctx, ts):
         tod = (ts+28800*NS)%(86400*NS)
         active = any(lo*NS <= tod <= hi*NS-self.period for lo,hi in WINDOWS)
-        self.refresh = ts if active else None
+        self.refresh = ts if active and ctx.working else None
+        self.waiting = set(ctx.working) if active else set()
         if ctx.working:
             return [Cancel(i) for i in ctx.working]
         return self.quotes(ctx) if active else ()
 
     def on_order_event(self, ctx, event):
-        if self.refresh == ctx.now and not ctx.working and event["status"]=="CANCELLED":
-            return self.quotes(ctx)
+        if (self.refresh is not None and event["order_id"] in self.waiting
+                and event["status"] in ("CANCELLED", "FILLED", "REJECTED")):
+            self.waiting.remove(event["order_id"])
+            if not self.waiting:
+                deadline = self.refresh + self.period
+                self.refresh = None
+                if ctx.now < deadline and not ctx.working:
+                    return self.quotes(ctx)
         return ()
 
 
@@ -440,7 +460,8 @@ class _AlignedSession(Session):
         super().push(t,priority,kind,value)
 
 
-def ground_truth(events, history, base_rule, risk, qty, offset, fee_rate=.00006, base_inventory=None):
+def ground_truth(events, history, base_rule, risk, qty, offset, fee_rate=.00006, base_inventory=None,
+                 *, price_special_orders=False):
     start = perf_counter()
     cap = 5*qty
     base = cap if base_inventory is None else base_inventory
@@ -448,7 +469,8 @@ def ground_truth(events, history, base_rule, risk, qty, offset, fee_rate=.00006,
     portfolio.inventory["BUY","YD"] = base
     rule = dict(base_rule,t_plus=0,commission=fee_rate,minimum=0)
     strategy = SymmetricMM(qty,cap,base,offset,rule["tick"])
-    exe = dict(model="historical_fifo",entry_latency_ns=0,resp_latency_ns=0,equity_grid_ns=strategy.period)
+    exe = dict(model="historical_fifo",entry_latency_ns=0,resp_latency_ns=0,equity_grid_ns=strategy.period,
+               price_special_orders=price_special_orders)
     session = _AlignedSession(events,portfolio,strategy,rule,exe,
                               dict(risk,max_position=max(risk["max_position"],base+cap+1)),history=history).run()
     net = peak = 0

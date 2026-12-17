@@ -16,8 +16,9 @@ def markdown(result):
     lines = ["# Stage 5 ARR screening", "",
              f'{len(result["coarse"]["symbols"])} ETFs observed, {len(rows)} screened. '
              f'{len(result["dates"])} dates, fee {cfg["fee_rate"]:g}, {cfg["n_paths"]} paths, seed {cfg["seed"]}.',
-             "", "Training dates: " + ", ".join(result["train_dates"]),
-             "", "Holdout dates: " + ", ".join(result["holdout_dates"]),
+             "", "First training block used for coarse selection — " + ", ".join(result["train_dates"]),
+             "", "Second training block — " + ", ".join(result["holdout_dates"]),
+             "", "Ranking and tiers describe both blocks. No independent test is reported.",
              "", "|Rank|Symbol|MC Sharpe|P5 PnL|Blocked|Formula 5s|Formula 1s|Top 30% (5s / 1s)|Tier|Reason|Flags|",
              "|---:|---|---:|---:|---:|---:|---:|---|---|---|---|"]
     for i, r in enumerate(rows, 1):
@@ -33,7 +34,7 @@ def markdown(result):
             f = r[side]
             lines.append(f'|{r["symbol"]}|{side}|{fmt(f["A"])}|{fmt(f["k"])}|{fmt(f["r2"])}|{f["flag"]}|'
                          f'{f.get("method", "log_ols")}|{fmt(r.get("eta"))}|{fmt(r.get("sign_ac1"))}|')
-    lines += ["", "## Holdout stability", ""]
+    lines += ["", "## Within-training stability", ""]
     for metric, rho in result["oos_rank_rho"].items():
         lines.append(f"- {metric} Spearman ρ = {fmt(rho)}")
     lines += ["", "## Experiment C", ""]
@@ -54,7 +55,8 @@ def markdown(result):
 
 
 def run(args, dates):
-    coarse = screen.coarse_filter_quotes(args.raw_root, dates, args.min_daily_amount,
+    screen.check_dates(dates, training=True)
+    coarse = screen.coarse_filter_quotes(args.raw_root, dates[:len(dates)//2], args.min_daily_amount,
                                          args.min_daily_trades, args.top_n)
     symbols = coarse["selected"]
     explicit = [s.strip() for s in args.exp_c_symbols.split(",")] if args.exp_c_symbols else []
@@ -102,7 +104,7 @@ def main():
                           ("report", "outputs/arr_screen_report.md")):
         parser.add_argument("--"+name, type=Path, default=Path(default))
     for name, default in (("top-n", 25), ("min-daily-trades", 5000), ("n-paths", 500),
-                          ("seed", 42), ("workers", 6), ("exp-c-count", 3)):
+                          ("seed", 42), ("workers", 4), ("exp-c-count", 3)):
         parser.add_argument("--"+name, type=int, default=default)
     for name, default in (("min-daily-amount", 50_000_000.), ("fee-rate", .00006), ("min-stability-ratio", .5)):
         parser.add_argument("--"+name, type=float, default=default)
@@ -110,11 +112,12 @@ def main():
     parser.add_argument("--exp-c-symbols")
     parser.add_argument("--skip-etl", action="store_true")
     args = parser.parse_args()
-    dates = sorted(d.strip() for d in args.dates.split(",")) if args.dates else screen.common_dates(args.split_root)
+    dates = (sorted(d.strip() for d in args.dates.split(",")) if args.dates else
+             [d for d in screen.common_dates(args.split_root) if d < "20260901"])
     if (len(set(dates)) != len(dates) or len(dates) < 2 or screen.BAD_DATES.intersection(dates)
             or any(len(d) != 8 or date.fromisoformat(d).strftime("%Y%m%d") != d for d in dates)):
         parser.error("require at least two distinct clean YYYYMMDD dates")
-    if (min(args.workers, args.n_paths) < 1 or min(args.top_n, args.exp_c_count, args.seed) < 0
+    if (not 1 <= args.workers <= 4 or args.n_paths < 1 or min(args.top_n, args.exp_c_count, args.seed) < 0
             or not 0 <= args.min_stability_ratio <= 1):
         parser.error("invalid workers, paths, count, seed or stability threshold")
     result = run(args, dates)

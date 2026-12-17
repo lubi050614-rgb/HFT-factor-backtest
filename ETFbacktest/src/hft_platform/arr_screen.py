@@ -12,7 +12,7 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
-from . import arr_mc, etl
+from . import arr_mc, etl, fifo
 from .data import load_day
 
 ETF = r"^159[0-9]{3}\.SZ$"
@@ -21,6 +21,37 @@ BAD_DATES = {"20260915", "20260917", "20260921", "20260923"}
 TOTALS = ("acc_amount", "acc_volume", "trade_count")
 COLUMNS = ["wind_code", "ts", *TOTALS, "bid_price_1", "ask_price_1",
            "bid_volume_1", "ask_volume_1"]
+
+
+def _locked(ymd):
+    root = Path(__file__).resolve().parents[3]/"hft-autofactor"
+    for log in root.glob(".local_out*/explore/holdout_locks.jsonl"):
+        if "daily" in log.parent.parent.name:
+            continue
+        for line in log.read_text(encoding="utf-8-sig").splitlines():
+            if line.strip():
+                dates = json.loads(line)["holdout_dates"]
+                if not isinstance(dates, list):
+                    raise ValueError("Malformed intraday lock")
+                if ymd in {str(d).replace("-", "") for d in dates}:
+                    return True
+    return False
+
+
+def allowed_date(ymd):
+    if not re.fullmatch(r"2026[0-9]{4}", ymd) or not "20260701" <= ymd <= "20260914":
+        return False
+    try:
+        valid = date.fromisoformat(ymd).weekday() < 5
+    except ValueError:
+        return False
+    return valid and not _locked(ymd)
+
+
+def check_dates(dates, *, training=False):
+    for day in dates:
+        if not allowed_date(day) or (training and day >= "20260901"):
+            raise ValueError(f"Outside ARR {'training' if training else 'development'} calendar: {day}")
 
 
 def _quote_day(path, tick_units):
@@ -64,6 +95,7 @@ def coarse_filter_quotes(raw_root, dates, min_daily_amount=50_000_000., min_dail
                          top_n=25, tick=.001):
     if not dates or len(set(dates)) != len(dates) or top_n < 0 or tick <= 0:
         raise ValueError("require distinct dates, nonnegative top_n and positive tick")
+    check_dates(dates)
     days = defaultdict(list)
     for ymd in dates:
         for symbol, row in _quote_day(Path(raw_root)/ymd/"quote.parquet", tick*10000).items():
@@ -98,6 +130,8 @@ def coarse_filter_quotes(raw_root, dates, min_daily_amount=50_000_000., min_dail
 
 
 def _verified(folder):
+    if not allowed_date(folder.name):
+        return False
     manifest = folder/"manifest.json"
     if not manifest.is_file():
         return False
@@ -112,6 +146,7 @@ def common_dates(split_root):
 
 
 def split_candidates(raw_root, split_root, dates, symbols):
+    check_dates(dates)
     for ymd in dates:
         etl.split_day(Path(raw_root)/ymd, ymd, symbols, Path(split_root), skip_existing=True, verify=True)
 
@@ -177,13 +212,15 @@ def fit_arrival_curve(deltas, lambdas, *, counts=None, exposures=None):
 
 
 def load_fifo_day(symbol, ymd, split_root, cache_dir):
+    check_dates([ymd])
     folder = (Path(split_root)/symbol/ymd).resolve()
     if not _verified(folder):
         raise ValueError(f"Expected verified split for {symbol} {ymd}")
     cfg = dict(instrument=symbol, exchange="SZSE", raw_path_template=str(folder),
-               cache_dir=str(Path(cache_dir).resolve()), feed_latency_ns=0)
-    events, stats = load_day(cfg, folder, date.fromisoformat(ymd).isoformat(), fifo=True)
-    return events, stats["_fifo"][0]
+               cache_dir=str(Path(cache_dir).resolve()), feed_latency_ns=0, price_special_orders=True)
+    _, stats = load_day(cfg, folder, date.fromisoformat(ymd).isoformat(), fifo=True)
+    history = stats["_fifo"][0]
+    return fifo.build_l3_market_events(history, feed_latency_ns=0, price_special_orders=True), history
 
 
 def _parameters(arr, horizon, offset):
@@ -246,7 +283,7 @@ def score_period(days, fee_rate, n_paths, seed):
 def estimate_job(job):
     symbol, ymd, args = job
     events, history = load_fifo_day(symbol, ymd, args.split_root, args.cache_dir)
-    arr = arr_mc.estimate_day_arr(events, history, offsets=OFFSETS, tick=.001)
+    arr = arr_mc.estimate_day_arr(events, history, offsets=OFFSETS, tick=.001, price_special_orders=True)
     return symbol, ymd, dict(arr=arr, **score_period([arr], args.fee_rate, args.n_paths, args.seed))
 
 
@@ -324,7 +361,8 @@ def classify(row, min_stability_ratio=.5):
 def truth_job(job):
     symbol, ymd, args, rule, risk, ref_mid = job
     events, history = load_fifo_day(symbol, ymd, args.split_root, args.cache_dir)
-    truth = arr_mc.ground_truth(events, history, rule, risk, arr_mc.order_qty(ref_mid), 0, args.fee_rate)
+    truth = arr_mc.ground_truth(events, history, rule, risk, arr_mc.order_qty(ref_mid), 0, args.fee_rate,
+                                price_special_orders=True)
     return symbol, ymd, truth
 
 

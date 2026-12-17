@@ -1,5 +1,7 @@
 ﻿# HFT-factor-backtest
 
+[当前交接与复现](HANDOFF.md) · [研究计划](research-plan/NEXT.md) · [NAS 数据盘点](research-plan/NAS.md) · [479 项历史因子](research-plan/factor-pool.csv)
+
 End-to-end Chinese A-share ETF high-frequency factor mining & L3 FIFO backtesting workspace combining two clean, decoupled subsystems:
 
 - **`hft-autofactor/`**: Automated HFT/daily ETF factor mining platform (3s L2 microstructure + strictly causal PCF/index-weight Synthetic IOPV + v3 5-layer target gating + Harvey-Liu/DSR/Locked Holdout + Typed GP & Quant-Adapted Julia PySR + LLM Orchestrator).

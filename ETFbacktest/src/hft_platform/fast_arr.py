@@ -7,12 +7,13 @@ from time import perf_counter
 import numpy as np
 from numba import njit
 
-from .arr_mc import HORIZONS, INTRADAY_BUCKETS, NS, WINDOWS, _finish_day, order_qty
+from .arr_mc import HORIZONS, INTRADAY_BUCKETS, NS, WINDOWS, _finish_day, order_qty, probe_offsets
 from .fast_engine import RawDay, _apply, _book, _feed
 
 
 # Group indices 0..2 are queue regimes and 3..6 are intraday buckets.
 Group = namedtuple("Group", "probes volume edge cost marks")
+_order_qty = njit(cache=True)(order_qty)
 Cell = namedtuple("Cell", "touches alive edge cost marks post post_marks volume full positive touch_alive")
 
 
@@ -95,7 +96,7 @@ def _minute_variances(times, mids, begin, end):
 
 @njit(cache=True)
 def _probes(raw, book, idx, rank, special, offsets, visits, tick, qty, first, hi, interval,
-            ttl, ttl_s, bucket_starts, times, mids, cell, group):
+            ttl, ttl_s, bucket_starts, times, mids, cell, group, probe_mid):
     prices = raw.unique_prices
     limits = np.empty((2, len(offsets)), offsets.dtype)
     levels = np.empty(limits.shape, np.int64)
@@ -110,6 +111,10 @@ def _probes(raw, book, idx, rank, special, offsets, visits, tick, qty, first, hi
         if book.unpriced[0] or bid < 0 or ask <= bid:
             continue
         mid0 = (int(prices[bid]) + int(prices[ask])) / 20000
+        if not probe_mid:
+            probe_mid = mid0
+            if not qty:
+                qty = _order_qty(mid0)
         bd, ad = book.depth[0, bid], book.depth[1, ask]
         imbalance = (bd-ad) / max(1, bd+ad)
         bucket = np.searchsorted(bucket_starts, t, "right") - 1
@@ -189,7 +194,7 @@ def _probes(raw, book, idx, rank, special, offsets, visits, tick, qty, first, hi
                 if not volume[s,k]:
                     cell.alive[s,k] += ttl_s
         observations.append((bucket, t, volume > 0))
-    return idx, rank, observations
+    return idx, rank, observations, qty, probe_mid
 
 
 def _cells(cell, group, offsets, observations):
@@ -235,9 +240,9 @@ def estimate_day_arr_fast(day, offsets=(0, 1), tick=.001, ttl_s=15, probe_interv
         raise ValueError("min() arg is an empty sequence")
     midnight = start - (start + 28800*NS) % (86400*NS)
     stamps, all_mids, all_spreads = _quote_series(raw.ts, flags, fields)
-    offsets = tuple(offsets)
-    distinct = tuple(dict.fromkeys(offsets))
-    visits = np.array([distinct.index(d) for d in offsets], dtype=np.int64)
+    distinct = probe_offsets(offsets)
+    visits = np.arange(len(distinct), dtype=np.int64)
+    probe_qty, probe_mid = int(qty or 0), 0.
     distances = np.asarray(distinct)
     distances = distances.astype(np.result_type(distances.dtype, np.int64), copy=False)
     cell, group = _accumulators(len(distinct))
@@ -254,8 +259,6 @@ def estimate_day_arr_fast(day, offsets=(0, 1), tick=.001, ttl_s=15, probe_interv
         times, mid = stamps[rows], all_mids[rows]
         if not len(times):
             continue
-        if not mids:
-            probe_qty = order_qty(mid[0]) if qty is None else int(qty)
         mids.append(mid)
         spreads.append(all_spreads[rows])
         grid = np.arange(times[0], hi+1, NS, dtype=np.int64)
@@ -265,18 +268,21 @@ def estimate_day_arr_fast(day, offsets=(0, 1), tick=.001, ttl_s=15, probe_interv
                 variances[name] = _minute_variances(times, mid, midnight+left*NS,
                                                     min(hi, midnight+right*NS))
         first = lo + max(0, (start-lo+interval-1)//interval)*interval
-        idx, rank, obs = _probes(raw, book, idx, rank, price_special_orders, distances, visits,
-                                 tick_int, probe_qty, first, hi, interval, ttl, ttl_s,
-                                 bucket_starts, times, mid, cell, group)
+        idx, rank, obs, probe_qty, probe_mid = _probes(
+            raw, book, idx, rank, price_special_orders, distances, visits,
+            tick_int, probe_qty, first, hi, interval, ttl, ttl_s,
+            bucket_starts, times, mid, cell, group, probe_mid)
         observations.extend(obs)
         for _ in obs:
             seconds += ttl_s
     if not mids:
         raise ValueError("no valid active quotes")
+    if not probe_mid:
+        raise ValueError("no valid active probes")
     metrics = _trade_metrics(raw, midnight)
     if timings is not None:
         timings["kernel_s"] = perf_counter()-started
     cells, outcomes = _cells(cell, group, distinct, observations)
-    return _finish_day(cells, outcomes, distinct, probe_qty, ttl_s, probe_interval_s, interval,
+    return _finish_day(cells, outcomes, distinct, probe_qty, probe_mid, ttl_s, probe_interval_s, interval,
                        np.concatenate(changes), variances, np.concatenate(mids),
                        np.concatenate(spreads), tick_int, seconds, *metrics)

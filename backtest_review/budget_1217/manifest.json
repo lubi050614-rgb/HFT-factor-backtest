@@ -1,0 +1,109 @@
+{
+  "summaries": {
+    "admit_7d8c26774b8a": "c9ff692e8f1f254f129aa88384bc2e14d54dafa5cf5cd5d991b4045a20a8e803",
+    "budget_4fbc79d9636a": "7c6da680f3502e5fde48f98bb22315395fda2d8c36af5e5caa86bf6f6ed6b466",
+    "reject_38d547270b77": "ec730c3e4d1a26ca8822c3d083ba325488477506d38022d155b45cf6086e9c08",
+    "retry_b7e5a333a8e7": "b3998e3d3d578884629d90cb2ac921aaf960ccf93063e10f863dd32128f65ed0",
+    "retry_0976ab397c6d": "9a885c068286462cd1ab5ca6b42b5c02483d108797ab1286d25225251320fdce",
+    "retry_a3ae0a0c96a2": "8882e7c9127f34fe7068f5a4a2c65841915814398dbeb8eecfc454c082d4ab53",
+    "debit_caf6b9cbf57d": "db8100c61c808c9ff284ec302968d8e529ffa887a296605a7e5c3a7750948913"
+  },
+  "source": {
+    "source": "admit_7d8c26774b8a",
+    "digest": "c9ff692e8f1f254f129aa88384bc2e14d54dafa5cf5cd5d991b4045a20a8e803"
+  },
+  "metadata": {
+    "trading_calendar_2026.parquet": "b51aa6d53ede69e5d7dd735e5c3ab29fc55903181b044546cb1bb5f0facc7c09",
+    "instrument_stock_2026.parquet": "1a02b49b773112b00ec3786fe776cf38a4cd689421dfa78979aebe4cedf0feb5",
+    "etf_cash_components_2026.parquet": "b1321dd5d6114e814b3f7066f5d0e44c6fe6e41908d78e3045003b882deee9ea",
+    "etf_components_2026.parquet": "5d9429b506dc8d449ce0df9a5df115de4cfb6db818de6c157bab08a276b70135"
+  },
+  "baseline_code": {
+    "ETFbacktest/src/hft_platform/arb/__init__.py": "e47d7ca6cb397c0d5ba68dc89a9cd3a006242e58852b37d88fbe810bc58888d4",
+    "ETFbacktest/src/hft_platform/arb/analytics.py": "7c880c22289283dba9edaa82a5aa208c1622589a7225a7fc0fa75984d908312a",
+    "ETFbacktest/src/hft_platform/arb/cr_engine.py": "61ac088b6c938401bfe2fef7e3fb225257eae0c5353d48113e1b5ec733ef35ee",
+    "ETFbacktest/src/hft_platform/arb/engine.py": "8c2320a0099d5de23d5f9016ee3db1b35c21ec28233fe87f158799f348fd1b42",
+    "ETFbacktest/src/hft_platform/arb/feed.py": "7fa266f8927bc889c7be32d86bc10adf258c4afee96b43f73b90c178f693557c",
+    "ETFbacktest/src/hft_platform/arb/latency.py": "01466586ca46fa15e4e0e61d875d19ce6b14c22cf565cd6a4a8366d2feaa0d7d",
+    "ETFbacktest/src/hft_platform/arb/matcher.py": "eb80180e9708e1cb8eaf4f98be118aa7475aa52c8d3a07963f83b7302c7810bc",
+    "ETFbacktest/src/hft_platform/arb/pcf.py": "de1f9386888af9cc8efc165065255d64a8e6efe2307c8a05af5ad97c37972e04",
+    "ETFbacktest/src/hft_platform/arb/portfolio.py": "b872c4666fa8d0b97f99d529e6ce4e6179703178fbf29f23a7c5ce6d0e70284f",
+    "ETFbacktest/src/hft_platform/arb/risk.py": "6ea89d1ba09f741ca7d9ddc0116b4bb832950764399747ef5ed3abeb8715fd99",
+    "ETFbacktest/src/hft_platform/arb/runner.py": "ffcd6f39c7c794fd97d5c3302eea68302b22bec2b4cc394207f5fcde63dad915",
+    "ETFbacktest/src/hft_platform/arb/strategy.py": "37b47f422153b1bb7ff305702d079054d95144fcb5037b689d41508ae88c6308",
+    "ETFbacktest/configs/runs/arb_159915.yaml": "3be7fd306b3fdd49e147be9a6fa0f5407a9c7cd2061bbc0430ff30449a6f2398",
+    "backtest_review/crossday.py": "5c6f692395c4980bb55501e23d47aed2e66d9fe681c3f5fe48f2a801f5382ddf",
+    "backtest_review/exit_budget.py": "2a42917976fb76dcca228eb287df8f4c80c0480e6b7afb2804376270ea4715d3",
+    "backtest_review/nas_check.py": "daf59934e94febd036f2821ec0d6e95c285e59330cbce764f95bc849ec6ece89",
+    "backtest_review/replay_stages.py": "32a4d32af44405db367375ab5b3e9b87f8174cb84948ceeffea3fb2e6250f830",
+    "backtest_review/train_budget.py": "014b1e0cc2b0d5acb8623affac98c73a546b93fb1c69f831f0a55f633e0ea70b",
+    "backtest_review/train_gate.py": "5829a737816b4cb8f785247f32e86fcf15d58930a7d6625ff898c8fb3d750476",
+    "backtest_review/verify_cash.py": "b63a4cf0e1fccef6a34a0e2232e69af9473af317f8143c9a9a49ae75ed4f4655",
+    "arbbench/__init__.py": "363c58503cf813d8329301576f429f7384c1551b8928d4d4fed5158aef613b64",
+    "arbbench/audit.py": "e9b812717f1610345e9c2987ed1e0348aaf41cf7c64de1af451213b5d52b1215",
+    "arbbench/grid.py": "5a385d5f300fdd0648d10e5aefb58e6d87187412d5b9da2199f7055238884d6e",
+    "arbbench/panel.py": "c44c7f590951ce823499e3818259707642143d551c31093125d18de2d2d3ee98",
+    "arbbench/panel_run.py": "ad09ebbd32c690caed145adfad0408a04122aa256cb7cce367cd7a5fe8b9b498",
+    "arbbench/protocol.py": "c651f3361667b9afc7367a824a1db37e570272a891f27946f19609ee191e950f",
+    "arbbench/sell.py": "ca71f611227be8c76b68f3e092358b6be940dee499e507a9bbef0304b2cd0497",
+    "arbbench/sell_report.py": "ad3fb1d61ebac32471b86dc6f0765e5d86dbaa692c7538dac9cc299499902d26"
+  },
+  "july_code": {
+    "debit_window": "fa936041d66b9af8cc0c5de3edc78831049dee3ecbe284a2cc6db7f517608daf",
+    "discount_probe": "0b90bc23c159ee13c4c4d8d7d2e4bb91723c8592b484fe219bf7e65fd884f4db",
+    "exit_budget": "f851fb3142cd30e754df66a1284e9632028ceae28099e05e9ee78f8a6ddd26f2"
+  },
+  "recheck_code": "f851fb3142cd30e754df66a1284e9632028ceae28099e05e9ee78f8a6ddd26f2",
+  "retry": [
+    {
+      "arb_id": "ARB-0021",
+      "start": 1782972081001000000,
+      "target": 1000000,
+      "limit": "4.072",
+      "original_qty": 990100,
+      "first_cost": "4029760.400",
+      "missing": 9900,
+      "retry_qty": 0,
+      "retry_cost": "0",
+      "first_local": 1319600,
+      "first_forecast": 863900,
+      "first_arrival": {
+        "shown": 1319600,
+        "available": 990100,
+        "consumed": 329500
+      },
+      "retry_send": 1782972082005000000,
+      "ask": "4.07",
+      "retry_local": 1289600,
+      "retry_forecast": 0,
+      "result": "CANCELLED",
+      "retry_arrival": {
+        "shown": 1289600,
+        "available": 0,
+        "consumed": 1289600
+      },
+      "completed": false,
+      "day": "20260702"
+    }
+  ],
+  "july_delta": {
+    "new_rounds": "174400.38999070",
+    "inventory": "165841.7500",
+    "announced": "-172131.98",
+    "substitutions": "0.000"
+  },
+  "matched_rounds": 20,
+  "avoided_first_day_loss": "34453.63562400",
+  "subsequent_rounds_marked": "139946.75436670",
+  "subsequent_rounds_with_announcements": "-32185.22563330",
+  "tables": {
+    "buys.csv": "97a0585ec60b0fe6a9ec628b7caf54cc15798dbb6b62d0b7152a93143c2fd918",
+    "calendar.csv": "4821caea75dd036e83aa0ef6255cbfeca75004fee0db8d95501567c0e1de80e2",
+    "daily.csv": "b1812a36e1f9275d04287719d0475151fb29ab08b72beda866ad704aa0a41270",
+    "debit_daily.csv": "7f871ed48b3f9199618b27f1d2d8b6c3a20f5270cd2d29bb76d397afda8bf2eb",
+    "debit_rounds.csv": "4e77bf559d3599f2ed221393a5c134fe14c16121c53d707ca666469d450bd17c",
+    "rejections.csv": "06ac2e6a5238b49556f3a1562120456b0a9c667dbf7cb644d11385764c3a9d6a",
+    "rounds.csv": "c6b4106257d5d0c6b754ee6e0b743762d0f461a5aded91713d5f9b4b2febdf7c",
+    "windows.csv": "7d88ffe10d7f262af4f0b4ba9d82626744e1463b37a6268075f49497e8ca83ec"
+  }
+}

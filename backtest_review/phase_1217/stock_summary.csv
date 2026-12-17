@@ -1,0 +1,3 @@
+arm,pnl,rounds,cr,orders,partial_orders,fees,changed,stock_sell_partials,stock_sell_orders,rejections,risk_batches,above,sell_incomplete,partial_buys,baskets,initial_complete,complete_5s,completed,quantity,initial,within_5s,filled,median_ms,p95_ms,inventory_days,worst_day,peak_cash
+dynamic,683215.39504368,287,287,31178,1025,601506.51295632,0,1003,26129,0,0,0,0,0,239,10,214,238,12230000,11916625,12217160,12229900,1913,5998,3,-273094.25403660,7041125.12411800
+sized,680951.43610678,287,287,31477,104,601493.46189322,1913,82,26428,0,0,0,0,0,239,10,201,238,12230000,11917175,12207360,12229900,2248,8408,3,-272705.99102160,7040997.70933300

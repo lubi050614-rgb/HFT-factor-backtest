@@ -1,0 +1,9 @@
+# Preserve byte-level checks on both Windows and Linux checkouts.
+backtest_review/*_1217/** text eol=lf
+backtest_review/arb_recover_1215/recover/summary.json text eol=crlf
+research-plan/receipts/*.json text eol=lf
+research-plan/nas_*.csv text eol=lf
+research-plan/coverage.csv text eol=lf
+research-plan/factor-pool.csv text eol=lf
+taskbench/premium.py text eol=lf
+taskbench/execution_value.py text eol=lf

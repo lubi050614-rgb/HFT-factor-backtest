@@ -1,12 +1,9 @@
 """ARR review probes. Run from ETFbacktest on capped worker. No production code changes."""
 import json
-import inspect
-from unittest.mock import patch
 from pathlib import Path
 from types import SimpleNamespace
-from tempfile import TemporaryDirectory
+import math
 from hft_platform import arr_mc as mc, arr_screen as screen, fast_engine as eng, fast_arr, fifo
-from hft_platform.data import load_day
 import compare_arr_vs_robust as bench
 
 NS = mc.NS
@@ -28,19 +25,7 @@ def clocks(day):
     actual = {name:baseline(day, *clock) for name,clock in {
         "zero":(0,0,0), "entry_only":(0,2000000,0), "resp_only":(0,0,2000000),
         "benchmark":(1000000,2000000,2000000)}.items()}
-    with patch.object(eng,"_run",delayed_kernel):
-        actual["benchmark_with_delayed_refresh"] = baseline(day,1000000,2000000,2000000)
     return actual
-
-
-def alternative_kernel():
-    """Isolate one timing predicate on the same compiled engine, never edit the module on disk."""
-    code = inspect.getsource(eng._run.py_func)
-    assert code.count("refresh == now") == 1
-    code = code.replace("refresh == now","0 <= refresh <= now <= refresh + c.entry + c.resp")
-    env = dict(vars(eng))
-    exec(code.replace("@njit(cache=True)","@njit(cache=False)"),env)
-    return env["_run"]
 
 
 def synthetic():
@@ -60,20 +45,6 @@ def synthetic():
         rows.append(dict(quote_at_plus_1=price,probes=slow["offsets"][0]["B"]["probe_count"],
                          python_qty=slow["probe_qty"],numba_qty=fast["probe_qty"]))
     out["future_size"] = rows
-    # Same parquet metadata, old semantics and changed engine.
-    with TemporaryDirectory() as root:
-        folder = Path(root)/SYMBOL/DATE
-        folder.mkdir(parents=True)
-        for name in ("order","trade","quote"):
-            (folder/f"{name}.parquet").touch()
-        args = SimpleNamespace(arr_engine="python", split_root=Path(root), arr_cache_dir=Path(root))
-        sig = [2,str(folder.resolve()), [[f.stat().st_size,f.stat().st_mtime_ns]
-               for f in (folder/"order.parquet",folder/"trade.parquet",folder/"quote.parquet")]]
-        cache = args.arr_cache_dir/f"{SYMBOL}_{DATE}.json"
-        cache.write_text(json.dumps(dict(signature=sig,day={"old_semantics":True})))
-        for engine in ("python","numba"):
-            args.arr_engine = engine
-            out["cache_"+engine] = bench.calibration_day((SYMBOL,DATE,args))[2]
     return out
 
 
@@ -90,21 +61,31 @@ def summarize(arr):
 
 def sample():
     split = Path("data/etf_split").resolve()
-    folder = split/SYMBOL/DATE
-    config = dict(instrument=SYMBOL,exchange="SZSE",raw_path_template=str(folder),feed_latency_ns=0)
-    snapshots,stats = load_day(config,folder,DATE,fifo=True)
-    history = stats["_fifo"][0]
-    out = {"symbol":SYMBOL, "date":DATE, "data_hash":stats["data_hash"]}
-    for name,special in (("screen",False),("snapshot_with_special",True)):
-        out[name] = summarize(mc.estimate_day_arr(snapshots,history,offsets=screen.OFFSETS,
-                                                 price_special_orders=special))
+    events, history = screen.load_fifo_day(SYMBOL, DATE, split, ".cache/screen")
+    out = {"symbol":SYMBOL, "date":DATE}
+    out["screen"] = summarize(mc.estimate_day_arr(events,history,offsets=screen.OFFSETS,
+                                                  price_special_orders=True))
+    del events, history
     day = eng.load_fast_day(eng.prepare_fast_day(split,SYMBOL,DATE,".cache/fast_days"))
     out["comparison"] = summarize(fast_arr.estimate_day_arr_fast(day,offsets=screen.OFFSETS))
     out["clock_comparison"] = clocks(day)
+    for engine in ("numba", "python"):
+        config = SimpleNamespace(arr_engine=engine, split_root=split,
+            arr_cache_dir=Path(".cache/arr"), fast_cache_dir=Path(".cache/arr_fast"))
+        for _ in range(2):
+            arr = bench.calibration_day((SYMBOL, DATE, config))[2]["arr"]
+            stats = summarize(arr)
+            for key, expected in out["screen"].items():
+                if isinstance(expected, dict):
+                    for metric, value in expected.items():
+                        if not math.isclose(value, stats[key][metric], rel_tol=1e-11, abs_tol=1e-12):
+                            raise AssertionError((engine,key,metric))
+                elif not math.isclose(expected, stats[key], rel_tol=1e-11, abs_tol=1e-12):
+                    raise AssertionError((engine,key))
+        out["calibration_"+engine] = stats
     return out
 
 
 if __name__=="__main__":
-    delayed_kernel = alternative_kernel()
     print(json.dumps(dict(synthetic=synthetic(), sample=sample()),indent=2,default=float))
 

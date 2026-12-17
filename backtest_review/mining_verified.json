@@ -1,0 +1,196 @@
+{
+  "run": "mining_1295a8be1b01",
+  "summary_sha256": "af3237ddd79d0be58e34dd25f7bfc15300508ea404fd97ba0cdbfd75104f0e58",
+  "implementation": "9fd212fb674e47561eac46bd11eb206cab3fc0bf96f1c9b403ef8d3addacdd10",
+  "training": [
+    "20260716",
+    "20260717",
+    "20260720",
+    "20260721"
+  ],
+  "internal": [
+    "20260810",
+    "20260811"
+  ],
+  "source": "admit_7d8c26774b8a",
+  "receipt": "c9ff692e8f1f254f129aa88384bc2e14d54dafa5cf5cd5d991b4045a20a8e803",
+  "execution": {
+    "entry_ms": 2,
+    "ttl_s": 1,
+    "target_qty": 10000
+  },
+  "task_counts": {
+    "20260716": 946,
+    "20260717": 946,
+    "20260720": 946,
+    "20260721": 946,
+    "20260810": 946,
+    "20260811": 946
+  },
+  "factors": [
+    {
+      "name": "touch",
+      "expression": "oir",
+      "origin": "initial",
+      "rule": "oir",
+      "tasks": 1892,
+      "decision_sha256": "101a736671aadc84468644cf594af592def03a2626e79ab3b6fcf6f860e1fd38",
+      "rule_sha256": "4a8d28d1d95789569573e265eebebd117e7609f9ebfa32cd94b4d8394002ca39",
+      "finite": 1892,
+      "positives": 293,
+      "auc": 0.48997987223243195,
+      "brier": 0.14680287298762507,
+      "by_day": {
+        "20260810": {
+          "tasks": 946,
+          "decision_sha256": "715ef9d08c94857f76175f6849a37715a6686038dfd5604883a79d80ccc0c007",
+          "rule_sha256": "4a8d28d1d95789569573e265eebebd117e7609f9ebfa32cd94b4d8394002ca39",
+          "finite": 946,
+          "positives": 175,
+          "auc": 0.5004187511580508,
+          "brier": 0.1601487430007547
+        },
+        "20260811": {
+          "tasks": 946,
+          "decision_sha256": "18196f359aa1aad3c78adf725762b7cdd62ddf774c1abdbe4bb808a72fa76c8e",
+          "rule_sha256": "4a8d28d1d95789569573e265eebebd117e7609f9ebfa32cd94b4d8394002ca39",
+          "finite": 946,
+          "positives": 118,
+          "auc": 0.44614345369688035,
+          "brier": 0.13345700297449542
+        }
+      },
+      "role": "maker_fill_pred",
+      "training_sign": -1,
+      "training_cuts": []
+    },
+    {
+      "name": "depth",
+      "expression": "wdi",
+      "origin": "initial",
+      "rule": "wdi",
+      "tasks": 1892,
+      "decision_sha256": "4dbc2d4739b503dca3c9de6c3bd948741f0e447aea1470f3cf200801cd82cccf",
+      "rule_sha256": "6a5f532fa4bcc915c96f3a515d9c542567f461f204c17f109f64834af494f1ac",
+      "finite": 1892,
+      "positives": 293,
+      "auc": 0.5693191350396045,
+      "brier": 0.14329726886424354,
+      "by_day": {
+        "20260810": {
+          "tasks": 946,
+          "decision_sha256": "fb5698c0bb25e6f6cd54aea29687b7dbb48966b43a3844dab01437adfd9a7d91",
+          "rule_sha256": "6a5f532fa4bcc915c96f3a515d9c542567f461f204c17f109f64834af494f1ac",
+          "finite": 946,
+          "positives": 175,
+          "auc": 0.5354678525106541,
+          "brier": 0.16035159936558635
+        },
+        "20260811": {
+          "tasks": 946,
+          "decision_sha256": "e82b8a9e470faccb0a6535457f1c73479dd692dff9f35be71c268223582854b2",
+          "rule_sha256": "6a5f532fa4bcc915c96f3a515d9c542567f461f204c17f109f64834af494f1ac",
+          "finite": 946,
+          "positives": 118,
+          "auc": 0.5345942847785147,
+          "brier": 0.12624293836290074
+        }
+      },
+      "role": "maker_fill_pred",
+      "training_sign": -1,
+      "training_cuts": []
+    },
+    {
+      "name": "touch",
+      "expression": "oir",
+      "origin": "initial",
+      "rule": "oir",
+      "tasks": 1892,
+      "decision_sha256": "41d6f01e1699f6e669bede0186994a4896346a239b57d4aa933e66f30e010e4f",
+      "rule_sha256": "0c3f3b4d399f99c46fba891946f8e87f40ca40322205727d2f917d3354796feb",
+      "finite": 1892,
+      "posted": 54,
+      "selected_delta_bp": 0.5477891082764681,
+      "all_task_delta_bp": 0.015634572857785033,
+      "extra_incomplete_rate": 0.0,
+      "by_day": {
+        "20260810": {
+          "tasks": 946,
+          "decision_sha256": "94ee7c042f3911ab6aba13505a8452cd015f376fecc98418f4ddfe70a2acd7a8",
+          "rule_sha256": "0c3f3b4d399f99c46fba891946f8e87f40ca40322205727d2f917d3354796feb",
+          "finite": 946,
+          "posted": 37,
+          "selected_delta_bp": 0.8658103408487127,
+          "all_task_delta_bp": 0.033863617982454935,
+          "extra_incomplete_rate": 0.0
+        },
+        "20260811": {
+          "tasks": 946,
+          "decision_sha256": "90ef181f70cdf4097f10be2bafa193bf7320703e63a185b0cafb8489a255e001",
+          "rule_sha256": "0c3f3b4d399f99c46fba891946f8e87f40ca40322205727d2f917d3354796feb",
+          "finite": 946,
+          "posted": 17,
+          "selected_delta_bp": -0.14437475085135815,
+          "all_task_delta_bp": -0.0025944722668848727,
+          "extra_incomplete_rate": 0.0
+        }
+      },
+      "role": "maker_filter",
+      "training_sign": null,
+      "training_cuts": [
+        {
+          "code": "159915",
+          "low": -0.989242394252833,
+          "high": 0.9819325911115596,
+          "rule": "only_low"
+        }
+      ]
+    },
+    {
+      "name": "depth",
+      "expression": "wdi",
+      "origin": "initial",
+      "rule": "wdi",
+      "tasks": 1892,
+      "decision_sha256": "ce867a6427e4d54bad01e6ba0598654d413f6acf116eb0ba2844bda1446149d2",
+      "rule_sha256": "08c546ce4eb4dacf87a4e57546da98cbca2b145e6ae215f878bccb2cc8756850",
+      "finite": 1892,
+      "posted": 13,
+      "selected_delta_bp": 0.41989621046108205,
+      "all_task_delta_bp": 0.0028851219534852357,
+      "extra_incomplete_rate": 0.0,
+      "by_day": {
+        "20260810": {
+          "tasks": 946,
+          "decision_sha256": "9c748ea9bfd5c7b8862b82e6b207974c44fd7187f02930d69dfe15a0c9ea3974",
+          "rule_sha256": "08c546ce4eb4dacf87a4e57546da98cbca2b145e6ae215f878bccb2cc8756850",
+          "finite": 946,
+          "posted": 12,
+          "selected_delta_bp": 0.4548875613328389,
+          "all_task_delta_bp": 0.005770243906970471,
+          "extra_incomplete_rate": 0.0
+        },
+        "20260811": {
+          "tasks": 946,
+          "decision_sha256": "f03db1689f80f5329c3b566800e7e5c2bfba6f6a68db4ac4efeb9ae84ce8c0ad",
+          "rule_sha256": "08c546ce4eb4dacf87a4e57546da98cbca2b145e6ae215f878bccb2cc8756850",
+          "finite": 946,
+          "posted": 1,
+          "selected_delta_bp": 0.0,
+          "all_task_delta_bp": 0.0,
+          "extra_incomplete_rate": 0.0
+        }
+      },
+      "role": "maker_filter",
+      "training_sign": null,
+      "training_cuts": [
+        {
+          "code": "159915",
+          "low": -0.7512599716395175,
+          "high": 0.7352163588600785,
+          "rule": "only_low"
+        }
+      ]
+    }
+  ]
+}

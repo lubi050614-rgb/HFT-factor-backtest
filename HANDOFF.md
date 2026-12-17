@@ -1,5 +1,72 @@
 # ETF 高频回测与申赎套利研究交接
 
+## 2026-12-17 交接 · 从这里继续
+
+**先查清每笔申赎最后赚了多少，再筛开仓因子。** 现行对照为 159915.SZ 单市场、空底仓、串行申赎。溢价买股票篮子、申购、卖 ETF，折价买 ETF、赎回、卖股票篮子。比较两组同条件下的账户净权益变化，单列仍靠估值的部分。本轮未批准更换策略、放行新因子或实盘交易。
+
+[研究顺序](research-plan/NEXT.md) · [数据盘点](research-plan/NAS.md) · [训练日对账](research-plan/coverage.csv) · [历史因子索引](research-plan/factor-pool.csv) · [项目导览](PROJECT_GUIDE_CN.md)
+
+### 今天完成了什么
+
+| 工作 | 已验证的结果 | 交接时注意 |
+|---|---|---|
+| 计算与数据 | 通过 SSH 别名 `etf-srv` 读 NAS，限额派发、SSD 计算与轻量结果回传已跑通。[逐日索引](research-plan/nas_days.csv)按交易日去重 | 新版部分 2023 日期在 2024 父目录。读取真实路径，勿用年份硬拼。账号、地址和私钥保留在各机 SSH 配置 |
+| 历史扩样 | 2024 年初至 2026-08-31，645 个交易日中 644 天有新版三表且有 159915 和 159919 两份 PCF。既有 44 日清单外另有 600 个候选日 | 这是文件结构及清单检查。仅抽读 13 日的两只 ETF 和一只股票。2025-09-30 仅发现压缩包，尚未恢复 |
+| 数据质量 | [逐标的抽查](research-plan/nas_samples.csv)确认 NAS 有成分股逐笔。六个抽样日新版每个标的有两条空时间戳记录。仅在核对时排除后，54 组三表关键字段摘要与旧版一致 | 不能据此批量删行或混拼两版。2024-01-02 两版 159915 均缺 2,652 个委托引用。现有股票腿仍按快照撮合 |
+| 引擎与复验 | [跨日复验与 ARR](backtest_review/CROSSDAY.md)核对 8 个历史账户和 28 条日结。修复延迟撤单后漏重挂、探针定量前视和校准缓存隔离 | 未用 ARR 硬淘汰 ETF。原 `replay_etf.py` 仅核上午。10 ms 为抽样逐笔时间粒度，同时间戳排序及毫秒级延迟属于模拟假设 |
+| 因子系统 | [审查](backtest_review/MINING_REVIEW.md)发现旧评估可用评估标签重选方向或动作。新 [taskbench 入口](taskbench/MINING.md)增加时间门禁、冻结、逐任务核对与共享账本。[逐笔搜索](taskbench/FIFO_SELECTION.md)按角色得到 9 个成交预测及 6 个挂单过滤候选 | 479 个历史编号含 466 个原式、3 个复原、10 个参照。新候选另记。旧入口和跨机器锁未完全统一，历史 AUC 不用于交易放行 |
+
+### 哪些结果可以相信
+
+- **账户样本**。7–8 月 44 日中 32 日通过输入验收，8 日缺委托引用，4 日成分股停牌。两批基准分别是 [10 日 residual](backtest_review/BUDGET.md) 和 [22 日 base](backtest_review/PHASES.md)。共 8 段独立起账，每段 1,000 万元、每轮 100 万份、双向 1 bp 门槛。仅合计计数，14 天发生 256 轮开仓，其中 81 轮溢价、175 轮折价，255 次申赎受理。7 月 31 日和 8 月 4 日合计占 99 轮。受理后仍可能有未卖完的库存或未结款。
+- **账户结果**。22 天六段原规则合计 +618,919.14 元，其中 12 个无新增开仓日贡献 +527,248.61 元。动态组相对原规则多 64,296.26 元，新增回合少 104,409.78 元，旧库存多 218,500 元，其余为公告及替代款差异。去掉最佳段后少 57,447.26 元，最差日也恶化。分段账面损益包含估值，不能年化或据此晋级。详见[核对汇总](research-plan/reconciled.json)。
+- **执行研究**。[百万份卖出](taskbench/EXECUTION_VALUE.md)在 10 bp 额外库存成本假设下，基础模型比立即卖出改善 0.0846 bp，约 88% 来自等待。未完成任务次数下降，独立任务合计剩余份额却增加 1,312,269 份。保留纯等待对照，不接入正式交易。
+- **预测研究**。30–300 秒是用户的交易频率尺度。历史两批 8 月同一时段相邻开仓中位间隔为 87 秒和 168 秒，不能直接当成持仓期。[32 日实验](taskbench/PREMIUM.md)中，8 月 6,171 个有效 60 秒网格样本并非独立开仓机会。相对价格基准，完整模型均方误差下降 2.47%，跳过前 6 秒重新拟合后反而上升 0.93%。7–8 月已反复研究，未取得独立账户收益证据。
+
+### 下一位接手者按此顺序做
+
+1. **首项交付为逐轮损益明细**。先用 [7 月 21 日动态组](backtest_review/phase_1217/daily.csv)作核对样例。新回合 +31,327.95 元、旧库存 +430.50 元、旧现金差额公告 −17,154.20 元、旧替代款 −287,698.50 元，合计 −273,094.25 元。沿 [每日归因](backtest_review/crossday.py) 和 [账户回放](backtest_review/phase_run.py) 追到原交易，按区间、账户、开仓日、arb_id、cr_id、settlement_id 关联。现有日表不足时从 NAS 原报告取明细或用原参数限额重跑，不凭日合计倒推。先复核该日，再覆盖 8 段。逐日和逐段无未解释差额，不能唯一归属或仍待公告的金额单列，不能回填训练。
+2. **补齐机会及拒绝原因**。复用 [monitor](arbbench/monitor.py) 与 [Signals](backtest_review/phase_policy.py)。在账户忙闲、资金和风控筛选前记录双方向可执行净价差、可见深度、替代敞口、缺口和报价年龄。合并持续超阈值事件，保留原始更新。加记录后基准成交和日结应不变。未交易机会仅能另做反事实模拟。
+3. **扩充经过验收的样本**。先验 2026 年 1–6 月的 116 个结构候选日，再处理 2025、2024 年。逐日核对交易时钟、订单引用、数量守恒、当日 PCF、全篮快照和停牌。按连续区间登记，确认样本角色后再使用。现有研究入口只允许 7–8 月训练，不能直接把历史日期塞进既有实验或跨越封存边界。9 月仅作验证，核查历史接触及现有锁。10 月继续封存。预热、标签、缓存与退补尾部同样受限。
+4. **只检验一个开仓假设**。在方向和开仓净价差相近的机会里，检验事前可见的待代买卖敞口比例能否识别后续大额损耗。先冻结规则，再全路径重跑，报告交易成本、未结估值、最差日、回撤和剔除最佳段后的增量。若改善依赖单日或未结估值，保留观察。暂缓大规模 GP、159919 跨市场和有底仓并行。
+
+### 如何验证交接
+
+从仓库根目录执行。离线核对使用项目内的 CSV 和三份 [NAS 轻量凭据](research-plan/receipts/)，无需 NAS 权限。Windows 研究环境为 Python 3.12，单测使用已安装的 ETFbacktest 与 hft-autofactor 依赖。
+
+```powershell
+$py = '.venv/Scripts/python.exe'
+& $py -B -X utf8 research-plan/reconcile.py
+& $py -B -X utf8 research-plan/nas_report.py
+$env:PYTHONPATH="$PWD;$PWD\ETFbacktest\src;$PWD\ETFbacktest;$PWD\ETFbacktest\tools;$PWD\ETFbacktest\tests;$PWD\hft-autofactor\python;$PWD\hft-autofactor\python\tests"
+$env:NUMBA_NUM_THREADS='1'
+$env:POLARS_MAX_THREADS='2'
+$env:OPENBLAS_NUM_THREADS='1'
+$env:OMP_NUM_THREADS='1'
+$cases = Get-Content research-plan/regression_1217.txt
+& $py -B -X utf8 -m pytest -p no:cacheprovider -q -rs --tb=short @cases
+```
+
+本机与干净检出各通过 502 项和 43 个子测试，另有 2 项分别因缺少真实深市日样本、单标的拆分行情而跳过。[测试清单](research-plan/regression_1217.txt)覆盖此批研究、ARR、申赎和 GP。在两种 Git 换行设置下离线重建的三张 CSV 与原表字节一致，两份 JSON 内容一致。交接时未重跑全量行情。
+
+**复核完整实验须恢复对应报告。** 原始行情、密钥、环境、编译缓存、独立访问日志与本机 `outputs/` 不入库。以下编号位于 NAS 用户工作区 `outputs/<编号>/`。按 [远程流程](ETFbacktest/docs/REMOTE_WORKFLOW.md) 用 `pull-report` 恢复至本机同名目录，不要替换报告内路径或重写其字节。原工作树基线为 `819462b`，本次提交包含后续改动。旧报告按各自运行清单核对。
+
+| 范围 | 归档编号 |
+|---|---|
+| 数据准入、预算与扣量 | `admit_7d8c26774b8a`、`budget_4fbc79d9636a`、`debit_caf6b9cbf57d` |
+| 六段账户、复核与股票拆单 | `phase_f129592f0d5a`、`recheck_8f59fed85942`、`sizing_cc10957e3406` |
+| 冻结、选拔与后续复核 | `mining_1295a8be1b01`、`select_bbc53afb9eb9`、`confirm_bc642a8c1979` |
+| 双规模执行、纯等待对照 | `pairedexec_15391a66444a`、`waitaudit_2f156720fe0e` |
+| 溢价预测、跳过最初 6 秒 | `premflow_56312c85a280`、`premdelay_c34816f8d5c5` |
+
+重实验沿用 [AGENTS.md](AGENTS.md)。Windows 仅开发与小表复核，派发使用 `ETFbacktest/tools/remote_run.ps1` 的 sync 和 run，独立运行目录，3/4 GiB、400% CPU、nice 19、ionice 3。原始 NAS 只读，环境与缓存留服务器 SSD，不向内存盘写大文件。
+
+---
+
+## 历史交接 · 2026-12-15
+
+下文保留历史上下文。旧机器路径、任务顺序和旧成绩不覆盖上面的当前状态。
+
 更新于 2026-12-15，工作区根目录为 `D:\Project\ETF`。**申赎回测 P0–P2 的代码及反例回归已落地。当前收益只用于研究，未结退补、渠道条款和隔离日仍需独立核准。** 详见[分阶段验收和复现](backtest_review/STAGES.md)。
 
 ## 1. 当前目标

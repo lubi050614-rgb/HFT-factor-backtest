@@ -1,0 +1,184 @@
+{
+  "archive": {
+    "maker_fill_pred": {
+      "arms": {
+        "dag_softmax": 8,
+        "dag_top1_cross_pair": 8,
+        "flat": 8
+      },
+      "checked": 24,
+      "discrepancies": [],
+      "distinct_expressions": 23,
+      "nonportable_paths": 24,
+      "prefix_failures": [],
+      "screen_unset": 24
+    },
+    "maker_filter": {
+      "arms": {
+        "dag_softmax": 0,
+        "dag_top1_cross_pair": 1,
+        "flat": 0
+      },
+      "checked": 1,
+      "discrepancies": [],
+      "distinct_expressions": 1,
+      "nonportable_paths": 1,
+      "prefix_failures": [],
+      "screen_unset": 1,
+      "single_new_inferred": {
+        "mean_dev_delta_bp": 0.11091036057352349,
+        "mean_dev_qual": 0.0012385393922394602,
+        "mean_dev_quality_gain_bps": 0.0012385393922394602
+      }
+    },
+    "predictive": {
+      "arms": {
+        "dag_softmax": 8,
+        "dag_top1_cross_pair": 8,
+        "flat": 8
+      },
+      "checked": 24,
+      "discrepancies": [],
+      "distinct_expressions": 24,
+      "nonportable_paths": 24,
+      "prefix_failures": [],
+      "screen_unset": 24
+    }
+  },
+  "phase": {
+    "base": {
+      "DISCOUNT": 99,
+      "PREMIUM": 61
+    },
+    "days": 22,
+    "dynamic_tasks": 239,
+    "rows": 1280,
+    "run": "phase_f129592f0d5a",
+    "same_entry_both_arms": 236,
+    "slow_by_day": {
+      "20260720": 5,
+      "20260721": 5,
+      "20260722": 4,
+      "20260724": 2,
+      "20260727": 1,
+      "20260731": 3,
+      "20260812": 1,
+      "20260813": 4
+    },
+    "unfinished_at_5s": 25,
+    "unique_day_time_direction": 452
+  },
+  "registry": {
+    "candidates": 469,
+    "count": 479,
+    "input_counts": {
+      "ask1_qty": 42,
+      "bid1_qty": 42,
+      "book_slope": 2,
+      "depth_ask5": 52,
+      "depth_bid5": 52,
+      "high_px": 1,
+      "iopv_premium": 6,
+      "iopv_velocity": 4,
+      "large_trade_net_share_60s": 2,
+      "large_trade_share_60s": 6,
+      "last_px": 1,
+      "low_px": 1,
+      "mid_px": 22,
+      "n_trades_60s": 3,
+      "ofi_15s": 37,
+      "ofi_60s": 1,
+      "oir": 63,
+      "open_px": 6,
+      "quoted_spread_ticks": 6,
+      "rv_300s": 3,
+      "rv_60s": 2,
+      "total_ask_vol": 42,
+      "total_bid_vol": 42,
+      "trade_gap_ms": 2,
+      "trade_imbalance_15s": 1,
+      "trade_imbalance_60s": 3,
+      "ts_ms": 3,
+      "wdi": 29
+    },
+    "origin": {
+      "library": 466,
+      "reconstructed": 3,
+      "v3": 10
+    },
+    "positive_legacy_scores": {
+      "maker": 2,
+      "maker_gain": 408,
+      "taker": 0
+    },
+    "representatives": {
+      "iopv": 10,
+      "sz": 120
+    },
+    "sha256": "112d33ea73161434c2dd23e631f8b15ba0809d145253c519898952dee3950fa2",
+    "watch": 167
+  },
+  "synthetic_checks": {
+    "benchmark": "blocked: development dates must be nonempty and exclude forbidden or locked holdout dates",
+    "cached_adapter_after_lock": "accepted",
+    "campaign_requested_fake_locked_schema": true,
+    "different_schema_cache": "skipped",
+    "failed_screen": {
+      "admitted": 1,
+      "reusable": 1,
+      "vetoed": 0
+    },
+    "new_adapter_explicit_lock": "blocked: allowed_train_dates must be nonempty and disjoint from forbidden dates",
+    "partial_duplicate": {
+      "expected_days": 2,
+      "rows": 101,
+      "scored_days": 1,
+      "unique_tasks": 100
+    },
+    "simplification": {
+      "emitted": "wdi",
+      "emitted_corr": -0.9999999999999999,
+      "stored_ic": 1.0,
+      "validated": "oir"
+    }
+  },
+  "synthetic_null": {
+    "dev_auc": 0.5486687500000004,
+    "dev_selected_delta_bp": 0.930641447368421,
+    "frozen_auc": 0.4967406249999996,
+    "frozen_selected_delta_bp": -0.02951891447368424,
+    "permutations": 256,
+    "seed": 42
+  },
+  "synthetic_reversal": {
+    "maker_fill_pred": {
+      "benchmark": 1.0,
+      "dev_sign": -1.0,
+      "frozen": 0.0,
+      "inner_val_proxy": true,
+      "metric": "fill_auc",
+      "proxy_raw_auc": 0.8378378378378378,
+      "proxy_sign_consistent": true,
+      "train_sign": 1.0
+    },
+    "maker_filter": {
+      "benchmark": 4.750000000000001,
+      "dev_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "frozen": -4.749999999999999,
+      "metric": "delta_bp",
+      "train_indices": [
+        95,
+        96,
+        97,
+        98,
+        99
+      ]
+    }
+  }
+}

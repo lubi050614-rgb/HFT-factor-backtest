@@ -1,0 +1,149 @@
+{
+  "run": "phase_f129592f0d5a",
+  "source_sha": "572268ac7afa3630c9a3c02e4421bc8be26566a1ee7240d93757ec0f6bcf2b33",
+  "receipt": {
+    "source": "admit_7d8c26774b8a",
+    "digest": "c9ff692e8f1f254f129aa88384bc2e14d54dafa5cf5cd5d991b4045a20a8e803"
+  },
+  "code": {
+    "ETFbacktest/src/hft_platform/arb/__init__.py": "e47d7ca6cb397c0d5ba68dc89a9cd3a006242e58852b37d88fbe810bc58888d4",
+    "ETFbacktest/src/hft_platform/arb/analytics.py": "7c880c22289283dba9edaa82a5aa208c1622589a7225a7fc0fa75984d908312a",
+    "ETFbacktest/src/hft_platform/arb/cr_engine.py": "61ac088b6c938401bfe2fef7e3fb225257eae0c5353d48113e1b5ec733ef35ee",
+    "ETFbacktest/src/hft_platform/arb/engine.py": "8c2320a0099d5de23d5f9016ee3db1b35c21ec28233fe87f158799f348fd1b42",
+    "ETFbacktest/src/hft_platform/arb/feed.py": "7fa266f8927bc889c7be32d86bc10adf258c4afee96b43f73b90c178f693557c",
+    "ETFbacktest/src/hft_platform/arb/latency.py": "01466586ca46fa15e4e0e61d875d19ce6b14c22cf565cd6a4a8366d2feaa0d7d",
+    "ETFbacktest/src/hft_platform/arb/matcher.py": "eb80180e9708e1cb8eaf4f98be118aa7475aa52c8d3a07963f83b7302c7810bc",
+    "ETFbacktest/src/hft_platform/arb/pcf.py": "de1f9386888af9cc8efc165065255d64a8e6efe2307c8a05af5ad97c37972e04",
+    "ETFbacktest/src/hft_platform/arb/portfolio.py": "b872c4666fa8d0b97f99d529e6ce4e6179703178fbf29f23a7c5ce6d0e70284f",
+    "ETFbacktest/src/hft_platform/arb/risk.py": "6ea89d1ba09f741ca7d9ddc0116b4bb832950764399747ef5ed3abeb8715fd99",
+    "ETFbacktest/src/hft_platform/arb/runner.py": "ffcd6f39c7c794fd97d5c3302eea68302b22bec2b4cc394207f5fcde63dad915",
+    "ETFbacktest/src/hft_platform/arb/strategy.py": "37b47f422153b1bb7ff305702d079054d95144fcb5037b689d41508ae88c6308",
+    "ETFbacktest/configs/runs/arb_159915.yaml": "3be7fd306b3fdd49e147be9a6fa0f5407a9c7cd2061bbc0430ff30449a6f2398",
+    "backtest_review/crossday.py": "5c6f692395c4980bb55501e23d47aed2e66d9fe681c3f5fe48f2a801f5382ddf",
+    "backtest_review/discount_probe.py": "0b90bc23c159ee13c4c4d8d7d2e4bb91723c8592b484fe219bf7e65fd884f4db",
+    "backtest_review/exit_budget.py": "f851fb3142cd30e754df66a1284e9632028ceae28099e05e9ee78f8a6ddd26f2",
+    "backtest_review/nas_check.py": "daf59934e94febd036f2821ec0d6e95c285e59330cbce764f95bc849ec6ece89",
+    "backtest_review/phase_policy.py": "b96e75aa966237f3254e5f84115ce2124c74fe9b095b1cc2fab23b65b034c5e9",
+    "backtest_review/phase_run.py": "e88b13002330b999cbf1f927813cd62acfbd96c9d0f7ba95324d86dbffddadbd",
+    "backtest_review/phase_stream.py": "1aa6de7af9380c10a3fa9fac4ca9ed7cd86717edebd43dd8bf87d05886a83a13",
+    "backtest_review/pilot_input.py": "480bdd9b0ca3b0f09aeab52946fa1f3f9a85b3698b324c1ee177a441e7e9a660",
+    "backtest_review/replay_stages.py": "32a4d32af44405db367375ab5b3e9b87f8174cb84948ceeffea3fb2e6250f830",
+    "backtest_review/train_budget.py": "014b1e0cc2b0d5acb8623affac98c73a546b93fb1c69f831f0a55f633e0ea70b",
+    "backtest_review/train_gate.py": "5829a737816b4cb8f785247f32e86fcf15d58930a7d6625ff898c8fb3d750476",
+    "backtest_review/verify_cash.py": "b63a4cf0e1fccef6a34a0e2232e69af9473af317f8143c9a9a49ae75ed4f4655",
+    "arbbench/__init__.py": "363c58503cf813d8329301576f429f7384c1551b8928d4d4fed5158aef613b64",
+    "arbbench/audit.py": "e9b812717f1610345e9c2987ed1e0348aaf41cf7c64de1af451213b5d52b1215",
+    "arbbench/grid.py": "5a385d5f300fdd0648d10e5aefb58e6d87187412d5b9da2199f7055238884d6e",
+    "arbbench/panel.py": "c44c7f590951ce823499e3818259707642143d551c31093125d18de2d2d3ee98",
+    "arbbench/panel_run.py": "ad09ebbd32c690caed145adfad0408a04122aa256cb7cce367cd7a5fe8b9b498",
+    "arbbench/protocol.py": "c651f3361667b9afc7367a824a1db37e570272a891f27946f19609ee191e950f",
+    "arbbench/sell.py": "ca71f611227be8c76b68f3e092358b6be940dee499e507a9bbef0304b2cd0497",
+    "arbbench/sell_report.py": "ad3fb1d61ebac32471b86dc6f0765e5d86dbaa692c7538dac9cc299499902d26"
+  },
+  "plan": {
+    "blocks": [
+      [
+        "20260716",
+        "20260717",
+        "20260720",
+        "20260721",
+        "20260722"
+      ],
+      [
+        "20260724",
+        "20260727",
+        "20260728"
+      ],
+      [
+        "20260731"
+      ],
+      [
+        "20260810",
+        "20260811",
+        "20260812",
+        "20260813",
+        "20260814",
+        "20260817",
+        "20260818"
+      ],
+      [
+        "20260820",
+        "20260821",
+        "20260824",
+        "20260825"
+      ],
+      [
+        "20260828",
+        "20260831"
+      ]
+    ],
+    "arms": [
+      "base",
+      "pause",
+      "debit",
+      "depth",
+      "reserve",
+      "dynamic"
+    ],
+    "capital": 10000000,
+    "primary": "terminal equity change by block",
+    "reference": "base",
+    "pause": "stop at first skipped baseline opening for remainder of block",
+    "debit": "reported ETF purchases by price",
+    "depth": "debit and 110% ETF depth",
+    "reserve": "depth and keep 10% initial capital available",
+    "dynamic": "reserve and 1+2*clip(1-power/initial,0,1) bp",
+    "diagnostic": "sum excluding largest winning block, carried inventory, announcements and fees",
+    "excluded": [
+      "20260702",
+      "20260703",
+      "20260706",
+      "20260707",
+      "20260708",
+      "20260803",
+      "20260804",
+      "20260805",
+      "20260806",
+      "20260807"
+    ],
+    "regression": "20260702"
+  },
+  "regression": {
+    "base": 21,
+    "debit": 50
+  },
+  "files": {
+    "daily.csv": "dbb13bb4cf745978d80842ebdf73c672966739593b785ccf9ed2f6f175add4ac",
+    "rounds.csv": "eb1c7b1edabd5a0abde531f0451166955ffd251a8983d23006393527ebaba0c3",
+    "windows.csv": "1069776ec5da89dec37556760acf8b268887eeadcd6cb24edb1cb6c111d2a1b1",
+    "splits.csv": "95bdeb7c8c6a67050b96dee0b60531f1574ec4e59d899f05b0d12bc0fae19ea3",
+    "comparisons.csv": "384aabcf2ebf77158b4dfa7730081abec9750b50ea00946187b9694c3dc23005",
+    "totals.csv": "96bec97e9cf5b63af90160041c53fa224a362a09339d9e1a2c4b9ea99b06c2b1",
+    "paired.csv": "be3d8c2b0dd4862fc081ba8d3443ee50dec47a270c2e6f452993c47bca1f4b96",
+    "cost.csv": "b62c03d77b443ca9e27d049eaeefccdceb2d28e34250645f809a9455c2e19744",
+    "stock_daily.csv": "8b7ddf399e50a8bfc7b48cfbe1b4f9d266a7299d4c681edecc15705f1f73d5cd",
+    "stock_windows.csv": "8173271b25ac0d90e1c2c9d9d9275e7783012e9eaef459af63ed3982d1e5f4ba",
+    "stock_tasks.csv": "b83fe91879460d13153ea45098ff1533cf53ae8a60d8d623d8bad82ca1ef0465",
+    "stock_summary.csv": "1829640924a3482ca8a947500150d6178c0ed1e264e3814143eafce723356b94",
+    "stock_matched.csv": "00a3f49b0719f012fbc9feef29d5085748489bab4d9ac32c4c9de4d8714baa77",
+    "cli.csv": "3b981d489507d281c42845bd706c9ecf8f12bc02c4eba09e0d004de24cd38570",
+    "compare.html": "b3c96776283093fd2fcdb20da2ac9315db716d5937c6ebc85c5f9f4027cd3a12"
+  },
+  "recheck_8f59fed85942": "122cc2efda78a91e6cd3e7c32bc5f467bd2db30a6bdf53ec6472e94c10ac7584",
+  "control": {
+    "base": {
+      "rounds": 10,
+      "pnl": "39480.37452880",
+      "fills": 1252
+    },
+    "debit": {
+      "rounds": 10,
+      "pnl": "39480.37452880",
+      "fills": 1252
+    }
+  },
+  "control_day": "20260828",
+  "sizing_cc10957e3406": "7c3b40a8063e73d5a7a3477eece0a47e65a28be312a6a0a8c7dfc869c8434253",
+  "sizing_code": "c5be9bc1a06227117e2bda1cdd09053de6096c3f126961ededdc65b45d9f2ba2",
+  "sizing_rule": "Limit stock sell IOC to visible local bids at limit or better, round down to 100, fallback on sub-lot"
+}

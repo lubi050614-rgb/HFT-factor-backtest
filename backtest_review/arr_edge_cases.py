@@ -13,7 +13,13 @@ def check():
     events, history = synthetic()
     data = {}
     for offsets in [(0,), (0,0)]:
-        row = estimate_day_arr(events, history, offsets=offsets, qty=1000)["offsets"][0]["B"]
+        try:
+            row = estimate_day_arr(events, history, offsets=offsets, qty=1000)["offsets"][0]["B"]
+        except ValueError as exc:
+            if offsets != (0,0) or "unique" not in str(exc):
+                raise
+            data[str(offsets)] = "rejected"
+            continue
         data[str(offsets)] = dict(volume=row["filled_qty_sum"], rate=row["quantity_fill_rate"])
     with TemporaryDirectory() as tmp:
         root = Path(tmp)

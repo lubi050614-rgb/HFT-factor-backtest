@@ -1,0 +1,79 @@
+{
+  "calendar": {
+    "unresolved": 8,
+    "verified": 32,
+    "halted": 4
+  },
+  "account": {
+    "budget_residual": {
+      "days": 10,
+      "blocks": 2,
+      "active": 4,
+      "rounds": 96,
+      "premium": 20,
+      "discount": 76,
+      "cr": 95,
+      "marked_pnl": "158923.12692666",
+      "no_open_marked_pnl": "117688.21000000"
+    },
+    "phase_base": {
+      "days": 22,
+      "blocks": 6,
+      "active": 10,
+      "rounds": 160,
+      "premium": 61,
+      "discount": 99,
+      "cr": 160,
+      "marked_pnl": "618919.13967008",
+      "no_open_marked_pnl": "527248.61000000"
+    },
+    "both_counts_only": {
+      "days": 32,
+      "blocks": 8,
+      "active": 14,
+      "rounds": 256,
+      "premium": 81,
+      "discount": 175,
+      "cr": 255
+    },
+    "phase_dynamic": {
+      "days": 22,
+      "blocks": 6,
+      "active": 19,
+      "rounds": 287,
+      "premium": 48,
+      "discount": 239,
+      "cr": 287,
+      "marked_pnl": "683215.39504368",
+      "no_open_marked_pnl": "449104.32000000"
+    }
+  },
+  "top_days": [
+    [
+      "20260731",
+      50
+    ],
+    [
+      "20260804",
+      49
+    ]
+  ],
+  "phase_dynamic_minus_base_cny": {
+    "pnl": "64296.25537360",
+    "new_rounds": "-104409.78462640",
+    "inventory": "218500.0000",
+    "announced": "-69431.46",
+    "substitutions": "19637.500",
+    "202607": "137634.13681850",
+    "202608": "-73337.88144490",
+    "without_best": "-57447.26100370",
+    "one_bp": "-31097.81945040"
+  },
+  "history": {
+    "library": 466,
+    "v3": 10,
+    "reconstructed": 3
+  },
+  "event_count": 30815326,
+  "scored60": 6171
+}

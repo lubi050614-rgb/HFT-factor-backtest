@@ -1,16 +1,14 @@
 """Paired daily-reset ARR screening experiment on split SZSE ETF data."""
 import argparse
 from concurrent.futures import ProcessPoolExecutor
-from datetime import date
 import json
 from pathlib import Path
 from time import perf_counter
 
 import numpy as np
 from hft_platform.arr_mc import (coverage, estimate_day_arr, formula_daily_pnl, ground_truth,
-                                 order_qty, simulate_vectorized_mc, spearman, top_recall)
-from hft_platform.arr_screen import period_parameters
-from hft_platform.data import load_day
+                                 simulate_vectorized_mc, spearman, top_recall)
+from hft_platform.arr_screen import _verified, check_dates, load_fifo_day, period_parameters
 from hft_platform.runner import read
 
 
@@ -39,25 +37,16 @@ def evaluate(rows):
 
 
 def verified_dates(root):
-    dates = set()
-    for path in root.glob("????????/manifest.json"):
-        record = json.loads(path.read_text(encoding="utf-8-sig"))
-        if record["status"]=="ok" and record["reconciliation"]["verified"]:
-            dates.add(path.parent.name)
-    return dates
+    return {p.name for p in root.glob("????????") if _verified(p)}
 
 
 def run_day(job):
     sym,ymd,args,offsets,rule,risk = job
-    folder = (args.split_root/sym/ymd).resolve()
-    cfg = dict(instrument=sym,exchange="SZSE",raw_path_template=str(folder),
-               cache_dir=str(args.cache_dir.resolve()),feed_latency_ns=0)
-    events,stats = load_day(cfg,folder,date.fromisoformat(ymd).isoformat(),fifo=True)
-    history = stats.pop("_fifo")[0]
+    events,history = load_fifo_day(sym,ymd,args.split_root,args.cache_dir)
     start = perf_counter()
-    arr = estimate_day_arr(events,history,offsets,rule["tick"])
+    arr = estimate_day_arr(events,history,offsets,rule["tick"],price_special_orders=True)
     elapsed = perf_counter()-start
-    truth = {d:ground_truth(events,history,rule,risk,order_qty(arr["ref_mid"]),d,args.fee_rate)
+    truth = {d:ground_truth(events,history,rule,risk,arr["probe_qty"],d,args.fee_rate,price_special_orders=True)
              for d in offsets}
     print(sym,ymd,flush=True)
     return sym,dict(date=ymd,arr=arr,truth=truth,arr_estimate_s=elapsed)
@@ -76,14 +65,15 @@ def main():
     parser.add_argument("--fee-rate",type=float,default=.00006)
     parser.add_argument("--n-paths",type=int,default=500)
     parser.add_argument("--seed",type=int,default=42)
-    parser.add_argument("--workers",type=int,default=1)
+    parser.add_argument("--workers",type=int,default=1,choices=range(1,5))
     args = parser.parse_args()
     symbols = sorted(args.symbols.split(",") if args.symbols else
                      [p.name for p in args.split_root.glob("*.SZ") if p.is_dir()])
     offsets = list(map(int,args.offsets.split(",")))
-    if not symbols or not set(offsets)<= {0,1} or args.n_paths<1:
+    if not symbols or len(set(offsets)) != len(offsets) or not set(offsets)<= {0,1} or args.n_paths<1:
         parser.error("require symbols, offsets 0/1 and positive path count")
     dates = sorted(set.intersection(*[verified_dates(args.split_root/s) for s in symbols]))[:args.limit_days]
+    check_dates(dates[:args.train_days], training=True)
     if not 0 < args.train_days < len(dates):
         parser.error("require nonempty train and test dates")
     config = Path(__file__).resolve().parents[1]/"configs"
@@ -109,7 +99,8 @@ def main():
             rows = []
             for sym in symbols:
                 daily = result["daily"][sym]
-                train,test = (daily[:args.train_days],daily[args.train_days:]) if sample=="out_of_sample" else (daily,daily)
+                train = daily[:args.train_days]
+                test = daily[args.train_days:] if sample == "out_of_sample" else train
                 p = dict(fit(train,d,args.model),fee_rate=args.fee_rate)
                 start = perf_counter()
                 formula = formula_daily_pnl(**{k:v for k,v in p.items() if k not in ("markov_buy", "markov_sell", "coupled_as")})

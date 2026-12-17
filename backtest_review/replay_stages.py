@@ -40,7 +40,35 @@ class Scan(grid.Scan):
 
 
 class Replay(panel_run.PanelReplay):
+    diagnostics = None
+
     def _callback(self,method,*args):
+        st = self.strategy
+        if (self.diagnostics is not None and method.__name__ == "on_market"
+                and id(args[0]) in st.candidates):
+            return self._observe_candidate(method, args)
+        return self._dispatch(method, args)
+
+    def _observe_candidate(self, method, args):
+        st, p = self.strategy, self.portfolio
+        n = st.daily_rounds
+        power = p.buying_power
+        reason = (st.state if st.state != "IDLE" else "round_limit" if n >= st.max_daily_rounds
+                  else "cooldown" if self.now < st.next_open else "not_opened")
+        result = self._dispatch(method, args)
+        if st.daily_rounds > n:
+            reason = "opened"
+        diag = self.diagnostics
+        diag["counts"][reason] += 1
+        if reason not in diag["first"] or reason == "opened":
+            obs = dict(ts=self.now, power=power, directions=[
+                "premium" if x.premium else "discount" for x in st.candidates[id(args[0])]])
+            diag["first"].setdefault(reason, obs)
+            if reason == "opened":
+                diag["openings"][st.arb_id] = obs
+        return result
+
+    def _dispatch(self, method, args):
         st = self.strategy
         if (method.__name__ in ("on_market","on_timer") and st.state.startswith("SELLING")
                 and not st._pending and self.now < st.next_retry):
@@ -118,12 +146,12 @@ def screened(raw, mode, fees):
     return out
 
 
-def run_day(d,accounts,daily,start):
+def run_day(d,accounts,daily,start,trace=False,experiment=None):
     calendar = _calendar(CAL,[date.fromisoformat(d)])
     cr = CreationRedemptionEngine(settlement_date=calendar)
     fees = FeeSchedule()
-    logs,rows = {},{}
-    root, pcf = prepare(d)
+    logs,rows,diagnostics = {},{},{}
+    root, pcf = prepare(d) if experiment is None else experiment.prepare(d)
     hashes = {name:sha(root/name) for name in ("pcf.json","basket_quotes.parquet",
                                                  "etf_order.parquet","etf_trade.parquet")}
     cfg = panel_run.config(d)
@@ -134,14 +162,20 @@ def run_day(d,accounts,daily,start):
                               extra_symbols=carried-set(pcf.all_symbols()))
     signals, _ = Scan(**params).scan(tape,pcf,cfg.execution)
     print(d,"screen",len(signals),round(monotonic()-start),flush=True)
-    for k, mode in MODES.items():
+    for k, mode in (MODES if experiment is None else experiment.modes).items():
         p = accounts[k]
         p.rollover_day()
         p.peak_cash_used = p.initial_cash - p.cash_available
-        st = panel_run.Routed("gated_post" if k=="factor" else "original",**dict(params,exit_mode=mode))
+        options = dict(params,exit_mode=mode)
+        st = (panel_run.Routed("gated_post" if k=="factor" else "original",**options)
+              if experiment is None else experiment.strategy(k, cfg.risk, options))
         st.candidates = screened(signals,mode,fees)
-        s = Replay(tape,pcf,p,cr,st,fees,ArbRiskGuard(cfg.risk),etf_mode="l3_fifo",
-                   equity_grid_ns=cfg.execution.equity_grid_ns).run()
+        session = Replay if experiment is None else experiment.session
+        s = session(tape,pcf,p,cr,st,fees,ArbRiskGuard(cfg.risk),etf_mode="l3_fifo",
+                   equity_grid_ns=cfg.execution.equity_grid_ns)
+        if trace and k in ("factor","residual"):
+            s.diagnostics = diagnostics[k] = dict(counts=Counter(),first={},openings={},sales=st.sales)
+        s.run()
         equity = s.equity_curve[-1]["equity"]
         previous = daily[k][-1]["equity"] if daily[k] else p.initial_cash
         logs[k] = (s.orders_log,s.trades_log,s.cr_events_log,st.round_triggers)
@@ -175,12 +209,14 @@ def run_day(d,accounts,daily,start):
                     stress_loss=sum(t["stress_loss"] for t in st.round_triggers.values()),
                     factor_actions=sum(t["post"] for t in st.sales.values()))
         rows[k] = item
+        if experiment is not None:
+            diagnostics[k] = experiment.diagnostics(s)
         print(d,k,item["rounds"],item["pnl"],round(monotonic()-start),flush=True)
         del s,st
-    return accounts,logs,rows,hashes
+    return accounts,logs,rows,hashes,diagnostics
 
 
-def run(window):
+def run(window, observer=None):
     days = WINDOWS[window]
     record("stage_replay","panel",days,threshold_bp=1,stress_bp=10,execution="gated_post",retry_s=5)
     calendar = _calendar(CAL, [date.fromisoformat(d) for d in days])
@@ -195,7 +231,11 @@ def run(window):
         # Reclaim the complete tape and native allocation pools between days.
         # Only account state and compact order/round records cross the process boundary.
         with ProcessPoolExecutor(1,mp_context=get_context("spawn")) as worker:
-            accounts,day_logs,day_rows,hashes = worker.submit(run_day,d,accounts,daily,start).result()
+            before = accounts
+            accounts,day_logs,day_rows,hashes,diag = worker.submit(
+                run_day,d,accounts,daily,start,observer is not None).result()
+        if observer is not None:
+            observer(d,before,accounts,day_logs,day_rows,diag)
         inputs[d] = hashes
         for k in MODES:
             logs[k].append(day_logs[k])

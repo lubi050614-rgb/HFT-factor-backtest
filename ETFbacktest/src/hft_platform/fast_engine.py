@@ -464,6 +464,7 @@ def _run(d, c, flags, fields, start, last):
     obi = ofi = l5 = tfi = buy_flow = sell_flow = 0.0
     flow_time = -1
     refresh = -1
+    waiting = np.zeros(2, np.int64)
     # phase 0 idle, 1 pending new, 2 accepted locally.
     phase = np.zeros(2, np.int64)
     order = np.zeros(2, np.int64)
@@ -630,7 +631,7 @@ def _run(d, c, flags, fields, start, last):
             continue
         else:
             event, notifications, ino = _dequeue(notifications, ino)
-            _, _, event_side, _, status, _, _ = event
+            _, _, event_side, oid, status, _, _ = event
             callback = True
 
         if guard:
@@ -696,14 +697,22 @@ def _run(d, c, flags, fields, start, last):
                 done[s] = now
                 strategy_cancel[s] = False
                 pulling[s] = False
-            sym_new = refresh == now and not (reported[0] or reported[1]) and status == STOP
+            if c.sym and refresh >= 0 and waiting[s] == oid and not reported[s] and status != ACCEPT:
+                waiting[s] = 0
+                if not waiting[0] and not waiting[1]:
+                    sym_new = now < refresh + c.period and not (reported[0] or reported[1])
+                    refresh = -1
         timer_event = timer_event and valid and risk != 2
         if not (callback or timer_event or (market and risk != 2)):
             continue
         tod = (now // 10**9 + 28800) % 86400
         active = False
         for lo, hi in c.windows:
-            if c.sym:
+            if c.sym and sym_new:
+                # The timer reserved a valid slot. Its delayed replacement must
+                # arrive in that same period, including the final slot of a session.
+                active |= lo <= tod < hi
+            elif c.sym:
                 active |= (
                     lo * 10**9 <= (now + 28800 * 10**9) % (86400 * 10**9) <= hi * 10**9 - c.period
                 )
@@ -713,8 +722,10 @@ def _run(d, c, flags, fields, start, last):
         sym_pull = False
         if c.sym:
             if timer_event:
-                refresh = now if active else -1
                 sym_pull = bool(reported[0] or reported[1])
+                refresh = now if active and sym_pull else -1
+                for s in range(2):
+                    waiting[s] = order[s] if reported[s] else 0
                 sym_new = active and not sym_pull
             if sym_new:
                 refresh = -1

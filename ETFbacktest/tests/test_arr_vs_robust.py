@@ -1,6 +1,7 @@
 """Synthetic regression cases for the date split, screening funnel and OOS comparison."""
 import json
 import math
+import os
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -15,7 +16,7 @@ import compare_arr_vs_robust as bench
 class SplitTests(unittest.TestCase):
     def test_benchmark_freezes_both_models_before_first_holdout_job(self):
         symbols = ["a", "b"]
-        train, held = ["20260901", "20260902"], ["20260903"]
+        train, held = ["20260803", "20260804"], ["20260903"]
         args = SimpleNamespace(split_root=Path("."), symbols=None, train_days=2, workers=1,
                                fee_rate=.00006, n_paths=10, seed=42, min_stability_ratio=.5)
         calibrated, replayed, frozen = [], [], []
@@ -129,6 +130,8 @@ class ComparisonBTests(unittest.TestCase):
         self.assertEqual(b["robust_top30"], ["01", "02", "03", "04"])
         self.assertEqual(b["fnr_of_rejected"], 2/5)
         self.assertEqual(b["fnr_of_top30"], 2/4)
+        self.assertEqual(b["queue_rule"]["rejected_symbols"], ["09","10","11","12"])
+        self.assertEqual(b["queue_rule"]["false_negatives"], [])
         self.assertEqual(b["false_negatives"], [
             dict(symbol=f"{i:02}", reason=f"reason-{i}", robust_rank=i,
                  arr_mc_sharpe=-order.index(i), robust_sharpe=-i) for i in (1, 3)])
@@ -142,6 +145,9 @@ class ComparisonBTests(unittest.TestCase):
         real = {s: dict(sharpe=0, mean_pnl=int(s != "a")) for s in rows}
         b = bench.evaluate_comparison_b(rows, real)
         self.assertEqual(b["robust_top30"], ["b"])
+        self.assertEqual(b["queue_rule"]["rejected_symbols"], ["c"])
+        rows["b"]["queue_net_edge_gap"] = 1
+        self.assertEqual(bench.evaluate_comparison_b(rows, real)["queue_rule"]["fnr_of_top30"], 1)
         self.assertEqual(b["fnr_of_rejected"], 0)
         self.assertEqual(b["false_negatives"], [])
         self.assertEqual(set(b["top_k_recall"]["mc_sharpe"].values()), {1})
@@ -196,6 +202,20 @@ class CalibrationTests(unittest.TestCase):
                 (folder / "trade.parquet").write_bytes(b"changed")
                 bench.calibration_day(job)
                 self.assertEqual(estimate.call_count, 2)
+                path = folder/"trade.parquet"
+                old = path.stat()
+                path.write_bytes(b"mutated")
+                os.utime(path, ns=(old.st_atime_ns, old.st_mtime_ns))
+                bench.calibration_day(job)
+                self.assertEqual(estimate.call_count, 3)
+                args.arr_engine = "numba"
+                args.fast_cache_dir = root / "fast"
+                with (patch.object(bench.fast_engine, "prepare_fast_day"),
+                      patch.object(bench.fast_engine, "load_fast_day"),
+                      patch.object(bench.fast_arr, "estimate_day_arr_fast", return_value={"fast": True}) as fast):
+                    self.assertEqual(bench.calibration_day(job)[2]["arr"], {"fast": True})
+                    bench.calibration_day(job)
+                    self.assertEqual(fast.call_count, 1)
 
     def test_pooled_and_daily_models_features_and_cache_roundtrip(self):
         daily = {}

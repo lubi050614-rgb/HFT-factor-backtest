@@ -1,5 +1,6 @@
 """Compare calibrated ARR screens with subsequent historical FIFO strategy returns."""
 import argparse
+import hashlib
 from concurrent.futures import ProcessPoolExecutor
 import json
 import math
@@ -71,24 +72,29 @@ def numeric_keys(pairs):
 
 def calibration_day(job):
     symbol, ymd, args = job
+    arr_screen.check_dates([ymd])
     folder = (args.split_root / symbol / ymd).resolve()
-    cache = args.arr_cache_dir / f"{symbol}_{ymd}.json"
+    cache = args.arr_cache_dir / f"{symbol}_{ymd}_v3_{args.arr_engine}.json"
 
     def signature():
         sources = []
         for name in ("order", "trade", "quote"):
-            stat = (folder / f"{name}.parquet").stat()
-            sources.append([stat.st_size, stat.st_mtime_ns])
-        return [2, str(folder), sources]
+            with (folder / f"{name}.parquet").open("rb") as stream:
+                sources.append(hashlib.file_digest(stream, "sha256").hexdigest())
+        return [3, args.arr_engine, "L3+U1", list(arr_screen.OFFSETS), str(folder), sources,
+                list(map(list, arr_mc.WINDOWS)), list(arr_mc.HORIZONS), .001, 15, 15]
 
     sig = signature()
     if cache.exists():
         entry = json.loads(cache.read_text(encoding="utf-8"), object_pairs_hook=numeric_keys)
-        if entry["signature"] == sig:
+        if (entry.get("signature") == sig and isinstance(entry.get("day"), dict)
+                and {"arr","mean_bid1_vol","mean_vol_per_min"} <= entry["day"].keys()
+                and isinstance(entry["day"]["arr"], dict)):
             return symbol, ymd, entry["day"]
 
     if args.arr_engine == "numba":
-        path = fast_engine.prepare_fast_day(args.split_root, symbol, ymd, args.fast_cache_dir)
+        cache_key = hashlib.sha256("".join(sig[5]).encode()).hexdigest()
+        path = fast_engine.prepare_fast_day(args.split_root, symbol, ymd, args.fast_cache_dir/cache_key)
         arr = fast_arr.estimate_day_arr_fast(fast_engine.load_fast_day(path),
                                             offsets=arr_screen.OFFSETS, tick=.001,
                                             price_special_orders=True)
@@ -194,6 +200,7 @@ def classify_calibration(rows, train, threshold):
 
 def robust_day(job):
     symbol, ymd, args = job
+    arr_screen.check_dates([ymd])
     path = fast_engine.prepare_fast_day(args.split_root, symbol, ymd, args.fast_cache_dir)
     day = fast_engine.load_fast_day(path)
     qty = arr_mc.order_qty(day.first_mid)
@@ -279,7 +286,18 @@ def evaluate_comparison_b(arr_rows, robust_strat):
               for s in sorted(rejected.intersection(top))]
     attribution = {f: {t: correlation(arr_rows, real, symbols, f, t) for t in ("sharpe", "mean_pnl")}
                    for f in FACTORS}
+    # README diagnostic only. It must never change the classified or simulated pool.
+    queue = sorted(symbols, key=lambda s: (arr_rows[s]["queue_net_edge_gap"], s))
+    keep = len(queue) - (2 * len(queue)) // 5
+    excluded = queue[keep:]
+    misses = [s for s in top if s in excluded]
+    queue_rule = dict(score="-queue_net_edge_gap", ranking="descending, then symbol ascending",
+                      fraction="floor(2*n/5) lowest", kept_symbols=queue[:keep],
+                      rejected_symbols=excluded, false_negatives=misses,
+                      fnr_of_top30=len(misses)/cutoff,
+                      fnr_of_rejected=len(misses)/len(excluded) if excluded else None)
     return dict(top_k_recall=recall, top30_cutoff=cutoff, robust_top30=top,
+                queue_rule=queue_rule,
                 rejected_symbols=sorted(rejected), false_negatives=missed,
                 fnr_of_rejected=len(missed)/len(rejected) if rejected else 0.,
                 fnr_of_top30=len(missed)/cutoff, attribution=attribution)
@@ -288,6 +306,8 @@ def evaluate_comparison_b(arr_rows, robust_strat):
 def benchmark(args):
     symbols, dates = discover(args.split_root, args.symbols)
     train, test = split_dates(dates, args.train_days)
+    arr_screen.check_dates(train, training=True)
+    arr_screen.check_dates(test)
     cal = {s: {} for s in symbols}
     arr = {}
     held = {name: {s: {} for s in symbols} for name in STRATEGIES}
@@ -323,8 +343,8 @@ def markdown(report):
     symbols, train, test = (report[k] for k in ("symbols", "train_dates", "test_dates"))
     lines = ["# ARR screening against Robust Tier", "",
              f"{len(symbols)} ETFs. Calibration ({len(train)} days) — {', '.join(train)}.",
-             "", f"Holdout ({len(test)} days) — {', '.join(test)}.", "",
-             "Both stages use zero-lookahead L3+U1. Holdout uses historical FIFO with "
+             "", f"Development comparison ({len(test)} days) — {', '.join(test)}.", "",
+             "Both stages use L3+U1. The comparison uses historical FIFO with "
              f"1/2/2 ms feed/entry/response latency and {cfg['fee_rate']*10000:g} bps commission per side.",
              "", f"Monte Carlo uses {cfg['n_paths']} paths and seed {cfg['seed']}. "
              f"The minimum top-30% stability ratio is {cfg['min_stability_ratio']:g}.",
@@ -347,8 +367,14 @@ def markdown(report):
                    for ranker, values in b["legacy"]["top_k_recall"].items() for k in values]
         for key in ("fnr_of_rejected", "fnr_of_top30"):
             metrics.append([key, *(b[m][key] for m in MODELS)])
+            metrics.append(["Queue diagnostic / "+key, *(b[m]["queue_rule"][key] for m in MODELS)])
         table(header, metrics)
         for m in MODELS:
+            q = b[m]["queue_rule"]
+            lines.extend(["", f"{m} queue diagnostic ranks thick minus thin descending, then symbol "
+                          f"ascending. Dropping the last floor(2n/5) would miss "
+                          f"{len(q['false_negatives'])} of {b[m]['top30_cutoff']} top ETFs "
+                          f"({', '.join(q['false_negatives']) or 'none'})."])
             misses = b[m]["false_negatives"]
             labels = ", ".join(f"{r['symbol']} (#{r['robust_rank']}, {r['reason']})" for r in misses)
             lines.extend(["", f"**{m} falsely rejected** — {labels or 'none'}. "
@@ -357,7 +383,7 @@ def markdown(report):
         targets = ("sharpe", "mean_pnl")
         table(["Factor (Spearman)", *(f"{m} / {t}" for m in MODELS for t in targets)],
               ([f, *(b[m]["attribution"][f][t] for m in MODELS for t in targets)] for f in FACTORS))
-    lines.extend(["", "## Per-symbol ARR v2 and holdout results"])
+    lines.extend(["", "## Per-symbol ARR v2 and development results"])
     fields = ("tier", "mc_sharpe", "formula_pnl_5s", "eta", "sign_ac1", "queue_fill_prob_gap",
               "queue_net_edge_gap")
     table(["ETF", *fields, *(f"{n} / {t}" for n in STRATEGIES for t in ("Sharpe", "mean PnL"))],
@@ -381,7 +407,7 @@ def main():
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--fee-rate", type=float, default=.00006)
     parser.add_argument("--min-stability-ratio", type=float, default=.5)
-    parser.add_argument("--workers", type=int, default=6)
+    parser.add_argument("--workers", type=int, default=4, choices=range(1,5))
     args = parser.parse_args()
     if args.n_paths < 1 or args.workers < 1 or not 0 <= args.min_stability_ratio <= 1:
         parser.error("expected positive paths and workers, and stability ratio within [0, 1]")

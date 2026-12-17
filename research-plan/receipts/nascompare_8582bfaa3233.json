@@ -1,0 +1,1578 @@
+{
+  "tag": "nascompare_8582bfaa3233",
+  "details": {
+    "tickparquet2/20240401": {
+      "159915.SZ": {
+        "order": 117145,
+        "trade": 111308,
+        "quote": 4838,
+        "ranges": {
+          "order": [
+            "2024-04-01T09:15:00+08:00",
+            "2024-04-01T14:59:59.960000+08:00"
+          ],
+          "trade": [
+            "2024-04-01T09:15:00.260000+08:00",
+            "2024-04-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-04-01T09:15:00+08:00",
+            "2024-04-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "508177c3829599cda8ab7b3689ea6e18c2265a21702102343006ee3780986094",
+          "trade": "1267ce006f6fa95e0e69052b41a652d58d8110f2a33f296303c1e7b6b1148ef0",
+          "quote": "900c29b10fc1471775d31aea92997e1219576baf1b849f79135271e0cd90580a"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      },
+      "159919.SZ": {
+        "order": 126371,
+        "trade": 124795,
+        "quote": 4804,
+        "ranges": {
+          "order": [
+            "2024-04-01T09:15:00.040000+08:00",
+            "2024-04-01T14:59:56.860000+08:00"
+          ],
+          "trade": [
+            "2024-04-01T09:15:02.230000+08:00",
+            "2024-04-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-04-01T09:15:00+08:00",
+            "2024-04-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "cee03caf9b1954d090dfb255e817ee1670470a9ab4b025853bc89fe1b9e38059",
+          "trade": "2feafba7e83413cdc440ee0da0ee84beb98bf514321220a6673c98b05970da65",
+          "quote": "6d93e10cbe5999701868f201ec07a2c0aaf8ac31d025e39f6edab93bea2a71f8"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      },
+      "300750.SZ": {
+        "order": 162482,
+        "trade": 136873,
+        "quote": 4831,
+        "ranges": {
+          "order": [
+            "2024-04-01T09:15:00.010000+08:00",
+            "2024-04-01T14:59:59.970000+08:00"
+          ],
+          "trade": [
+            "2024-04-01T09:15:00.960000+08:00",
+            "2024-04-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-04-01T09:15:00+08:00",
+            "2024-04-01T15:00:00+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "05526e6f123874af1031f0a5db88f35901401475535013412cc1fa6355acc0d5",
+          "trade": "6f0532798e15370656392413f40366fb1b152eb2a316c78b91b1bdbb142ddcf4",
+          "quote": "7ed2da02aa0776d3d625b80f76c58c935a3814fe5482107fb6d9b35984a24b52"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      }
+    },
+    "tickparquet/20240401": {
+      "159915.SZ": {
+        "order": 117144,
+        "trade": 111307,
+        "quote": 4838,
+        "ranges": {
+          "order": [
+            "2024-04-01T09:15:00+08:00",
+            "2024-04-01T14:59:59.960000+08:00"
+          ],
+          "trade": [
+            "2024-04-01T09:15:00.260000+08:00",
+            "2024-04-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-04-01T09:15:00+08:00",
+            "2024-04-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "508177c3829599cda8ab7b3689ea6e18c2265a21702102343006ee3780986094",
+          "trade": "1267ce006f6fa95e0e69052b41a652d58d8110f2a33f296303c1e7b6b1148ef0",
+          "quote": "900c29b10fc1471775d31aea92997e1219576baf1b849f79135271e0cd90580a"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      },
+      "159919.SZ": {
+        "order": 126370,
+        "trade": 124794,
+        "quote": 4804,
+        "ranges": {
+          "order": [
+            "2024-04-01T09:15:00.040000+08:00",
+            "2024-04-01T14:59:56.860000+08:00"
+          ],
+          "trade": [
+            "2024-04-01T09:15:02.230000+08:00",
+            "2024-04-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-04-01T09:15:00+08:00",
+            "2024-04-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "cee03caf9b1954d090dfb255e817ee1670470a9ab4b025853bc89fe1b9e38059",
+          "trade": "2feafba7e83413cdc440ee0da0ee84beb98bf514321220a6673c98b05970da65",
+          "quote": "6d93e10cbe5999701868f201ec07a2c0aaf8ac31d025e39f6edab93bea2a71f8"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      },
+      "300750.SZ": {
+        "order": 162481,
+        "trade": 136872,
+        "quote": 4831,
+        "ranges": {
+          "order": [
+            "2024-04-01T09:15:00.010000+08:00",
+            "2024-04-01T14:59:59.970000+08:00"
+          ],
+          "trade": [
+            "2024-04-01T09:15:00.960000+08:00",
+            "2024-04-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-04-01T09:15:00+08:00",
+            "2024-04-01T15:00:00+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "05526e6f123874af1031f0a5db88f35901401475535013412cc1fa6355acc0d5",
+          "trade": "6f0532798e15370656392413f40366fb1b152eb2a316c78b91b1bdbb142ddcf4",
+          "quote": "7ed2da02aa0776d3d625b80f76c58c935a3814fe5482107fb6d9b35984a24b52"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      }
+    },
+    "tickparquet2/20240701": {
+      "159915.SZ": {
+        "order": 126431,
+        "trade": 119051,
+        "quote": 4843,
+        "ranges": {
+          "order": [
+            "2024-07-01T09:15:00+08:00",
+            "2024-07-01T14:59:59.740000+08:00"
+          ],
+          "trade": [
+            "2024-07-01T09:15:00.950000+08:00",
+            "2024-07-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-07-01T09:15:00+08:00",
+            "2024-07-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "5f19947deaa684a599f87bca57ddac7ff6bcea7182db2a8fb9bbca6056fd92be",
+          "trade": "175a2caca1628b442bfaf49c9bd8cfbcbc08fbe490cfac375b8747b0b9b26295",
+          "quote": "890484cd8ac9e5b45dc683fd56bf5a81e8a815a6cf82e68910d0cc56ff2f4aac"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      },
+      "159919.SZ": {
+        "order": 112131,
+        "trade": 110335,
+        "quote": 4814,
+        "ranges": {
+          "order": [
+            "2024-07-01T09:15:00.040000+08:00",
+            "2024-07-01T14:59:57.480000+08:00"
+          ],
+          "trade": [
+            "2024-07-01T09:15:01.150000+08:00",
+            "2024-07-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-07-01T09:15:00+08:00",
+            "2024-07-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "bf5b9ed6389bd52e68557bfad49dc9e3d9bec51a7ff5988bc2f17fd2933fadf6",
+          "trade": "5af54be129df97be023dfaf64bce3c49474f4466b1a1835131b96e327e13111f",
+          "quote": "d8f50131bda7267f1961af0965a5db0b886c760c1c2a33d69c5f6f13746386f1"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      },
+      "300750.SZ": {
+        "order": 210757,
+        "trade": 179124,
+        "quote": 4830,
+        "ranges": {
+          "order": [
+            "2024-07-01T09:15:00+08:00",
+            "2024-07-01T14:59:59.810000+08:00"
+          ],
+          "trade": [
+            "2024-07-01T09:15:02.880000+08:00",
+            "2024-07-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-07-01T09:15:00+08:00",
+            "2024-07-01T15:00:00+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "18c7fe1e9b2a0f965bb9557732e57cb843fb3fce7ce4adfebfe780b20102b75e",
+          "trade": "fd7a405c6422ac2fc16a0d2cc9876a717f0cd6e4f3a9758799d0609e23408e24",
+          "quote": "12eda988e78a620768951cccb9b286faad4b8bd1f783c30c44e88df75a7849bb"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      }
+    },
+    "tickparquet/20240701": {
+      "159915.SZ": {
+        "order": 126430,
+        "trade": 119050,
+        "quote": 4843,
+        "ranges": {
+          "order": [
+            "2024-07-01T09:15:00+08:00",
+            "2024-07-01T14:59:59.740000+08:00"
+          ],
+          "trade": [
+            "2024-07-01T09:15:00.950000+08:00",
+            "2024-07-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-07-01T09:15:00+08:00",
+            "2024-07-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "5f19947deaa684a599f87bca57ddac7ff6bcea7182db2a8fb9bbca6056fd92be",
+          "trade": "175a2caca1628b442bfaf49c9bd8cfbcbc08fbe490cfac375b8747b0b9b26295",
+          "quote": "890484cd8ac9e5b45dc683fd56bf5a81e8a815a6cf82e68910d0cc56ff2f4aac"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      },
+      "159919.SZ": {
+        "order": 112130,
+        "trade": 110334,
+        "quote": 4814,
+        "ranges": {
+          "order": [
+            "2024-07-01T09:15:00.040000+08:00",
+            "2024-07-01T14:59:57.480000+08:00"
+          ],
+          "trade": [
+            "2024-07-01T09:15:01.150000+08:00",
+            "2024-07-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-07-01T09:15:00+08:00",
+            "2024-07-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "bf5b9ed6389bd52e68557bfad49dc9e3d9bec51a7ff5988bc2f17fd2933fadf6",
+          "trade": "5af54be129df97be023dfaf64bce3c49474f4466b1a1835131b96e327e13111f",
+          "quote": "d8f50131bda7267f1961af0965a5db0b886c760c1c2a33d69c5f6f13746386f1"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      },
+      "300750.SZ": {
+        "order": 210756,
+        "trade": 179123,
+        "quote": 4830,
+        "ranges": {
+          "order": [
+            "2024-07-01T09:15:00+08:00",
+            "2024-07-01T14:59:59.810000+08:00"
+          ],
+          "trade": [
+            "2024-07-01T09:15:02.880000+08:00",
+            "2024-07-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-07-01T09:15:00+08:00",
+            "2024-07-01T15:00:00+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "18c7fe1e9b2a0f965bb9557732e57cb843fb3fce7ce4adfebfe780b20102b75e",
+          "trade": "fd7a405c6422ac2fc16a0d2cc9876a717f0cd6e4f3a9758799d0609e23408e24",
+          "quote": "12eda988e78a620768951cccb9b286faad4b8bd1f783c30c44e88df75a7849bb"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      }
+    },
+    "tickparquet2/20241008": {
+      "159915.SZ": {
+        "order": 1672835,
+        "trade": 1602607,
+        "quote": 4850,
+        "ranges": {
+          "order": [
+            "2024-10-08T09:15:00+08:00",
+            "2024-10-08T14:59:59.970000+08:00"
+          ],
+          "trade": [
+            "2024-10-08T09:15:00.050000+08:00",
+            "2024-10-08T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-10-08T09:15:00+08:00",
+            "2024-10-08T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "89dd1f083d6d58287b354991366cb9f91732170f2855fcf055a0e21480f701cb",
+          "trade": "f41deec53350f49e802077c4fa1a7dc88b071a110fa9ad4b722d6be9da10ff43",
+          "quote": "10f035bb52ea7cb45bb0d226ad89eb20b5fc551b00c61fab5941b93b75aeeacf"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      },
+      "159919.SZ": {
+        "order": 363328,
+        "trade": 354157,
+        "quote": 4844,
+        "ranges": {
+          "order": [
+            "2024-10-08T09:15:00+08:00",
+            "2024-10-08T14:59:59.970000+08:00"
+          ],
+          "trade": [
+            "2024-10-08T09:15:00.090000+08:00",
+            "2024-10-08T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-10-08T09:15:00+08:00",
+            "2024-10-08T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "410f46e64441dc8bd336ea92d5a7fc22480fdfde9da05a8711df5e31ba14059f",
+          "trade": "20fce9e70d9ac4673d6a4aa3ba5ad70757bdf3b4e5721ab2b95c0ea0d806a1b2",
+          "quote": "9fb411c85ab74d60bb29259aa2b64794f24b4cbd5d4f4b1a3aed6b74485d78d6"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      },
+      "300750.SZ": {
+        "order": 614512,
+        "trade": 549771,
+        "quote": 4838,
+        "ranges": {
+          "order": [
+            "2024-10-08T09:15:00+08:00",
+            "2024-10-08T14:59:59.930000+08:00"
+          ],
+          "trade": [
+            "2024-10-08T09:15:00.400000+08:00",
+            "2024-10-08T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-10-08T09:15:00+08:00",
+            "2024-10-08T15:00:00+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "92cf5b99fbe5b43d36198c271734dacf4a9af09013d94e13eb789fb510ac2b45",
+          "trade": "20658e2fa5195b26547fe9540739dc8ba01b961da332961e5b7fbad4b9482707",
+          "quote": "e7f08104801bba15b43875e9dadde5dec2d2fa99af87c0006f91f7a2f007f638"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      }
+    },
+    "tickparquet/20241008": {
+      "159915.SZ": {
+        "order": 1672834,
+        "trade": 1602606,
+        "quote": 4850,
+        "ranges": {
+          "order": [
+            "2024-10-08T09:15:00+08:00",
+            "2024-10-08T14:59:59.970000+08:00"
+          ],
+          "trade": [
+            "2024-10-08T09:15:00.050000+08:00",
+            "2024-10-08T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-10-08T09:15:00+08:00",
+            "2024-10-08T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "89dd1f083d6d58287b354991366cb9f91732170f2855fcf055a0e21480f701cb",
+          "trade": "f41deec53350f49e802077c4fa1a7dc88b071a110fa9ad4b722d6be9da10ff43",
+          "quote": "10f035bb52ea7cb45bb0d226ad89eb20b5fc551b00c61fab5941b93b75aeeacf"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      },
+      "159919.SZ": {
+        "order": 363327,
+        "trade": 354156,
+        "quote": 4844,
+        "ranges": {
+          "order": [
+            "2024-10-08T09:15:00+08:00",
+            "2024-10-08T14:59:59.970000+08:00"
+          ],
+          "trade": [
+            "2024-10-08T09:15:00.090000+08:00",
+            "2024-10-08T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-10-08T09:15:00+08:00",
+            "2024-10-08T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "410f46e64441dc8bd336ea92d5a7fc22480fdfde9da05a8711df5e31ba14059f",
+          "trade": "20fce9e70d9ac4673d6a4aa3ba5ad70757bdf3b4e5721ab2b95c0ea0d806a1b2",
+          "quote": "9fb411c85ab74d60bb29259aa2b64794f24b4cbd5d4f4b1a3aed6b74485d78d6"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      },
+      "300750.SZ": {
+        "order": 614511,
+        "trade": 549770,
+        "quote": 4838,
+        "ranges": {
+          "order": [
+            "2024-10-08T09:15:00+08:00",
+            "2024-10-08T14:59:59.930000+08:00"
+          ],
+          "trade": [
+            "2024-10-08T09:15:00.400000+08:00",
+            "2024-10-08T15:00:00+08:00"
+          ],
+          "quote": [
+            "2024-10-08T09:15:00+08:00",
+            "2024-10-08T15:00:00+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "92cf5b99fbe5b43d36198c271734dacf4a9af09013d94e13eb789fb510ac2b45",
+          "trade": "20658e2fa5195b26547fe9540739dc8ba01b961da332961e5b7fbad4b9482707",
+          "quote": "e7f08104801bba15b43875e9dadde5dec2d2fa99af87c0006f91f7a2f007f638"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      }
+    },
+    "tickparquet2/20250102": {
+      "159915.SZ": {
+        "order": 381024,
+        "trade": 364353,
+        "quote": 4844,
+        "ranges": {
+          "order": [
+            "2025-01-02T09:15:00+08:00",
+            "2025-01-02T14:59:59.950000+08:00"
+          ],
+          "trade": [
+            "2025-01-02T09:15:00.040000+08:00",
+            "2025-01-02T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-01-02T09:15:00+08:00",
+            "2025-01-02T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "a8cbc9ac155e8fa521b80754e067202a73e9c885c4865b2dd5e5446269f2b088",
+          "trade": "72a93e535a648e3e955a2e2c24acd5724ccb741327a909dee34cfb76ef552f3e",
+          "quote": "2bbae878033f8c1d6dbb38547c26bf3d04c40590079be0a8de90c59c7e947b86"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      },
+      "159919.SZ": {
+        "order": 168867,
+        "trade": 166336,
+        "quote": 4813,
+        "ranges": {
+          "order": [
+            "2025-01-02T09:15:00.050000+08:00",
+            "2025-01-02T14:59:59.620000+08:00"
+          ],
+          "trade": [
+            "2025-01-02T09:15:00.220000+08:00",
+            "2025-01-02T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-01-02T09:15:00+08:00",
+            "2025-01-02T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "4e19971e60740f1dfd81ab8ad4a6bc35dd8777edeecdab9138de72f479e0bf74",
+          "trade": "6b8cec3483071bcd735e91e21fece291491b1dec46ddb9f94d68f37d614c682d",
+          "quote": "8fb8052d3400c1c5b7b36dd6ed7640e8b3e71402424da9d8a43e00d622b660ae"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      },
+      "300750.SZ": {
+        "order": 172126,
+        "trade": 143004,
+        "quote": 4828,
+        "ranges": {
+          "order": [
+            "2025-01-02T09:15:00+08:00",
+            "2025-01-02T14:59:58.510000+08:00"
+          ],
+          "trade": [
+            "2025-01-02T09:15:00.060000+08:00",
+            "2025-01-02T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-01-02T09:15:00+08:00",
+            "2025-01-02T15:00:00+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "e8b28fd382a008d251fd1bb830efbf7efacc21bd3051f22d82a8a30858257f2a",
+          "trade": "cc282b10eb31fca2f5ae9f536ece591c44ff75443dccdeb2a278475127450c7b",
+          "quote": "86a51b531ff249fa0ed616170fc1057d1c759211b38e8d4c46713f11a969050f"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      }
+    },
+    "tickparquet/20250102": {
+      "159915.SZ": {
+        "order": 381023,
+        "trade": 364352,
+        "quote": 4844,
+        "ranges": {
+          "order": [
+            "2025-01-02T09:15:00+08:00",
+            "2025-01-02T14:59:59.950000+08:00"
+          ],
+          "trade": [
+            "2025-01-02T09:15:00.040000+08:00",
+            "2025-01-02T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-01-02T09:15:00+08:00",
+            "2025-01-02T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "a8cbc9ac155e8fa521b80754e067202a73e9c885c4865b2dd5e5446269f2b088",
+          "trade": "72a93e535a648e3e955a2e2c24acd5724ccb741327a909dee34cfb76ef552f3e",
+          "quote": "2bbae878033f8c1d6dbb38547c26bf3d04c40590079be0a8de90c59c7e947b86"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      },
+      "159919.SZ": {
+        "order": 168866,
+        "trade": 166335,
+        "quote": 4813,
+        "ranges": {
+          "order": [
+            "2025-01-02T09:15:00.050000+08:00",
+            "2025-01-02T14:59:59.620000+08:00"
+          ],
+          "trade": [
+            "2025-01-02T09:15:00.220000+08:00",
+            "2025-01-02T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-01-02T09:15:00+08:00",
+            "2025-01-02T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "4e19971e60740f1dfd81ab8ad4a6bc35dd8777edeecdab9138de72f479e0bf74",
+          "trade": "6b8cec3483071bcd735e91e21fece291491b1dec46ddb9f94d68f37d614c682d",
+          "quote": "8fb8052d3400c1c5b7b36dd6ed7640e8b3e71402424da9d8a43e00d622b660ae"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      },
+      "300750.SZ": {
+        "order": 172125,
+        "trade": 143003,
+        "quote": 4828,
+        "ranges": {
+          "order": [
+            "2025-01-02T09:15:00+08:00",
+            "2025-01-02T14:59:58.510000+08:00"
+          ],
+          "trade": [
+            "2025-01-02T09:15:00.060000+08:00",
+            "2025-01-02T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-01-02T09:15:00+08:00",
+            "2025-01-02T15:00:00+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "e8b28fd382a008d251fd1bb830efbf7efacc21bd3051f22d82a8a30858257f2a",
+          "trade": "cc282b10eb31fca2f5ae9f536ece591c44ff75443dccdeb2a278475127450c7b",
+          "quote": "86a51b531ff249fa0ed616170fc1057d1c759211b38e8d4c46713f11a969050f"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      }
+    },
+    "tickparquet2/20250401": {
+      "159915.SZ": {
+        "order": 161611,
+        "trade": 148042,
+        "quote": 4839,
+        "ranges": {
+          "order": [
+            "2025-04-01T09:15:00.040000+08:00",
+            "2025-04-01T14:59:59.730000+08:00"
+          ],
+          "trade": [
+            "2025-04-01T09:15:00.260000+08:00",
+            "2025-04-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-04-01T09:15:00+08:00",
+            "2025-04-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "46a523bd7af07069586f4cb0bcf9d384ae43e6c6cf9a80f7a08c63574e910f0e",
+          "trade": "cfd3cc9c333842ca092ee6f4126d4c45a959b6475813a10f997512509ba2c618",
+          "quote": "7cc1e3c578388e81ab5408da5287f615dad30373f3ce48b97f429e6e1e8d1af7"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      },
+      "159919.SZ": {
+        "order": 127651,
+        "trade": 125785,
+        "quote": 4802,
+        "ranges": {
+          "order": [
+            "2025-04-01T09:15:00.040000+08:00",
+            "2025-04-01T14:59:55.770000+08:00"
+          ],
+          "trade": [
+            "2025-04-01T09:15:01.140000+08:00",
+            "2025-04-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-04-01T09:15:00+08:00",
+            "2025-04-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "86046485e6e87791d7a0a10a393a9decdc4067f4d51e79d797285be8f69f4ade",
+          "trade": "4f9c2a1e753b550bb72f78e76c6dae88fbd50e5728d538627dfc64ee0ab9a167",
+          "quote": "4d568d38e7b904f990d744dc17d25a06a0b6c8038c7df5d4d2c00e18c3151eb8"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      },
+      "300750.SZ": {
+        "order": 163392,
+        "trade": 133134,
+        "quote": 4836,
+        "ranges": {
+          "order": [
+            "2025-04-01T09:15:00.040000+08:00",
+            "2025-04-01T14:59:59.970000+08:00"
+          ],
+          "trade": [
+            "2025-04-01T09:15:00.220000+08:00",
+            "2025-04-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-04-01T09:15:00+08:00",
+            "2025-04-01T15:00:00+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "9465f4844e0843944a032589c8df13c2a11c28c3253642525c895ae698dae491",
+          "trade": "9650cc614fa4e31aa27032d3a5af6dc237d744d0807b426d10861e8dae8a4802",
+          "quote": "a9dfd57de5ab3552e661726be4b73571de9d5f4bad781b208ccf00c8f38502ca"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      }
+    },
+    "tickparquet/20250401": {
+      "159915.SZ": {
+        "order": 161610,
+        "trade": 148041,
+        "quote": 4839,
+        "ranges": {
+          "order": [
+            "2025-04-01T09:15:00.040000+08:00",
+            "2025-04-01T14:59:59.730000+08:00"
+          ],
+          "trade": [
+            "2025-04-01T09:15:00.260000+08:00",
+            "2025-04-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-04-01T09:15:00+08:00",
+            "2025-04-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "46a523bd7af07069586f4cb0bcf9d384ae43e6c6cf9a80f7a08c63574e910f0e",
+          "trade": "cfd3cc9c333842ca092ee6f4126d4c45a959b6475813a10f997512509ba2c618",
+          "quote": "7cc1e3c578388e81ab5408da5287f615dad30373f3ce48b97f429e6e1e8d1af7"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      },
+      "159919.SZ": {
+        "order": 127650,
+        "trade": 125784,
+        "quote": 4802,
+        "ranges": {
+          "order": [
+            "2025-04-01T09:15:00.040000+08:00",
+            "2025-04-01T14:59:55.770000+08:00"
+          ],
+          "trade": [
+            "2025-04-01T09:15:01.140000+08:00",
+            "2025-04-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-04-01T09:15:00+08:00",
+            "2025-04-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "86046485e6e87791d7a0a10a393a9decdc4067f4d51e79d797285be8f69f4ade",
+          "trade": "4f9c2a1e753b550bb72f78e76c6dae88fbd50e5728d538627dfc64ee0ab9a167",
+          "quote": "4d568d38e7b904f990d744dc17d25a06a0b6c8038c7df5d4d2c00e18c3151eb8"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      },
+      "300750.SZ": {
+        "order": 163391,
+        "trade": 133133,
+        "quote": 4836,
+        "ranges": {
+          "order": [
+            "2025-04-01T09:15:00.040000+08:00",
+            "2025-04-01T14:59:59.970000+08:00"
+          ],
+          "trade": [
+            "2025-04-01T09:15:00.220000+08:00",
+            "2025-04-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-04-01T09:15:00+08:00",
+            "2025-04-01T15:00:00+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "9465f4844e0843944a032589c8df13c2a11c28c3253642525c895ae698dae491",
+          "trade": "9650cc614fa4e31aa27032d3a5af6dc237d744d0807b426d10861e8dae8a4802",
+          "quote": "a9dfd57de5ab3552e661726be4b73571de9d5f4bad781b208ccf00c8f38502ca"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      }
+    },
+    "tickparquet2/20250701": {
+      "159915.SZ": {
+        "order": 132863,
+        "trade": 123091,
+        "quote": 4834,
+        "ranges": {
+          "order": [
+            "2025-07-01T09:15:00+08:00",
+            "2025-07-01T14:59:59.620000+08:00"
+          ],
+          "trade": [
+            "2025-07-01T09:15:01.820000+08:00",
+            "2025-07-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-07-01T09:15:00+08:00",
+            "2025-07-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "21cd1bbe631adc691666b89d0396f7f9cc909d49379271d6edd3cfe70bd5b41d",
+          "trade": "9486b4b90a531b20db537ea3a443e34ad236a7ad4d560e26ce125910876fe53c",
+          "quote": "5957c1093bd71276d17c06034196edeb73e0fee741f770b1834b25f26974c3bf"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      },
+      "159919.SZ": {
+        "order": 77988,
+        "trade": 76608,
+        "quote": 4756,
+        "ranges": {
+          "order": [
+            "2025-07-01T09:15:00+08:00",
+            "2025-07-01T14:59:59.540000+08:00"
+          ],
+          "trade": [
+            "2025-07-01T09:15:41.300000+08:00",
+            "2025-07-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-07-01T09:15:00+08:00",
+            "2025-07-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "d408e6af6bf834bbc64b4f307c5e2629f6c5ce75d4b2cb1fe35095229f87108c",
+          "trade": "8142a02b6fc8cf8a43ae5cb19818f6650b6bd474cc0c4d6591e264824ffaed19",
+          "quote": "2719e2dfda64cf3fb839f3ecb58f0f74038ee348e8632878f298e3223e3ab4f4"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      },
+      "300750.SZ": {
+        "order": 87783,
+        "trade": 68420,
+        "quote": 4821,
+        "ranges": {
+          "order": [
+            "2025-07-01T09:15:00.040000+08:00",
+            "2025-07-01T14:59:59.300000+08:00"
+          ],
+          "trade": [
+            "2025-07-01T09:15:00.290000+08:00",
+            "2025-07-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-07-01T09:15:00+08:00",
+            "2025-07-01T15:00:00+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 1,
+          "trade": 1,
+          "quote": 0
+        },
+        "day_ok": false,
+        "fingerprints": {
+          "order": "a3049a90869057bdd2f92499df785cad7c1aeb43331c8d15a30b4b7d337baf0c",
+          "trade": "b749750940fbbc46e28d4d5045654276a5e3cba67e65936d2c6f4e50b1c5cd96",
+          "quote": "d639d76de691d6f350c0ebba44334112afe708f605e2dd1f39e2df4a75cf194b"
+        },
+        "null_keys": {
+          "order": {
+            "wind_code": 0,
+            "ts": 1,
+            "exchange_order_id": 0,
+            "order_code": 0,
+            "order_type": 0,
+            "price": 0,
+            "volume": 0
+          },
+          "trade": {
+            "wind_code": 0,
+            "ts": 1,
+            "trade_id": 0,
+            "bid_order_id": 0,
+            "ask_order_id": 0,
+            "trade_code": 0,
+            "bs_flag": 0,
+            "price": 0,
+            "volume": 0
+          }
+        }
+      }
+    },
+    "tickparquet/20250701": {
+      "159915.SZ": {
+        "order": 132862,
+        "trade": 123090,
+        "quote": 4834,
+        "ranges": {
+          "order": [
+            "2025-07-01T09:15:00+08:00",
+            "2025-07-01T14:59:59.620000+08:00"
+          ],
+          "trade": [
+            "2025-07-01T09:15:01.820000+08:00",
+            "2025-07-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-07-01T09:15:00+08:00",
+            "2025-07-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "21cd1bbe631adc691666b89d0396f7f9cc909d49379271d6edd3cfe70bd5b41d",
+          "trade": "9486b4b90a531b20db537ea3a443e34ad236a7ad4d560e26ce125910876fe53c",
+          "quote": "5957c1093bd71276d17c06034196edeb73e0fee741f770b1834b25f26974c3bf"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      },
+      "159919.SZ": {
+        "order": 77987,
+        "trade": 76607,
+        "quote": 4756,
+        "ranges": {
+          "order": [
+            "2025-07-01T09:15:00+08:00",
+            "2025-07-01T14:59:59.540000+08:00"
+          ],
+          "trade": [
+            "2025-07-01T09:15:41.300000+08:00",
+            "2025-07-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-07-01T09:15:00+08:00",
+            "2025-07-01T15:00:06+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "d408e6af6bf834bbc64b4f307c5e2629f6c5ce75d4b2cb1fe35095229f87108c",
+          "trade": "8142a02b6fc8cf8a43ae5cb19818f6650b6bd474cc0c4d6591e264824ffaed19",
+          "quote": "2719e2dfda64cf3fb839f3ecb58f0f74038ee348e8632878f298e3223e3ab4f4"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      },
+      "300750.SZ": {
+        "order": 87782,
+        "trade": 68419,
+        "quote": 4821,
+        "ranges": {
+          "order": [
+            "2025-07-01T09:15:00.040000+08:00",
+            "2025-07-01T14:59:59.300000+08:00"
+          ],
+          "trade": [
+            "2025-07-01T09:15:00.290000+08:00",
+            "2025-07-01T15:00:00+08:00"
+          ],
+          "quote": [
+            "2025-07-01T09:15:00+08:00",
+            "2025-07-01T15:00:00+08:00"
+          ]
+        },
+        "null_ts": {
+          "order": 0,
+          "trade": 0,
+          "quote": 0
+        },
+        "day_ok": true,
+        "fingerprints": {
+          "order": "a3049a90869057bdd2f92499df785cad7c1aeb43331c8d15a30b4b7d337baf0c",
+          "trade": "b749750940fbbc46e28d4d5045654276a5e3cba67e65936d2c6f4e50b1c5cd96",
+          "quote": "d639d76de691d6f350c0ebba44334112afe708f605e2dd1f39e2df4a75cf194b"
+        },
+        "null_keys": {},
+        "missing_order_ids": 0,
+        "duplicate_order_ids": 0,
+        "off_10ms": 0
+      }
+    }
+  },
+  "bundle": "780f7d6f90264dde6231f04bfec16d1d0d6cb15dbe67ecf0dcc99bc413ea124c"
+}
