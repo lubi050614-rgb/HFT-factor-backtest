@@ -1,6 +1,7 @@
 """Frozen training policies. Execute with local books and reports only."""
 from collections import Counter
 from copy import copy
+from dataclasses import dataclass
 from decimal import Decimal as D
 from types import SimpleNamespace as NS
 
@@ -17,6 +18,42 @@ PROTECTED = ("depth","reserve","dynamic")
 CASH = ("reserve","dynamic")
 
 
+@dataclass(frozen=True, slots=True)
+class SubstitutionRisk:
+    """Local marks only. Positive net means net pending purchases, not P&L."""
+    asof: int
+    net: D | None
+    gross: D | None
+    count: int
+    missing: int
+
+    def valid_at(self, now):
+        return self.asof == now and not self.missing and self.net is not None and self.gross is not None
+
+
+def substitution_risk(portfolio, market, now, stale_ns):
+    net = gross = D(0)
+    missing = count = 0
+    for item in portfolio.pending_settlements:
+        if item.settled or item.announced_amount is not None or not item.kind.endswith("_CASH_SUB"):
+            continue
+        require(item.kind in ("CREATE_CASH_SUB","REDEEM_CASH_SUB"), "unknown substitution type")
+        count += 1
+        book = market.get(item.symbol)
+        if (not book or not book.valid or not book.exch_ts <= getattr(book,"local_ts",book.exch_ts) <= now
+                or now-book.exch_ts > stale_ns):
+            missing += 1
+            continue
+        price = book.mark_price
+        if price is None or not price.is_finite() or price <= 0:
+            missing += 1
+            continue
+        value = price * item.shares
+        gross += value
+        net += value if item.kind == "CREATE_CASH_SUB" else -value
+    return SubstitutionRisk(now, None if missing else net, None if missing else gross, count, missing)
+
+
 def threshold(power):
     used = min(D(1),max(D(0),1-D(power)/CAPITAL))
     return 1+2*used
@@ -28,6 +65,7 @@ class Strategy(Routed):
         self.arm,self.paused = arm,paused
         self.debit = AskDebit()
         self.openings = {}
+        self.opening_risk = {}
         self.filtered = Counter()
         self.candidates = {}
 
@@ -36,7 +74,8 @@ class Strategy(Routed):
             self.debit.reported([event])
         return super().on_order_event(ctx,event)
 
-    def admit(self, ctx, signal, premium, depth, bp):
+    def admit(self, ctx, signal, premium, depth, bp, risk):
+        require(risk.asof == ctx.now, "risk clock")
         # The account view is a private copy. Leave the actual ledger, fees,
         # purchase limits and all downstream order checks untouched.
         power = ctx.portfolio.buying_power
@@ -47,6 +86,7 @@ class Strategy(Routed):
         self._expiry = signal._expiry.copy()
         intent = InstantArbStrategy._open(self,ctx,ctx.market.get(ETF),premium,bp)
         if intent:
+            self.opening_risk[self.arb_id] = risk
             self.openings[self.arb_id] = dict(power=power,bp=bp,depth=depth)
         return intent
 
@@ -172,7 +212,10 @@ class Signals(InstantArbStrategy):
                 st.filtered["threshold"] += 1
                 continue
             old = st.daily_rounds
-            s._callback(st.admit,self,premium,depth,bp)
+            # The fast callback's portfolio omits unannounced items. Pass only
+            # immutable pre-order amounts from this account on the local clock.
+            risk = substitution_risk(s.portfolio,ctx.market,ctx.now,st.stale_ns)
+            s._callback(st.admit,self,premium,depth,bp,risk)
             if st.daily_rounds>old:
                 if st.arm=="base" and not premium and depth<self._shares:
                     stop = True

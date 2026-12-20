@@ -1,6 +1,52 @@
 # ETF 高频回测与申赎套利研究交接
 
-## 2026-12-17 交接 · 从这里继续
+## 2026-12-20 · 开仓研究第三阶段完成
+
+[研究结论](backtest_review/ACCOUNT.md) · [交互对照](backtest_review/account_1220/index.html) · [实验方案](research-plan/ACCOUNT_PROTOCOL.md) · [逐日差额](backtest_review/account_1220/paired_days.csv)
+
+159915 的 7–8 月 32 天、8 段、6 组账户全量对平。任务 `acct_59c92ba5dfe7`。只等 1 ms 少 184 元，等后重算把模拟代买超预计从 9/81 降至 0/83，但较原规则少 15.78 万元。折价高缺量过滤在原时序少 8.11 万元，重算时序多 2,608 元，去最佳段后少 2.55 万元。没有新规则通过。保留原策略作研究基准，不上组合。
+
+原规则分段扣费权益变化合计 +77.78 万元，533 项代买尚未最终确认。改按参考金额重估后为 −3.69 万元，无法判定真实盈利。下轮先追 7 月 17 日重算组申购后 ETF 卖出受限和 8 月 5 日序号 585786 的 300 秒残仓，核对逐笔拒单与代买确认。保持风险上限，9 月未读、10 月封存。离线复验用 `python -m backtest_review.account_report`。
+
+## 2026-12-19 · 开仓研究第二阶段记录
+
+[研究结论与复现](backtest_review/DIRECTION.md) · [交互报告](backtest_review/direction_1219/index.html) · [冻结口径](research-plan/DIRECTION_PROTOCOL.md) · [下一步](research-plan/DECISION_PLAN.md)
+
+原规则与动态组 32 个研究日共 543 轮，542 轮受理。原规则 8 月折价高缺量组 7/53 轮赎回后 5 秒没卖完，低组 0/30。配对后 3 对 0，仅 4 个可比日，且 83 轮都在 9 秒内完成。仅列为短时执行风险候选。溢价预计代买比例未通过复核。828 项代买仍为估值，最终损益未判定。
+
+事后复算发现，原规则 9 轮代买超预期均在同一时间戳的股票报价尚未处理完时触发。用原限价和更新后盘口复现全部 138 处股数差异。下一步先对照逐条决策、等时延迟和等候报价更新后重算三种回放。必须计入等待与下单延迟，禁止回填事后盘口。再单独测试折价缺量，暂不组合。策略未改，9 月未用，10 月封存。
+
+## 2026-12-19 · 开仓研究第一阶段记录
+
+[三阶段计划](research-plan/DECISION_PLAN.md) · [风险接口与交易标签](backtest_review/DECISION.md) · [开仓前特征](backtest_review/decision_1219/features.csv) · [事后标签](backtest_review/decision_1219/labels.csv) · [月度覆盖](backtest_review/decision_1219/coverage.csv)
+
+旧的账务、机会和历史数据验收三步已完成。新一轮先统一风险和标签，再分方向验证，最后做组合与账户对照。原规则与动态组 543 轮中段末闭合 228 轮。原规则 79 轮和动态组 46 轮预计有新增代买的交易均未闭合，共 828 个代买项仍为估值。禁止用它们训练最终损益。原规则 175 轮折价新增代买字段恒为零，171 轮有卖出缺量。折价优先看变现，溢价先查股数偏差。
+
+运行 `python -m backtest_review.decision_report` 复核本地表。[限额回放](backtest_review/decision_1219/replay.json) `riskqa_d94d5c516bdb` 已通过 32 天全量复验，64 份文件哈希、543 轮开仓、214,998 个订单事件、75,344 笔成交和 54 条日结均一致。第一阶段工程验收完成。未取得真实券商代买确认。保留现有训练和封存边界。
+
+## 2026-12-18 交接 · 上一轮进度
+
+**前三阶段已完成。下一步检验开仓前待代买卖金额占篮子金额的比例，能否帮助识别大额损耗。** 在同方向、相近净价差下比较，沿用 2026 年 7–8 月 32 个研究日。7 月定规则，8 月内部复核。已有敞口与预计新增敞口分开，未结估值单列。真实结清样本不足时记为未判定。
+
+[第三阶段报告](backtest_review/HISTORICAL_QA.md) · [逐日验收](backtest_review/history_1218/days.csv) · [连续区间](backtest_review/history_1218/blocks.csv) · [异常回放时点](backtest_review/history_1218/diagnostics.csv)
+
+159915 的 600 个历史候选日中，2026 年上半年通过 103/116 天，2025 年 200/242 天，2024 年 230/242 天。共 533 天、33 段。另 67 天隔离，其中 26 天成分股停牌缺快照，8 天上午回放遇到空值，33 天有其他数据异常。2025-09-30 仅有压缩包，另列。运行 `python -m backtest_review.history_report` 可离线校验。历史日仅完成输入验收，未加入训练。9 月仅验证，10 月继续封存。
+
+[第一阶段报告](backtest_review/TRACE.md) · [逐轮账](backtest_review/trace_1218/rounds.csv) · [7 月 21 日明细](backtest_review/trace_1218/case_subs.csv) · [下一步](research-plan/NEXT.md)
+
+8 个训练区间的原规则和其中 6 段的动态组共 543 轮，1,370 个结算项全部追到原交易。7 月 21 日动态组 −287,698.50 元来自 9 轮申购的 66 笔待代买重估，次日同批回升 194,946.50 元。均未取得最终确认。
+
+原规则 256 轮仅 120 轮在各段末无残仓且已结清，溢价仅 2/81，折价 118/175。不要将未闭合账面损益填为真实标签，也不要只用闭合子集评价两方向。复核命令为 `python -m backtest_review.trace_verify`。NAS 轻量报告编号为 `trace_9d4151078cd3` 与 `casequote_3aba2f9ad6ea`。沿用下文远程流程和日期锁。
+
+[第二阶段报告](backtest_review/OPPORTUNITIES.md) · [机会明细](backtest_review/opportunities_1218/episodes.csv) · [开仓前](backtest_review/opportunities_1218/triggers.csv) · [事后结果](backtest_review/opportunities_1218/outcomes.csv)
+
+32 日共 5,703 次截止前达标机会，原规则参与 254 次、开仓 256 轮。未参与的 5,449 次中 4,390 次首次受阻于资金。原规则 175 轮折价有 171 轮开仓时股票腿缺量。81 轮溢价有 9 轮实际替代股数高于预计。保留已有敞口和预计新增量，成交后字段只能事后复核。机会跨度及是否曾开仓同样不能用作事前特征。
+
+原规则和动态组 543 轮全部追溯到行情序号，订单、成交、日结对照一致。运行 `python -m backtest_review.opportunity_report` 离线复核。NAS 用户工作区 outputs 下 `opps_dee32a0b7a67` 保存 32 日双向更新及账户决策共 64 份 Parquet，`oppcheck_5f61eb109d9e` 保存独立回读摘要。两份报告的恢复方法见第二阶段报告。
+
+继续核实代买确认资料，禁止将未开仓机会直接赋予真实损益。
+
+## 2026-12-17 交接 · 上一轮计划
 
 **先查清每笔申赎最后赚了多少，再筛开仓因子。** 现行对照为 159915.SZ 单市场、空底仓、串行申赎。溢价买股票篮子、申购、卖 ETF，折价买 ETF、赎回、卖股票篮子。比较两组同条件下的账户净权益变化，单列仍靠估值的部分。本轮未批准更换策略、放行新因子或实盘交易。
 

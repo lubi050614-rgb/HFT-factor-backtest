@@ -1,0 +1,35 @@
+{
+  "sources": {
+    "opps_dee32a0b7a67": "2912cef8cd9fbe5ed3aa06b85a0dac6472fb125ab2b40270c33ead979e8f955a",
+    "oppcheck_5f61eb109d9e": "f7713fc053208e2532fafbaf2357d25f66d298f570bb11a8c1b0650453de5073"
+  },
+  "code": {
+    "backtest_review/opportunity.py": "abf57a8b1874f404fcde4ef2e743083268cd983de2c9b6e66f8dd3e9d2ef53a4",
+    "backtest_review/opportunity_run.py": "37209efa916aa45ae834c9fc6f5d49e187a3ee475204275f1a334d6d9bcd9578"
+  },
+  "cli": {
+    "20260717": {
+      "symbol": "159915.SZ",
+      "snapshots": 2400,
+      "events": 216134,
+      "bbo_checked": 2400,
+      "bbo_matched": 2400,
+      "trades": 165547,
+      "engine_trades": 165547,
+      "source_volume": 2177097828,
+      "engine_volume": 2177097828
+    }
+  },
+  "verify_code": "36e93bdacca1aceaf37298b8bd6fd79a6f03f2a123de0ece5e190ed20fe9b409",
+  "trace": "31b9749bd13e1940bdefaef2ea36c6c36002536a0740c42ba392498cdb8551a1",
+  "tables": {
+    "accounts.csv": "d9f0378a30a0389532f0bca20b48816a3810cf63378f37badafb1ecc70dad5f0",
+    "episodes.csv": "89325cc90d1f63816e7bca3064b111f1e2bf321ae3a8c50c4246d5648b8fab99",
+    "reasons.csv": "a07fbf11d0806beae2f127ecfd0e7c2c30a4e53364f81b751bd9d483accad457",
+    "daily.csv": "f2303cd8097f37ba3f4cafa5e300cd3ffb875d5c99e9e861e92a903de5d5a83f",
+    "triggers.csv": "e45cc8c1396481f6cff84db1771d6ea5b512efb90c67efddc5f9bd19b990ce22",
+    "outcomes.csv": "38aba2e4f42cf885471dc27368e6b3e3b656a0cfbe19b0be93d060010c30091a",
+    "files.csv": "786a410f4851fe4e04fa49c5da146c0fce089a5ad3876db8358edfc9205ee85a",
+    "bands.csv": "320e4258ca3291f274198df8e72cb8977c93e2948f493191822a308d1aa86673"
+  }
+}

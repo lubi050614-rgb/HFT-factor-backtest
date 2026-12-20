@@ -1,0 +1,94 @@
+{
+  "alternate": {
+    "checker": "3c982fa6256e3245c7a8999b22c04e5e5a74499cdf3daf9269344396b89def6d",
+    "code": "4c1d43d01602d0ecd0b799191e5057596b43c5d93ba5ac4e33773e73920bb2ec",
+    "passed": 0,
+    "run": "altqa_6fc690f5477f",
+    "sha": "27bcc22767529a162de1ce90a6e5c874063818eaf16f56ced6355c18501c9bcf",
+    "st_verified": 22,
+    "tested": 31
+  },
+  "index_sha": "817878dc0d5d37ed81f3a7e68451fa4752f1479fdd175a6f2fe8f9dadd7687ac",
+  "reports": {
+    "hist2024_0333d3a6e6b2": {
+      "bundle": "fa1b4daf739ffa2bfb1638e2a975b0ad911a4c3c65338a4479399d2d048f3213",
+      "code": "3c982fa6256e3245c7a8999b22c04e5e5a74499cdf3daf9269344396b89def6d",
+      "sha": "d6d0a45b4cde45028e96d9f8fa92512f48a18e511fdd31307a00ea5fecbf2f01"
+    },
+    "hist2025_85f9a0b5ff3b": {
+      "bundle": "05218957a6b18ec55f1759320ee61ca74bd6488adc1ad559ff826bf7c074d1d9",
+      "code": "3c982fa6256e3245c7a8999b22c04e5e5a74499cdf3daf9269344396b89def6d",
+      "sha": "6f950614edbf58f223c5546371c8cf7793f7663aec9a411264a333ff106a9dc5"
+    },
+    "hist2026_53c433b807b7": {
+      "bundle": "677deb3fcc87546b35d07b8ec5b03ca5778c1ca6000846dd819d171511604df2",
+      "code": "3c982fa6256e3245c7a8999b22c04e5e5a74499cdf3daf9269344396b89def6d",
+      "sha": "7495190995fc8f1703e5546d626fadf1da089f1908fdac54953d22dcc9c5e9ab"
+    }
+  },
+  "role": "historical_input_qa_only",
+  "tables": {
+    "alternates.csv": "279fa24c21cde81302c18c3a11d42ab6a9f3fbf90f4fd0403f54d3e9028c42ab",
+    "blocks.csv": "574902db98d84d4c08bd2365272b811219e928ad2a7e0507743effb4ab9fecdb",
+    "days.csv": "18a8779e866f6eb0f2d39635810ae355bfdd4017da8724e20b86dcd0bfdcdf61",
+    "diagnostics.csv": "f37ad6f236e9e081d6c5b600e4404519e0a2f6596ee9c9c35c5461f7f9eb76a2",
+    "primary.csv": "6c32d958bc3d5060266edc908002d5035bb1df4cc6ff9f67718ebb9e511205cc",
+    "st_checks.csv": "a5b27b461e7e8f479b123678ff497d77ee29c527a6e42bd98654ea1e07cadf10"
+  },
+  "years": {
+    "2024": {
+      "candidates": 242,
+      "issues": {
+        "close_totals": 3,
+        "missing_order": 5,
+        "missing_quotes": 1,
+        "order_session": 1,
+        "quote_session": 1,
+        "st_review": 1,
+        "suspension": 1,
+        "totals_unchecked": 2,
+        "trade_ids": 3,
+        "trade_null": 2,
+        "trade_session": 1
+      },
+      "passed": 230,
+      "primary_passed": 208,
+      "quarantined": 12
+    },
+    "2025": {
+      "candidates": 242,
+      "issues": {
+        "close_totals": 9,
+        "missing_order": 11,
+        "missing_quotes": 12,
+        "morning_nan": 8,
+        "no_orders": 1,
+        "order_date": 1,
+        "order_ids": 9,
+        "order_null": 1,
+        "order_session": 1,
+        "overdraw": 7,
+        "quote_session": 1,
+        "suspension": 12,
+        "totals_unchecked": 1,
+        "trade_date": 1,
+        "trade_ids": 11,
+        "trade_null": 1,
+        "trade_session": 1
+      },
+      "passed": 200,
+      "primary_passed": 200,
+      "quarantined": 42
+    },
+    "2026": {
+      "candidates": 116,
+      "issues": {
+        "missing_quotes": 13,
+        "suspension": 13
+      },
+      "passed": 103,
+      "primary_passed": 103,
+      "quarantined": 13
+    }
+  }
+}

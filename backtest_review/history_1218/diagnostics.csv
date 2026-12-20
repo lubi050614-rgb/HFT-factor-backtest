@@ -1,0 +1,9 @@
+day,stage,line,ts,error
+20250804,replay_etf.py,67,1754271093000000001,cannot convert float NaN to integer
+20250919,replay_etf.py,67,1758245694000000001,cannot convert float NaN to integer
+20250922,replay_etf.py,67,1758504633000000001,cannot convert float NaN to integer
+20250923,replay_etf.py,67,1758591027000000001,cannot convert float NaN to integer
+20250924,replay_etf.py,67,1758677715000000001,cannot convert float NaN to integer
+20250926,replay_etf.py,67,1758850239000000001,cannot convert float NaN to integer
+20251009,replay_etf.py,67,1759973658000000001,cannot convert float NaN to integer
+20251217,replay_etf.py,67,1765935165000000001,cannot convert float NaN to integer

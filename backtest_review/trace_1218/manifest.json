@@ -1,0 +1,32 @@
+{
+  "sources": {
+    "trace_9d4151078cd3": "31b9749bd13e1940bdefaef2ea36c6c36002536a0740c42ba392498cdb8551a1",
+    "casequote_3aba2f9ad6ea": "b99ac90c61d3e92600ce4809b0ecd0cfe1c1024aa8b31ae3282bdf915bad84f5"
+  },
+  "code": {
+    "backtest_review/phase_run.py": "dfce2ae6718ef313452e5ef97a6e5ba217b1e007c14d4e8e3b28ff0807202136",
+    "backtest_review/trace_run.py": "ead03b2fa97096ae0bd91f9c8faf5b927adac3cae57ca8b4d07f25bbb7b84174"
+  },
+  "replay": {
+    "symbol": "159915.SZ",
+    "snapshots": 2400,
+    "events": 274142,
+    "bbo_checked": 2400,
+    "bbo_matched": 2400,
+    "trades": 222294,
+    "engine_trades": 222294,
+    "source_volume": 2703863869,
+    "engine_volume": 2703863869
+  },
+  "quote_code": "772740997c6455dba0cf0e846775c225c21dcd06062aa234a4b960fc41c92a33",
+  "tables": {
+    "daily.csv": "005fc599179ac8ba2f851fcaa49c17c0f9475ffaf7eb723313df87efdee08c76",
+    "settlements.csv": "57e3a2338a64a494bc9341935276003817a1c540c01e3f4ac421cd98042dbc8b",
+    "rounds.csv": "f36dcf39b05aac9fe9c22829bf124216dbf1459b7486a4f8340bf827a9f0f927",
+    "windows.csv": "32eab0ee700f4d6a8b59d6cf80336b3733d06bc2e74f1c1d8d58627e653c06f1",
+    "case_subs.csv": "0cbb55da9ab59b0563e110706dbebc14990472a02fc02ebe9de1bc293372a8cc",
+    "case_path.csv": "ebdf6b872d4b9930d060fcd5c555f2d47f882f81275c132dabbff2c1a1b47cff",
+    "case_symbols.csv": "77e16d6af3bab5b8e8987189229f7788a7f1b82fffdf20e32692b8deb4a40a7e",
+    "case_rounds.csv": "26bba1600cbd55fb88f871c1d50a0fbd98adbb4e43a5df178eff09e9cce88deb"
+  }
+}

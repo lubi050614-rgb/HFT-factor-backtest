@@ -1,0 +1,32 @@
+{
+  "cuts": {
+    "DISCOUNT": {
+      "old_net_ratio": "0.4064562100788933343973926892",
+      "power": "9147680.54075042",
+      "residual_ratio": "0.06116718883312189159848487185"
+    },
+    "PREMIUM": {
+      "new_sub_ratio": "0.0918283282258853036687641660",
+      "old_net_ratio": "0.4684718807916170288673198030",
+      "power": "8604863.59436800"
+    }
+  },
+  "decision": "b76efd55b6030dfa2c9144c0e089c93e7dbb6a516869fcee430332f799e1328e",
+  "files": {
+    "comparisons.csv": "20f059c063af6ef583f695642a7f28fb6f56775bee82f2d83b34aa7355ba7aee",
+    "discount.csv": "b3f6ee2671775f6209792672723457952a4d9034b3ecf53e041519750aaf6911",
+    "discount_groups.csv": "602ee707ca2ba06d6b28b2b13a2e83847233d483ab7e01efcd64ce76a3de5fd0",
+    "excluded.csv": "6f950033d551f83748d0773bdd1cc42071fc96de5a16430f37012b297137e224",
+    "leave_one_day.csv": "bee1616c0888aaa222c07151e3c74d0ed642766dd6a5abe5809bbf0ccb277ef1",
+    "marks.csv": "24abae8af8cb2fb46c19f97c15cb97469d970f2c33cff70cae02fb61545b2e1a",
+    "pairs.csv": "67164e474acbfe0d7ef331647e5d0375d9ff8aa9c63ef5bde387e9e2fb65f024",
+    "premium.csv": "db182d98ab9cb408a73989a28e05c519556afec15948f27aaef203ea9e83d23e",
+    "premium_groups.csv": "47ab21323388fe2e7b89eba5b11829409990735e6c470c9f87ccb68c7b8289d3",
+    "replay.json": "a7ebedc81cc6c1f890da7ad99db622ccbacfc780c6041e1df23effee273e9395",
+    "strata.csv": "dfe9a8e69b9e1e56db24ca944c1450c0f386de077a09c5c4b29cb04afdb49fc6"
+  },
+  "matched_dynamic_5s": 239,
+  "protocol": "d942fbbc5488f2bb2f72e807a24aaa707a4891320a38ce888fa470451f54f700",
+  "run": "direction_e39a5029da38",
+  "source_trace": "31b9749bd13e1940bdefaef2ea36c6c36002536a0740c42ba392498cdb8551a1"
+}

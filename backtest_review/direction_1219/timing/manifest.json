@@ -1,0 +1,13 @@
+{
+  "files": {
+    "clock.json": "b1ccd7caf37d937cc3c0938b64e8f80839dedb657283a5187a33478e1757a960",
+    "entries.csv": "e954b7cca328752cddcd6a440f87381c7cb2f42a51199216789f5defa303db97",
+    "legs.csv": "aea01f305bb055bf912f32be5d58625776c7166de27ccbc1321b027fbaab5583",
+    "stock.json": "ef5cd5211f1fd8b90225cea9749e085d22ed5f52cf6555446ec944b45b971e94"
+  },
+  "role": "posthoc_only",
+  "runs": {
+    "clock": "dirclock_bd777754f50b",
+    "stock": "dirgap_1c7df4b10c4b"
+  }
+}

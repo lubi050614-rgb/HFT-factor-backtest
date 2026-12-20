@@ -109,7 +109,7 @@ def account(s, before, previous):
                 partial_by_kind=s.partial_orders)
 
 
-def run_day(base,day,accounts,prev,paused,ref=False):
+def run_day(base,day,accounts,prev,paused,ref=False,*,observer=None):
     guard("panel",[day])
     known = train_gate.recovery()[0][day]
     train_gate.copy_day(base,day,known)
@@ -132,6 +132,9 @@ def run_day(base,day,accounts,prev,paused,ref=False):
     scan = Signals(sessions,params)
     phase_stream.run(sessions,phase_stream.stream(folder,pcf,extra),scan.deliver)
     rows = {arm:account(s,previous[arm],prev[arm]) for arm,s in zip(accounts,sessions)}
+    if observer is not None:
+        for arm,s in zip(accounts,sessions):
+            observer(arm,s,rows[arm])
     if ref:
         return rows
     return accounts,rows

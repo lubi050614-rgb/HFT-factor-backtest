@@ -1,0 +1,14 @@
+{
+  "replay_checked": true,
+  "scope": "simulated_training_coverage_only",
+  "sources": {
+    "opportunities_1218": "fab04236ce2f4834b2032221e0207051a188fb7cf847cb4a7ab9ee46ba729db0",
+    "trace_1218": "8675d3d71dbf59b57d137a953040253e51f023fb6f6d01abdd9332a0092755d8"
+  },
+  "tables": {
+    "coverage.csv": "1eb81bd2f85f0a25d9077e1e935aa815a1194f39135d333848ff27a8ff13fa2d",
+    "features.csv": "3dbc9cec43864b51224ede5b76afbb295af9960993e6cc72ee82a566f72f7211",
+    "labels.csv": "9b8efb7d213ad037e4d80e456d533ce84bde84dbea550cc24174f43225a4d34a",
+    "replay.json": "6925f90699de60d2863a90677f843a89e91b8703e3b1ade0325ec467d43fb6ee"
+  }
+}

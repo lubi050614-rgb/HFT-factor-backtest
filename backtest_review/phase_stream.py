@@ -6,6 +6,8 @@ from operator import itemgetter
 
 import polars as pl
 from hft_platform.arb import engine as eng, feed
+from hft_platform.arb.runner import apply_opening_confirmations
+from datetime import date
 from hft_platform.data import DEPTH, ORDER, TRADE
 from arbbench.panel import ETF
 from backtest_review.pilot_input import require
@@ -106,6 +108,8 @@ def dispatch(s):
         require(not s.matcher.working,"Unexpected resting order")
     elif kind == eng._CR_ARRIVAL:
         s._cr_arrival(data)
+    elif kind == eng._CONFIRM:
+        s._confirm(*data)
     elif kind == eng._REPORT:
         s._report(data)
     elif kind == eng._TIMER:
@@ -117,8 +121,14 @@ def dispatch(s):
         raise ValueError(("Unexpected clock event",kind))
 
 
-def run(sessions, tape, on_local):
+def run(sessions, tape, on_local, *, opening_confirmations=None):
     """ArbSession priorities: exchange, arrival/CR/report, local, timer, finish."""
+    # Only explicitly matched, pre-open records. Never copy one account's
+    # confirmations into hypothetical branches with the same acceptance numbers.
+    if opening_confirmations:
+        require(set(opening_confirmations) <= set(sessions), "unknown confirmation account")
+        for s, records in opening_confirmations.items():
+            apply_opening_confirmations(records,date.fromisoformat(s.pcf.trade_date),s.cr_engine,s.portfolio)
     pending = deque()
     first = True
     end = 0

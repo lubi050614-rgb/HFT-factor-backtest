@@ -1,0 +1,2 @@
+start,arm,day,arb_id,direction,month,policy,edge_bp,power,old_net_ratio,factor,band,power_band,old_band,reason
+20260702,residual,20260702,ARB-0021,DISCOUNT,202607,original,1.062693081294508161447768644,7107610.17694190,0.8782604677762581008063751984,0.1850684618881394219511042497,high,low,high,unaccepted

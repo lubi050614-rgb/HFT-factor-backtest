@@ -181,7 +181,13 @@ def _confirmations(root, day, cr, portfolio):
     path = root / "substitution_confirmations.json"
     if not path.is_file():
         return
-    for row in json.loads(path.read_text(encoding="utf-8-sig"), parse_float=Decimal):
+    apply_opening_confirmations(json.loads(path.read_text(encoding="utf-8-sig"), parse_float=Decimal),
+                                day, cr, portfolio)
+
+
+def apply_opening_confirmations(rows, day, cr, portfolio):
+    """Apply a single account's pre-open broker rows for this visible date."""
+    for row in rows:
         if row["visible_date"] != day.isoformat():
             raise ValueError("Confirmation file belongs to a different session")
         matches = [i for i in portfolio.pending_settlements if i.kind.endswith("_CASH_SUB")
