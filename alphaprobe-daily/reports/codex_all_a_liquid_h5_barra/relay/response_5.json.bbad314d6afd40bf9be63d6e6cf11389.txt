@@ -1,0 +1,31 @@
+{
+  "theme": "Five-day upside drift from sustained turnover expansion with muted price impact, compressed trading ranges and asymmetric liquidity on advancing days",
+  "allowed_columns": [
+    "amihud_1d",
+    "turnover_rate",
+    "total_turnover",
+    "turnover_20d_mean",
+    "adj_volume",
+    "hl_range",
+    "abs_ret_1d",
+    "ret_1d",
+    "intraday_ret",
+    "vwap_dev",
+    "close_pos",
+    "adj_vwap"
+  ],
+  "seed_expressions": [
+    "sub_cs(ts_rank(turnover_rate, 20), ts_rank(hl_range, 20))",
+    "sub_cs(log_ratio(total_turnover, turnover_20d_mean), ts_zscore(amihud_1d, 40))",
+    "neg(ts_corr(turnover_rate, hl_range, 20))",
+    "neg(ts_corr(adj_volume, abs_ret_1d, 40))",
+    "sub_cs(ts_corr(pos_part(ret_1d), turnover_rate, 20), ts_corr(neg_part(ret_1d), turnover_rate, 20))",
+    "gate_low(ts_decay_lin(ts_zscore(turnover_rate, 20), 5), hl_range, 40)",
+    "gate_high(neg(ts_zscore(amihud_1d, 20)), total_turnover, 40)",
+    "agree_gate(ts_ema_diff(adj_vwap, 3, 10), neg(ts_delta(hl_range, 5)))",
+    "sub_cs(ts_pos_frac(ts_delta(turnover_rate, 1), 10), ts_rank(amihud_1d, 60))",
+    "gate_low(ts_corr(vwap_dev, adj_volume, 20), abs_ret_1d, 20)",
+    "add_cs(neg(ts_rank(ts_std(ret_1d, 5), 40)), ts_corr(close_pos, turnover_rate, 10))",
+    "neg(ts_corr(neg_part(intraday_ret), total_turnover, 60))"
+  ]
+}

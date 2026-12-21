@@ -1,0 +1,40 @@
+{
+  "theme": "Five-day reversal after abnormal trading activity, conditioned on intraday selling pressure, liquidity shocks and medium-term trend resilience",
+  "allowed_columns": [
+    "adj_close",
+    "adj_vwap",
+    "ret_1d",
+    "ret_5d",
+    "ret_20d",
+    "intraday_ret",
+    "overnight_ret",
+    "close_pos",
+    "shadow_imb",
+    "vwap_dev",
+    "turnover_rate",
+    "amihud_1d",
+    "hl_range",
+    "num_trades",
+    "avg_trade_amt",
+    "cfp_ratio_ttm",
+    "ep_ratio_ttm"
+  ],
+  "seed_expressions": [
+    "gate_high(neg(ret_5d),turnover_rate,20)",
+    "gate_high(neg(ts_decay_lin(intraday_ret,3)),num_trades,20)",
+    "gate_high(neg(ts_mean(vwap_dev,3)),hl_range,20)",
+    "gate_low(neg(ts_zscore(ret_5d,40)),amihud_1d,20)",
+    "agree_gate(neg(ret_5d),ts_log_ret(adj_close,60))",
+    "sub_cs(ts_mean(overnight_ret,10),ts_mean(intraday_ret,5))",
+    "neg(ts_corr(ret_1d,turnover_rate,20))",
+    "neg(ts_corr(intraday_ret,num_trades,40))",
+    "gate_high(ts_decay_lin(close_pos,3),avg_trade_amt,20)",
+    "agree_gate(ts_mean(shadow_imb,5),neg(ts_log_ret(adj_vwap,3)))",
+    "div_mag(neg(ret_5d),ts_std(ret_1d,20))",
+    "sub_cs(ts_pos_frac(ret_1d,60),ts_range_pos(adj_close,5))",
+    "agree_gate(neg(ts_mean(vwap_dev,5)),ts_ema_diff(adj_close,20,60))",
+    "add_cs(neg(ts_rank(ret_5d,20)),cs_rank(cfp_ratio_ttm))",
+    "agree_gate(neg(ts_zscore(intraday_ret,20)),cs_demean(ep_ratio_ttm))",
+    "sub_cs(ts_rank(ret_20d,120),ts_rank(ret_5d,20))"
+  ]
+}

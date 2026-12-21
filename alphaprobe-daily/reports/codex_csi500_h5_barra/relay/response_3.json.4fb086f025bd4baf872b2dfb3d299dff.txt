@@ -1,0 +1,33 @@
+{
+  "theme": "Five-day recovery from overnight selling absorbed during regular trading, supported by declining downside illiquidity, resilient closing strength and long-term cash-flow valuation",
+  "allowed_columns": [
+    "overnight_ret",
+    "intraday_ret",
+    "close_pos",
+    "shadow_imb",
+    "ret_1d",
+    "amihud_1d",
+    "turnover_rate",
+    "hl_range",
+    "abs_ret_1d",
+    "cfp_ratio_ttm",
+    "book_to_market_ratio_lf",
+    "dividend_yield_ttm",
+    "adj_close",
+    "adj_vwap"
+  ],
+  "seed_expressions": [
+    "ts_decay_lin(sub_cs(intraday_ret, overnight_ret), 3)",
+    "gate_high(ts_mean(intraday_ret, 3), neg_part(overnight_ret), 40)",
+    "neg(ts_corr(overnight_ret, turnover_rate, 40))",
+    "neg(ts_corr(neg_part(ret_1d), amihud_1d, 60))",
+    "sub_cs(ts_mean(close_pos, 3), ts_zscore(amihud_1d, 40))",
+    "gate_high(ts_decay_lin(close_pos, 5), hl_range, 60)",
+    "neg(ts_zscore(ts_std(overnight_ret, 5), 60))",
+    "sub_cs(cs_rank(cfp_ratio_ttm), ts_rank(amihud_1d, 60))",
+    "add_cs(cs_rank(book_to_market_ratio_lf), ts_pos_frac(intraday_ret, 5))",
+    "agree_gate(ts_zscore(cfp_ratio_ttm, 120), ts_mean(intraday_ret, 3))",
+    "gate_low(cs_rank(dividend_yield_ttm), abs_ret_1d, 40)",
+    "add_cs(ts_decay_lin(px_log_ratio(adj_close, adj_vwap), 3), neg(ts_corr(ret_1d, turnover_rate, 60)))"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "theme": "Five-day upside continuation from rising price floors, efficient VWAP advances and increasing trade size relative to realized volatility, supported by stable trading ranges",
+  "allowed_columns": [
+    "adj_low",
+    "adj_high",
+    "adj_vwap",
+    "adj_close",
+    "ret_1d",
+    "intraday_ret",
+    "hl_range",
+    "abs_ret_1d",
+    "avg_trade_amt",
+    "num_trades",
+    "vwap_dev",
+    "close_pos"
+  ],
+  "seed_expressions": [
+    "ts_log_ret(adj_low, 5)",
+    "div_mag(ts_log_ret(adj_vwap, 5), ts_std(ret_1d, 10))",
+    "ts_decay_lin(log_ratio(avg_trade_amt, hl_range), 5)",
+    "ts_delta(log_ratio(avg_trade_amt, hl_range), 3)",
+    "gate_low(ts_log_ret(adj_low, 10), ts_std(hl_range, 5), 20)",
+    "sub_cs(ts_log_ret(adj_low, 5), ts_log_ret(adj_high, 5))",
+    "ts_corr(intraday_ret, avg_trade_amt, 5)",
+    "neg(ts_corr(abs_ret_1d, num_trades, 20))",
+    "agree_gate(ts_range_pos(adj_vwap, 20), ts_mean(vwap_dev, 3))",
+    "gate_low(ts_decay_lin(close_pos, 5), ts_std(ret_1d, 5), 40)"
+  ]
+}

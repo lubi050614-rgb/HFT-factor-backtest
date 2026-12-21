@@ -1,0 +1,32 @@
+{
+  "theme": "Five-day upside continuation from asymmetric range expansion, rising price floors and persistent closes above VWAP, reinforced by attractive cash flow yields",
+  "allowed_columns": [
+    "adj_close",
+    "adj_high",
+    "adj_low",
+    "adj_vwap",
+    "hl_range",
+    "abs_ret_1d",
+    "ret_1d",
+    "intraday_ret",
+    "close_pos",
+    "shadow_imb",
+    "vwap_dev",
+    "cfp_ratio_ttm",
+    "ep_ratio_ttm"
+  ],
+  "seed_expressions": [
+    "ts_corr(ret_1d, hl_range, 10)",
+    "ts_corr(intraday_ret, abs_ret_1d, 20)",
+    "sub_cs(ts_log_ret(adj_low, 5), ts_log_ret(adj_high, 5))",
+    "add_cs(ts_log_ret(adj_low, 3), ts_decay_lin(close_pos, 5))",
+    "gate_high(ts_decay_lin(vwap_dev, 3), hl_range, 20)",
+    "agree_gate(ts_log_ret(adj_low, 5), ts_mean(vwap_dev, 5))",
+    "sub_cs(ts_std(pos_part(ret_1d), 10), ts_std(neg_part(ret_1d), 10))",
+    "add_cs(ts_pos_frac(vwap_dev, 5), ts_corr(close_pos, hl_range, 20))",
+    "add_cs(cfp_ratio_ttm, ts_corr(intraday_ret, hl_range, 20))",
+    "add_cs(ep_ratio_ttm, ts_range_pos(adj_low, 10))",
+    "add_cs(cfp_ratio_ttm, agree_gate(ts_log_ret(adj_vwap, 5), ts_decay_lin(close_pos, 3)))",
+    "add_cs(ts_log_ret(adj_close, 5), ts_corr(shadow_imb, hl_range, 10))"
+  ]
+}

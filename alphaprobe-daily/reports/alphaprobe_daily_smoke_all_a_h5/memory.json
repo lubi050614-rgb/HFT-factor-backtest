@@ -1,0 +1,806 @@
+{
+  "rounds": [
+    {
+      "round_id": 1,
+      "theme": "price_trend + intraday_structure",
+      "effective_trials": 9.418908047286076,
+      "spectral_health": {
+        "effective_trials": 2.73550995140682,
+        "leading_share": 0.45284201860859047
+      }
+    },
+    {
+      "round_id": 2,
+      "theme": "volume_liquidity + volatility_range",
+      "effective_trials": 12.728940285248637,
+      "spectral_health": {
+        "effective_trials": 4.287512542356712,
+        "leading_share": 0.383741621152861
+      }
+    }
+  ],
+  "dag": {
+    "nodes": [
+      {
+        "node_id": "F00001",
+        "expression": "cs_ind_neutral(ts_log_ret(adj_close, 20))",
+        "canonical_key": "cs_ind_neutral(ts_log_ret(adj_close, 20))",
+        "columns": [
+          "adj_close"
+        ],
+        "domains": [
+          "price_trend"
+        ],
+        "depth": 3,
+        "parent_ids": [],
+        "train_qual_score": 0.3393676015202584,
+        "train_direction": -1.0,
+        "train_metrics": {
+          "raw_mean_ic": -0.040691164766911855,
+          "signed_mean_ic": 0.040691164766911855,
+          "direction": -1.0,
+          "sign_consistent": true,
+          "ic_std": 0.09702982447714474,
+          "icir": 0.4193676015202584,
+          "t_stat_nw": 6.833999814232874,
+          "ic_win_rate": 0.676906779661017,
+          "n_days": 944,
+          "finite_frac": 0.9823900175517136,
+          "active_frac": 1.0,
+          "signal_rank_ac1": 0.9265906237288678,
+          "yearly_ic": {
+            "2020": 0.03369497286796326,
+            "2021": 0.04374417396569133,
+            "2022": 0.04989788822104411,
+            "2023": 0.0347176159629378
+          },
+          "regime_ic": {
+            "low_vol": 0.04868489488533171,
+            "high_vol": 0.032697434648491994
+          },
+          "quantile_5_means": [
+            -0.000708088642287564,
+            0.002786844283963153,
+            0.003576714028052411,
+            0.0035601253930204776,
+            0.002717575861793365
+          ],
+          "mono_5": 0.3,
+          "ls_spread_5": 0.003425664504080929,
+          "quantile_10_means": [
+            -0.002843539202982457,
+            0.0014297625467793978,
+            0.0025411514192596307,
+            0.0030321011396497494,
+            0.003476435912705978,
+            0.003680884348388002,
+            0.0037112045947006746,
+            0.003406257428401147,
+            0.002988837829966601,
+            0.0024470828389797994
+          ],
+          "mono_10": 0.40606060606060607,
+          "ls_spread_10": 0.005290622041962257,
+          "topk_gross_excess_ann": -0.016734338446942183,
+          "topk_net_excess_ann": -0.11266477912490828,
+          "topk_net_sharpe": -0.8513780219248871,
+          "topk_daily_turnover": 0.132135593220339,
+          "topk_max_drawdown": -0.42964153347595924
+        },
+        "retrieval_count": 0,
+        "failed_children": 0
+      },
+      {
+        "node_id": "F00002",
+        "expression": "ret_20d",
+        "canonical_key": "ret_20d",
+        "columns": [
+          "ret_20d"
+        ],
+        "domains": [
+          "price_trend"
+        ],
+        "depth": 1,
+        "parent_ids": [],
+        "train_qual_score": 0.27659730921217635,
+        "train_direction": -1.0,
+        "train_metrics": {
+          "raw_mean_ic": -0.03950316568598049,
+          "signed_mean_ic": 0.03950316568598049,
+          "direction": -1.0,
+          "sign_consistent": true,
+          "ic_std": 0.13318787615069416,
+          "icir": 0.29659730921217636,
+          "t_stat_nw": 5.0026894613901485,
+          "ic_win_rate": 0.6122881355932204,
+          "n_days": 944,
+          "finite_frac": 0.9835958984416636,
+          "active_frac": 1.0,
+          "signal_rank_ac1": 0.9293967847514506,
+          "yearly_ic": {
+            "2020": 0.03303330654646973,
+            "2021": 0.030188120780665403,
+            "2022": 0.048479356277877146,
+            "2023": 0.0460035740625206
+          },
+          "regime_ic": {
+            "low_vol": 0.053516831710509714,
+            "high_vol": 0.02548949966145125
+          },
+          "quantile_5_means": [
+            -0.00047656694917132486,
+            0.00362265312781511,
+            0.0037475582306087446,
+            0.0029450659570206495,
+            0.0020691725232260707
+          ],
+          "mono_5": 0.1,
+          "ls_spread_5": 0.0025457394723973955,
+          "quantile_10_means": [
+            -0.0027580659576031184,
+            0.0018140420561763952,
+            0.003327961439450015,
+            0.003910912646579847,
+            0.003893328131895616,
+            0.0036063495321206627,
+            0.0030951694113502894,
+            0.0027868769244122596,
+            0.0022942320317571865,
+            0.0018477253550261536
+          ],
+          "mono_10": 0.05454545454545454,
+          "ls_spread_10": 0.004605791312629272,
+          "topk_gross_excess_ann": -0.02692544265515245,
+          "topk_net_excess_ann": -0.1239325782483728,
+          "topk_net_sharpe": -0.8475466061643624,
+          "topk_daily_turnover": 0.13361864406779664,
+          "topk_max_drawdown": -0.47302475242190933
+        },
+        "retrieval_count": 1,
+        "failed_children": 0
+      },
+      {
+        "node_id": "F00003",
+        "expression": "overnight_ret",
+        "canonical_key": "overnight_ret",
+        "columns": [
+          "overnight_ret"
+        ],
+        "domains": [
+          "intraday_structure"
+        ],
+        "depth": 1,
+        "parent_ids": [],
+        "train_qual_score": 0.26987365550192066,
+        "train_direction": 1.0,
+        "train_metrics": {
+          "raw_mean_ic": 0.017548387994190107,
+          "signed_mean_ic": 0.017548387994190107,
+          "direction": 1.0,
+          "sign_consistent": true,
+          "ic_std": 0.060538057395401475,
+          "icir": 0.2898736555019207,
+          "t_stat_nw": 8.043448642867672,
+          "ic_win_rate": 0.6379668049792531,
+          "n_days": 964,
+          "finite_frac": 1.0,
+          "active_frac": 1.0,
+          "signal_rank_ac1": 0.053825903830105735,
+          "yearly_ic": {
+            "2020": 0.014358465888447585,
+            "2021": 0.013577475157806492,
+            "2022": 0.019107548636891906,
+            "2023": 0.023322820262846097
+          },
+          "regime_ic": {
+            "low_vol": 0.018345898115206757,
+            "high_vol": 0.016750877873173455
+          },
+          "quantile_5_means": [
+            0.00046974222998511655,
+            0.0025070114178014813,
+            0.002594901497914668,
+            0.0028252065348042775,
+            0.002359422774589571
+          ],
+          "mono_5": 0.4,
+          "ls_spread_5": 0.0018896805446044548,
+          "quantile_10_means": [
+            -0.0010828238038503304,
+            0.0020216013833001777,
+            0.0024378013605659346,
+            0.0025830378398889356,
+            0.0025896369366583236,
+            0.00259699814878762,
+            0.002790580241400352,
+            0.0028604309081588387,
+            0.002792072676474171,
+            0.0019260022349151143
+          ],
+          "mono_10": 0.5515151515151515,
+          "ls_spread_10": 0.003008826038765445,
+          "topk_gross_excess_ann": -0.2618793474698637,
+          "topk_net_excess_ann": -0.40227750514621224,
+          "topk_net_sharpe": -2.7553552253208844,
+          "topk_daily_turnover": 0.19338589211618262,
+          "topk_max_drawdown": -0.8334973738763801
+        },
+        "retrieval_count": 0,
+        "failed_children": 0
+      },
+      {
+        "node_id": "F00004",
+        "expression": "cs_demean(overnight_ret)",
+        "canonical_key": "cs_demean(overnight_ret)",
+        "columns": [
+          "overnight_ret"
+        ],
+        "domains": [
+          "intraday_structure"
+        ],
+        "depth": 2,
+        "parent_ids": [],
+        "train_qual_score": 0.24987365550192067,
+        "train_direction": 1.0,
+        "train_metrics": {
+          "raw_mean_ic": 0.017548387994190107,
+          "signed_mean_ic": 0.017548387994190107,
+          "direction": 1.0,
+          "sign_consistent": true,
+          "ic_std": 0.060538057395401475,
+          "icir": 0.2898736555019207,
+          "t_stat_nw": 8.043448642867672,
+          "ic_win_rate": 0.6379668049792531,
+          "n_days": 964,
+          "finite_frac": 1.0,
+          "active_frac": 1.0,
+          "signal_rank_ac1": 0.053825903830105735,
+          "yearly_ic": {
+            "2020": 0.014358465888447585,
+            "2021": 0.013577475157806492,
+            "2022": 0.019107548636891906,
+            "2023": 0.023322820262846097
+          },
+          "regime_ic": {
+            "low_vol": 0.018345898115206757,
+            "high_vol": 0.016750877873173455
+          },
+          "quantile_5_means": [
+            0.00046974222998511655,
+            0.0025070114178014813,
+            0.002594901497914668,
+            0.0028252065348042775,
+            0.002359422774589571
+          ],
+          "mono_5": 0.4,
+          "ls_spread_5": 0.0018896805446044548,
+          "quantile_10_means": [
+            -0.0010828238038503304,
+            0.0020216013833001777,
+            0.0024378013605659346,
+            0.0025830378398889356,
+            0.0025896369366583236,
+            0.00259699814878762,
+            0.002790580241400352,
+            0.0028604309081588387,
+            0.002792072676474171,
+            0.0019260022349151143
+          ],
+          "mono_10": 0.5515151515151515,
+          "ls_spread_10": 0.003008826038765445,
+          "topk_gross_excess_ann": -0.2618793474698637,
+          "topk_net_excess_ann": -0.40227750514621224,
+          "topk_net_sharpe": -2.7553552253208844,
+          "topk_daily_turnover": 0.19338589211618262,
+          "topk_max_drawdown": -0.8334973738763801
+        },
+        "retrieval_count": 1,
+        "failed_children": 0
+      },
+      {
+        "node_id": "F00005",
+        "expression": "cs_ind_neutral(ts_log_ret(adj_close, 60))",
+        "canonical_key": "cs_ind_neutral(ts_log_ret(adj_close, 60))",
+        "columns": [
+          "adj_close"
+        ],
+        "domains": [
+          "price_trend"
+        ],
+        "depth": 3,
+        "parent_ids": [],
+        "train_qual_score": 0.24529796654440605,
+        "train_direction": -1.0,
+        "train_metrics": {
+          "raw_mean_ic": -0.03649119119991,
+          "signed_mean_ic": 0.03649119119991,
+          "direction": -1.0,
+          "sign_consistent": true,
+          "ic_std": 0.1121777414951305,
+          "icir": 0.32529796654440607,
+          "t_stat_nw": 5.124871123272397,
+          "ic_win_rate": 0.6272123893805309,
+          "n_days": 904,
+          "finite_frac": 0.9403978388416343,
+          "active_frac": 1.0,
+          "signal_rank_ac1": 0.9723139062303062,
+          "yearly_ic": {
+            "2020": 0.017783905226501678,
+            "2021": 0.057372785832698975,
+            "2022": 0.04466727702141446,
+            "2023": 0.021112348270087605
+          },
+          "regime_ic": {
+            "low_vol": 0.0379126247020325,
+            "high_vol": 0.03506975769778748
+          },
+          "quantile_5_means": [
+            -7.435107624398428e-05,
+            0.0028512028097329874,
+            0.0031820963427611434,
+            0.0029442626701047755,
+            0.002712145388837173
+          ],
+          "mono_5": 0.3,
+          "ls_spread_5": 0.002786496465081157,
+          "quantile_10_means": [
+            -0.001810963047660704,
+            0.0016690889355416329,
+            0.0026844139908679763,
+            0.0030151779085021177,
+            0.003140566408062224,
+            0.0032202961252831806,
+            0.0030659407763901744,
+            0.002824154078395657,
+            0.0028906254133641224,
+            0.0025346368916136213
+          ],
+          "mono_10": 0.3333333333333333,
+          "ls_spread_10": 0.004345599939274325,
+          "topk_gross_excess_ann": 0.05680748493128501,
+          "topk_net_excess_ann": -0.010848647812077807,
+          "topk_net_sharpe": -0.07762766114711044,
+          "topk_daily_turnover": 0.0931902654867257,
+          "topk_max_drawdown": -0.232188604135517
+        },
+        "retrieval_count": 0,
+        "failed_children": 0
+      },
+      {
+        "node_id": "F00006",
+        "expression": "cs_ind_neutral(log_turnover)",
+        "canonical_key": "cs_ind_neutral(log_turnover)",
+        "columns": [
+          "log_turnover"
+        ],
+        "domains": [
+          "volume_liquidity"
+        ],
+        "depth": 2,
+        "parent_ids": [
+          "F00004",
+          "F00002"
+        ],
+        "train_qual_score": 0.6678592519624045,
+        "train_direction": -1.0,
+        "train_metrics": {
+          "raw_mean_ic": -0.07222749287133334,
+          "signed_mean_ic": 0.07222749287133334,
+          "direction": -1.0,
+          "sign_consistent": true,
+          "ic_std": 0.11789397121114437,
+          "icir": 0.6126478914004533,
+          "t_stat_nw": 9.56605278041273,
+          "ic_win_rate": 0.7230290456431535,
+          "n_days": 964,
+          "finite_frac": 1.0,
+          "active_frac": 1.0,
+          "signal_rank_ac1": 0.9428267718026868,
+          "yearly_ic": {
+            "2020": 0.043495515130392515,
+            "2021": 0.07416535096914585,
+            "2022": 0.07157553687177927,
+            "2023": 0.10048488450341918
+          },
+          "regime_ic": {
+            "low_vol": 0.07725839268136557,
+            "high_vol": 0.06719659306130112
+          },
+          "quantile_5_means": [
+            -0.0016257595622620425,
+            0.0011080204857796582,
+            0.0025476430454262986,
+            0.003815603583384707,
+            0.004913661107407024
+          ],
+          "mono_5": 1.0,
+          "ls_spread_5": 0.0065394206696690665,
+          "quantile_10_means": [
+            -0.0027393425177566996,
+            -0.0005065192548215938,
+            0.0006466535933039758,
+            0.0015686785576857867,
+            0.0023256718485901167,
+            0.0027723463438567445,
+            0.0035622907023145725,
+            0.004065787640122691,
+            0.004569717495293432,
+            0.005259616149794402
+          ],
+          "mono_10": 1.0,
+          "ls_spread_10": 0.007998958667551102,
+          "topk_gross_excess_ann": 0.12243484406682353,
+          "topk_net_excess_ann": 0.07065086066433392,
+          "topk_net_sharpe": 0.38084544224780503,
+          "topk_daily_turnover": 0.07132780082987554,
+          "topk_max_drawdown": -0.45002355412626205
+        },
+        "retrieval_count": 0,
+        "failed_children": 0
+      },
+      {
+        "node_id": "F00007",
+        "expression": "cs_ind_neutral(ts_std(gate_low(intraday_ret, amihud_1d, 5), 10))",
+        "canonical_key": "cs_ind_neutral(ts_std(gate_low(intraday_ret, amihud_1d, 5), 10))",
+        "columns": [
+          "amihud_1d",
+          "intraday_ret"
+        ],
+        "domains": [
+          "intraday_structure",
+          "volume_liquidity"
+        ],
+        "depth": 4,
+        "parent_ids": [
+          "F00004",
+          "F00002"
+        ],
+        "train_qual_score": 0.6189921317373515,
+        "train_direction": -1.0,
+        "train_metrics": {
+          "raw_mean_ic": -0.04301428505907128,
+          "signed_mean_ic": 0.04301428505907128,
+          "direction": -1.0,
+          "sign_consistent": true,
+          "ic_std": 0.056672899837064895,
+          "icir": 0.7589921317373515,
+          "t_stat_nw": 12.932748524277464,
+          "ic_win_rate": 0.7916230366492146,
+          "n_days": 955,
+          "finite_frac": 0.9910547845592294,
+          "active_frac": 1.0,
+          "signal_rank_ac1": 0.9095799474339221,
+          "yearly_ic": {
+            "2020": 0.040783374000434046,
+            "2021": 0.048046480255210536,
+            "2022": 0.046081022552343996,
+            "2023": 0.03690012947300043
+          },
+          "regime_ic": {
+            "low_vol": 0.043392521331088556,
+            "high_vol": 0.042635255838894645
+          },
+          "quantile_5_means": [
+            0.0004518526475227416,
+            0.002199604740897771,
+            0.002484510002897662,
+            0.002727188592098176,
+            0.0026072041642729426
+          ],
+          "mono_5": 0.9,
+          "ls_spread_5": 0.002155351516750201,
+          "quantile_10_means": [
+            -0.0006647297166130577,
+            0.0015650332423099308,
+            0.001980590143658723,
+            0.0024235872832580295,
+            0.002320210574813386,
+            0.002650742766729142,
+            0.002636344873084657,
+            0.0028148792722993265,
+            0.002715756223028459,
+            0.00249965907116162
+          ],
+          "mono_10": 0.8424242424242424,
+          "ls_spread_10": 0.0031643887877746777,
+          "topk_gross_excess_ann": 0.00842368697102033,
+          "topk_net_excess_ann": -0.10294699365725193,
+          "topk_net_sharpe": -1.1122806703264572,
+          "topk_daily_turnover": 0.15340314136125655,
+          "topk_max_drawdown": -0.3732215160678777
+        },
+        "retrieval_count": 0,
+        "failed_children": 0
+      },
+      {
+        "node_id": "F00008",
+        "expression": "cs_rank(log_turnover)",
+        "canonical_key": "cs_rank(log_turnover)",
+        "columns": [
+          "log_turnover"
+        ],
+        "domains": [
+          "volume_liquidity"
+        ],
+        "depth": 2,
+        "parent_ids": [
+          "F00004",
+          "F00002"
+        ],
+        "train_qual_score": 0.588017566127306,
+        "train_direction": -1.0,
+        "train_metrics": {
+          "raw_mean_ic": -0.08013956982946925,
+          "signed_mean_ic": 0.08013956982946925,
+          "direction": -1.0,
+          "sign_consistent": true,
+          "ic_std": 0.144058911061772,
+          "icir": 0.5562972067386076,
+          "t_stat_nw": 8.72046348651542,
+          "ic_win_rate": 0.7136929460580913,
+          "n_days": 964,
+          "finite_frac": 1.0,
+          "active_frac": 1.0,
+          "signal_rank_ac1": 0.9484679977165904,
+          "yearly_ic": {
+            "2020": 0.045655014357877936,
+            "2021": 0.08303210348808092,
+            "2022": 0.08101491974860493,
+            "2023": 0.11177103855880494
+          },
+          "regime_ic": {
+            "low_vol": 0.08472062269117128,
+            "high_vol": 0.07555851696776723
+          },
+          "quantile_5_means": [
+            -0.0019892052556107456,
+            0.0010381596531778645,
+            0.0027808267339103332,
+            0.003950684053045311,
+            0.004978963842799163
+          ],
+          "mono_5": 1.0,
+          "ls_spread_5": 0.0069681690984099084,
+          "quantile_10_means": [
+            -0.0032444181984449295,
+            -0.0007292825457857851,
+            0.0006748556227034856,
+            0.0014038021205985455,
+            0.002478721621138471,
+            0.003079544382186471,
+            0.0037555449221399135,
+            0.0041482173407700555,
+            0.004721325021348813,
+            0.005237555080740005
+          ],
+          "mono_10": 1.0,
+          "ls_spread_10": 0.008481973279184934,
+          "topk_gross_excess_ann": 0.10905055578173309,
+          "topk_net_excess_ann": 0.05499819893526009,
+          "topk_net_sharpe": 0.28688143755479395,
+          "topk_daily_turnover": 0.07445228215767635,
+          "topk_max_drawdown": -0.4585392667309932
+        },
+        "retrieval_count": 0,
+        "failed_children": 0
+      },
+      {
+        "node_id": "F00009",
+        "expression": "cs_ind_neutral(ts_std(intraday_ret, 5))",
+        "canonical_key": "cs_ind_neutral(ts_std(intraday_ret, 5))",
+        "columns": [
+          "intraday_ret"
+        ],
+        "domains": [
+          "intraday_structure"
+        ],
+        "depth": 3,
+        "parent_ids": [
+          "F00004",
+          "F00002"
+        ],
+        "train_qual_score": 0.5834475168663599,
+        "train_direction": -1.0,
+        "train_metrics": {
+          "raw_mean_ic": -0.055933868552177184,
+          "signed_mean_ic": 0.055933868552177184,
+          "direction": -1.0,
+          "sign_consistent": true,
+          "ic_std": 0.08430790247941211,
+          "icir": 0.6634475168663598,
+          "t_stat_nw": 11.02040340260163,
+          "ic_win_rate": 0.7513007284079084,
+          "n_days": 961,
+          "finite_frac": 0.9970671347123627,
+          "active_frac": 1.0,
+          "signal_rank_ac1": 0.8402798238575245,
+          "yearly_ic": {
+            "2020": 0.051845430168541075,
+            "2021": 0.06088314248416115,
+            "2022": 0.060881824020276476,
+            "2023": 0.04992177712556929
+          },
+          "regime_ic": {
+            "low_vol": 0.05842512290029289,
+            "high_vol": 0.05343742409083625
+          },
+          "quantile_5_means": [
+            -9.102858219897399e-05,
+            0.0021500620020924715,
+            0.002863003982272418,
+            0.002854555371028984,
+            0.002644558685254211
+          ],
+          "mono_5": 0.6,
+          "ls_spread_5": 0.002735587267453185,
+          "quantile_10_means": [
+            -0.0011024204156490944,
+            0.0009221202508805248,
+            0.0018196433100429422,
+            0.0024818540126818217,
+            0.0028387890327096735,
+            0.0028872873662716225,
+            0.0028759178645583095,
+            0.0028340106485625375,
+            0.0028181190970239527,
+            0.0024700643890921948
+          ],
+          "mono_10": 0.5393939393939394,
+          "ls_spread_10": 0.003572484804741289,
+          "topk_gross_excess_ann": 0.011964136780266523,
+          "topk_net_excess_ann": -0.1156245083810238,
+          "topk_net_sharpe": -1.6846058447219063,
+          "topk_daily_turnover": 0.175741935483871,
+          "topk_max_drawdown": -0.37482432455711334
+        },
+        "retrieval_count": 0,
+        "failed_children": 0
+      },
+      {
+        "node_id": "F00010",
+        "expression": "cs_zscore(cs_rank(log_turnover))",
+        "canonical_key": "cs_zscore(cs_rank(log_turnover))",
+        "columns": [
+          "log_turnover"
+        ],
+        "domains": [
+          "volume_liquidity"
+        ],
+        "depth": 3,
+        "parent_ids": [
+          "F00004",
+          "F00002"
+        ],
+        "train_qual_score": 0.5680175661273061,
+        "train_direction": -1.0,
+        "train_metrics": {
+          "raw_mean_ic": -0.08013956982946925,
+          "signed_mean_ic": 0.08013956982946925,
+          "direction": -1.0,
+          "sign_consistent": true,
+          "ic_std": 0.144058911061772,
+          "icir": 0.5562972067386076,
+          "t_stat_nw": 8.72046348651542,
+          "ic_win_rate": 0.7136929460580913,
+          "n_days": 964,
+          "finite_frac": 1.0,
+          "active_frac": 1.0,
+          "signal_rank_ac1": 0.9484679977165904,
+          "yearly_ic": {
+            "2020": 0.045655014357877936,
+            "2021": 0.08303210348808092,
+            "2022": 0.08101491974860493,
+            "2023": 0.11177103855880494
+          },
+          "regime_ic": {
+            "low_vol": 0.08472062269117128,
+            "high_vol": 0.07555851696776723
+          },
+          "quantile_5_means": [
+            -0.0019892052556107456,
+            0.0010381596531778645,
+            0.0027808267339103332,
+            0.003950684053045311,
+            0.004978963842799163
+          ],
+          "mono_5": 1.0,
+          "ls_spread_5": 0.0069681690984099084,
+          "quantile_10_means": [
+            -0.0032444181984449295,
+            -0.0007292825457857851,
+            0.0006748556227034856,
+            0.0014038021205985455,
+            0.002478721621138471,
+            0.003079544382186471,
+            0.0037555449221399135,
+            0.0041482173407700555,
+            0.004721325021348813,
+            0.005237555080740005
+          ],
+          "mono_10": 1.0,
+          "ls_spread_10": 0.008481973279184934,
+          "topk_gross_excess_ann": 0.10905055578173309,
+          "topk_net_excess_ann": 0.05499819893526009,
+          "topk_net_sharpe": 0.28688143755479395,
+          "topk_daily_turnover": 0.07445228215767635,
+          "topk_max_drawdown": -0.4585392667309932
+        },
+        "retrieval_count": 0,
+        "failed_children": 0
+      }
+    ],
+    "edges": [
+      {
+        "parent_id": "F00004",
+        "child_id": "F00006",
+        "round_id": 2,
+        "op_summary": "volume_liquidity + volatility_range",
+        "delta_qual": 0.41798559646048383
+      },
+      {
+        "parent_id": "F00002",
+        "child_id": "F00006",
+        "round_id": 2,
+        "op_summary": "volume_liquidity + volatility_range",
+        "delta_qual": 0.39126194275022813
+      },
+      {
+        "parent_id": "F00004",
+        "child_id": "F00007",
+        "round_id": 2,
+        "op_summary": "volume_liquidity + volatility_range",
+        "delta_qual": 0.3691184762354308
+      },
+      {
+        "parent_id": "F00002",
+        "child_id": "F00007",
+        "round_id": 2,
+        "op_summary": "volume_liquidity + volatility_range",
+        "delta_qual": 0.3423948225251751
+      },
+      {
+        "parent_id": "F00004",
+        "child_id": "F00008",
+        "round_id": 2,
+        "op_summary": "volume_liquidity + volatility_range",
+        "delta_qual": 0.3381439106253854
+      },
+      {
+        "parent_id": "F00002",
+        "child_id": "F00008",
+        "round_id": 2,
+        "op_summary": "volume_liquidity + volatility_range",
+        "delta_qual": 0.3114202569151297
+      },
+      {
+        "parent_id": "F00004",
+        "child_id": "F00009",
+        "round_id": 2,
+        "op_summary": "volume_liquidity + volatility_range",
+        "delta_qual": 0.33357386136443923
+      },
+      {
+        "parent_id": "F00002",
+        "child_id": "F00009",
+        "round_id": 2,
+        "op_summary": "volume_liquidity + volatility_range",
+        "delta_qual": 0.3068502076541835
+      },
+      {
+        "parent_id": "F00004",
+        "child_id": "F00010",
+        "round_id": 2,
+        "op_summary": "volume_liquidity + volatility_range",
+        "delta_qual": 0.3181439106253855
+      },
+      {
+        "parent_id": "F00002",
+        "child_id": "F00010",
+        "round_id": 2,
+        "op_summary": "volume_liquidity + volatility_range",
+        "delta_qual": 0.2914202569151298
+      }
+    ]
+  },
+  "tombstones": []
+}
