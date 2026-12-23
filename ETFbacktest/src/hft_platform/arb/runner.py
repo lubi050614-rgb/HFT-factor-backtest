@@ -32,6 +32,8 @@ from .pcf import PCFSnapshot, to_wind_code
 from .portfolio import ZERO, FeeSchedule, MultiAssetPortfolio
 from .risk import ArbRiskConfig, ArbRiskGuard
 from .strategy import load_arb_strategy
+from .research import ResearchArbStrategy
+from .stream_l3 import StreamedBasket
 
 
 class ArbData(Settings):
@@ -41,6 +43,7 @@ class ArbData(Settings):
     etf_mode: Literal["l2_book", "l3_fifo"] = "l2_book"
     feed_latency_ns: NonNegativeInt = 1_000_000
     l3_symbols: list[str] = Field(default_factory=list)
+    stream_all_l3: bool = False
     exchange_feed_latency_ns: dict[str, NonNegativeInt] = Field(default_factory=dict)
     price_special_orders: bool = True
     trading_hours_only: bool = True
@@ -67,7 +70,7 @@ class CashTerms(Settings):
     channel: str = "exchange"
     effective: date
     ratio_scope: Literal["local", "all"] = "all"
-    ratio_denominator: Literal["nav","basket_reference"] = "nav"
+    ratio_denominator: Literal["nav", "basket_reference", "etf_pre_close"] = "nav"
     redeem_discount: Decimal | None = Field(default=None, ge=0, le=1)
     enforce_redeem_ratio: bool = False
 
@@ -213,12 +216,20 @@ def _day(base, data, day, portfolio, cr, strategy, fees, risk, execution, check_
     cr.enforce_redeem_ratio = term.enforce_redeem_ratio if term else False
     snapshots = [] if check_iopv else None
     l3_symbols = set(data.l3_symbols)
-    events = load_basket_events(
-        root, pcf, etf_mode=data.etf_mode, feed_latency_ns=data.feed_latency_ns,
-        price_special_orders=data.price_special_orders, trading_hours_only=data.trading_hours_only,
-        iopv_snapshots=snapshots, l3_symbols=l3_symbols, latency_model=latency,
-        extra_symbols=set(portfolio.last_marks) - set(pcf.all_symbols()),
-    )
+    if data.stream_all_l3:
+        if (not isinstance(strategy, ResearchArbStrategy) or check_iopv or data.etf_mode != "l3_fifo"
+                or data.l3_symbols or set(portfolio.last_marks) - set(pcf.all_symbols())):
+            raise ValueError("Streaming requires one stable research basket, ETF FIFO and check_iopv=false")
+        l3_symbols = set(pcf.all_symbols())
+        events = StreamedBasket(root, pcf, data.feed_latency_ns, data.price_special_orders, strategy.l3_depth)
+    else:
+        events = load_basket_events(
+            root, pcf, etf_mode=data.etf_mode, feed_latency_ns=data.feed_latency_ns,
+            price_special_orders=data.price_special_orders, trading_hours_only=data.trading_hours_only,
+            iopv_snapshots=snapshots, l3_symbols=l3_symbols, latency_model=latency,
+            l3_depth=getattr(strategy, "l3_depth", (10, 10)),
+            extra_symbols=set(portfolio.last_marks) - set(pcf.all_symbols()),
+        )
     if not events:
         raise ValueError(f"No market events in {root}")
     diffs = []
@@ -238,6 +249,16 @@ def _day(base, data, day, portfolio, cr, strategy, fees, risk, execution, check_
         impact_half_life_ns=execution.impact_half_life_ns,
         cr_report_latency_ns=execution.cr_report_latency_ns,
     )
+    if data.stream_all_l3:
+        session.run()
+        session.coverage = events.coverage
+        session.terms = term.model_dump(mode="json") if term else None
+        for symbol in l3_symbols:
+            item = events.coverage[symbol]
+            if (not item["updates"] or item["raw_last_ns"] - item["raw_first_ns"] < data.min_l3_span_ns
+                    or data.max_l3_gap_ns and item["max_gap_ns"] > data.max_l3_gap_ns):
+                raise ValueError(f"Insufficient L3 coverage for {symbol}")
+        return session, diffs, {}
     coverage, raw = {}, {}
     for e in events:
         if e.kind == "l3_raw":
@@ -348,6 +369,10 @@ def run_arb(config_path: Path | str) -> Path:
 def _run(base, cfg):
     encoded = json.dumps(cfg.model_dump(mode="json"), sort_keys=True, separators=(",", ":"))
     data, exe = cfg.data, cfg.execution
+    strategy = load_arb_strategy(cfg.strategy.model_dump())
+    research = isinstance(strategy, ResearchArbStrategy)
+    if research:
+        strategy.validate_run(data, exe)
     latency = ArbLatencyModel(ArbLatencyConfig(
         model=exe.latency_model, seed=cfg.seed,
         latency_path=str(base / exe.latency_path) if exe.latency_path else None,
@@ -373,7 +398,9 @@ def _run(base, cfg):
             fingerprint(base / source)
     for source in Path(__file__).parent.glob("*.py"):
         fingerprint(source)
-    strategy = load_arb_strategy(cfg.strategy.model_dump())
+    if research:
+        for module in ("fifo.py", "exchanges.py"):
+            fingerprint(Path(__file__).parent.parent / module)
     cross_cash = getattr(strategy, "cross_market_cash", True)
     cr = CreationRedemptionEngine(
         cross_market_create_cash=exe.cross_market_create_cash and cross_cash,
@@ -422,7 +449,13 @@ def _run(base, cfg):
         root = _folder(base, data, day)
         for name in ("pcf.json", "substitution_confirmations.json"):
             fingerprint(root / name)
-        _confirmations(root, day, cr, portfolio)
+        if research and strategy.manager:
+            if (root / "substitution_confirmations.json").exists():
+                raise ValueError("Cannot mix modeled and broker confirmations")
+            fingerprint(root / "buyback.json")
+            strategy.manager.opening(day, portfolio, root / "buyback.json", calendar)
+        else:
+            _confirmations(root, day, cr, portfolio)
         if day in data.settlement_dates:
             # Explicit clearing-only day. No order callbacks or fabricated quotes.
             pcf = _read_pcf(root, data, day) if (root / "pcf.json").is_file() else None
@@ -439,6 +472,9 @@ def _run(base, cfg):
                               orders=0, trades=0, cr_count=0, settlements=len(payments)))
             previous = equity
             continue
+        if research:
+            fingerprint(root / "research.json")
+            strategy.load_day(root / "research.json")
         for name in ("basket_quotes","etf_order","etf_trade","stock_order","stock_trade"):
             fingerprint(root / (name+".parquet"))
         session, samples, opening = _day(base, data, day, portfolio, cr, strategy, fees, cfg.risk,
@@ -467,6 +503,8 @@ def _run(base, cfg):
                           settlements=len(session.settlements_log),
                           cr_count=sum(e.status == "ACCEPTED" for e in session.cr_events_log),
                           compliance=session.risk_guard.compliance_metrics()))
+        if research:
+            daily[-1]["research"] = strategy.diagnostics()
         previous = equity
         diffs.extend(samples)
         for name, rows in (("orders", session.orders_log), ("trades", session.trades_log),
@@ -502,6 +540,11 @@ def _run(base, cfg):
     checks = not (diff or untagged or outstanding or portfolio.peak_shortfall or
         any(d.get("stale_marks") for d in daily) or any(e["terms_status"] in ("MISMATCH","UNVERIFIED")
                                                      for e in tables["cr_events"]))
+    if research:
+        checks = checks and not any(residual.values()) and all(
+            d["research"]["counts"].get("minutes") and d["research"]["end_state"] == "IDLE"
+            for d in daily if not d.get("settlement_only")
+        )
     annualize = (checks and continuous and not data.settlement_dates and len(data.dates) >= 252
                  and all(d["equity"]>0 for d in daily))
     summary = dict(
@@ -542,6 +585,11 @@ def _run(base, cfg):
         rounds=len(tagged), round_pnl=round_pnl, seed_position_pnl=seed_pnl,
         reconciliation_diff=diff, reconciliation_passed=diff == 0,
     )
+    if research:
+        summary["research_variant"] = cfg.strategy.model_dump(mode="json")
+        summary["settlement_source"] = "scenario" if strategy.manager else "broker_or_pending"
+        if strategy.manager:
+            summary["modeled_confirmations"] = strategy.manager.records
     if diff:
         raise ArithmeticError(f"Unreconciled strategy PnL: {diff}")
     return _save(base, cfg.output, tables, summary)

@@ -16,6 +16,7 @@ from .matcher import HybridMatcher, LiveOrder
 from .pcf import PCFSnapshot
 from .portfolio import ZERO, FeeSchedule, MultiAssetPortfolio
 from .risk import ArbRiskGuard
+from .stream_l3 import StreamedBasket
 
 
 @dataclass(frozen=True)
@@ -74,6 +75,28 @@ class ArbContext:
     ratio_denominator: str = "nav"
 
 
+@dataclass(frozen=True)
+class _CashView:
+    buying_power: Decimal
+    calc_trade_fee = staticmethod(MultiAssetPortfolio.calc_trade_fee)
+
+
+@dataclass(frozen=True)
+class _QuoteContext:
+    """Opt-in restricted callbacks. No mutable positions or settlement rows."""
+    now: int
+    pcf: PCFSnapshot
+    market: MarketView
+    portfolio: _CashView
+    fee_schedule: FeeSchedule
+    cross_market_create_cash: bool
+    cross_market_redeem_cash: bool
+    max_cash_ratio_enforce: bool
+    ratio_scope: str
+    enforce_redeem_ratio: bool
+    ratio_denominator: str
+
+
 class BaseArbStrategy:
     """Callbacks return one intent, an iterable of intents, or None."""
 
@@ -103,7 +126,7 @@ class _OrderEvent(dict):
             raise AttributeError(name) from exc
 
 
-_EXCHANGE, _ARRIVAL, _CANCEL, _CR_ARRIVAL, _CONFIRM, _REPORT, _LOCAL, _TIMER, _FINISH = range(9)
+_EXCHANGE, _ARRIVAL, _CANCEL, _CR_ARRIVAL, _CONFIRM, _REPORT, _LOCAL, _TIMER, _DECISION, _FINISH = range(10)
 
 
 class ArbSession:
@@ -122,11 +145,15 @@ class ArbSession:
     ):
         if min(entry_latency_ns, resp_latency_ns, cr_latency_ns) < 0 or equity_grid_ns <= 0:
             raise ValueError("Invalid latency or equity grid")
-        if any(e.local_ts < e.exch_ts for e in events):
-            raise ValueError("Market data arrived before exchange timestamp")
-        self.events = sorted(events, key=lambda e: (e.exch_ts, e.symbol))
-        self.now = self.events[0].exch_ts if events else 0
-        self.end = max((e.local_ts for e in events), default=self.now)
+        if isinstance(events, StreamedBasket):
+            self.events = events
+            self.now, self.end = events.first, events.end
+        else:
+            if any(e.local_ts < e.exch_ts for e in events):
+                raise ValueError("Market data arrived before exchange timestamp")
+            self.events = sorted(events, key=lambda e: (e.exch_ts, e.symbol))
+            self.now = self.events[0].exch_ts if events else 0
+            self.end = max((e.local_ts for e in events), default=self.now)
         self.pcf, self.portfolio, self.cr_engine = pcf, portfolio, cr_engine
         # Legacy snapshots lack a verified economic date for the published actual.
         self._decision_pcf = pcf if pcf.pre_date else replace(pcf, actual_cash_component=None)
@@ -178,13 +205,20 @@ class ArbSession:
         # Never expose the exchange's LiveOrder or mutable account to a callback.
         market = MarketView()
         market.books = MappingProxyType(self.market.books.copy())
-        ctx = ArbContext(self.now, self.pcf.trade_date, self._decision_pcf, market, self._account_view(),
-                         MappingProxyType({i: replace(o) for i, o in self.working_orders.items()}),
-                         abs(self._exposure()), self.fee_schedule,
-                         self.cr_engine.cross_market_create_cash, self.cr_engine.cross_market_redeem_cash,
-                         self.cr_engine.max_cash_ratio_enforce, self.t_plus_etf,
-                         self.cr_engine.ratio_scope, self.cr_engine.enforce_redeem_ratio,
-                         self.cr_engine.ratio_denominator)
+        cr = self.cr_engine
+        if (getattr(self.strategy, "quote_context", False)
+                and method.__name__ in ("on_market", "on_decision")):
+            ctx = _QuoteContext(self.now, self._decision_pcf, market, _CashView(self.portfolio.buying_power),
+                                self.fee_schedule, cr.cross_market_create_cash, cr.cross_market_redeem_cash,
+                                cr.max_cash_ratio_enforce, cr.ratio_scope, cr.enforce_redeem_ratio,
+                                cr.ratio_denominator)
+        else:
+            ctx = ArbContext(self.now, self.pcf.trade_date, self._decision_pcf, market, self._account_view(),
+                             MappingProxyType({i: replace(o) for i, o in self.working_orders.items()}),
+                             abs(self._exposure()), self.fee_schedule,
+                             cr.cross_market_create_cash, cr.cross_market_redeem_cash,
+                             cr.max_cash_ratio_enforce, self.t_plus_etf,
+                             cr.ratio_scope, cr.enforce_redeem_ratio, cr.ratio_denominator)
         intents = method(ctx, *args)
         if intents is None or self._ended:
             return
@@ -431,10 +465,18 @@ class ArbSession:
         self.cr_engine.apply_pcf(self.portfolio, self.pcf)
         self._callback(self.strategy.on_init)
         # Only the next exchange event and outstanding deliveries need heap space.
-        stream = iter(self.events)
+        stream = (self.events.events(self.matcher) if isinstance(self.events, StreamedBasket)
+                  else iter(self.events))
         if first := next(stream, None):
             self._push(first.exch_ts, _EXCHANGE, first)
             self._push(self.now, _TIMER)
+            grid = getattr(self.strategy, "decision_grid_ns", None)
+            if grid is not None:
+                if type(grid) is not int or grid <= 0:
+                    raise ValueError("Invalid decision grid")
+                first_tick = -(-self.now // grid) * grid
+                if first_tick <= self.end:
+                    self._push(first_tick, _DECISION)
         self._push(self.end, _FINISH)
         while self._queue:
             self.now, kind, _, data = heappop(self._queue)
@@ -468,6 +510,10 @@ class ArbSession:
                 self._callback(self.strategy.on_timer, self.now)
                 if self.now + self.equity_grid_ns <= self.end:
                     self._push(self.now + self.equity_grid_ns, _TIMER)
+            elif kind == _DECISION:
+                self._callback(self.strategy.on_decision, self.now)
+                if self.now + grid <= self.end:
+                    self._push(self.now + grid, _DECISION)
             elif kind == _FINISH:
                 # Last-tick submissions (including a chain of CR callbacks) must drain.
                 if self._queue:

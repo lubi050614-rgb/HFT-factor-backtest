@@ -21,9 +21,9 @@ def _limit(book, buy, etf, ticks):
     return min(book.limit_up, price) if book.limit_up > 0 else price
 
 
-def _sweep(book, buy, qty, limit, slices=None):
+def _sweep(book, buy, qty, limit, slices=None, depth=10):
     left, value = qty, ZERO
-    for price, size in (book.asks if buy else book.bids)[:10]:
+    for price, size in (book.asks if buy else book.bids)[:depth]:
         if not limit or (price > limit if buy else price < limit):
             break
         if price > 0 and size > 0:
@@ -56,6 +56,8 @@ class _Leg:
 
 class InstantArbStrategy(BaseArbStrategy):
     """Keep executable basket estimates incrementally as individual quotes change."""
+
+    l3_depth = (10, 10)
 
     def __init__(
         self, baskets: int = 1, min_premium_bps: float = 10.0, min_discount_bps: float = 10.0,
@@ -130,10 +132,10 @@ class InstantArbStrategy(BaseArbStrategy):
                 return None
             remote = forced
         limit = ZERO if remote else _limit(book, buy, False, self.sweep_slippage_ticks)
-        filled, value = _sweep(book, buy, qty, limit)
+        filled, value = _sweep(book, buy, qty, limit, depth=self.l3_depth[0])
         cash = deposit = ZERO
         if buy and filled % 100:
-            filled, value = _sweep(book, buy, filled // 100 * 100, limit)
+            filled, value = _sweep(book, buy, filled // 100 * 100, limit, depth=self.l3_depth[0])
         executable, shown = filled, value
         residual = 0
         marked = loss = reference = ZERO
@@ -200,7 +202,7 @@ class InstantArbStrategy(BaseArbStrategy):
 
     def _open(self, ctx, book, premium, threshold):
         limit = _limit(book, not premium, True, self.sweep_slippage_ticks)
-        filled, etf = _sweep(book, not premium, self._shares, limit)
+        filled, etf = _sweep(book, not premium, self._shares, limit, depth=self.l3_depth[1])
         if filled != self._shares or (not premium and filled % 100):
             return
         total = self._totals[premium]
@@ -217,6 +219,11 @@ class InstantArbStrategy(BaseArbStrategy):
         sub = sum((leg.substitute_reference for s, leg in legs.items()
                    if getattr(ctx,"ratio_scope","all") == "all" or not self._components[s].is_cross_market), ZERO)
         base = nav
+        if getattr(ctx, "ratio_denominator", "nav") == "etf_pre_close" and (
+                premium or getattr(ctx, "enforce_redeem_ratio", False)):
+            if book.pre_close <= 0:
+                return
+            base = self._shares * book.pre_close
         if getattr(ctx,"ratio_denominator","nav") == "basket_reference":
             if any(leg.reference<=0 and leg.qty for leg in legs.values()):
                 return
@@ -248,7 +255,7 @@ class InstantArbStrategy(BaseArbStrategy):
             frozen = limit * filled
             required = frozen + ctx.portfolio.calc_trade_fee(self._etf, True, "BUY", frozen, fees)["total"]
             required += max(ZERO, -ctx.pcf.est_cash_component * self.baskets) + cr_fee
-        if required > ctx.portfolio.buying_power:
+        if not self._can_reserve(ctx, required):
             return
 
         self.daily_rounds += 1
@@ -257,11 +264,11 @@ class InstantArbStrategy(BaseArbStrategy):
         physical = {s: leg for s, leg in legs.items() if leg.qty}
         stock_fee = sum((leg.fee for leg in legs.values()), ZERO)
         levels = {self._etf: []}
-        _sweep(book, not premium, filled, limit, levels[self._etf])
+        _sweep(book, not premium, filled, limit, levels[self._etf], self.l3_depth[1])
         for symbol, leg in physical.items():
             stock = ctx.market.get(symbol)
             levels[symbol] = []
-            quoted, _ = _sweep(stock, premium, leg.qty, leg.limit, levels[symbol])
+            quoted, _ = _sweep(stock, premium, leg.qty, leg.limit, levels[symbol], self.l3_depth[0])
             if quoted < leg.qty and self.exit_mode == "legacy":
                 levels[symbol].append((stock.best_bid or stock.mark_price, leg.qty - quoted))
         residual_value = sum((leg.residual_value for leg in physical.values()), ZERO)
@@ -292,6 +299,9 @@ class InstantArbStrategy(BaseArbStrategy):
         tag = f"{self.arb_id}:BASKET_BUY"
         orders = tuple(AssetOrderIntent(s, "BUY", leg.limit, leg.qty, tag=tag) for s, leg in physical.items())
         return BasketOrderIntent(orders, self.arb_id, tag)
+
+    def _can_reserve(self, ctx, required):
+        return required <= ctx.portfolio.buying_power
 
     def _create(self):
         self.state = "CREATING"

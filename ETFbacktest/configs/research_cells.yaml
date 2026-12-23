@@ -1,0 +1,39 @@
+# Single-account pilot. Relative paths are resolved against this YAML.
+run_name: research_cells_net20
+data:
+  etf_symbol: 512200.SH
+  dates: ["2026-08-03"]
+  basket_dir_template: "../data/arb_baskets/{symbol}/{ymd}"
+  feed_latency_ns: 50000000
+  etf_mode: l3_fifo
+strategy:
+  entry_point: hft_platform.arb.research:ResearchArbStrategy
+  params:
+    stage: train
+    threshold_bp: 10
+    bucket: all
+    net_max: "0.2"
+    sweep_slippage_ticks: 10
+execution:
+  initial_cash: 10000000
+  entry_latency_ns: 50000000
+  resp_latency_ns: 2000000
+  cr_latency_ns: 5000000
+  t_plus_etf: 1
+  max_quote_age_ns: 10000000000
+  cash_terms:
+    - etf_symbol: 512200.SH
+      effective: "2026-08-03"
+      ratio_scope: local
+      ratio_denominator: etf_pre_close
+  fees:
+    etf_commission_rate: 0.00009
+    stock_commission_rate: 0.00010
+    stock_transfer_fee_rate: 0.0000641
+    stock_stamp_duty_rate: 0.0005
+    create_fee_rate: 0.0001
+    redeem_fee_rate: 0.0001
+risk:
+  max_unhedged_notional: 500000
+output:
+  dir: ../outputs/research_cells

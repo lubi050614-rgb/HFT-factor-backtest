@@ -26,6 +26,8 @@ param(
     [string]$Action,
 
     [string]$SshHost = 'etf-srv',
+    [ValidateRange(1, 5)][int]$HandshakeAttempts = 3,
+    [ValidateRange(1, 120)][int]$ConnectTimeout = 20,
     [string]$RemoteRepo = '',
     [string]$NasWorkspace = '',
     [string]$MemoryHigh = '3G',
@@ -52,14 +54,49 @@ if (-not $RemoteRepo -or -not $NasWorkspace) {
     if (-not $NasWorkspace) { $NasWorkspace = "/mnt/nas/$account/etf_workspace" }
 }
 
+function Invoke-EtfTransport([string]$Program, [string[]]$TransportArgs) {
+    $options = @('-o', 'BatchMode=yes', '-o', "ConnectTimeout=$ConnectTimeout",
+                 '-o', 'ServerAliveInterval=15', '-o', 'ServerAliveCountMax=3')
+    for ($attempt = 1; $attempt -le $HandshakeAttempts; $attempt++) {
+        $log = [IO.Path]::GetTempFileName()
+        try {
+            if ($Program -eq 'ssh') {
+                # -E separates local handshake failures from remote command stderr.
+                # Never resubmit a job after authentication or a dropped session.
+                & ssh -E $log @options @TransportArgs
+            } else {
+                $savedPreference = $ErrorActionPreference
+                try {
+                    $ErrorActionPreference = 'Continue'
+                    & scp -q @options @TransportArgs 2> $log
+                } finally {
+                    $ErrorActionPreference = $savedPreference
+                }
+            }
+            $status = $LASTEXITCODE
+            $message = [string](Get-Content -LiteralPath $log -Raw)
+            if ($status -eq 0) {
+                if ($message) { Write-Warning $message.Trim() }
+                return
+            }
+            $beforeAuth = $message -match '(?im)Connection timed out during banner exchange|connect to host .+ port \d+: Connection timed out'
+            if (-not $beforeAuth -or $attempt -eq $HandshakeAttempts) {
+                throw "$Program failed (exit $status, attempt $attempt). $message"
+            }
+            $delay = [int][Math]::Pow(2, $attempt)
+            Write-Warning "$Program handshake timed out for $SshHost. Retrying in $delay seconds ($attempt/$HandshakeAttempts)."
+            Start-Sleep -Seconds $delay
+        } finally {
+            Remove-Item -LiteralPath $log -Force -ErrorAction SilentlyContinue
+        }
+    }
+}
+
 function Invoke-Ssh([string]$Script) {
     $clean = $Script -replace "`r`n", "`n"
     $bytes = [System.Text.Encoding]::UTF8.GetBytes($clean)
     $b64 = [Convert]::ToBase64String($bytes)
-    & ssh -o BatchMode=yes -o ConnectTimeout=15 -o ServerAliveInterval=15 -o ServerAliveCountMax=3 $SshHost "echo '$b64' | base64 -d | bash -s"
-    if ($LASTEXITCODE -ne 0) {
-        throw "Remote SSH command failed with exit code $LASTEXITCODE"
-    }
+    Invoke-EtfTransport ssh @($SshHost, "echo '$b64' | base64 -d | bash -s")
 }
 
 switch ($Action) {
@@ -109,8 +146,7 @@ systemctl --user list-units --type=scope --state=running --no-pager 2>/dev/null 
             $sizeKB = [Math]::Round((Get-Item $tmpTar).Length / 1KB, 1)
             Write-Host "[sync] Uploading $sizeKB KB to ${SshHost}:${RemoteRepo}..."
             Invoke-Ssh "mkdir -p '$RemoteRepo' '$RemoteRepo/.tmp_disk' '$RemoteRepo/.numba_cache'"
-            & scp -q -o BatchMode=yes -o ConnectTimeout=15 -o ServerAliveInterval=15 -o ServerAliveCountMax=3 $tmpTar "${SshHost}:${RemoteRepo}/.tmp_disk/sync.tar.gz"
-            if ($LASTEXITCODE -ne 0) { throw "scp failed with exit code $LASTEXITCODE" }
+            Invoke-EtfTransport scp @($tmpTar, "${SshHost}:${RemoteRepo}/.tmp_disk/sync.tar.gz")
             Invoke-Ssh @"
 set -e
 tar -xzf "$RemoteRepo/.tmp_disk/sync.tar.gz" -C "$RemoteRepo"
@@ -218,8 +254,7 @@ free -h
             $LocalDest = Join-Path $RepoRoot "outputs\remote_$leaf"
         }
         New-Item -ItemType Directory -Path $LocalDest -Force | Out-Null
-        & scp -q "${SshHost}:${RemotePath}/summary.json" "${SshHost}:${RemotePath}/report.md" $LocalDest
-        if ($LASTEXITCODE -ne 0) { throw "scp pull-report failed" }
+        Invoke-EtfTransport scp @("${SshHost}:${RemotePath}/summary.json", "${SshHost}:${RemotePath}/report.md", $LocalDest)
         Write-Host "[pull-report] Saved to $LocalDest"
     }
 }

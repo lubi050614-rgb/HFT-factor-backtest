@@ -13,6 +13,7 @@ import pyarrow.parquet as pq
 
 from hft_platform.data import DEPTH, ORDER, TRADE
 from hft_platform.fifo import HistoricalBook
+from hft_platform.exchanges import normalize_sse, sse_sort_class, trading_session
 
 from .cr_engine import _reference
 from .latency import ArbLatencyConfig, ArbLatencyModel
@@ -275,7 +276,34 @@ class _L3Burst:
     seed_count: int
 
 
-def _l3_histories(root, etf_symbol, targets, trade_date):
+def _basket_symbol(raw, wanted):
+    symbol = to_wind_code(raw)
+    # Wind occasionally labels an SSE ETF .SZ. Only resolve a known basket member.
+    if symbol.endswith(".SZ") and symbol not in wanted and symbol[:-2] + "SH" in wanted:
+        return symbol[:-2] + "SH"
+    return symbol
+
+
+def _sse_history(rows, symbol, day):
+    def columns(kind, fields):
+        result = {key: [] for key in ("ts", *fields)}
+        for ts, _, k, row in rows:
+            if kind == k:
+                result["ts"].append(ts)
+                for name in fields:
+                    result[name].append(row[name])
+        return result
+
+    orders, trades, _ = normalize_sse(columns("order", ORDER), columns("trade", TRADE),
+                                      trading_session("SSE", symbol, day))
+    history = []
+    for kind, data, fields in (("order", orders, ORDER), ("trade", trades, TRADE)):
+        for ts, *values in zip(data["ts"].tolist(), *(data[k].tolist() for k in fields)):
+            history.append((ts, values[0], kind, dict(zip(fields, values))))
+    return history
+
+
+def _l3_histories(root, etf_symbol, targets, trade_date, reader=_rows):
     """Read each tape once. Older baskets can contain stocks in the ETF files."""
     histories = {}
     for prefix in ("stock", "etf"):
@@ -287,8 +315,8 @@ def _l3_histories(root, etf_symbol, targets, trade_date):
             continue
         default = etf_symbol if prefix == "etf" else next(iter(wanted)) if len(wanted) == 1 else ""
         for kind, fields in (("order", ORDER), ("trade", TRADE)):
-            for ts, row in _rows(root / f"{prefix}_{kind}.parquet", fields):
-                symbol = to_wind_code(row.pop("wind_code", None) or row.pop("symbol", None) or default)
+            for ts, row in reader(root / f"{prefix}_{kind}.parquet", fields):
+                symbol = _basket_symbol(row.pop("wind_code", None) or row.pop("symbol", None) or default, wanted)
                 if symbol in wanted:
                     if any(name not in row or row[name] is None for name in fields):
                         raise ValueError(f"Incomplete L3 {kind} row for {symbol}")
@@ -300,7 +328,12 @@ def _l3_histories(root, etf_symbol, targets, trade_date):
         start = int(datetime.fromisoformat(trade_date).replace(tzinfo=_SHANGHAI).timestamp()) * 10**9
         if any(not start <= t < start + 86400 * 10**9 for t, *_ in rows):
             raise ValueError(f"Wrong L3 date for {symbol}")
-        if len({(k, i) for _, i, k, _ in rows}) != len(rows):
+        sse = symbol.endswith(".SH")
+        if sse and any(k == "order" and r["order_type"] in ("A", "D", "S") for _, _, k, r in rows):
+            rows = histories[symbol] = _sse_history(rows, symbol, trade_date)
+        sequences = [(k, i) for _, i, k, r in rows
+                     if not (sse and k == "trade" and r["trade_code"] == "C" and i == 0)]
+        if len(set(sequences)) != len(sequences):
             raise ValueError(f"Duplicate L3 sequence for {symbol}")
         # Channel sequence numbers interleave other symbols. Check the linkage
         # actually required by this filtered tape instead of enforcing id+1.
@@ -317,9 +350,13 @@ def _level(raw_price, qty):
     return _price(raw_price), qty
 
 
-def _l3_events(history, symbol, feed_delay, special, hours, metadata, component, level=_level):
-    history.sort(key=itemgetter(0, 1, 2))
-    book = HistoricalBook(price_special_orders=special)
+def _l3_events(history, symbol, feed_delay, special, hours, metadata, component, level=_level, depth=10):
+    sse = symbol.endswith(".SH")
+    if sse:
+        history.sort(key=lambda r: (r[0], sse_sort_class(r[2], r[3].get("trade_code")), r[1]))
+    else:
+        history.sort(key=itemgetter(0, 1, 2))
+    book = HistoricalBook(price_special_orders=special, exchange="SSE" if sse else "SZSE")
     last = close = up_limit = down_limit = ZERO
     previous = None
     seed = []
@@ -340,7 +377,7 @@ def _l3_events(history, symbol, feed_delay, special, hours, metadata, component,
         local = ts + feed_delay(symbol, ts)
         yield MarketEvent(ts, local, symbol, "l3_raw", _L3Burst(tuple(seed), special, prefix))
         seed.clear()
-        bids, asks = (tuple(level(p, q) for p, q in book.ladder(side, 10))
+        bids, asks = (tuple(level(p, q) for p, q in book.ladder(side, depth))
                       for side in ("B", "S"))
         valid = not book.unpriced and not (bids and asks and bids[0][0] >= asks[0][0])
         state = bids, asks, last, close, valid, down_limit, up_limit
@@ -384,6 +421,7 @@ def load_basket_events(
     l3_symbols: set[str] | tuple[str, ...] | None = None,
     latency_model: ArbLatencyModel | None = None,
     extra_symbols: set[str] | None = None,
+    l3_depth: tuple[int, int] = (10, 10),
 ) -> list[MarketEvent]:
     if etf_mode not in ("l2_book", "l3_fifo") or feed_latency_ns < 0:
         raise ValueError("Invalid ETF mode or feed latency")
@@ -417,7 +455,7 @@ def load_basket_events(
     pairs = [list(zip(DEPTH[i:i+10], DEPTH[i+10:i+20])) for i in (0, 20)]
     day_start = int(datetime.fromisoformat(pcf.trade_date).replace(tzinfo=_SHANGHAI).timestamp())*10**9
     for ts, row in _rows(root / "basket_quotes.parquet", fields):
-        symbol = symbols.get(to_wind_code(row.get("wind_code") or row["symbol"]))
+        symbol = symbols.get(_basket_symbol(row.get("wind_code") or row["symbol"], symbols))
         if not symbol:
             continue
         if ts >= 86400*10**9 and not day_start <= ts < day_start + 86400*10**9:
@@ -454,7 +492,8 @@ def load_basket_events(
         target.append(MarketEvent(ts, local, symbol, "quote", quote))
     for symbol in sorted(histories):
         events.extend(_l3_events(histories.pop(symbol), symbol, feed_delay, price_special_orders,
-                                 trading_hours_only, metadata[symbol], components.get(symbol), level))
+                                 trading_hours_only, metadata[symbol], components.get(symbol), level,
+                                 l3_depth[int(symbol == pcf.etf_symbol)]))
     events.sort(key=lambda e: (e.exch_ts, e.symbol))
     if jitter:
         _jitter_feed(events, latency)

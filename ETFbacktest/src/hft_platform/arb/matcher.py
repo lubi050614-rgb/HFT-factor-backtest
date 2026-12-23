@@ -289,7 +289,10 @@ class HybridMatcher:
             burst = _L3Burst((burst,), True, 0)
         symbol = event.symbol
         if symbol not in self.histories:
-            self.histories[symbol] = HistoricalBook(price_special_orders=burst.price_special_orders)
+            self.histories[symbol] = HistoricalBook(
+                price_special_orders=burst.price_special_orders,
+                exchange="SSE" if symbol.endswith(".SH") else "SZSE",
+            )
         history = self.histories[symbol]
         fills = []
         for index, (kind, row) in enumerate(burst.rows):

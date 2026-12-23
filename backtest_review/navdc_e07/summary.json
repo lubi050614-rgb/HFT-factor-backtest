@@ -1,0 +1,6024 @@
+{
+  "E06": {
+    "query": 76,
+    "reports": 39,
+    "dated": 24,
+    "candidates": 161,
+    "unknown": 62,
+    "matched_batches": 16,
+    "1": {
+      "n": 99,
+      "batches": 15,
+      "negative": 3,
+      "absolute": 11,
+      "none": {
+        "alerts": 0,
+        "batches": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "abs_tp": 0
+      },
+      "ann": {
+        "alerts": 8,
+        "batches": 4,
+        "tp": 2,
+        "fp": 6,
+        "fn": 1,
+        "abs_tp": 4
+      },
+      "hist": {
+        "alerts": 1,
+        "batches": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 3,
+        "abs_tp": 0
+      },
+      "both": {
+        "alerts": 0,
+        "batches": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "abs_tp": 0
+      }
+    },
+    "loo1": {
+      "1225511562": {
+        "n": 95,
+        "batches": 14,
+        "negative": 3,
+        "absolute": 11,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 8,
+          "batches": 4,
+          "tp": 2,
+          "fp": 6,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225510434": {
+        "n": 95,
+        "batches": 14,
+        "negative": 3,
+        "absolute": 11,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 8,
+          "batches": 4,
+          "tp": 2,
+          "fp": 6,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225556702": {
+        "n": 96,
+        "batches": 14,
+        "negative": 3,
+        "absolute": 11,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 7,
+          "batches": 3,
+          "tp": 2,
+          "fp": 5,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225490034": {
+        "n": 88,
+        "batches": 14,
+        "negative": 3,
+        "absolute": 10,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 8,
+          "batches": 4,
+          "tp": 2,
+          "fp": 6,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225489440": {
+        "n": 74,
+        "batches": 14,
+        "negative": 3,
+        "absolute": 10,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 5,
+          "batches": 3,
+          "tp": 2,
+          "fp": 3,
+          "fn": 1,
+          "abs_tp": 3
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225488543": {
+        "n": 98,
+        "batches": 14,
+        "negative": 3,
+        "absolute": 11,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 8,
+          "batches": 4,
+          "tp": 2,
+          "fp": 6,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225479007": {
+        "n": 93,
+        "batches": 14,
+        "negative": 3,
+        "absolute": 8,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 7,
+          "batches": 3,
+          "tp": 2,
+          "fp": 5,
+          "fn": 1,
+          "abs_tp": 3
+        },
+        "hist": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225476681": {
+        "n": 93,
+        "batches": 14,
+        "negative": 3,
+        "absolute": 8,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 8,
+          "batches": 4,
+          "tp": 2,
+          "fp": 6,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225477916": {
+        "n": 97,
+        "batches": 14,
+        "negative": 3,
+        "absolute": 11,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 8,
+          "batches": 4,
+          "tp": 2,
+          "fp": 6,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225476209": {
+        "n": 91,
+        "batches": 14,
+        "negative": 2,
+        "absolute": 10,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 8,
+          "batches": 4,
+          "tp": 2,
+          "fp": 6,
+          "fn": 0,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 2,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "abs_tp": 0
+        }
+      },
+      "1225466528": {
+        "n": 92,
+        "batches": 14,
+        "negative": 3,
+        "absolute": 11,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 8,
+          "batches": 4,
+          "tp": 2,
+          "fp": 6,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225464883": {
+        "n": 93,
+        "batches": 14,
+        "negative": 1,
+        "absolute": 9,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 5,
+          "batches": 3,
+          "tp": 0,
+          "fp": 5,
+          "fn": 1,
+          "abs_tp": 2
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "abs_tp": 0
+        }
+      },
+      "1225454073": {
+        "n": 94,
+        "batches": 14,
+        "negative": 3,
+        "absolute": 11,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 8,
+          "batches": 4,
+          "tp": 2,
+          "fp": 6,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225450256": {
+        "n": 98,
+        "batches": 14,
+        "negative": 3,
+        "absolute": 11,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 8,
+          "batches": 4,
+          "tp": 2,
+          "fp": 6,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225448194": {
+        "n": 89,
+        "batches": 14,
+        "negative": 3,
+        "absolute": 11,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 8,
+          "batches": 4,
+          "tp": 2,
+          "fp": 6,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      }
+    },
+    "3": {
+      "n": 88,
+      "batches": 12,
+      "negative": 3,
+      "absolute": 11,
+      "none": {
+        "alerts": 0,
+        "batches": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "abs_tp": 0
+      },
+      "ann": {
+        "alerts": 7,
+        "batches": 3,
+        "tp": 2,
+        "fp": 5,
+        "fn": 1,
+        "abs_tp": 4
+      },
+      "hist": {
+        "alerts": 1,
+        "batches": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 3,
+        "abs_tp": 0
+      },
+      "both": {
+        "alerts": 0,
+        "batches": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "abs_tp": 0
+      }
+    },
+    "loo3": {
+      "1225490034": {
+        "n": 77,
+        "batches": 11,
+        "negative": 3,
+        "absolute": 10,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 7,
+          "batches": 3,
+          "tp": 2,
+          "fp": 5,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225489440": {
+        "n": 63,
+        "batches": 11,
+        "negative": 3,
+        "absolute": 10,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 4,
+          "batches": 2,
+          "tp": 2,
+          "fp": 2,
+          "fn": 1,
+          "abs_tp": 3
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225488543": {
+        "n": 87,
+        "batches": 11,
+        "negative": 3,
+        "absolute": 11,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 7,
+          "batches": 3,
+          "tp": 2,
+          "fp": 5,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225479007": {
+        "n": 82,
+        "batches": 11,
+        "negative": 3,
+        "absolute": 8,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 6,
+          "batches": 2,
+          "tp": 2,
+          "fp": 4,
+          "fn": 1,
+          "abs_tp": 3
+        },
+        "hist": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225476681": {
+        "n": 82,
+        "batches": 11,
+        "negative": 3,
+        "absolute": 8,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 7,
+          "batches": 3,
+          "tp": 2,
+          "fp": 5,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225477916": {
+        "n": 86,
+        "batches": 11,
+        "negative": 3,
+        "absolute": 11,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 7,
+          "batches": 3,
+          "tp": 2,
+          "fp": 5,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225476209": {
+        "n": 80,
+        "batches": 11,
+        "negative": 2,
+        "absolute": 10,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 7,
+          "batches": 3,
+          "tp": 2,
+          "fp": 5,
+          "fn": 0,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 2,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "abs_tp": 0
+        }
+      },
+      "1225466528": {
+        "n": 81,
+        "batches": 11,
+        "negative": 3,
+        "absolute": 11,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 7,
+          "batches": 3,
+          "tp": 2,
+          "fp": 5,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225464883": {
+        "n": 82,
+        "batches": 11,
+        "negative": 1,
+        "absolute": 9,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 4,
+          "batches": 2,
+          "tp": 0,
+          "fp": 4,
+          "fn": 1,
+          "abs_tp": 2
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "abs_tp": 0
+        }
+      },
+      "1225454073": {
+        "n": 83,
+        "batches": 11,
+        "negative": 3,
+        "absolute": 11,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 7,
+          "batches": 3,
+          "tp": 2,
+          "fp": 5,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225450256": {
+        "n": 87,
+        "batches": 11,
+        "negative": 3,
+        "absolute": 11,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 7,
+          "batches": 3,
+          "tp": 2,
+          "fp": 5,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      },
+      "1225448194": {
+        "n": 78,
+        "batches": 11,
+        "negative": 3,
+        "absolute": 11,
+        "none": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "ann": {
+          "alerts": 7,
+          "batches": 3,
+          "tp": 2,
+          "fp": 5,
+          "fn": 1,
+          "abs_tp": 4
+        },
+        "hist": {
+          "alerts": 1,
+          "batches": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "abs_tp": 0
+        },
+        "both": {
+          "alerts": 0,
+          "batches": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "abs_tp": 0
+        }
+      }
+    },
+    "alerts": [
+      {
+        "issuer": "300436",
+        "name": "广生堂",
+        "id": "1225556702",
+        "published": 20260826,
+        "T": 20260827,
+        "etf": "159377.SZ",
+        "mgr": "国泰基金",
+        "ann": true,
+        "hist": false,
+        "both": false,
+        "none": false,
+        "n_prior": 5,
+        "seen": true,
+        "page": 10.0,
+        "price": 82.54,
+        "lock": 6.0,
+        "min1": 0.1012020398,
+        "abs1": 0.1012020398,
+        "lead1": null,
+        "min3": null,
+        "abs3": null,
+        "lead3": null,
+        "manager_known": true
+      },
+      {
+        "issuer": "000876",
+        "name": "新 希 望",
+        "id": "1225489440",
+        "published": 20260822,
+        "T": 20260824,
+        "etf": "159020.SZ",
+        "mgr": "易方达基金管理有限公司",
+        "ann": true,
+        "hist": false,
+        "both": false,
+        "none": false,
+        "n_prior": 5,
+        "seen": true,
+        "page": 29.0,
+        "price": 5.66,
+        "lock": 6.0,
+        "min1": 11.1362773608,
+        "abs1": 11.1362773608,
+        "lead1": null,
+        "min3": -0.0664320898,
+        "abs3": 11.1362773608,
+        "lead3": null,
+        "manager_known": true
+      },
+      {
+        "issuer": "000876",
+        "name": "新 希 望",
+        "id": "1225489440",
+        "published": 20260822,
+        "T": 20260824,
+        "etf": "159172.SZ",
+        "mgr": "汇添富基金管理股份有限公司",
+        "ann": true,
+        "hist": false,
+        "both": false,
+        "none": false,
+        "n_prior": 5,
+        "seen": true,
+        "page": 29.0,
+        "price": 5.66,
+        "lock": 6.0,
+        "min1": -0.5215108421,
+        "abs1": 0.5215108421,
+        "lead1": null,
+        "min3": -0.5215108421,
+        "abs3": 0.5215108421,
+        "lead3": null,
+        "manager_known": true
+      },
+      {
+        "issuer": "000876",
+        "name": "新 希 望",
+        "id": "1225489440",
+        "published": 20260822,
+        "T": 20260824,
+        "etf": "159912.SZ",
+        "mgr": "汇添富基金管理股份有限公司",
+        "ann": true,
+        "hist": false,
+        "both": false,
+        "none": false,
+        "n_prior": 5,
+        "seen": true,
+        "page": 29.0,
+        "price": 5.66,
+        "lock": 6.0,
+        "min1": -0.845710008,
+        "abs1": 0.845710008,
+        "lead1": null,
+        "min3": -0.845710008,
+        "abs3": 0.845710008,
+        "lead3": null,
+        "manager_known": true
+      },
+      {
+        "issuer": "301368",
+        "name": "丰立智能",
+        "id": "1225479007",
+        "published": 20260818,
+        "T": 20260819,
+        "etf": "159213.SZ",
+        "mgr": "汇添富基金管理股份有限公司",
+        "ann": true,
+        "hist": false,
+        "both": false,
+        "none": false,
+        "n_prior": 5,
+        "seen": false,
+        "page": 13.0,
+        "price": 34.68,
+        "lock": 6.0,
+        "min1": 11.9112887026,
+        "abs1": 11.9112887026,
+        "lead1": null,
+        "min3": -2.4313113452,
+        "abs3": 11.9112887026,
+        "lead3": null,
+        "manager_known": true
+      },
+      {
+        "issuer": "301368",
+        "name": "丰立智能",
+        "id": "1225479007",
+        "published": 20260818,
+        "T": 20260819,
+        "etf": "159530.SZ",
+        "mgr": "易方达基金管理有限公司",
+        "ann": false,
+        "hist": true,
+        "both": false,
+        "none": false,
+        "n_prior": 5,
+        "seen": false,
+        "page": 13.0,
+        "price": 34.68,
+        "lock": 6.0,
+        "min1": 4.0876321608,
+        "abs1": 4.0876321608,
+        "lead1": null,
+        "min3": -0.2754322613,
+        "abs3": 4.0876321608,
+        "lead3": null,
+        "manager_known": true
+      },
+      {
+        "issuer": "301308",
+        "name": "江波龙",
+        "id": "1225464883",
+        "published": 20260807,
+        "T": 20260810,
+        "etf": "159367.SZ",
+        "mgr": "华夏基金管理有限公司",
+        "ann": true,
+        "hist": false,
+        "both": false,
+        "none": false,
+        "n_prior": 5,
+        "seen": true,
+        "page": 12.0,
+        "price": 560.0,
+        "lock": 6.0,
+        "min1": 0.0613702751,
+        "abs1": 0.0613702751,
+        "lead1": null,
+        "min3": -0.6899254236,
+        "abs3": 6.5773404897,
+        "lead3": null,
+        "manager_known": true
+      },
+      {
+        "issuer": "301308",
+        "name": "江波龙",
+        "id": "1225464883",
+        "published": 20260807,
+        "T": 20260810,
+        "etf": "159903.SZ",
+        "mgr": "南方基金管理股份有限公司",
+        "ann": true,
+        "hist": false,
+        "both": false,
+        "none": false,
+        "n_prior": 5,
+        "seen": true,
+        "page": 12.0,
+        "price": 560.0,
+        "lock": 6.0,
+        "min1": -12.927298282,
+        "abs1": 12.927298282,
+        "lead1": 1.0,
+        "min3": -12.927298282,
+        "abs3": 12.927298282,
+        "lead3": 1.0,
+        "manager_known": true
+      },
+      {
+        "issuer": "301308",
+        "name": "江波龙",
+        "id": "1225464883",
+        "published": 20260807,
+        "T": 20260810,
+        "etf": "159915.SZ",
+        "mgr": "易方达基金管理有限公司",
+        "ann": true,
+        "hist": false,
+        "both": false,
+        "none": false,
+        "n_prior": 5,
+        "seen": true,
+        "page": 12.0,
+        "price": 560.0,
+        "lock": 6.0,
+        "min1": -15.6017393397,
+        "abs1": 15.6017393397,
+        "lead1": 1.0,
+        "min3": -15.6017393397,
+        "abs3": 15.6017393397,
+        "lead3": 1.0,
+        "manager_known": true
+      }
+    ],
+    "prior_short": 3,
+    "full_history": {
+      "n": 85,
+      "batches": 12,
+      "negative": 3,
+      "absolute": 11,
+      "none": {
+        "alerts": 0,
+        "batches": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "abs_tp": 0
+      },
+      "ann": {
+        "alerts": 7,
+        "batches": 3,
+        "tp": 2,
+        "fp": 5,
+        "fn": 1,
+        "abs_tp": 4
+      },
+      "hist": {
+        "alerts": 1,
+        "batches": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 3,
+        "abs_tp": 0
+      },
+      "both": {
+        "alerts": 0,
+        "batches": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "abs_tp": 0
+      }
+    },
+    "per_batch": [
+      {
+        "id": "1225448194",
+        "name": "顾家家居",
+        "n": 10,
+        "n3": 10,
+        "alerts": 0,
+        "history": 0,
+        "tail3": 0
+      },
+      {
+        "id": "1225450256",
+        "name": "香山股份",
+        "n": 1,
+        "n3": 1,
+        "alerts": 0,
+        "history": 0,
+        "tail3": 0
+      },
+      {
+        "id": "1225454073",
+        "name": "湖南发展",
+        "n": 5,
+        "n3": 5,
+        "alerts": 0,
+        "history": 0,
+        "tail3": 0
+      },
+      {
+        "id": "1225464883",
+        "name": "江波龙",
+        "n": 6,
+        "n3": 6,
+        "alerts": 3,
+        "history": 0,
+        "tail3": 2
+      },
+      {
+        "id": "1225466528",
+        "name": "创世纪",
+        "n": 7,
+        "n3": 7,
+        "alerts": 0,
+        "history": 0,
+        "tail3": 0
+      },
+      {
+        "id": "1225476209",
+        "name": "安培龙",
+        "n": 8,
+        "n3": 8,
+        "alerts": 0,
+        "history": 0,
+        "tail3": 1
+      },
+      {
+        "id": "1225476681",
+        "name": "科力尔",
+        "n": 6,
+        "n3": 6,
+        "alerts": 0,
+        "history": 0,
+        "tail3": 0
+      },
+      {
+        "id": "1225477916",
+        "name": "安硕信息",
+        "n": 2,
+        "n3": 2,
+        "alerts": 0,
+        "history": 0,
+        "tail3": 0
+      },
+      {
+        "id": "1225479007",
+        "name": "丰立智能",
+        "n": 6,
+        "n3": 6,
+        "alerts": 1,
+        "history": 1,
+        "tail3": 0
+      },
+      {
+        "id": "1225488543",
+        "name": "宁波远洋",
+        "n": 1,
+        "n3": 1,
+        "alerts": 0,
+        "history": 0,
+        "tail3": 0
+      },
+      {
+        "id": "1225489440",
+        "name": "新 希 望",
+        "n": 25,
+        "n3": 25,
+        "alerts": 3,
+        "history": 0,
+        "tail3": 0
+      },
+      {
+        "id": "1225490034",
+        "name": "金河生物",
+        "n": 11,
+        "n3": 11,
+        "alerts": 0,
+        "history": 0,
+        "tail3": 0
+      },
+      {
+        "id": "1225510434",
+        "name": "紫金龙净",
+        "n": 4,
+        "n3": 0,
+        "alerts": 0,
+        "history": 0,
+        "tail3": 0
+      },
+      {
+        "id": "1225511562",
+        "name": "建投能源",
+        "n": 4,
+        "n3": 0,
+        "alerts": 0,
+        "history": 0,
+        "tail3": 0
+      },
+      {
+        "id": "1225556702",
+        "name": "广生堂",
+        "n": 3,
+        "n3": 0,
+        "alerts": 1,
+        "history": 0,
+        "tail3": 0
+      }
+    ],
+    "filings": [
+      {
+        "code": "002156",
+        "name": "通富微电",
+        "title": "通富微电子股份有限公司向特定对象发行股票发行情况报告书",
+        "date": 20260829,
+        "id": "1225530411",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530411.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "b6ac6c89a5b89671a680294951dd5156b9f83fd122cc5086f3cadce64c97ea82",
+        "fetch_time": 1797931942.380749,
+        "length": 28757.0
+      },
+      {
+        "code": "002156",
+        "name": "通富微电",
+        "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260829,
+        "id": "1225530410",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530410.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "003002",
+        "name": "壶化股份",
+        "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260828,
+        "id": "1225520280",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225520280.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "003002",
+        "name": "壶化股份",
+        "title": "山西壶化集团股份有限公司2025年度向特定对象发行A股股票发行情况报告书",
+        "date": 20260828,
+        "id": "1225520277",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225520277.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "13b8326f5cf93ac574a17c332512fc98690e6e88e9247745b202fc7746a1877d",
+        "fetch_time": 1797931943.1197584,
+        "length": 24692.0
+      },
+      {
+        "code": "603955",
+        "name": "大千生态",
+        "title": "大千生态关于向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260827,
+        "id": "1225512298",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225512298.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "603955",
+        "name": "大千生态",
+        "title": "大千生态环境集团股份有限公司2025年度向特定对象发行A股股票并在主板上市发行情况报告书",
+        "date": 20260827,
+        "id": "1225512247",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225512247.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "42423189063f0969c2f497fc136500f236bb563aa37874231fdddc4a98f79b35",
+        "fetch_time": 1797931943.9407687,
+        "length": 16943.0
+      },
+      {
+        "code": "000600",
+        "name": "建投能源",
+        "title": "河北建投能源投资股份有限公司向特定对象发行股票发行情况报告书",
+        "date": 20260827,
+        "id": "1225511562",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225511562.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "14347e70027898d1b54b32b831180d61934e3877773e5bec2926b54a5e237b31",
+        "fetch_time": 1797931944.674778,
+        "length": 22689.0
+      },
+      {
+        "code": "000600",
+        "name": "建投能源",
+        "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260827,
+        "id": "1225511561",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225511561.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "600388",
+        "name": "紫金龙净",
+        "title": "广发证券股份有限公司关于紫金龙净环保新能源股份有限公司2025年度向特定对象发行A股股票发行情况报告书",
+        "date": 20260827,
+        "id": "1225510434",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225510434.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "c61c2cd1f52c06f0e3bb9e51efc249e430a4e156fb978db511d72c482edc4e45",
+        "fetch_time": 1797931945.545789,
+        "length": 16088.0
+      },
+      {
+        "code": "300436",
+        "name": "广生堂",
+        "title": "福建广生堂药业股份有限公司向特定对象发行A股股票发行情况报告书",
+        "date": 20260826,
+        "id": "1225556702",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225556702.pdf",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "dc7b5c5300156987cb79a6cfc4ccd56e4cfebc7392c109dbbad3571a4a777db6",
+        "fetch_time": 1797931946.2857983,
+        "length": 22966.0
+      },
+      {
+        "code": "300436",
+        "name": "广生堂",
+        "title": "关于向特定对象发行A股股票发行情况报告书披露的提示性公告",
+        "date": 20260826,
+        "id": "1225501824",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225501824.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "603191",
+        "name": "望变电气",
+        "title": "重庆望变电气（集团）股份有限公司向特定对象发行股票发行情况报告书",
+        "date": 20260825,
+        "id": "1225498202",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225498202.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "9f90c24e25bdea7bb02dc7fd3756d77abb81bc9141ac03bb94dec32eadd7ec87",
+        "fetch_time": 1797931946.986807,
+        "length": 15948.0
+      },
+      {
+        "code": "300691",
+        "name": "联合光电",
+        "title": "关于发行股份购买资产并募集配套资金暨关联交易报告书(草案)修订情况的说明",
+        "date": 20260824,
+        "id": "1225499982",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-24/1225499982.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "002688",
+        "name": "金河生物",
+        "title": "发行情况报告书",
+        "date": 20260822,
+        "id": "1225490034",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225490034.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "ea715a1e139b2e25f053ed98a8fb205b0456f9995a0d881b5670bec704a21fc8",
+        "fetch_time": 1797931989.31634,
+        "length": 18765.0
+      },
+      {
+        "code": "000876",
+        "name": "新 希 望",
+        "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260822,
+        "id": "1225489443",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225489443.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "000876",
+        "name": "新 希 望",
+        "title": "新希望六和股份有限公司向特定对象发行股票发行情况报告书",
+        "date": 20260822,
+        "id": "1225489440",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225489440.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "f2bda0eb48d85ad37f118dd789fa513ed8af4ba0260dcb308b431c20ff2c50dc",
+        "fetch_time": 1797931947.7408166,
+        "length": 41599.0
+      },
+      {
+        "code": "601022",
+        "name": "宁波远洋",
+        "title": "宁波远洋运输股份有限公司向特定对象发行股票发行情况报告书",
+        "date": 20260822,
+        "id": "1225488543",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225488543.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "87999730192a17c1b310bd073fdf9bbf9dbe97e70a3f0f61d955233c7647db5e",
+        "fetch_time": 1797931948.4718258,
+        "length": 15679.0
+      },
+      {
+        "code": "603333",
+        "name": "福华尚纬",
+        "title": "福华尚纬股份有限公司2025年度向特定对象发行A股股票发行情况报告书",
+        "date": 20260821,
+        "id": "1225486738",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225486738.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "7166359a6d375021d9857a330144e94fc14c33bd3ae2ec60d6e220b63b0edfe8",
+        "fetch_time": 1797931949.3248365,
+        "length": 16019.0
+      },
+      {
+        "code": "000833",
+        "name": "粤桂股份",
+        "title": "广西粤桂广业控股股份有限公司关于向特定对象发行A股股票发行情况报告书披露的提示性公告",
+        "date": 20260821,
+        "id": "1225485557",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225485557.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "000833",
+        "name": "粤桂股份",
+        "title": "广西粤桂广业控股股份有限公司向特定对象发行股票发行情况报告书",
+        "date": 20260821,
+        "id": "1225485554",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225485554.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "d371783878983479f60f043a4be7f1020c514f148aa84347a0de2367e499f854",
+        "fetch_time": 1797931949.9258442,
+        "length": 23673.0
+      },
+      {
+        "code": "301368",
+        "name": "丰立智能",
+        "title": "浙江丰立智能科技股份有限公司向特定对象发行股票发行情况报告书",
+        "date": 20260818,
+        "id": "1225479007",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225479007.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "95dbb17a938737a1f7dd35ca21d0d25a9cf91b34ef5dda99bd81462b273be931",
+        "fetch_time": 1797931952.3618748,
+        "length": 0.0
+      },
+      {
+        "code": "301368",
+        "name": "丰立智能",
+        "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260818,
+        "id": "1225479006",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225479006.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "002892",
+        "name": "科力尔",
+        "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260818,
+        "id": "1225476684",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225476684.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "002892",
+        "name": "科力尔",
+        "title": "科力尔电机集团股份有限公司2025年度向特定对象发行A股股票发行情况报告书",
+        "date": 20260818,
+        "id": "1225476681",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225476681.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "738dd643c5eacac6368b935460c5c2928454cc04e9d8a937b4592c6769f79d76",
+        "fetch_time": 1797931953.3168867,
+        "length": 23053.0
+      },
+      {
+        "code": "300380",
+        "name": "安硕信息",
+        "title": "关于2025年度向特定对象发行A股股票发行情况报告书披露的提示性公告",
+        "date": 20260817,
+        "id": "1225477917",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-17/1225477917.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "300380",
+        "name": "安硕信息",
+        "title": "上海安硕信息技术股份有限公司2025年度向特定对象发行A股股票发行情况报告书",
+        "date": 20260817,
+        "id": "1225477916",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-17/1225477916.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "45c5113832bf40cda0b8c11f2ea29acfc4b1d2c902e67f838ad92079edfd7335",
+        "fetch_time": 1797931954.1088967,
+        "length": 22348.0
+      },
+      {
+        "code": "301413",
+        "name": "安培龙",
+        "title": "深圳安培龙科技股份有限公司向特定对象发行股票并在创业板上市发行情况报告书",
+        "date": 20260817,
+        "id": "1225476209",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-17/1225476209.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "2c6973acdf307245a888b288ae8a85a3d19a5a3d8fd0551d32d0cfcf09a552a5",
+        "fetch_time": 1797931954.7189045,
+        "length": 18217.0
+      },
+      {
+        "code": "301413",
+        "name": "安培龙",
+        "title": "关于向特定对象发行股票并在创业板上市发行情况报告书披露的提示性公告",
+        "date": 20260817,
+        "id": "1225476208",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-17/1225476208.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "301125",
+        "name": "腾亚精工",
+        "title": "2025年度以简易程序向特定对象发行股票发行情况报告书",
+        "date": 20260813,
+        "id": "1225472109",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-13/1225472109.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "8f7d9db81c02f5949fb72a7a0ce5d1fdbfc493b776c7e315a302afeccd1befd6",
+        "fetch_time": 1797931955.5149145,
+        "length": 19941.0
+      },
+      {
+        "code": "001376",
+        "name": "百通能源",
+        "title": "江西百通能源股份有限公司2025年度向特定对象发行股票并在主板上市发行情况报告书",
+        "date": 20260812,
+        "id": "1225467876",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-12/1225467876.PDF",
+        "query_time": 1797931940.5167255,
+        "selected": true,
+        "sha256": "c3a173b208a87460d720b63f015fa66387c8665c071e2ea0b53200f66eb1823a",
+        "fetch_time": 1797931956.371925,
+        "length": 14998.0
+      },
+      {
+        "code": "001376",
+        "name": "百通能源",
+        "title": "关于向特定对象发行股票并在主板上市发行情况报告书披露的提示性公告",
+        "date": 20260812,
+        "id": "1225467875",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-12/1225467875.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "002859",
+        "name": "洁美科技",
+        "title": "公司发行股份购买资产并募集配套资金报告书（草案）与预案差异情况对比说明",
+        "date": 20260811,
+        "id": "1225466695",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-11/1225466695.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "300083",
+        "name": "创世纪",
+        "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260810,
+        "id": "1225466527",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-10/1225466527.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "300083",
+        "name": "创世纪",
+        "title": "广东创世纪智能装备集团股份有限公司2025年度向特定对象发行A股股票发行情况报告书",
+        "date": 20260810,
+        "id": "1225466528",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-10/1225466528.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": true,
+        "sha256": "291b833b39743b2843fca0de3c52a14bc2c297f7895aac1646436c3892578bbe",
+        "fetch_time": 1797931957.2209358,
+        "length": 15504.0
+      },
+      {
+        "code": "603161",
+        "name": "科华控股",
+        "title": "科华控股股份有限公司关于向特定对象发行A股股票发行情况报告书披露的提示性公告",
+        "date": 20260808,
+        "id": "1225462979",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225462979.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "603161",
+        "name": "科华控股",
+        "title": "科华控股股份有限公司2025年度向特定对象发行A股股票发行情况报告书",
+        "date": 20260808,
+        "id": "1225462973",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-08/1225462973.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": true,
+        "sha256": "90d8d2dbc8d7645ba9f9ad1ae34e580b558387900bf90fb2dfa4c96d9d07f229",
+        "fetch_time": 1797931958.0409462,
+        "length": 13546.0
+      },
+      {
+        "code": "301308",
+        "name": "江波龙",
+        "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260807,
+        "id": "1225464884",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-07/1225464884.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "301308",
+        "name": "江波龙",
+        "title": "深圳市江波龙电子股份有限公司向特定对象发行股票发行情况报告书",
+        "date": 20260807,
+        "id": "1225464883",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-07/1225464883.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": true,
+        "sha256": "029fd1f8fba09e06b45f49cece4e019f090b44a53f6275234a0b0fdd4488939c",
+        "fetch_time": 1797931959.0049584,
+        "length": 24706.0
+      },
+      {
+        "code": "002213",
+        "name": "大为股份",
+        "title": "深圳市大为创新科技股份有限公司2026年度以简易程序向特定对象发行A股股票发行情况报告书",
+        "date": 20260807,
+        "id": "1225461159",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-07/1225461159.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": true,
+        "sha256": "0124bb724b7fee0780418532024ef94d8cbbadfb087cec631a9ea12d12192914",
+        "fetch_time": 1797931959.7229674,
+        "length": 19238.0
+      },
+      {
+        "code": "000722",
+        "name": "湖南发展",
+        "title": "湖南能源集团发展股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之向特定对象发行股份募集配套资金发行情况报告书",
+        "date": 20260804,
+        "id": "1225454073",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-04/1225454073.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": true,
+        "sha256": "1637458b1d740859ba03b3c92664cadafbc3fb367776ff910fccebba25a000f9",
+        "fetch_time": 1797931990.4763546,
+        "length": 22623.0
+      },
+      {
+        "code": "000722",
+        "name": "湖南发展",
+        "title": "关于发行股份及支付现金购买资产并募集配套资金暨关联交易之向特定对象发行股份募集配套资金发行情况报告书披露的提示性公告",
+        "date": 20260804,
+        "id": "1225454072",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-04/1225454072.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "920476",
+        "name": "海能技术",
+        "title": "海能未来技术集团股份有限公司2026年度以简易程序向特定对象发行股票发行情况报告书",
+        "date": 20260803,
+        "id": "1225456193",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-03/1225456193.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": true,
+        "sha256": "4a20bd406979226be49e5a62b07c169218614db52bc1d2bddff769b6c6990313",
+        "fetch_time": 1797931960.5769782,
+        "length": 22353.0
+      },
+      {
+        "code": "002870",
+        "name": "香山股份",
+        "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260801,
+        "id": "1225450257",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-01/1225450257.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "002870",
+        "name": "香山股份",
+        "title": "广东香山衡器集团股份有限公司向特定对象发行股票发行情况报告书",
+        "date": 20260801,
+        "id": "1225450256",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-01/1225450256.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": true,
+        "sha256": "6ae4d6f7b8a3349106299038fdd0a5b3955788fdf2b13ba3eb3ffbc9679f2941",
+        "fetch_time": 1797931961.4139886,
+        "length": 12139.0
+      },
+      {
+        "code": "603816",
+        "name": "顾家家居",
+        "title": "顾家家居股份有限公司2025年度向特定对象发行A股股票发行情况报告书",
+        "date": 20260731,
+        "id": "1225448194",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-31/1225448194.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": true,
+        "sha256": "19f8afb2c6d75de69ebd04232d6a74cb75e2fd9e5745c2c876b6a7a8776c1941",
+        "fetch_time": 1797931962.239999,
+        "length": 18867.0
+      },
+      {
+        "code": "600958",
+        "name": "东方证券",
+        "title": "东方证券股份有限公司关于发行股份及支付现金购买资产暨关联交易报告书（草案）与预案差异情况对比说明",
+        "date": 20260728,
+        "id": "1225443844",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-28/1225443844.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "300762",
+        "name": "上海瀚讯",
+        "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260724,
+        "id": "1225439993",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-24/1225439993.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "300762",
+        "name": "上海瀚讯",
+        "title": "上海瀚讯信息技术股份有限公司向特定对象发行股票发行情况报告书",
+        "date": 20260724,
+        "id": "1225439992",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-24/1225439992.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": true,
+        "sha256": "6cbf6208cdf90b5a726e5b419171bb9841462717ef3b00139df15c1d0a580750",
+        "fetch_time": 1797931963.0800097,
+        "length": 25386.0
+      },
+      {
+        "code": "002653",
+        "name": "海思科",
+        "title": "海思科医药集团股份有限公司2025年度向特定对象发行A股股票发行情况报告书",
+        "date": 20260723,
+        "id": "1225437235",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-23/1225437235.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": true,
+        "sha256": "254eb98ecf7cd7bb7a1024895613a34da5287ad8a8af7c4105be78b575c4def9",
+        "fetch_time": 1797931963.8620195,
+        "length": 24418.0
+      },
+      {
+        "code": "002653",
+        "name": "海思科",
+        "title": "关于2025年度向特定对象发行A股股票发行情况报告书披露的提示性公告",
+        "date": 20260723,
+        "id": "1225437234",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-23/1225437234.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "603268",
+        "name": "松发股份",
+        "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260722,
+        "id": "1225435896",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-22/1225435896.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "603268",
+        "name": "松发股份",
+        "title": "广东松发陶瓷股份有限公司向特定对象发行股票发行情况报告书",
+        "date": 20260722,
+        "id": "1225435773",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-22/1225435773.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": true,
+        "sha256": "f000a806d0a14f33688edeb678f7a769f96051aec8d324960e1d1c9026c01f9b",
+        "fetch_time": 1797931964.5650284,
+        "length": 25231.0
+      },
+      {
+        "code": "603082",
+        "name": "北自科技",
+        "title": "北自所(北京)科技发展股份有限公司发行股份及支付现金购买资产并募集配套资金之向特定对象发行A股股票募集配套资金发行情况报告书",
+        "date": 20260717,
+        "id": "1225428485",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-17/1225428485.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": true,
+        "sha256": "d55de83b452dc29229e1c6f7341937df203667bbc1d744faeee88e6c52965815",
+        "fetch_time": 1797931965.2650373,
+        "length": 23930.0
+      },
+      {
+        "code": "603082",
+        "name": "北自科技",
+        "title": "关于发行股份及支付现金购买资产并募集配套资金之向特定对象发行A股股票募集配套资金发行情况报告书披露的提示性公告",
+        "date": 20260717,
+        "id": "1225428482",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-17/1225428482.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "300604",
+        "name": "长川科技",
+        "title": "杭州长川科技股份有限公司关于2025年度向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260716,
+        "id": "1225426604",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-16/1225426604.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "300604",
+        "name": "长川科技",
+        "title": "杭州长川科技股份有限公司2025年度向特定对象发行股票发行情况报告书",
+        "date": 20260716,
+        "id": "1225426603",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-16/1225426603.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": true,
+        "sha256": "9701a5b9731fb16bf95ea0c5a5f7fe88b458178001783a26ff044baf4cc1d3f7",
+        "fetch_time": 1797931966.1820488,
+        "length": 18885.0
+      },
+      {
+        "code": "600292",
+        "name": "电投水电",
+        "title": "国家电投集团水电股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之募集配套资金向特定对象发行股票发行情况报告书",
+        "date": 20260716,
+        "id": "1225426180",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-16/1225426180.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": true,
+        "sha256": "c367824c81649d88c84e207d81b932c10ce897c7861c4b98714a0a03669fb097",
+        "fetch_time": 1797931966.8660574,
+        "length": 33003.0
+      },
+      {
+        "code": "600292",
+        "name": "电投水电",
+        "title": "电投水电关于发行股份及支付现金购买资产并募集配套资金暨关联交易之募集配套资金向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260716,
+        "id": "1225426160",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-16/1225426160.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "300204",
+        "name": "舒泰神",
+        "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260715,
+        "id": "1225425779",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-15/1225425779.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "300204",
+        "name": "舒泰神",
+        "title": "舒泰神（北京）生物制药股份有限公司向特定对象发行股票发行情况报告书",
+        "date": 20260715,
+        "id": "1225425778",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-15/1225425778.PDF",
+        "query_time": 1797931941.1197333,
+        "selected": true,
+        "sha256": "2b18f6c485606237b5c6daa8746c9ac06e66de58a5f92e6af324644cce45a683",
+        "fetch_time": 1797931967.6650674,
+        "length": 24596.0
+      },
+      {
+        "code": "301613",
+        "name": "新铝时代",
+        "title": "重庆新铝时代科技股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易报告书（草案）（注册稿）修订情况的说明",
+        "date": 20260713,
+        "id": "1225421591",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-13/1225421591.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "600058",
+        "name": "五矿发展",
+        "title": "五矿发展股份有限公司重大资产置换、发行股份及支付现金购买资产并募集配套资金暨关联交易报告书（草案）与预案差异情况对比说明",
+        "date": 20260711,
+        "id": "1225420399",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-11/1225420399.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "301489",
+        "name": "思泉新材",
+        "title": "关于2025年度向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260710,
+        "id": "1225419563",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-10/1225419563.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "301489",
+        "name": "思泉新材",
+        "title": "广东思泉新材料股份有限公司2025年度向特定对象发行股票发行情况报告书",
+        "date": 20260710,
+        "id": "1225419564",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-10/1225419564.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": true,
+        "sha256": "ab7c6626b7ae20d6b5587851833ad77079b986d2199e39292e436cbd340d193f",
+        "fetch_time": 1797931968.5920792,
+        "length": 18513.0
+      },
+      {
+        "code": "301099",
+        "name": "雅创电子",
+        "title": "雅创电子发行股份及支付现金购买资产并募集配套资金报告书（草案）修订情况的说明",
+        "date": 20260709,
+        "id": "1225416480",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-09/1225416480.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "688401",
+        "name": "路维光电",
+        "title": "深圳市路维光电股份有限公司2026年度向特定对象发行股票发行情况报告书",
+        "date": 20260709,
+        "id": "1225415038",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-09/1225415038.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": true,
+        "sha256": "985c835c76f35aba4dd8f3dacdfdfe66910a5d7c1c277b723a5dd5000d6477b4",
+        "fetch_time": 1797931969.2610874,
+        "length": 25738.0
+      },
+      {
+        "code": "688401",
+        "name": "路维光电",
+        "title": "路维光电关于2026年度向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260709,
+        "id": "1225415014",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-09/1225415014.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "002128",
+        "name": "电投能源",
+        "title": "关于发行股份及支付现金购买资产并募集配套资金暨关联交易之向特定对象发行股份募集配套资金发行情况报告书披露的提示性公告",
+        "date": 20260702,
+        "id": "1225403553",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-02/1225403553.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "002128",
+        "name": "电投能源",
+        "title": "内蒙古电投能源股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之发行情况报告书",
+        "date": 20260702,
+        "id": "1225403548",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-02/1225403548.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": true,
+        "sha256": "254d0db05bce885ebedbd15dc7ae8a38a655e9908c9122c6d83fb8a46decdb01",
+        "fetch_time": 1797931991.8243716,
+        "length": 17491.0
+      },
+      {
+        "code": "002559",
+        "name": "亚威股份",
+        "title": "江苏亚威机床股份有限公司2025年度向特定对象发行A股股票发行情况报告书",
+        "date": 20260702,
+        "id": "1225402659",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-02/1225402659.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": true,
+        "sha256": "d5396260c320197eb400727a96d5b2ad6e0b878cb3efab739db3c733d7c0051d",
+        "fetch_time": 1797931969.945096,
+        "length": 19279.0
+      },
+      {
+        "code": "002559",
+        "name": "亚威股份",
+        "title": "关于2025年度向特定对象发行A股股票发行情况报告书披露的提示性公告",
+        "date": 20260702,
+        "id": "1225402658",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-02/1225402658.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "301613",
+        "name": "新铝时代",
+        "title": "重庆新铝时代科技股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易报告书（草案）（上会稿）修订情况的说明",
+        "date": 20260701,
+        "id": "1225404354",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-01/1225404354.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "301160",
+        "name": "翔楼新材",
+        "title": "关于向特定对象发行股票发行情况报告书披露的提示性公告",
+        "date": 20260701,
+        "id": "1225402419",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-01/1225402419.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      },
+      {
+        "code": "301160",
+        "name": "翔楼新材",
+        "title": "苏州翔楼新材料股份有限公司向特定对象发行股票发行情况报告书",
+        "date": 20260701,
+        "id": "1225402418",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-01/1225402418.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": true,
+        "sha256": "6bfc5f00281260f3a50f1c9a198c3836122120385a1871b22de5d86ef9df4adc",
+        "fetch_time": 1797931970.9871092,
+        "length": 15223.0
+      },
+      {
+        "code": "603859",
+        "name": "能科科技",
+        "title": "能科科技股份有限公司2025年度向特定对象发行A股股票发行情况报告书",
+        "date": 20260701,
+        "id": "1225399897",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-01/1225399897.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": true,
+        "sha256": "1fa10cf26ded1ccd13c38cbc8738ffde14d3b546edebc2c1365a2ebade223f2a",
+        "fetch_time": 1797931971.7981193,
+        "length": 25688.0
+      },
+      {
+        "code": "603859",
+        "name": "能科科技",
+        "title": "关于向特定对象发行A股股票发行情况报告书披露的提示性公告",
+        "date": 20260701,
+        "id": "1225399895",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-07-01/1225399895.PDF",
+        "query_time": 1797931941.7277408,
+        "selected": false,
+        "sha256": null,
+        "fetch_time": null,
+        "length": null
+      }
+    ],
+    "evidence": {
+      "1225464883": [
+        12,
+        560.0,
+        6,
+        {
+          "华夏基金管理有限公司": "203,571",
+          "易方达基金管理有限公司": "947,321",
+          "南方基金管理股份有限公司": "358,392"
+        }
+      ],
+      "1225479007": [
+        13,
+        34.68,
+        6,
+        {
+          "汇添富基金管理股份有限公司": "1,064,013"
+        }
+      ],
+      "1225489440": [
+        29,
+        5.66,
+        6,
+        {
+          "易方达基金管理有限公司": "5.6614,545,934",
+          "汇添富基金管理股份有限公司": "5.665,706,711"
+        }
+      ],
+      "1225556702": [
+        10,
+        82.54,
+        6,
+        {
+          "国泰基金": "管理有限公司363,460"
+        }
+      ]
+    },
+    "unscored": {
+      "广生堂": 3,
+      "建投能源": 4,
+      "紫金龙净": 4
+    },
+    "alert_windows": [
+      {
+        "etf": "159020.SZ",
+        "T": 20260824,
+        "covered": 2,
+        "first": 3,
+        "opens": 0,
+        "oracle": 0
+      },
+      {
+        "etf": "159172.SZ",
+        "T": 20260824,
+        "covered": 2,
+        "first": 0,
+        "opens": 0,
+        "oracle": 0
+      },
+      {
+        "etf": "159912.SZ",
+        "T": 20260824,
+        "covered": 2,
+        "first": 0,
+        "opens": 0,
+        "oracle": 0
+      },
+      {
+        "etf": "159213.SZ",
+        "T": 20260819,
+        "covered": 0,
+        "first": 0,
+        "opens": 0,
+        "oracle": 0
+      },
+      {
+        "etf": "159367.SZ",
+        "T": 20260810,
+        "covered": 3,
+        "first": 0,
+        "opens": 0,
+        "oracle": 0
+      },
+      {
+        "etf": "159903.SZ",
+        "T": 20260810,
+        "covered": 3,
+        "first": 0,
+        "opens": 0,
+        "oracle": 0
+      },
+      {
+        "etf": "159915.SZ",
+        "T": 20260810,
+        "covered": 3,
+        "first": 54,
+        "opens": 0,
+        "oracle": 1
+      }
+    ]
+  },
+  "E07": {
+    "pool": 9059,
+    "excluded": [
+      20260819,
+      20260826,
+      20260827
+    ],
+    "dates": [
+      20260803,
+      20260804,
+      20260805,
+      20260806,
+      20260807,
+      20260810,
+      20260811,
+      20260812,
+      20260813,
+      20260814,
+      20260817,
+      20260818,
+      20260820,
+      20260821,
+      20260824,
+      20260825,
+      20260828
+    ],
+    "clean": 7468,
+    "archive": 6100,
+    "complete": 38,
+    "first_raw": 40064,
+    "full_raw": 32891,
+    "matched": 683,
+    "mid_checks": 37304,
+    "paths": 5867,
+    "cross": 2223,
+    "first_observed": 37116,
+    "full_observed": 31029,
+    "full_funds": {
+      "159915.SZ": 17,
+      "510050.SH": 17,
+      "588000.SH": 3,
+      "510300.SH": 1
+    },
+    "outcomes": {
+      "first_B0_10": {
+        "missing": 0,
+        "all": {
+          "n": 37116,
+          "truth": 347,
+          "funds": 256,
+          "days": 17,
+          "add": 101,
+          "drop": 130,
+          "good_add": 42,
+          "good_drop": 126,
+          "B0": {
+            "opens": 463,
+            "fp": 237,
+            "fn": 121,
+            "false_share": 0.5118790496760259,
+            "miss_share": 0.34870317002881845,
+            "bias": 0.18071485591833303,
+            "loss": 2343.429005130568,
+            "per_window": 0.0631379729801317
+          },
+          "B1": {
+            "opens": 434,
+            "fp": 170,
+            "fn": 83,
+            "false_share": 0.391705069124424,
+            "miss_share": 0.23919308357348704,
+            "bias": 0.24320397042012135,
+            "loss": 1248.5218842709526,
+            "per_window": 0.03363837386224142
+          },
+          "gain": 1094.9071208596156,
+          "wins": 7,
+          "worse": 5,
+          "drop2": -119.56197328278404
+        },
+        "create": {
+          "n": 27156,
+          "truth": 230,
+          "funds": 207,
+          "days": 17,
+          "add": 88,
+          "drop": 119,
+          "good_add": 37,
+          "good_drop": 116,
+          "B0": {
+            "opens": 337,
+            "fp": 199,
+            "fn": 92,
+            "false_share": 0.5905044510385756,
+            "miss_share": 0.4,
+            "bias": -0.06023157047244246,
+            "loss": 2135.599647507689,
+            "per_window": 0.0786419077738875
+          },
+          "B1": {
+            "opens": 306,
+            "fp": 134,
+            "fn": 58,
+            "false_share": 0.43790849673202614,
+            "miss_share": 0.25217391304347825,
+            "bias": 0.11857240624557089,
+            "loss": 968.930148617526,
+            "per_window": 0.03568014982388887
+          },
+          "gain": 1166.6694988901625,
+          "wins": 8,
+          "worse": 4,
+          "drop2": -43.97860860143783
+        },
+        "redeem": {
+          "n": 9960,
+          "truth": 117,
+          "funds": 173,
+          "days": 17,
+          "add": 13,
+          "drop": 11,
+          "good_add": 5,
+          "good_drop": 10,
+          "B0": {
+            "opens": 126,
+            "fp": 38,
+            "fn": 29,
+            "false_share": 0.30158730158730157,
+            "miss_share": 0.24786324786324787,
+            "bias": 0.8376567389572789,
+            "loss": 207.82935762287968,
+            "per_window": 0.020866401367759004
+          },
+          "B1": {
+            "opens": 128,
+            "fp": 36,
+            "fn": 25,
+            "false_share": 0.28125,
+            "miss_share": 0.21367521367521367,
+            "bias": 0.5830126809345885,
+            "loss": 279.59173565342655,
+            "per_window": 0.028071459402954472
+          },
+          "gain": -71.76237803054691,
+          "wins": 5,
+          "worse": 1,
+          "drop2": -88.24701454244018
+        },
+        "ex_jbl": {
+          "n": 36863,
+          "truth": 345,
+          "funds": 254,
+          "days": 17,
+          "add": 101,
+          "drop": 130,
+          "good_add": 42,
+          "good_drop": 126,
+          "B0": {
+            "opens": 462,
+            "fp": 237,
+            "fn": 120,
+            "false_share": 0.512987012987013,
+            "miss_share": 0.34782608695652173,
+            "bias": 0.1850745217491285,
+            "loss": 2339.3632956899223,
+            "per_window": 0.06346101228033318
+          },
+          "B1": {
+            "opens": 433,
+            "fp": 170,
+            "fn": 82,
+            "false_share": 0.39260969976905313,
+            "miss_share": 0.23768115942028986,
+            "bias": 0.2512833691814929,
+            "loss": 1244.456174830307,
+            "per_window": 0.03375895002659325
+          },
+          "gain": 1094.9071208596156,
+          "wins": 7,
+          "worse": 5,
+          "drop2": -119.56197328278404
+        },
+        "ex_159915": {
+          "n": 36864,
+          "truth": 346,
+          "funds": 255,
+          "days": 17,
+          "add": 101,
+          "drop": 130,
+          "good_add": 42,
+          "good_drop": 126,
+          "B0": {
+            "opens": 463,
+            "fp": 237,
+            "fn": 120,
+            "false_share": 0.5118790496760259,
+            "miss_share": 0.3468208092485549,
+            "bias": 0.18490318669546335,
+            "loss": 2339.3632956899223,
+            "per_window": 0.06345929079019971
+          },
+          "B1": {
+            "opens": 434,
+            "fp": 170,
+            "fn": 82,
+            "false_share": 0.391705069124424,
+            "miss_share": 0.23699421965317918,
+            "bias": 0.2510686620842854,
+            "loss": 1244.456174830307,
+            "per_window": 0.03375803425646449
+          },
+          "gain": 1094.9071208596156,
+          "wins": 7,
+          "worse": 5,
+          "drop2": -119.56197328278404
+        },
+        "day_gain": [
+          0.0,
+          1200.493371510584,
+          -83.24766363520008,
+          13.975722631815628,
+          0.12602186028851037,
+          3.298812851389984,
+          12.34725578839168,
+          6.449942763225993,
+          -23.087124355900407,
+          12.082490853658346,
+          -6.741312498010081,
+          -0.9840228620006926,
+          -39.806374048627255,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "day_mean": [
+          0.0,
+          0.6603373880696282,
+          -0.022017366737688466,
+          0.006205915911108183,
+          5.188219855434762e-05,
+          0.001336634056478924,
+          0.0055344042081540475,
+          0.009320726536453747,
+          -0.01941726186366729,
+          0.016109987804877796,
+          -0.0029310054339174263,
+          -0.0005853794538969022,
+          -0.008518376642120106,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "top": [
+          [
+            20260804,
+            "563300.SH",
+            1199.5390570061265
+          ],
+          [
+            20260805,
+            "563300.SH",
+            -112.40424953453777
+          ],
+          [
+            20260820,
+            "589720.SH",
+            -22.389649462430754
+          ],
+          [
+            20260813,
+            "159558.SZ",
+            -21.924273207819226
+          ],
+          [
+            20260820,
+            "159876.SZ",
+            -14.044870568905509
+          ],
+          [
+            20260811,
+            "159768.SZ",
+            12.216124208824747
+          ]
+        ],
+        "zero_fill": 130
+      },
+      "peak_B0_10": {
+        "missing": 0,
+        "all": {
+          "n": 34893,
+          "truth": 527,
+          "funds": 255,
+          "days": 17,
+          "add": 126,
+          "drop": 121,
+          "good_add": 68,
+          "good_drop": 116,
+          "B0": {
+            "opens": 582,
+            "fp": 247,
+            "fn": 192,
+            "false_share": 0.42439862542955326,
+            "miss_share": 0.36432637571157495,
+            "bias": 0.19012534339738976,
+            "loss": 2292.8371686433015,
+            "per_window": 0.0657105198361649
+          },
+          "B1": {
+            "opens": 587,
+            "fp": 189,
+            "fn": 129,
+            "false_share": 0.3219761499148211,
+            "miss_share": 0.24478178368121442,
+            "bias": 0.24621669227603699,
+            "loss": 1334.2857553939223,
+            "per_window": 0.038239353319975994
+          },
+          "gain": 958.5514132493795,
+          "wins": 9,
+          "worse": 5,
+          "drop2": -19.45504418753103
+        },
+        "create": {
+          "n": 25591,
+          "truth": 357,
+          "funds": 205,
+          "days": 17,
+          "add": 111,
+          "drop": 100,
+          "good_add": 62,
+          "good_drop": 97,
+          "B0": {
+            "opens": 389,
+            "fp": 184,
+            "fn": 152,
+            "false_share": 0.4730077120822622,
+            "miss_share": 0.4257703081232493,
+            "bias": -0.04818653875092577,
+            "loss": 1981.0255689043418,
+            "per_window": 0.07741102609918885
+          },
+          "B1": {
+            "opens": 400,
+            "fp": 136,
+            "fn": 93,
+            "false_share": 0.34,
+            "miss_share": 0.2605042016806723,
+            "bias": 0.12238610049527848,
+            "loss": 1018.7246740353999,
+            "per_window": 0.03980792755403852
+          },
+          "gain": 962.3008948689416,
+          "wins": 7,
+          "worse": 5,
+          "drop2": -12.871949314399444
+        },
+        "redeem": {
+          "n": 9302,
+          "truth": 170,
+          "funds": 172,
+          "days": 17,
+          "add": 15,
+          "drop": 21,
+          "good_add": 6,
+          "good_drop": 19,
+          "B0": {
+            "opens": 193,
+            "fp": 63,
+            "fn": 40,
+            "false_share": 0.32642487046632124,
+            "miss_share": 0.23529411764705882,
+            "bias": 0.8457520232573709,
+            "loss": 311.81159973896047,
+            "per_window": 0.0335209202041454
+          },
+          "B1": {
+            "opens": 187,
+            "fp": 53,
+            "fn": 36,
+            "false_share": 0.28342245989304815,
+            "miss_share": 0.21176470588235294,
+            "bias": 0.5868905983458492,
+            "loss": 315.56108135852253,
+            "per_window": 0.033924003586166686
+          },
+          "gain": -3.7494816195620038,
+          "wins": 6,
+          "worse": 2,
+          "drop2": -18.038070277295745
+        },
+        "ex_jbl": {
+          "n": 34643,
+          "truth": 525,
+          "funds": 253,
+          "days": 17,
+          "add": 126,
+          "drop": 121,
+          "good_add": 68,
+          "good_drop": 116,
+          "B0": {
+            "opens": 581,
+            "fp": 247,
+            "fn": 191,
+            "false_share": 0.42512908777969016,
+            "miss_share": 0.3638095238095238,
+            "bias": 0.1947654458132144,
+            "loss": 2288.7714592026564,
+            "per_window": 0.06606735730746922
+          },
+          "B1": {
+            "opens": 586,
+            "fp": 189,
+            "fn": 128,
+            "false_share": 0.3225255972696246,
+            "miss_share": 0.2438095238095238,
+            "bias": 0.25469470004296746,
+            "loss": 1330.2200459532764,
+            "per_window": 0.03839794607722415
+          },
+          "gain": 958.5514132493795,
+          "wins": 9,
+          "worse": 5,
+          "drop2": -19.45504418753103
+        },
+        "ex_159915": {
+          "n": 34644,
+          "truth": 526,
+          "funds": 254,
+          "days": 17,
+          "add": 126,
+          "drop": 121,
+          "good_add": 68,
+          "good_drop": 116,
+          "B0": {
+            "opens": 582,
+            "fp": 247,
+            "fn": 191,
+            "false_share": 0.42439862542955326,
+            "miss_share": 0.36311787072243346,
+            "bias": 0.19458285181880336,
+            "loss": 2288.7714592026564,
+            "per_window": 0.06606545027140794
+          },
+          "B1": {
+            "opens": 587,
+            "fp": 189,
+            "fn": 128,
+            "false_share": 0.3219761499148211,
+            "miss_share": 0.24334600760456274,
+            "bias": 0.2544661359694678,
+            "loss": 1330.2200459532764,
+            "per_window": 0.03839683771946878
+          },
+          "gain": 958.5514132493795,
+          "wins": 9,
+          "worse": 5,
+          "drop2": -19.45504418753103
+        },
+        "day_gain": [
+          -1.110942431658998,
+          954.2966451454179,
+          -6.885296932219777,
+          -15.84652741690213,
+          1.099874871640889,
+          3.298812851389984,
+          0.131131579566933,
+          23.709812291492675,
+          -13.808116790995296,
+          9.190719639418042,
+          -24.881939023270494,
+          0.6136125922137516,
+          23.296021946039247,
+          0.0,
+          0.0,
+          5.447604927246788,
+          0.0
+        ],
+        "day_mean": [
+          -0.000367011044485959,
+          0.5673582908117824,
+          -0.0019527217618320412,
+          -0.007553158921307021,
+          0.0004910155676968254,
+          0.0014061435854177255,
+          6.16509541922581e-05,
+          0.03710455757667085,
+          -0.012219572381411766,
+          0.012854153341843415,
+          -0.01173676369022193,
+          0.00039435256569007177,
+          0.00533089747048953,
+          0.0,
+          0.0,
+          0.0029638764566086986,
+          0.0
+        ],
+        "top": [
+          [
+            20260804,
+            "563300.SH",
+            951.9591526271854
+          ],
+          [
+            20260805,
+            "563300.SH",
+            -96.52182046031271
+          ],
+          [
+            20260805,
+            "588170.SH",
+            55.080886261861465
+          ],
+          [
+            20260817,
+            "561360.SH",
+            -41.45477688506789
+          ],
+          [
+            20260820,
+            "589720.SH",
+            26.93013207604801
+          ],
+          [
+            20260812,
+            "159707.SZ",
+            20.47851256105205
+          ]
+        ],
+        "zero_fill": 122
+      },
+      "full_B0_10": {
+        "missing": 0,
+        "points": {
+          "n": 31029,
+          "truth": 5,
+          "funds": 3,
+          "days": 13,
+          "add": 0,
+          "drop": 1,
+          "good_add": 0,
+          "good_drop": 1,
+          "B0": {
+            "opens": 3,
+            "fp": 3,
+            "fn": 5,
+            "false_share": 1.0,
+            "miss_share": 1.0,
+            "bias": 2.217337047231928,
+            "loss": 5.116385104313943,
+            "per_window": 0.00016489042844803066
+          },
+          "B1": {
+            "opens": 2,
+            "fp": 2,
+            "fn": 5,
+            "false_share": 1.0,
+            "miss_share": 1.0,
+            "bias": 2.0577709771421424,
+            "loss": 4.523759781549133,
+            "per_window": 0.00014579134943276074
+          },
+          "gain": 0.5926253227648104,
+          "wins": 1,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "starts": [
+          1,
+          2,
+          2
+        ],
+        "timing": {
+          "0": {
+            "add": 0,
+            "drop": 0,
+            "earlier": 0,
+            "later": 0,
+            "same": 1
+          },
+          "1": {
+            "add": 0,
+            "drop": 0,
+            "earlier": 0,
+            "later": 0,
+            "same": 0
+          }
+        },
+        "start_union": {
+          "n": 4,
+          "truth": 2,
+          "funds": 1,
+          "days": 2,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 2,
+            "fp": 2,
+            "fn": 2,
+            "false_share": 1.0,
+            "miss_share": 1.0,
+            "bias": -2.0885884157006176,
+            "loss": 2.277541688166796,
+            "per_window": 0.569385422041699
+          },
+          "B1": {
+            "opens": 2,
+            "fp": 2,
+            "fn": 2,
+            "false_share": 1.0,
+            "miss_share": 1.0,
+            "bias": -2.2984881056104527,
+            "loss": 2.277541688166796,
+            "per_window": 0.569385422041699
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "all": {
+          "n": 3,
+          "truth": 2,
+          "funds": 1,
+          "days": 2,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 1,
+            "fp": 1,
+            "fn": 2,
+            "false_share": 1.0,
+            "miss_share": 1.0,
+            "bias": -3.083808923106092,
+            "loss": 1.791956770675423,
+            "per_window": 0.5973189235584743
+          },
+          "B1": {
+            "opens": 1,
+            "fp": 1,
+            "fn": 2,
+            "false_share": 1.0,
+            "miss_share": 1.0,
+            "bias": -3.2378222340325187,
+            "loss": 1.791956770675423,
+            "per_window": 0.5973189235584743
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "create": {
+          "n": 1,
+          "truth": 0,
+          "funds": 1,
+          "days": 1,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 1,
+            "fp": 1,
+            "fn": 0,
+            "false_share": 1.0,
+            "miss_share": null,
+            "bias": 0.8970731065158045,
+            "loss": 0.2773014931139315,
+            "per_window": 0.2773014931139315
+          },
+          "B1": {
+            "opens": 1,
+            "fp": 1,
+            "fn": 0,
+            "false_share": 1.0,
+            "miss_share": null,
+            "bias": 0.5195142796557435,
+            "loss": 0.2773014931139315,
+            "per_window": 0.2773014931139315
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "redeem": {
+          "n": 2,
+          "truth": 2,
+          "funds": 1,
+          "days": 1,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 2,
+            "false_share": null,
+            "miss_share": 1.0,
+            "bias": -5.07424993791704,
+            "loss": 1.5146552775614914,
+            "per_window": 0.7573276387807457
+          },
+          "B1": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 2,
+            "false_share": null,
+            "miss_share": 1.0,
+            "bias": -5.116490490876649,
+            "loss": 1.5146552775614914,
+            "per_window": 0.7573276387807457
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "ex_jbl": {
+          "n": 3,
+          "truth": 2,
+          "funds": 1,
+          "days": 2,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 1,
+            "fp": 1,
+            "fn": 2,
+            "false_share": 1.0,
+            "miss_share": 1.0,
+            "bias": -3.083808923106092,
+            "loss": 1.791956770675423,
+            "per_window": 0.5973189235584743
+          },
+          "B1": {
+            "opens": 1,
+            "fp": 1,
+            "fn": 2,
+            "false_share": 1.0,
+            "miss_share": 1.0,
+            "bias": -3.2378222340325187,
+            "loss": 1.791956770675423,
+            "per_window": 0.5973189235584743
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "ex_159915": {
+          "n": 3,
+          "truth": 2,
+          "funds": 1,
+          "days": 2,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 1,
+            "fp": 1,
+            "fn": 2,
+            "false_share": 1.0,
+            "miss_share": 1.0,
+            "bias": -3.083808923106092,
+            "loss": 1.791956770675423,
+            "per_window": 0.5973189235584743
+          },
+          "B1": {
+            "opens": 1,
+            "fp": 1,
+            "fn": 2,
+            "false_share": 1.0,
+            "miss_share": 1.0,
+            "bias": -3.2378222340325187,
+            "loss": 1.791956770675423,
+            "per_window": 0.5973189235584743
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "day_gain": [
+          -0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "day_mean": [
+          -0.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          0.0,
+          null,
+          null,
+          null,
+          null
+        ],
+        "top": [
+          [
+            20260803,
+            "510050.SH",
+            -0.0
+          ],
+          [
+            20260820,
+            "510050.SH",
+            0.0
+          ]
+        ],
+        "zero_fill": 0
+      },
+      "first_mid_10": {
+        "missing": 0,
+        "all": {
+          "n": 37052,
+          "truth": 347,
+          "funds": 255,
+          "days": 17,
+          "add": 101,
+          "drop": 126,
+          "good_add": 42,
+          "good_drop": 121,
+          "B0": {
+            "opens": 516,
+            "fp": 292,
+            "fn": 123,
+            "false_share": 0.5658914728682171,
+            "miss_share": 0.35446685878962536,
+            "bias": 0.035278317462406436,
+            "loss": 2889.9984879131566,
+            "per_window": 0.07799844780074373
+          },
+          "B1": {
+            "opens": 491,
+            "fp": 230,
+            "fn": 86,
+            "false_share": 0.4684317718940937,
+            "miss_share": 0.2478386167146974,
+            "bias": 0.0969354187490299,
+            "loss": 1743.8767927389754,
+            "per_window": 0.04706565887776572
+          },
+          "gain": 1146.1216951741812,
+          "wins": 5,
+          "worse": 6,
+          "drop2": -26.917056488806338
+        },
+        "create": {
+          "n": 27092,
+          "truth": 230,
+          "funds": 206,
+          "days": 17,
+          "add": 86,
+          "drop": 114,
+          "good_add": 36,
+          "good_drop": 111,
+          "B0": {
+            "opens": 366,
+            "fp": 233,
+            "fn": 97,
+            "false_share": 0.6366120218579235,
+            "miss_share": 0.4217391304347826,
+            "bias": -0.21010270405891646,
+            "loss": 2572.7791437748406,
+            "per_window": 0.09496453358094052
+          },
+          "B1": {
+            "opens": 338,
+            "fp": 172,
+            "fn": 64,
+            "false_share": 0.5088757396449705,
+            "miss_share": 0.2782608695652174,
+            "bias": -0.03216184569563699,
+            "loss": 1353.8035293907099,
+            "per_window": 0.049970601262022366
+          },
+          "gain": 1218.975614384131,
+          "wins": 5,
+          "worse": 4,
+          "drop2": 58.10199995993412
+        },
+        "redeem": {
+          "n": 9960,
+          "truth": 117,
+          "funds": 173,
+          "days": 17,
+          "add": 15,
+          "drop": 12,
+          "good_add": 6,
+          "good_drop": 10,
+          "B0": {
+            "opens": 150,
+            "fp": 59,
+            "fn": 26,
+            "false_share": 0.3933333333333333,
+            "miss_share": 0.2222222222222222,
+            "bias": 0.7027344053194025,
+            "loss": 317.2193441383164,
+            "per_window": 0.031849331740794816
+          },
+          "B1": {
+            "opens": 153,
+            "fp": 58,
+            "fn": 22,
+            "false_share": 0.3790849673202614,
+            "miss_share": 0.18803418803418803,
+            "bias": 0.4480903472967121,
+            "loss": 390.07326334826564,
+            "per_window": 0.03916398226388209
+          },
+          "gain": -72.85391920994931,
+          "wins": 4,
+          "worse": 4,
+          "drop2": -95.96622450497836
+        },
+        "ex_jbl": {
+          "n": 36799,
+          "truth": 345,
+          "funds": 253,
+          "days": 17,
+          "add": 101,
+          "drop": 126,
+          "good_add": 42,
+          "good_drop": 121,
+          "B0": {
+            "opens": 515,
+            "fp": 292,
+            "fn": 122,
+            "false_share": 0.566990291262136,
+            "miss_share": 0.3536231884057971,
+            "bias": 0.039453058390092804,
+            "loss": 2885.9327784725106,
+            "per_window": 0.0784242174644015
+          },
+          "B1": {
+            "opens": 490,
+            "fp": 230,
+            "fn": 85,
+            "false_share": 0.46938775510204084,
+            "miss_share": 0.2463768115942029,
+            "bias": 0.10483064163754101,
+            "loss": 1739.8110832983298,
+            "per_window": 0.04727875983853718
+          },
+          "gain": 1146.1216951741812,
+          "wins": 5,
+          "worse": 6,
+          "drop2": -26.917056488806338
+        },
+        "ex_159915": {
+          "n": 36800,
+          "truth": 346,
+          "funds": 254,
+          "days": 17,
+          "add": 101,
+          "drop": 126,
+          "good_add": 42,
+          "good_drop": 121,
+          "B0": {
+            "opens": 516,
+            "fp": 292,
+            "fn": 122,
+            "false_share": 0.5658914728682171,
+            "miss_share": 0.35260115606936415,
+            "bias": 0.03938518034678449,
+            "loss": 2885.9327784725106,
+            "per_window": 0.07842208637153561
+          },
+          "B1": {
+            "opens": 491,
+            "fp": 230,
+            "fn": 85,
+            "false_share": 0.4684317718940937,
+            "miss_share": 0.24566473988439305,
+            "bias": 0.10471933870975006,
+            "loss": 1739.8110832983298,
+            "per_window": 0.047277475089628526
+          },
+          "gain": 1146.1216951741812,
+          "wins": 5,
+          "worse": 6,
+          "drop2": -26.917056488806338
+        },
+        "day_gain": [
+          61.37063066225523,
+          1100.0228873867363,
+          -85.83192771830117,
+          -9.949655698924499,
+          -4.6630143794868335,
+          -1.659685850451841,
+          73.01586427625125,
+          33.04134800784694,
+          -1.3851400773329479,
+          0.0,
+          0.0,
+          3.392065729546778,
+          -21.231677163957986,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "day_mean": [
+          0.01961349653635514,
+          0.6050730953722422,
+          -0.0227008536678924,
+          -0.004418141962222246,
+          -0.0019197259693235214,
+          -0.0006774227961027922,
+          0.03275722937472016,
+          0.04774761272810252,
+          -0.0011649622181101327,
+          0.0,
+          0.0,
+          0.002017885621384163,
+          -0.004543478956549965,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "top": [
+          [
+            20260804,
+            "563300.SH",
+            1092.8916366543128
+          ],
+          [
+            20260805,
+            "563300.SH",
+            -112.40424953453777
+          ],
+          [
+            20260811,
+            "159768.SZ",
+            69.08905149323508
+          ],
+          [
+            20260803,
+            "159558.SZ",
+            61.57512902119084
+          ],
+          [
+            20260812,
+            "159707.SZ",
+            43.269473354131925
+          ],
+          [
+            20260820,
+            "159377.SZ",
+            -14.613341678667584
+          ]
+        ],
+        "zero_fill": 130
+      },
+      "peak_mid_10": {
+        "missing": 0,
+        "all": {
+          "n": 34833,
+          "truth": 527,
+          "funds": 254,
+          "days": 17,
+          "add": 124,
+          "drop": 113,
+          "good_add": 65,
+          "good_drop": 108,
+          "B0": {
+            "opens": 639,
+            "fp": 308,
+            "fn": 196,
+            "false_share": 0.48200312989045385,
+            "miss_share": 0.3719165085388994,
+            "bias": 0.04059258819454214,
+            "loss": 2876.7539286383258,
+            "per_window": 0.08258702749227244
+          },
+          "B1": {
+            "opens": 650,
+            "fp": 259,
+            "fn": 136,
+            "false_share": 0.3984615384615385,
+            "miss_share": 0.25806451612903225,
+            "bias": 0.09584830453910707,
+            "loss": 1934.4501607928207,
+            "per_window": 0.05553498581209832
+          },
+          "gain": 942.3037678455046,
+          "wins": 8,
+          "worse": 6,
+          "drop2": -16.98116028920026
+        },
+        "create": {
+          "n": 25531,
+          "truth": 357,
+          "funds": 204,
+          "days": 17,
+          "add": 108,
+          "drop": 100,
+          "good_add": 61,
+          "good_drop": 97,
+          "B0": {
+            "opens": 424,
+            "fp": 225,
+            "fn": 158,
+            "false_share": 0.5306603773584906,
+            "miss_share": 0.4425770308123249,
+            "bias": -0.2009900449990008,
+            "loss": 2477.4587879951887,
+            "per_window": 0.09703727969900078
+          },
+          "B1": {
+            "opens": 432,
+            "fp": 175,
+            "fn": 100,
+            "false_share": 0.4050925925925926,
+            "miss_share": 0.2801120448179272,
+            "bias": -0.031288453131968395,
+            "loss": 1474.7623550857359,
+            "per_window": 0.05776359543636112
+          },
+          "gain": 1002.6964329094526,
+          "wins": 9,
+          "worse": 5,
+          "drop2": 50.12005004232776
+        },
+        "redeem": {
+          "n": 9302,
+          "truth": 170,
+          "funds": 172,
+          "days": 17,
+          "add": 16,
+          "drop": 13,
+          "good_add": 4,
+          "good_drop": 11,
+          "B0": {
+            "opens": 215,
+            "fp": 83,
+            "fn": 38,
+            "false_share": 0.386046511627907,
+            "miss_share": 0.2235294117647059,
+            "bias": 0.7036592628950739,
+            "loss": 399.29514064313673,
+            "per_window": 0.042925730019687885
+          },
+          "B1": {
+            "opens": 218,
+            "fp": 84,
+            "fn": 36,
+            "false_share": 0.3853211009174312,
+            "miss_share": 0.21176470588235294,
+            "bias": 0.44479783798355244,
+            "loss": 459.6878057070849,
+            "per_window": 0.04941816874941786
+          },
+          "gain": -60.39266506394813,
+          "wins": 3,
+          "worse": 6,
+          "drop2": -81.95598187527108
+        },
+        "ex_jbl": {
+          "n": 34583,
+          "truth": 525,
+          "funds": 252,
+          "days": 17,
+          "add": 124,
+          "drop": 113,
+          "good_add": 65,
+          "good_drop": 108,
+          "B0": {
+            "opens": 638,
+            "fp": 308,
+            "fn": 195,
+            "false_share": 0.4827586206896552,
+            "miss_share": 0.37142857142857144,
+            "bias": 0.0450010988593211,
+            "loss": 2872.6882191976797,
+            "per_window": 0.08306648408749037
+          },
+          "B1": {
+            "opens": 649,
+            "fp": 259,
+            "fn": 135,
+            "false_share": 0.39907550077041604,
+            "miss_share": 0.2571428571428571,
+            "bias": 0.104095338378418,
+            "loss": 1930.3844513521744,
+            "per_window": 0.05581888359460355
+          },
+          "gain": 942.3037678455046,
+          "wins": 8,
+          "worse": 6,
+          "drop2": -16.98116028920026
+        },
+        "ex_159915": {
+          "n": 34584,
+          "truth": 526,
+          "funds": 253,
+          "days": 17,
+          "add": 124,
+          "drop": 113,
+          "good_add": 65,
+          "good_drop": 108,
+          "B0": {
+            "opens": 639,
+            "fp": 308,
+            "fn": 195,
+            "false_share": 0.48200312989045385,
+            "miss_share": 0.37072243346007605,
+            "bias": 0.04492871104894014,
+            "loss": 2872.6882191976797,
+            "per_window": 0.08306408221136016
+          },
+          "B1": {
+            "opens": 650,
+            "fp": 259,
+            "fn": 135,
+            "false_share": 0.3984615384615385,
+            "miss_share": 0.25665399239543724,
+            "bias": 0.10397692487970624,
+            "loss": 1930.3844513521744,
+            "per_window": 0.055817269585709414
+          },
+          "gain": 942.3037678455046,
+          "wins": 8,
+          "worse": 6,
+          "drop2": -16.98116028920026
+        },
+        "day_gain": [
+          51.18979213695997,
+          908.0951359977448,
+          -52.018747913329534,
+          -21.17669801166797,
+          -10.175991018808181,
+          1.507644166678764,
+          28.734028604939745,
+          14.77810326341536,
+          -3.298853646274389,
+          0.0,
+          -20.32100581166865,
+          1.8024520472335848,
+          39.784619862156184,
+          0.0,
+          -1.897477948904383,
+          5.300766117029253,
+          0.0
+        ],
+        "day_mean": [
+          0.016927841315132267,
+          0.5398900927453893,
+          -0.014752906384948819,
+          -0.010093755010327917,
+          -0.0045428531333965095,
+          0.0006473354086211954,
+          0.013521895814089292,
+          0.023126922164969265,
+          -0.0029193395099773355,
+          0.0,
+          -0.009722969287879735,
+          0.0011583882051629721,
+          0.009104032005070066,
+          0.0,
+          -0.000641039847602832,
+          0.0028839859178614,
+          0.0
+        ],
+        "top": [
+          [
+            20260804,
+            "563300.SH",
+            898.4686345368348
+          ],
+          [
+            20260805,
+            "563300.SH",
+            -96.52182046031271
+          ],
+          [
+            20260803,
+            "159558.SZ",
+            52.30073456861897
+          ],
+          [
+            20260820,
+            "589720.SH",
+            24.898531494290154
+          ],
+          [
+            20260811,
+            "159768.SZ",
+            23.050265999691593
+          ],
+          [
+            20260812,
+            "159707.SZ",
+            20.051582141537803
+          ]
+        ],
+        "zero_fill": 122
+      },
+      "full_mid_10": {
+        "missing": 0,
+        "points": {
+          "n": 31029,
+          "truth": 5,
+          "funds": 3,
+          "days": 13,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 5,
+            "false_share": null,
+            "miss_share": 1.0,
+            "bias": 2.199066780765636,
+            "loss": 3.7608733709438287,
+            "per_window": 0.00012120511041102932
+          },
+          "B1": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 5,
+            "false_share": null,
+            "miss_share": 1.0,
+            "bias": 2.039500710675851,
+            "loss": 3.7608733709438287,
+            "per_window": 0.00012120511041102932
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "starts": [
+          0,
+          0,
+          2
+        ],
+        "timing": {
+          "0": {
+            "add": 0,
+            "drop": 0,
+            "earlier": 0,
+            "later": 0,
+            "same": 0
+          },
+          "1": {
+            "add": 0,
+            "drop": 0,
+            "earlier": 0,
+            "later": 0,
+            "same": 0
+          }
+        },
+        "start_union": {
+          "n": 2,
+          "truth": 2,
+          "funds": 1,
+          "days": 1,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 2,
+            "false_share": null,
+            "miss_share": 1.0,
+            "bias": -3.3955263721105187,
+            "loss": 1.5146552775614914,
+            "per_window": 0.7573276387807457
+          },
+          "B1": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 2,
+            "false_share": null,
+            "miss_share": 1.0,
+            "bias": -3.437766925070128,
+            "loss": 1.5146552775614914,
+            "per_window": 0.7573276387807457
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "all": {
+          "n": 2,
+          "truth": 2,
+          "funds": 1,
+          "days": 1,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 2,
+            "false_share": null,
+            "miss_share": 1.0,
+            "bias": -3.3955263721105187,
+            "loss": 1.5146552775614914,
+            "per_window": 0.7573276387807457
+          },
+          "B1": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 2,
+            "false_share": null,
+            "miss_share": 1.0,
+            "bias": -3.437766925070128,
+            "loss": 1.5146552775614914,
+            "per_window": 0.7573276387807457
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "create": {
+          "n": 0,
+          "truth": 0,
+          "funds": 0,
+          "days": 0,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 0,
+            "false_share": null,
+            "miss_share": null,
+            "bias": null,
+            "loss": 0.0,
+            "per_window": null
+          },
+          "B1": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 0,
+            "false_share": null,
+            "miss_share": null,
+            "bias": null,
+            "loss": 0.0,
+            "per_window": null
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "redeem": {
+          "n": 2,
+          "truth": 2,
+          "funds": 1,
+          "days": 1,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 2,
+            "false_share": null,
+            "miss_share": 1.0,
+            "bias": -3.3955263721105187,
+            "loss": 1.5146552775614914,
+            "per_window": 0.7573276387807457
+          },
+          "B1": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 2,
+            "false_share": null,
+            "miss_share": 1.0,
+            "bias": -3.437766925070128,
+            "loss": 1.5146552775614914,
+            "per_window": 0.7573276387807457
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "ex_jbl": {
+          "n": 2,
+          "truth": 2,
+          "funds": 1,
+          "days": 1,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 2,
+            "false_share": null,
+            "miss_share": 1.0,
+            "bias": -3.3955263721105187,
+            "loss": 1.5146552775614914,
+            "per_window": 0.7573276387807457
+          },
+          "B1": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 2,
+            "false_share": null,
+            "miss_share": 1.0,
+            "bias": -3.437766925070128,
+            "loss": 1.5146552775614914,
+            "per_window": 0.7573276387807457
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "ex_159915": {
+          "n": 2,
+          "truth": 2,
+          "funds": 1,
+          "days": 1,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 2,
+            "false_share": null,
+            "miss_share": 1.0,
+            "bias": -3.3955263721105187,
+            "loss": 1.5146552775614914,
+            "per_window": 0.7573276387807457
+          },
+          "B1": {
+            "opens": 0,
+            "fp": 0,
+            "fn": 2,
+            "false_share": null,
+            "miss_share": 1.0,
+            "bias": -3.437766925070128,
+            "loss": 1.5146552775614914,
+            "per_window": 0.7573276387807457
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "day_gain": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "day_mean": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          0.0,
+          null,
+          null,
+          null,
+          null
+        ],
+        "top": [
+          [
+            20260820,
+            "510050.SH",
+            0.0
+          ]
+        ],
+        "zero_fill": 0
+      },
+      "first_B0_5": {
+        "missing": 0,
+        "all": {
+          "n": 37116,
+          "truth": 2848,
+          "funds": 256,
+          "days": 17,
+          "add": 742,
+          "drop": 222,
+          "good_add": 559,
+          "good_drop": 203,
+          "B0": {
+            "opens": 1645,
+            "fp": 626,
+            "fn": 1829,
+            "false_share": 0.38054711246200607,
+            "miss_share": 0.6422050561797753,
+            "bias": 0.18071485591833303,
+            "loss": 4624.61542997517,
+            "per_window": 0.12459897160187439
+          },
+          "B1": {
+            "opens": 2165,
+            "fp": 606,
+            "fn": 1289,
+            "false_share": 0.27990762124711316,
+            "miss_share": 0.45259831460674155,
+            "bias": 0.24320397042012135,
+            "loss": 3443.1550448157677,
+            "per_window": 0.09276740610022007
+          },
+          "gain": 1181.460385159403,
+          "wins": 11,
+          "worse": 6,
+          "drop2": 113.94431549019669
+        },
+        "create": {
+          "n": 27156,
+          "truth": 2289,
+          "funds": 207,
+          "days": 17,
+          "add": 699,
+          "drop": 154,
+          "good_add": 533,
+          "good_drop": 142,
+          "B0": {
+            "opens": 1046,
+            "fp": 413,
+            "fn": 1656,
+            "false_share": 0.3948374760994264,
+            "miss_share": 0.7234600262123198,
+            "bias": -0.06023157047244246,
+            "loss": 3528.978115578146,
+            "per_window": 0.12995205905060192
+          },
+          "B1": {
+            "opens": 1591,
+            "fp": 437,
+            "fn": 1135,
+            "false_share": 0.27467001885606535,
+            "miss_share": 0.49584971603320227,
+            "bias": 0.11857240624557089,
+            "loss": 2545.6647717133824,
+            "per_window": 0.09374225849585294
+          },
+          "gain": 983.3133438647643,
+          "wins": 11,
+          "worse": 6,
+          "drop2": 18.503718535338294
+        },
+        "redeem": {
+          "n": 9960,
+          "truth": 559,
+          "funds": 173,
+          "days": 17,
+          "add": 43,
+          "drop": 68,
+          "good_add": 26,
+          "good_drop": 61,
+          "B0": {
+            "opens": 599,
+            "fp": 213,
+            "fn": 173,
+            "false_share": 0.3555926544240401,
+            "miss_share": 0.3094812164579606,
+            "bias": 0.8376567389572789,
+            "loss": 1095.6373143970238,
+            "per_window": 0.110003746425404
+          },
+          "B1": {
+            "opens": 574,
+            "fp": 169,
+            "fn": 154,
+            "false_share": 0.29442508710801396,
+            "miss_share": 0.27549194991055453,
+            "bias": 0.5830126809345885,
+            "loss": 897.4902731023853,
+            "per_window": 0.09010946517092222
+          },
+          "gain": 198.1470412946385,
+          "wins": 9,
+          "worse": 4,
+          "drop2": 49.94174034496493
+        },
+        "ex_jbl": {
+          "n": 36863,
+          "truth": 2839,
+          "funds": 254,
+          "days": 17,
+          "add": 742,
+          "drop": 222,
+          "good_add": 559,
+          "good_drop": 203,
+          "B0": {
+            "opens": 1643,
+            "fp": 626,
+            "fn": 1822,
+            "false_share": 0.3810103469263542,
+            "miss_share": 0.6417752729834448,
+            "bias": 0.1850745217491285,
+            "loss": 4611.899537434482,
+            "per_window": 0.1251091755265302
+          },
+          "B1": {
+            "opens": 2163,
+            "fp": 606,
+            "fn": 1282,
+            "false_share": 0.2801664355062413,
+            "miss_share": 0.45156745332863685,
+            "bias": 0.2512833691814929,
+            "loss": 3430.4391522750793,
+            "per_window": 0.09305914201977808
+          },
+          "gain": 1181.460385159403,
+          "wins": 11,
+          "worse": 6,
+          "drop2": 113.94431549019646
+        },
+        "ex_159915": {
+          "n": 36864,
+          "truth": 2840,
+          "funds": 255,
+          "days": 17,
+          "add": 742,
+          "drop": 222,
+          "good_add": 559,
+          "good_drop": 203,
+          "B0": {
+            "opens": 1644,
+            "fp": 626,
+            "fn": 1822,
+            "false_share": 0.38077858880778587,
+            "miss_share": 0.6415492957746479,
+            "bias": 0.18490318669546335,
+            "loss": 4611.899537434482,
+            "per_window": 0.1251057817229406
+          },
+          "B1": {
+            "opens": 2164,
+            "fp": 606,
+            "fn": 1282,
+            "false_share": 0.2800369685767098,
+            "miss_share": 0.45140845070422536,
+            "bias": 0.2510686620842854,
+            "loss": 3430.4391522750793,
+            "per_window": 0.09305661762898979
+          },
+          "gain": 1181.460385159403,
+          "wins": 11,
+          "worse": 6,
+          "drop2": 113.94431549019646
+        },
+        "day_gain": [
+          3.8967128296729783,
+          648.2680428868417,
+          419.2480267823645,
+          -72.32635670181341,
+          -10.319797585540996,
+          24.03182062292632,
+          25.48089349563391,
+          63.77576689037288,
+          -7.68063076782607,
+          -0.03520441346807779,
+          -195.90745143496022,
+          64.4036428059685,
+          170.39856380848408,
+          -2.644013837451739,
+          6.007373835198329,
+          38.108522811004704,
+          6.754473131995308
+        ],
+        "day_mean": [
+          0.0012441611844422025,
+          0.35658308189595256,
+          0.11088284231218315,
+          -0.03211649942354059,
+          -0.0042485786683989285,
+          0.00973736654089397,
+          0.011421287985492565,
+          0.09216151284735966,
+          -0.006459739922477771,
+          -4.693921795743705e-05,
+          -0.0851771527978088,
+          0.038312696493734984,
+          0.036464490436225995,
+          -0.002941060998277796,
+          0.0019510795177649653,
+          0.019472929387329946,
+          0.0037840185613419093
+        ],
+        "top": [
+          [
+            20260804,
+            "563300.SH",
+            628.716214691839
+          ],
+          [
+            20260817,
+            "561360.SH",
+            -240.91219633938852
+          ],
+          [
+            20260820,
+            "589720.SH",
+            190.8623111055163
+          ],
+          [
+            20260805,
+            "588170.SH",
+            147.17806897595807
+          ],
+          [
+            20260805,
+            "560860.SH",
+            132.69360791967506
+          ],
+          [
+            20260805,
+            "561330.SH",
+            130.90715310306763
+          ]
+        ],
+        "zero_fill": 130
+      },
+      "peak_B0_5": {
+        "missing": 0,
+        "all": {
+          "n": 34893,
+          "truth": 3277,
+          "funds": 255,
+          "days": 17,
+          "add": 805,
+          "drop": 246,
+          "good_add": 621,
+          "good_drop": 216,
+          "B0": {
+            "opens": 2147,
+            "fp": 738,
+            "fn": 1868,
+            "false_share": 0.34373544480670704,
+            "miss_share": 0.5700335672871529,
+            "bias": 0.19012534339738976,
+            "loss": 5102.262193671357,
+            "per_window": 0.14622595344829498
+          },
+          "B1": {
+            "opens": 2706,
+            "fp": 706,
+            "fn": 1277,
+            "false_share": 0.2609016999260902,
+            "miss_share": 0.38968568812938664,
+            "bias": 0.24621669227603699,
+            "loss": 3707.415475188674,
+            "per_window": 0.10625098086116626
+          },
+          "gain": 1394.846718482684,
+          "wins": 13,
+          "worse": 4,
+          "drop2": 409.90108399872247
+        },
+        "create": {
+          "n": 25591,
+          "truth": 2590,
+          "funds": 205,
+          "days": 17,
+          "add": 757,
+          "drop": 168,
+          "good_add": 591,
+          "good_drop": 149,
+          "B0": {
+            "opens": 1378,
+            "fp": 477,
+            "fn": 1689,
+            "false_share": 0.34615384615384615,
+            "miss_share": 0.6521235521235521,
+            "bias": -0.04818653875092577,
+            "loss": 4005.482925209452,
+            "per_window": 0.15651920304831587
+          },
+          "B1": {
+            "opens": 1967,
+            "fp": 494,
+            "fn": 1117,
+            "false_share": 0.25114387391967463,
+            "miss_share": 0.4312741312741313,
+            "bias": 0.12238610049527848,
+            "loss": 2796.0767172883297,
+            "per_window": 0.10926015854356336
+          },
+          "gain": 1209.4062079211226,
+          "wins": 11,
+          "worse": 6,
+          "drop2": 309.98138041168
+        },
+        "redeem": {
+          "n": 9302,
+          "truth": 687,
+          "funds": 172,
+          "days": 17,
+          "add": 48,
+          "drop": 78,
+          "good_add": 30,
+          "good_drop": 67,
+          "B0": {
+            "opens": 769,
+            "fp": 261,
+            "fn": 179,
+            "false_share": 0.33940182054616386,
+            "miss_share": 0.26055312954876275,
+            "bias": 0.8457520232573709,
+            "loss": 1096.7792684619046,
+            "per_window": 0.11790789813608951
+          },
+          "B1": {
+            "opens": 739,
+            "fp": 212,
+            "fn": 160,
+            "false_share": 0.2868741542625169,
+            "miss_share": 0.2328966521106259,
+            "bias": 0.5868905983458492,
+            "loss": 911.3387579003437,
+            "per_window": 0.09797234550637968
+          },
+          "gain": 185.44051056156107,
+          "wins": 11,
+          "worse": 3,
+          "drop2": 51.39730327235347
+        },
+        "ex_jbl": {
+          "n": 34643,
+          "truth": 3262,
+          "funds": 253,
+          "days": 17,
+          "add": 805,
+          "drop": 246,
+          "good_add": 621,
+          "good_drop": 216,
+          "B0": {
+            "opens": 2143,
+            "fp": 738,
+            "fn": 1857,
+            "false_share": 0.34437704153056464,
+            "miss_share": 0.5692826486817903,
+            "bias": 0.1947654458132144,
+            "loss": 5086.851290374241,
+            "per_window": 0.146836338953735
+          },
+          "B1": {
+            "opens": 2702,
+            "fp": 706,
+            "fn": 1266,
+            "false_share": 0.2612879348630644,
+            "miss_share": 0.38810545677498465,
+            "bias": 0.25469470004296746,
+            "loss": 3692.0045718915576,
+            "per_window": 0.10657288837258776
+          },
+          "gain": 1394.8467184826839,
+          "wins": 13,
+          "worse": 4,
+          "drop2": 409.90108399872224
+        },
+        "ex_159915": {
+          "n": 34644,
+          "truth": 3263,
+          "funds": 254,
+          "days": 17,
+          "add": 805,
+          "drop": 246,
+          "good_add": 621,
+          "good_drop": 216,
+          "B0": {
+            "opens": 2144,
+            "fp": 738,
+            "fn": 1857,
+            "false_share": 0.34421641791044777,
+            "miss_share": 0.5691081826539994,
+            "bias": 0.19458285181880336,
+            "loss": 5086.851290374241,
+            "per_window": 0.14683210051882695
+          },
+          "B1": {
+            "opens": 2703,
+            "fp": 706,
+            "fn": 1266,
+            "false_share": 0.26119126896041434,
+            "miss_share": 0.3879865154765553,
+            "bias": 0.2544661359694678,
+            "loss": 3692.0045718915576,
+            "per_window": 0.10656981214327323
+          },
+          "gain": 1394.8467184826839,
+          "wins": 13,
+          "worse": 4,
+          "drop2": 409.90108399872224
+        },
+        "day_gain": [
+          104.23852520635722,
+          499.23521299802655,
+          485.7104214859351,
+          -66.96948853614911,
+          -7.4597334324851765,
+          30.87457389782981,
+          72.76542960010187,
+          44.822463978899464,
+          -12.01075584501916,
+          0.7846395604903043,
+          -167.4460236155049,
+          83.6122551015745,
+          275.41224854701886,
+          2.118171930587703,
+          1.187704299432348,
+          41.52487166103527,
+          6.446201644553185
+        ],
+        "day_mean": [
+          0.03443624882932184,
+          0.2968104714613713,
+          0.1377511121627723,
+          -0.031920633239346574,
+          -0.003330238139502311,
+          0.013160517433005033,
+          0.034210357122755934,
+          0.07014470106244047,
+          -0.010628987473468283,
+          0.0010973979866997262,
+          -0.07898397340354005,
+          0.053735382456024744,
+          0.06302339783684642,
+          0.002474499918910868,
+          0.0004001699122076644,
+          0.02259242201362093,
+          0.003894985887947544
+        ],
+        "top": [
+          [
+            20260804,
+            "563300.SH",
+            479.03265562336264
+          ],
+          [
+            20260820,
+            "589720.SH",
+            293.4476216016004
+          ],
+          [
+            20260817,
+            "561360.SH",
+            -202.073320775041
+          ],
+          [
+            20260805,
+            "560860.SH",
+            136.64306797286693
+          ],
+          [
+            20260805,
+            "561330.SH",
+            136.1711098911245
+          ],
+          [
+            20260803,
+            "159558.SZ",
+            110.57470209989242
+          ]
+        ],
+        "zero_fill": 122
+      },
+      "full_B0_5": {
+        "missing": 0,
+        "points": {
+          "n": 31029,
+          "truth": 56,
+          "funds": 3,
+          "days": 13,
+          "add": 1,
+          "drop": 1,
+          "good_add": 1,
+          "good_drop": 1,
+          "B0": {
+            "opens": 27,
+            "fp": 2,
+            "fn": 31,
+            "false_share": 0.07407407407407407,
+            "miss_share": 0.5535714285714286,
+            "bias": 2.217337047231928,
+            "loss": 40.035727810524364,
+            "per_window": 0.0012902680656973916
+          },
+          "B1": {
+            "opens": 27,
+            "fp": 1,
+            "fn": 30,
+            "false_share": 0.037037037037037035,
+            "miss_share": 0.5357142857142857,
+            "bias": 2.0577709771421424,
+            "loss": 35.74535477170635,
+            "per_window": 0.001151998284563033
+          },
+          "gain": 4.290373038818016,
+          "wins": 2,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "starts": [
+          8,
+          9,
+          17
+        ],
+        "timing": {
+          "0": {
+            "add": 0,
+            "drop": 0,
+            "earlier": 0,
+            "later": 1,
+            "same": 4
+          },
+          "1": {
+            "add": 0,
+            "drop": 0,
+            "earlier": 0,
+            "later": 0,
+            "same": 2
+          }
+        },
+        "start_union": {
+          "n": 21,
+          "truth": 19,
+          "funds": 2,
+          "days": 3,
+          "add": 1,
+          "drop": 1,
+          "good_add": 1,
+          "good_drop": 1,
+          "B0": {
+            "opens": 9,
+            "fp": 2,
+            "fn": 12,
+            "false_share": 0.2222222222222222,
+            "miss_share": 0.631578947368421,
+            "bias": -2.274573573713929,
+            "loss": 10.774376400434203,
+            "per_window": 0.5130655428778192
+          },
+          "B1": {
+            "opens": 9,
+            "fp": 1,
+            "fn": 11,
+            "false_share": 0.1111111111111111,
+            "miss_share": 0.5789473684210527,
+            "bias": -2.622270382284018,
+            "loss": 6.484003361616187,
+            "per_window": 0.30876206483886603
+          },
+          "gain": 4.290373038818016,
+          "wins": 2,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "all": {
+          "n": 15,
+          "truth": 14,
+          "funds": 2,
+          "days": 3,
+          "add": 0,
+          "drop": 1,
+          "good_add": 0,
+          "good_drop": 1,
+          "B0": {
+            "opens": 6,
+            "fp": 1,
+            "fn": 9,
+            "false_share": 0.16666666666666666,
+            "miss_share": 0.6428571428571429,
+            "bias": -2.5368113687117884,
+            "loss": 6.6616299540459085,
+            "per_window": 0.44410866360306056
+          },
+          "B1": {
+            "opens": 5,
+            "fp": 0,
+            "fn": 9,
+            "false_share": 0.0,
+            "miss_share": 0.6428571428571429,
+            "bias": -2.931263787913163,
+            "loss": 5.770201778650483,
+            "per_window": 0.38468011857669887
+          },
+          "gain": 0.8914281753954256,
+          "wins": 1,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "create": {
+          "n": 12,
+          "truth": 11,
+          "funds": 2,
+          "days": 3,
+          "add": 0,
+          "drop": 1,
+          "good_add": 0,
+          "good_drop": 1,
+          "B0": {
+            "opens": 4,
+            "fp": 1,
+            "fn": 8,
+            "false_share": 0.25,
+            "miss_share": 0.7272727272727273,
+            "bias": -1.9024517264104759,
+            "loss": 4.314692751914485,
+            "per_window": 0.3595577293262071
+          },
+          "B1": {
+            "opens": 3,
+            "fp": 0,
+            "fn": 8,
+            "false_share": 0.0,
+            "miss_share": 0.7272727272727273,
+            "bias": -2.3849571121722914,
+            "loss": 3.4232645765190597,
+            "per_window": 0.28527204804325496
+          },
+          "gain": 0.8914281753954256,
+          "wins": 1,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "redeem": {
+          "n": 3,
+          "truth": 3,
+          "funds": 1,
+          "days": 1,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 2,
+            "fp": 0,
+            "fn": 1,
+            "false_share": 0.0,
+            "miss_share": 0.3333333333333333,
+            "bias": -5.07424993791704,
+            "loss": 2.346937202131423,
+            "per_window": 0.7823124007104744
+          },
+          "B1": {
+            "opens": 2,
+            "fp": 0,
+            "fn": 1,
+            "false_share": 0.0,
+            "miss_share": 0.3333333333333333,
+            "bias": -5.116490490876649,
+            "loss": 2.346937202131423,
+            "per_window": 0.7823124007104744
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "ex_jbl": {
+          "n": 4,
+          "truth": 3,
+          "funds": 1,
+          "days": 2,
+          "add": 0,
+          "drop": 1,
+          "good_add": 0,
+          "good_drop": 1,
+          "B0": {
+            "opens": 3,
+            "fp": 1,
+            "fn": 1,
+            "false_share": 0.3333333333333333,
+            "miss_share": 0.3333333333333333,
+            "bias": -3.581419176808829,
+            "loss": 3.238365377526849,
+            "per_window": 0.8095913443817122
+          },
+          "B1": {
+            "opens": 2,
+            "fp": 0,
+            "fn": 1,
+            "false_share": 0.0,
+            "miss_share": 0.3333333333333333,
+            "bias": -3.7074892982435514,
+            "loss": 2.346937202131423,
+            "per_window": 0.5867343005328558
+          },
+          "gain": 0.8914281753954256,
+          "wins": 1,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "ex_159915": {
+          "n": 4,
+          "truth": 3,
+          "funds": 1,
+          "days": 2,
+          "add": 0,
+          "drop": 1,
+          "good_add": 0,
+          "good_drop": 1,
+          "B0": {
+            "opens": 3,
+            "fp": 1,
+            "fn": 1,
+            "false_share": 0.3333333333333333,
+            "miss_share": 0.3333333333333333,
+            "bias": -3.581419176808829,
+            "loss": 3.238365377526849,
+            "per_window": 0.8095913443817122
+          },
+          "B1": {
+            "opens": 2,
+            "fp": 0,
+            "fn": 1,
+            "false_share": 0.0,
+            "miss_share": 0.3333333333333333,
+            "bias": -3.7074892982435514,
+            "loss": 2.346937202131423,
+            "per_window": 0.5867343005328558
+          },
+          "gain": 0.8914281753954256,
+          "wins": 1,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "day_gain": [
+          0.8914281753954256,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "day_mean": [
+          0.8914281753954256,
+          null,
+          0.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          0.0,
+          null,
+          null,
+          null,
+          null
+        ],
+        "top": [
+          [
+            20260803,
+            "510050.SH",
+            0.8914281753954256
+          ],
+          [
+            20260805,
+            "159915.SZ",
+            0.0
+          ],
+          [
+            20260820,
+            "159915.SZ",
+            0.0
+          ],
+          [
+            20260820,
+            "510050.SH",
+            0.0
+          ]
+        ],
+        "zero_fill": 0
+      },
+      "first_mid_5": {
+        "missing": 0,
+        "all": {
+          "n": 37052,
+          "truth": 2846,
+          "funds": 255,
+          "days": 17,
+          "add": 860,
+          "drop": 226,
+          "good_add": 562,
+          "good_drop": 209,
+          "B0": {
+            "opens": 1686,
+            "fp": 719,
+            "fn": 1879,
+            "false_share": 0.4264531435349941,
+            "miss_share": 0.6602248770203795,
+            "bias": 0.035278317462406436,
+            "loss": 5296.093669256712,
+            "per_window": 0.1429367826097569
+          },
+          "B1": {
+            "opens": 2320,
+            "fp": 808,
+            "fn": 1334,
+            "false_share": 0.3482758620689655,
+            "miss_share": 0.46872803935347856,
+            "bias": 0.0969354187490299,
+            "loss": 4228.4756761477465,
+            "per_window": 0.11412273766997048
+          },
+          "gain": 1067.617993108965,
+          "wins": 12,
+          "worse": 5,
+          "drop2": 16.788571225267333
+        },
+        "create": {
+          "n": 27092,
+          "truth": 2287,
+          "funds": 206,
+          "days": 17,
+          "add": 804,
+          "drop": 163,
+          "good_add": 530,
+          "good_drop": 155,
+          "B0": {
+            "opens": 1076,
+            "fp": 483,
+            "fn": 1694,
+            "false_share": 0.44888475836431224,
+            "miss_share": 0.7407083515522519,
+            "bias": -0.21010270405891646,
+            "loss": 4158.349691492109,
+            "per_window": 0.15348994874841684
+          },
+          "B1": {
+            "opens": 1717,
+            "fp": 602,
+            "fn": 1172,
+            "false_share": 0.3506115317414094,
+            "miss_share": 0.5124617402710975,
+            "bias": -0.03216184569563699,
+            "loss": 3256.7302664680215,
+            "per_window": 0.12021003493533225
+          },
+          "gain": 901.6194250240876,
+          "wins": 10,
+          "worse": 5,
+          "drop2": -89.99211604100537
+        },
+        "redeem": {
+          "n": 9960,
+          "truth": 559,
+          "funds": 173,
+          "days": 17,
+          "add": 56,
+          "drop": 63,
+          "good_add": 32,
+          "good_drop": 54,
+          "B0": {
+            "opens": 610,
+            "fp": 236,
+            "fn": 185,
+            "false_share": 0.38688524590163936,
+            "miss_share": 0.33094812164579607,
+            "bias": 0.7027344053194025,
+            "loss": 1137.743977764603,
+            "per_window": 0.11423132306873524
+          },
+          "B1": {
+            "opens": 603,
+            "fp": 206,
+            "fn": 162,
+            "false_share": 0.3416252072968491,
+            "miss_share": 0.2898032200357782,
+            "bias": 0.4480903472967121,
+            "loss": 971.7454096797256,
+            "per_window": 0.09756480016864716
+          },
+          "gain": 165.9985680848775,
+          "wins": 11,
+          "worse": 4,
+          "drop2": 61.792072113908844
+        },
+        "ex_jbl": {
+          "n": 36799,
+          "truth": 2837,
+          "funds": 253,
+          "days": 17,
+          "add": 860,
+          "drop": 226,
+          "good_add": 562,
+          "good_drop": 209,
+          "B0": {
+            "opens": 1684,
+            "fp": 719,
+            "fn": 1872,
+            "false_share": 0.42695961995249404,
+            "miss_share": 0.6598519562918576,
+            "bias": 0.039453058390092804,
+            "loss": 5283.3777767160245,
+            "per_window": 0.14357394974635246
+          },
+          "B1": {
+            "opens": 2318,
+            "fp": 808,
+            "fn": 1327,
+            "false_share": 0.3485763589301122,
+            "miss_share": 0.46774762072611914,
+            "bias": 0.10483064163754101,
+            "loss": 4215.759783607059,
+            "per_window": 0.1145618028644001
+          },
+          "gain": 1067.617993108965,
+          "wins": 12,
+          "worse": 5,
+          "drop2": 16.788571225267333
+        },
+        "ex_159915": {
+          "n": 36800,
+          "truth": 2838,
+          "funds": 254,
+          "days": 17,
+          "add": 860,
+          "drop": 226,
+          "good_add": 562,
+          "good_drop": 209,
+          "B0": {
+            "opens": 1685,
+            "fp": 719,
+            "fn": 1872,
+            "false_share": 0.42670623145400594,
+            "miss_share": 0.6596194503171248,
+            "bias": 0.03938518034678449,
+            "loss": 5283.3777767160245,
+            "per_window": 0.14357004828032674
+          },
+          "B1": {
+            "opens": 2319,
+            "fp": 808,
+            "fn": 1327,
+            "false_share": 0.3484260457093575,
+            "miss_share": 0.4675828047921071,
+            "bias": 0.10471933870975006,
+            "loss": 4215.759783607059,
+            "per_window": 0.11455868977193095
+          },
+          "gain": 1067.617993108965,
+          "wins": 12,
+          "worse": 5,
+          "drop2": 16.788571225267333
+        },
+        "day_gain": [
+          -0.5822848877370941,
+          704.1702945232861,
+          346.6591273604116,
+          -178.25008650729154,
+          26.141153030027574,
+          29.472816487360184,
+          84.12234879983887,
+          95.0779089188419,
+          -2.322184222998563,
+          -0.03520441346807779,
+          -308.66932424576174,
+          39.43512581470265,
+          185.55821308381508,
+          4.626482188554857,
+          12.667718274566312,
+          28.150636541983495,
+          1.3952523628332774
+        ],
+        "day_mean": [
+          -0.00018609296508056698,
+          0.3873323952273301,
+          0.0916845086909314,
+          -0.07915190342242076,
+          0.010762104993835972,
+          0.012029721015249054,
+          0.037739950112085634,
+          0.13739582213705476,
+          -0.0019530565374252004,
+          -4.693921795743705e-05,
+          -0.13609758564627944,
+          0.02345932529131627,
+          0.039708584011088184,
+          0.005146253824866359,
+          0.004126292597578603,
+          0.01438458688910756,
+          0.0007816539847805476
+        ],
+        "top": [
+          [
+            20260804,
+            "563300.SH",
+            634.5390570061267
+          ],
+          [
+            20260817,
+            "561360.SH",
+            -361.29862305839436
+          ],
+          [
+            20260820,
+            "589720.SH",
+            195.02599599113168
+          ],
+          [
+            20260805,
+            "588170.SH",
+            126.67212389610954
+          ],
+          [
+            20260805,
+            "561330.SH",
+            125.50984384833448
+          ],
+          [
+            20260805,
+            "560860.SH",
+            115.83724925830207
+          ]
+        ],
+        "zero_fill": 130
+      },
+      "peak_mid_5": {
+        "missing": 0,
+        "all": {
+          "n": 34833,
+          "truth": 3275,
+          "funds": 254,
+          "days": 17,
+          "add": 864,
+          "drop": 250,
+          "good_add": 606,
+          "good_drop": 229,
+          "B0": {
+            "opens": 2177,
+            "fp": 808,
+            "fn": 1906,
+            "false_share": 0.37115296279283416,
+            "miss_share": 0.5819847328244275,
+            "bias": 0.04059258819454214,
+            "loss": 5708.337767421325,
+            "per_window": 0.16387729358428288
+          },
+          "B1": {
+            "opens": 2791,
+            "fp": 837,
+            "fn": 1321,
+            "false_share": 0.2998925116445718,
+            "miss_share": 0.4033587786259542,
+            "bias": 0.09584830453910707,
+            "loss": 4384.427358950774,
+            "per_window": 0.12586993250511797
+          },
+          "gain": 1323.9104084705507,
+          "wins": 14,
+          "worse": 3,
+          "drop2": 310.6971602321437
+        },
+        "create": {
+          "n": 25531,
+          "truth": 2588,
+          "funds": 204,
+          "days": 17,
+          "add": 814,
+          "drop": 178,
+          "good_add": 577,
+          "good_drop": 164,
+          "B0": {
+            "opens": 1410,
+            "fp": 534,
+            "fn": 1712,
+            "false_share": 0.37872340425531914,
+            "miss_share": 0.6615146831530139,
+            "bias": -0.2009900449990008,
+            "loss": 4540.719162804965,
+            "per_window": 0.1778512068781076
+          },
+          "B1": {
+            "opens": 2046,
+            "fp": 607,
+            "fn": 1149,
+            "false_share": 0.2966764418377322,
+            "miss_share": 0.44397217928902627,
+            "bias": -0.031288453131968395,
+            "loss": 3398.065221267664,
+            "per_window": 0.13309565709402937
+          },
+          "gain": 1142.6539415373009,
+          "wins": 12,
+          "worse": 5,
+          "drop2": 190.55857154713794
+        },
+        "redeem": {
+          "n": 9302,
+          "truth": 687,
+          "funds": 172,
+          "days": 17,
+          "add": 50,
+          "drop": 72,
+          "good_add": 29,
+          "good_drop": 65,
+          "B0": {
+            "opens": 767,
+            "fp": 274,
+            "fn": 194,
+            "false_share": 0.35723598435462844,
+            "miss_share": 0.2823871906841339,
+            "bias": 0.7036592628950739,
+            "loss": 1167.6186046163607,
+            "per_window": 0.1255233933150248
+          },
+          "B1": {
+            "opens": 745,
+            "fp": 230,
+            "fn": 172,
+            "false_share": 0.3087248322147651,
+            "miss_share": 0.25036390101892286,
+            "bias": 0.44479783798355244,
+            "loss": 986.3621376831102,
+            "per_window": 0.1060376411183735
+          },
+          "gain": 181.25646693325046,
+          "wins": 9,
+          "worse": 6,
+          "drop2": 69.63092417309286
+        },
+        "ex_jbl": {
+          "n": 34583,
+          "truth": 3260,
+          "funds": 252,
+          "days": 17,
+          "add": 864,
+          "drop": 250,
+          "good_add": 606,
+          "good_drop": 229,
+          "B0": {
+            "opens": 2173,
+            "fp": 807,
+            "fn": 1894,
+            "false_share": 0.3713759779107225,
+            "miss_share": 0.5809815950920245,
+            "bias": 0.0450010988593211,
+            "loss": 5684.548403377392,
+            "per_window": 0.16437406828145018
+          },
+          "B1": {
+            "opens": 2787,
+            "fp": 836,
+            "fn": 1309,
+            "false_share": 0.29996411912450666,
+            "miss_share": 0.40153374233128836,
+            "bias": 0.104095338378418,
+            "loss": 4360.6379949068405,
+            "per_window": 0.12609195254624644
+          },
+          "gain": 1323.9104084705511,
+          "wins": 14,
+          "worse": 3,
+          "drop2": 310.69716023214403
+        },
+        "ex_159915": {
+          "n": 34584,
+          "truth": 3261,
+          "funds": 253,
+          "days": 17,
+          "add": 864,
+          "drop": 250,
+          "good_add": 606,
+          "good_drop": 229,
+          "B0": {
+            "opens": 2174,
+            "fp": 807,
+            "fn": 1894,
+            "false_share": 0.37120515179392827,
+            "miss_share": 0.5808034345292855,
+            "bias": 0.04492871104894014,
+            "loss": 5684.548403377392,
+            "per_window": 0.1643693153879653
+          },
+          "B1": {
+            "opens": 2788,
+            "fp": 836,
+            "fn": 1309,
+            "false_share": 0.2998565279770445,
+            "miss_share": 0.401410610242257,
+            "bias": 0.10397692487970624,
+            "loss": 4360.6379949068405,
+            "per_window": 0.12608830658416725
+          },
+          "gain": 1323.9104084705511,
+          "wins": 14,
+          "worse": 3,
+          "drop2": 310.69716023214403
+        },
+        "day_gain": [
+          116.04281911099446,
+          567.1562344238257,
+          446.0570138145813,
+          -198.8961397509836,
+          51.13301364462451,
+          47.86535278399833,
+          91.15225743470957,
+          55.167919309005455,
+          -1.7365055777502243,
+          1.895292420876407,
+          -234.79261341984784,
+          59.943528456045016,
+          274.2979571204197,
+          13.294510292312363,
+          9.827074195024545,
+          21.27369360862013,
+          4.229000604095152
+        ],
+        "day_mean": [
+          0.0383739481187151,
+          0.3371915781354493,
+          0.12650510885268898,
+          -0.09480273582029723,
+          0.022827238234207372,
+          0.020551890418204523,
+          0.04289517996927509,
+          0.08633477200157348,
+          -0.0015367305997789596,
+          0.0026507586305963733,
+          -0.11234096335877887,
+          0.03852411854501608,
+          0.06276841124037064,
+          0.01553096996765463,
+          0.003319957498319103,
+          0.011574370842557196,
+          0.0025552873740756206
+        ],
+        "top": [
+          [
+            20260804,
+            "563300.SH",
+            484.5530198141941
+          ],
+          [
+            20260820,
+            "589720.SH",
+            294.6342818032689
+          ],
+          [
+            20260817,
+            "561360.SH",
+            -288.08164957221396
+          ],
+          [
+            20260805,
+            "560860.SH",
+            139.52487819221966
+          ],
+          [
+            20260805,
+            "561330.SH",
+            127.58685429660787
+          ],
+          [
+            20260806,
+            "512940.SH",
+            -114.55291348731284
+          ]
+        ],
+        "zero_fill": 122
+      },
+      "full_mid_5": {
+        "missing": 0,
+        "points": {
+          "n": 31029,
+          "truth": 56,
+          "funds": 3,
+          "days": 13,
+          "add": 0,
+          "drop": 1,
+          "good_add": 0,
+          "good_drop": 1,
+          "B0": {
+            "opens": 28,
+            "fp": 1,
+            "fn": 29,
+            "false_share": 0.03571428571428571,
+            "miss_share": 0.5178571428571429,
+            "bias": 2.199066780765636,
+            "loss": 34.1901759303379,
+            "per_window": 0.001101878111777302
+          },
+          "B1": {
+            "opens": 27,
+            "fp": 0,
+            "fn": 29,
+            "false_share": 0.0,
+            "miss_share": 0.5178571428571429,
+            "bias": 2.039500710675851,
+            "loss": 29.462807959922085,
+            "per_window": 0.0009495248947733438
+          },
+          "gain": 4.727367970415818,
+          "wins": 1,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "starts": [
+          7,
+          6,
+          17
+        ],
+        "timing": {
+          "0": {
+            "add": 0,
+            "drop": 0,
+            "earlier": 0,
+            "later": 0,
+            "same": 4
+          },
+          "1": {
+            "add": 0,
+            "drop": 1,
+            "earlier": 0,
+            "later": 0,
+            "same": 2
+          }
+        },
+        "start_union": {
+          "n": 19,
+          "truth": 18,
+          "funds": 2,
+          "days": 4,
+          "add": 0,
+          "drop": 1,
+          "good_add": 0,
+          "good_drop": 1,
+          "B0": {
+            "opens": 7,
+            "fp": 1,
+            "fn": 12,
+            "false_share": 0.14285714285714285,
+            "miss_share": 0.6666666666666666,
+            "bias": -2.8244677202505697,
+            "loss": 14.996916985055508,
+            "per_window": 0.7893114202660794
+          },
+          "B1": {
+            "opens": 6,
+            "fp": 0,
+            "fn": 12,
+            "false_share": 0.0,
+            "miss_share": 0.6666666666666666,
+            "bias": -3.2055324026841205,
+            "loss": 10.26954901463969,
+            "per_window": 0.5405025797178784
+          },
+          "gain": 4.727367970415818,
+          "wins": 1,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "all": {
+          "n": 16,
+          "truth": 15,
+          "funds": 2,
+          "days": 4,
+          "add": 0,
+          "drop": 1,
+          "good_add": 0,
+          "good_drop": 1,
+          "B0": {
+            "opens": 6,
+            "fp": 1,
+            "fn": 10,
+            "false_share": 0.16666666666666666,
+            "miss_share": 0.6666666666666666,
+            "bias": -2.5820939884704455,
+            "loss": 14.781672197632934,
+            "per_window": 0.9238545123520584
+          },
+          "B1": {
+            "opens": 5,
+            "fp": 0,
+            "fn": 10,
+            "false_share": 0.0,
+            "miss_share": 0.6666666666666666,
+            "bias": -2.9873938321780775,
+            "loss": 10.054304227217116,
+            "per_window": 0.6283940142010698
+          },
+          "gain": 4.727367970415818,
+          "wins": 1,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "create": {
+          "n": 12,
+          "truth": 12,
+          "funds": 2,
+          "days": 3,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 3,
+            "fp": 0,
+            "fn": 9,
+            "false_share": 0.0,
+            "miss_share": 0.75,
+            "bias": -2.998430841392711,
+            "loss": 7.707367025085693,
+            "per_window": 0.6422805854238077
+          },
+          "B1": {
+            "opens": 3,
+            "fp": 0,
+            "fn": 9,
+            "false_share": 0.0,
+            "miss_share": 0.75,
+            "bias": -3.4809362271545266,
+            "loss": 7.707367025085693,
+            "per_window": 0.6422805854238077
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "redeem": {
+          "n": 4,
+          "truth": 3,
+          "funds": 2,
+          "days": 2,
+          "add": 0,
+          "drop": 1,
+          "good_add": 0,
+          "good_drop": 1,
+          "B0": {
+            "opens": 3,
+            "fp": 1,
+            "fn": 1,
+            "false_share": 0.3333333333333333,
+            "miss_share": 0.3333333333333333,
+            "bias": -1.3330834297036507,
+            "loss": 7.074305172547241,
+            "per_window": 1.7685762931368103
+          },
+          "B1": {
+            "opens": 2,
+            "fp": 0,
+            "fn": 1,
+            "false_share": 0.0,
+            "miss_share": 0.3333333333333333,
+            "bias": -1.5067666472487304,
+            "loss": 2.346937202131423,
+            "per_window": 0.5867343005328558
+          },
+          "gain": 4.727367970415818,
+          "wins": 1,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "ex_jbl": {
+          "n": 4,
+          "truth": 4,
+          "funds": 1,
+          "days": 2,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 3,
+            "fp": 0,
+            "fn": 1,
+            "false_share": 0.0,
+            "miss_share": 0.25,
+            "bias": -2.4932783845989213,
+            "loss": 2.346937202131423,
+            "per_window": 0.5867343005328558
+          },
+          "B1": {
+            "opens": 3,
+            "fp": 0,
+            "fn": 1,
+            "false_share": 0.0,
+            "miss_share": 0.25,
+            "bias": -2.619348506033644,
+            "loss": 2.346937202131423,
+            "per_window": 0.5867343005328558
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "ex_159915": {
+          "n": 4,
+          "truth": 4,
+          "funds": 1,
+          "days": 2,
+          "add": 0,
+          "drop": 0,
+          "good_add": 0,
+          "good_drop": 0,
+          "B0": {
+            "opens": 3,
+            "fp": 0,
+            "fn": 1,
+            "false_share": 0.0,
+            "miss_share": 0.25,
+            "bias": -2.4932783845989213,
+            "loss": 2.346937202131423,
+            "per_window": 0.5867343005328558
+          },
+          "B1": {
+            "opens": 3,
+            "fp": 0,
+            "fn": 1,
+            "false_share": 0.0,
+            "miss_share": 0.25,
+            "bias": -2.619348506033644,
+            "loss": 2.346937202131423,
+            "per_window": 0.5867343005328558
+          },
+          "gain": 0.0,
+          "wins": 0,
+          "worse": 0,
+          "drop2": 0.0
+        },
+        "day_gain": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.727367970415818,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "day_mean": [
+          0.0,
+          null,
+          0.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          4.727367970415818,
+          null,
+          null,
+          null,
+          0.0,
+          null,
+          null,
+          null,
+          null
+        ],
+        "top": [
+          [
+            20260813,
+            "159915.SZ",
+            4.727367970415818
+          ],
+          [
+            20260803,
+            "510050.SH",
+            0.0
+          ],
+          [
+            20260805,
+            "159915.SZ",
+            0.0
+          ],
+          [
+            20260820,
+            "159915.SZ",
+            0.0
+          ],
+          [
+            20260820,
+            "510050.SH",
+            0.0
+          ]
+        ],
+        "zero_fill": 0
+      }
+    },
+    "day_equal": [
+      0.037966326391409705,
+      -0.002145914894980904,
+      0.0772925533744367
+    ],
+    "drop_563300": 7.772313388026532,
+    "etf_day_equal": 0.017965147200180914,
+    "case": [
+      {
+        "T": 20260804,
+        "dir": 0,
+        "count": 113,
+        "gain": 1199.5390570061268,
+        "dc": 0.8298073964264415,
+        "cmin": 8.58834528601246,
+        "cmax": 18.69581098298533
+      },
+      {
+        "T": 20260805,
+        "dir": 0,
+        "count": 2,
+        "gain": -5.068332748449457,
+        "dc": -5.3730945968809785,
+        "cmin": 6.115951834886796,
+        "cmax": 6.115951834886796
+      },
+      {
+        "T": 20260805,
+        "dir": 1,
+        "count": 7,
+        "gain": -107.3359167860883,
+        "dc": -5.3730945968809785,
+        "cmin": 17.846221050787534,
+        "cmax": 17.960081856224345
+      }
+    ],
+    "target": {
+      "n": 252,
+      "truth": 1,
+      "funds": 1,
+      "days": 10,
+      "add": 0,
+      "drop": 0,
+      "good_add": 0,
+      "good_drop": 0,
+      "B0": {
+        "opens": 0,
+        "fp": 0,
+        "fn": 1,
+        "false_share": null,
+        "miss_share": 1.0,
+        "bias": -0.43197810347901383,
+        "loss": 4.06570944064574,
+        "per_window": 0.01613376762161008
+      },
+      "B1": {
+        "opens": 0,
+        "fp": 0,
+        "fn": 1,
+        "false_share": null,
+        "miss_share": 1.0,
+        "bias": -0.9072880673090213,
+        "loss": 4.06570944064574,
+        "per_window": 0.01613376762161008
+      },
+      "gain": 0.0,
+      "wins": 0,
+      "worse": 0,
+      "drop2": 0.0
+    },
+    "bounds": {
+      "unresolved": 124,
+      "all": [
+        1057.5704170795202,
+        1506.540058569784
+      ],
+      "ex04": [
+        -37.086733416394175,
+        395.0162458098028
+      ]
+    },
+    "timing": {
+      "create": {
+        "earlier": 19,
+        "later": 1,
+        "equal": 193,
+        "unknown": 76
+      },
+      "redeem": {
+        "earlier": 2,
+        "later": 4,
+        "equal": 94,
+        "unknown": 72
+      }
+    },
+    "counts_by_day": {
+      "20260803": 393,
+      "20260804": 391,
+      "20260805": 390,
+      "20260806": 390,
+      "20260807": 398,
+      "20260810": 412,
+      "20260811": 420,
+      "20260812": 419,
+      "20260813": 433,
+      "20260814": 439,
+      "20260817": 451,
+      "20260818": 474,
+      "20260819": 488,
+      "20260820": 458,
+      "20260821": 460,
+      "20260824": 459,
+      "20260825": 507,
+      "20260826": 543,
+      "20260827": 560,
+      "20260828": 574
+    },
+    "case_159915": [
+      {
+        "dir": 0,
+        "st": 6992,
+        "n": 1.0,
+        "xnet0": 0.3316810429,
+        "dc": -13.7340283977,
+        "B0": 4.3853588258,
+        "corr": 0.1921173099,
+        "margin": 4.0657094406,
+        "a": false,
+        "b": false,
+        "y": true
+      },
+      {
+        "dir": 1,
+        "st": 195790,
+        "n": 1.0,
+        "xnet0": 0.7643081546,
+        "dc": -13.7340283977,
+        "B0": -0.0162377325,
+        "corr": 0.7458439412,
+        "margin": -22.9697202432,
+        "a": false,
+        "b": false,
+        "y": false
+      }
+    ]
+  }
+}

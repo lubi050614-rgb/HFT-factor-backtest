@@ -11,7 +11,8 @@ import pyarrow.parquet as pq
 
 
 class HistoricalBook:
-    def __init__(self, *, price_special_orders=False):
+    def __init__(self, *, price_special_orders=False, exchange="SZSE"):
+        self.exchange = exchange
         self.price_special_orders = price_special_orders
         self.orders = {}
         self.levels = {}
@@ -52,7 +53,8 @@ class HistoricalBook:
     def execution(self, row):
         qty, code = row["volume"], row["trade_code"]
         refs = [(side, row[k]) for side,k in (("B","bid_order_id"),("S","ask_order_id")) if row[k]]
-        if qty <= 0 or (code,len(refs)) not in (("0",2),("C",1)):
+        passive_only = self.exchange == "SSE" and code == "0" and len(refs) == 1
+        if qty <= 0 or (not passive_only and (code,len(refs)) not in (("0",2),("C",1))):
             raise ValueError(f"Invalid execution {row['trade_id']}")
         for side,oid in refs:
             order = self.orders.get(oid)

@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ETF 盘中 implied dC｜2026 年 7–8 月</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--background,#fff);color:var(--foreground,#132539);font-family:var(--font-sans,"Microsoft YaHei",sans-serif);font-size:14px;font-variant-numeric:tabular-nums;--ink:var(--chart-1,#0966ba);--ref:var(--chart-2,#c35b18);--line:var(--border,#d9e1e9);--low:var(--muted-foreground,#596c80);--grid:var(--muted,#f0f4f8)}
+body.wide{padding:24px 3%}h1{font-weight:700;font-size:clamp(18px,2vw,26px);letter-spacing:-.03em;line-height:1.35;margin:0}header,.row,.settings,.keys{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.row{justify-content:space-between}
+select,button{border:1px solid var(--line);background:var(--background,#fff);color:inherit;font:inherit;padding:5px 7px;border-radius:6px;cursor:pointer}
+select:focus,button:focus{outline:2px solid var(--ink)}select{font-weight:600}button:hover{background:var(--accent,#e8f1fa);color:var(--accent-foreground,#18374d)}
+.keys,.settings,.bottom{font-size:12px;color:var(--low)}.keys{gap:14px}.keys span{display:inline-flex;align-items:center;gap:6px}.keys i{width:22px;border-top:2.5px solid var(--ink)}.keys span:nth-child(2) i{border-top:2px dashed var(--ref)}
+.settings label{display:flex;align-items:center;gap:3px;cursor:pointer}input{accent-color:var(--ink);margin:0 2px}
+#wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 26px;margin:14px 0}
+.plot{border-top:1px solid var(--line);padding-top:12px;min-width:0}.plot .row{gap:2px}.plot select{border:none;padding:1px 0;font-size:15px}.plot strong{font-size:14px;font-weight:600}.stats{font-size:12px;display:flex;gap:14px;flex-wrap:wrap;color:var(--low);margin:7px 0 1px}.stats b{font-weight:600}.value{color:var(--ink)}.actual{color:var(--ref)}.stats .gap{color:var(--foreground,#132539)}
+svg{display:block;overflow:visible;touch-action:pan-y;cursor:crosshair}svg text{font-size:11px;fill:var(--low)}.bottom{border-top:1px solid var(--line);line-height:1.8;padding-top:10px}#context{font-size:13px;color:var(--low);margin:6px 0 12px}
+#time{color:var(--foreground,#132539);font-weight:600}#hint{font-size:12px;color:var(--low)}
+@media(max-width:809px){#wall{grid-template-columns:minmax(0,1fr);gap:10px}.stats{gap:10px}#context{margin:6px 0}header{gap:6px}.plot{padding-top:8px}}
+body.photo button,body.photo .settings,body.photo #hint{display:none}body.photo select{appearance:none;border:none;padding:0}body.photo #fund{font-size:19px}body.photo .plot select{font-size:18px}body.photo .plot strong{font-size:16px}body.photo .stats,body.photo .keys,body.photo .bottom,body.photo #context{font-size:14px}body.photo svg text{font-size:13px}
+</style>
+<header><h1>盘中 implied dC 与最终披露值</h1><select id="fund" aria-label="ETF"></select></header>
+<div id="context"></div>
+<div class="row">
+<div class="keys"><span><i></i>implied dC</span><span><i></i>实际 dC</span><span>单位 bp</span></div>
+<div class="settings"><label><input type="checkbox" id="same">统一纵轴</label><label><input type="checkbox" id="drop">隐藏开盘首点</label><button id="reset">重置</button></div>
+</div>
+<main id="wall"></main>
+<div class="row" id="hint"><span>在曲线上滑动可同步读数，点选锁定，再点解除。</span><span id="time"></span></div>
+<div class="bottom" id="foot"></div>
+<script>
+const db=__DATA__;
+const $=s=>document.getElementById(s),fund=$('fund'),wall=$('wall');
+const names={'159915.SZ':'创业板','510300.SH':'沪深300','510500.SH':'中证500','159919.SZ':'沪深300','512100.SH':'中证1000','510050.SH':'上证50','159845.SZ':'中证1000','588000.SH':'科创50','512200.SH':'房地产'};
+const defaults=['20260806','20260818','20260727','20260810'],desc={'20260806':'窄幅波动','20260818':'午后下移','20260727':'开盘跳变','20260810':'全天高估'};
+let dates=defaults.slice(),cur=236,locked=false,renderers=[];
+const pad=n=>String(n).padStart(2,'0'),time=i=>{let n=i<=120?570+i:780+i-120;return pad(Math.floor(n/60))+':'+pad(n%60)};
+const fmt=n=>(n>0.00001?'+':'')+n.toFixed(2),date=d=>d.slice(4,6)+' 月 '+d.slice(6)+' 日';
+const txt=(x,y,t,a='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+a+'">'+t+'</text>';
+const line=(x,y,x1,y1,c,extra='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+x1+'" y2="'+y1+'" stroke="'+c+'" '+extra+'/>';
+function bounds(nums){
+ let lo=Math.min(...nums,0),hi=Math.max(...nums,0),s=[.2,.5,1,2,2.5,5,10,15,20,25,50,100,200,500,1000].find(k=>(hi-lo)/k<=5.3)||1000;
+ return [Math.floor(lo/s)*s,Math.ceil(hi/s)*s,s];
+}
+function draw(){
+ const data=db[fund.value],ds=Object.keys(data),first=+$('drop').checked;
+ let selected=dates.map(d=>data[d]);
+ const joint=bounds(selected.flatMap(o=>o.m.slice(first).concat(o.dc)));
+ $('context').textContent='2026 年 7–8 月  ·  '+ds.length+' 个可用日  ·  指数 '+selected[0].index+'  ·  篮子提前 '+selected[0].lag+' 秒对齐';
+ $('foot').textContent='每分钟更新，午休断开。'+($('same').checked?'各图纵轴相同。':'各图纵轴独立。')+'差值 = implied dC − 实际 dC。虚线来自后续 PCF 披露，仅供事后比较。原策略盘口网格止于 14:56:59.9，最后一次分钟更新为 14:56。数据取自 20261219_arb_cells，使用原研究分红修正与固定 β = 1。';
+ wall.innerHTML='';renderers=[];
+ selected.forEach((o,k)=>{
+ let d=dates[k],a=document.createElement('section');a.className='plot';wall.append(a);
+ let caption=(fund.value==='159915.SZ'&&desc[d])||('区间 '+(Math.max(...o.m.slice(first))-Math.min(...o.m.slice(first))).toFixed(1)+' bp');
+ if(first&&d==='20260727'&&fund.value==='159915.SZ')caption='首分钟后回落';
+ a.innerHTML='<div class="row"><select aria-label="第'+(k+1)+'幅图日期">'+ds.map(t=>'<option value="'+t+'" '+(t===d?'selected':'')+'>'+date(t)+'</option>').join('')+'</select><strong>'+caption+'</strong></div><div class="stats"></div>';
+ a.querySelector('select').onchange=e=>{dates[k]=e.target.value;resetCursor();draw()};
+ const w=Math.floor(a.getBoundingClientRect().width),photo=document.body.classList.contains('photo'),h=photo?250:w<460?175:210,l=photo?44:35,r=w-21,top=17,b=h-28,split=photo?25:17,sx=(r-l-split)/236;
+ const X=i=>l+sx*i+(i>120?split:0),[low,high,step]=$('same').checked?joint:bounds(o.m.slice(first).concat(o.dc));
+ const Y=v=>top+(high-v)/(high-low)*(b-top);
+ let s='<svg role="img" aria-label="'+date(d)+' 盘中隐含现金差额" width="100%" height="'+h+'" viewBox="0 0 '+w+' '+h+'">';
+ s+='<rect x="'+X(120)+'" y="'+top+'" width="'+split+'" height="'+(b-top)+'" fill="var(--grid)"/>';
+ for(let j=low;j<=high+.00001;j+=step){
+ s+=line(l,Y(j),r,Y(j),Math.abs(j)<.0001?'var(--line)':'var(--grid)')+txt(l-7,Y(j)+4,+j.toFixed(1),'end');
+ }
+ const tks=w<435?[0,60,120,180,236]:[0,30,90,120,150,210,236];
+ tks.forEach(i=>{let x=X(i)+(i===120?split/2:0);s+=txt(x,b+19,i===120?'午休':time(i))});
+ s+=line(l,Y(o.dc),r,Y(o.dc),'var(--ref)','stroke-dasharray="6 4" stroke-width="1.65"');
+ for(let [start,last] of [[first,120],[121,236]]){
+ let path='M'+X(start)+' '+Y(o.m[start]);for(let i=start+1;i<=last;i++)path+=' H'+X(i)+' V'+Y(o.m[i]);
+ s+='<path d="'+path+'" stroke="var(--ink)" stroke-width="'+(photo?1.75:1.4)+'" fill="none" stroke-linejoin="round"/>'}
+ if(!first)s+='<circle cx="'+X(0)+'" cy="'+Y(o.m[0])+'" r="2.8" fill="var(--ink)"/>';
+ s+='<g class="point"><line y1="'+top+'" y2="'+b+'" stroke="var(--low)" stroke-dasharray="2 4"/><circle r="3.4" fill="var(--ink)" stroke="var(--background,#fff)" stroke-width="1"/></g></svg>';
+ a.insertAdjacentHTML('beforeend',s);
+ let svg=a.querySelector('svg'),pt=svg.querySelector('.point'),g=a.querySelector('.stats');
+ function move(e){
+ let x=(e.clientX-svg.getBoundingClientRect().left)*w/svg.getBoundingClientRect().width;
+ cur=x>X(120)+split/2?Math.max(121,Math.min(236,Math.round((x-l-split)/sx))):Math.max(first,Math.min(120,Math.round((x-l)/sx)));update()}
+ svg.onpointermove=e=>{if(!locked)move(e)};
+ svg.onclick=e=>{if(locked){resetCursor();update()}else{move(e);locked=true;update()}};
+ svg.onpointerleave=()=>{if(!locked){cur=236;update()}};
+ renderers.push(i=>{pt.setAttribute('transform','translate('+X(i)+',0)');pt.querySelector('circle').setAttribute('cy',Y(o.m[i]));pt.querySelector('line').style.display=i===236?'none':'';
+ g.innerHTML='<span>'+time(i)+' <b class="value">'+fmt(o.m[i])+'</b></span><span>实际 <b class="actual">'+fmt(o.dc)+'</b></span><span>差值 <b class="gap">'+fmt(o.m[i]-o.dc)+'</b></span>'})
+ });update()
+}
+function update(){renderers.forEach(f=>f(cur));$('time').textContent=(locked?'已锁定  ':'')+time(cur)}
+function resetCursor(){locked=false;cur=236}
+for(let code of Object.keys(names))if(db[code])fund.add(new Option(code+' · '+names[code],code));
+fund.onchange=()=>{dates=defaults.slice();resetCursor();draw()};
+$('same').onchange=$('drop').onchange=()=>{resetCursor();draw()};
+$('reset').onclick=()=>{fund.value='159915.SZ';$('same').checked=$('drop').checked=false;fund.onchange()};
+window.onresize=()=>draw();draw()
+</script></html>

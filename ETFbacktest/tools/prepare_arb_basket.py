@@ -12,10 +12,13 @@ import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
 from hft_platform.arb import load_pcf
+from hft_platform.exchanges import SSE_ETF_PREFIXES
 
 
 def _extract(source: Path, target: Path, symbols: set[str]) -> tuple[int, set[str]]:
-    codes = sorted(symbols)
+    aliases = {s[:-2] + "SZ": s for s in symbols
+               if s.endswith(".SH") and s.startswith(SSE_ETF_PREFIXES) and s[:-2] + "SZ" not in symbols}
+    codes = sorted(symbols | aliases.keys())
     found = set()
     count = 0
     with pq.ParquetFile(source) as reader:
@@ -38,7 +41,9 @@ def _extract(source: Path, target: Path, symbols: set[str]) -> tuple[int, set[st
                         writer.write_batch(selected)
                         count += selected.num_rows
                         found.update(pc.unique(selected.column("wind_code")).to_pylist())
-    return count, found
+    if any(alias in found and canonical in found for alias, canonical in aliases.items()):
+        raise ValueError("Ambiguous SSE ETF aliases in one raw tape")
+    return count, {aliases.get(s, s) for s in found}
 
 
 def _top_stocks(pcf, quotes, n):

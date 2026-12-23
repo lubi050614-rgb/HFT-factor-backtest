@@ -1,0 +1,12 @@
+id,stage,depends_on,comparison,unit,primary_measure,artifact,role
+E00,train,,PCF_asof_vs_disclosed,ETF_day,unexplained_identity_count,pcf_audit.parquet,blocker
+E01,train,E00,fixed_vs_huber_legacy,ETF_day,paired_close_MAE,legacy_parity.json,replicate
+E02,train,E00,B1_vs_B0,ETF_day,day_equal_MAE_1456,baseline.parquet,benchmark
+E03,train,E02,S2_vs_B1,ETF_day,day_equal_MAE_1456,sparse.parquet,primary
+E04,train,E03,S0_S1_S3_C1_C2_vs_B1,ETF_day,post_shock_MAE_1_10,stress.parquet,diagnostic
+E05,train,E03,real_vs_placebo,ETF_stock_episode,episode_false_alert_rate,episodes.parquet,diagnostic
+E06,train,E05,event_watch_vs_no_watch,issuer_event,advance_tail_recall,events.parquet,exploratory
+E07,train,E03|E04|E05,B0_B1_S2,ETF_side_time,decision_regret,windows.parquet,screen
+E08,train,E07,paired_main_accounts,account_day,delta_net_equity,account_bridge.parquet,execution
+V01,validation,E08,locked_B0_B1_S2,day,paired_MAE_and_equity,validation.json,conditional
+O01,holdout,V01,frozen_candidate_vs_incumbent,day,paired_MAE_and_equity,holdout.json,locked

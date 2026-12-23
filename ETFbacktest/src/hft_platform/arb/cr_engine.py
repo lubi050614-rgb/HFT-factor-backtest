@@ -80,7 +80,7 @@ class CreationRedemptionEngine:
     ratio_denominator: str = "nav"
 
     def __post_init__(self):
-        if self.ratio_denominator not in ("nav","basket_reference"):
+        if self.ratio_denominator not in ("nav", "basket_reference", "etf_pre_close"):
             raise ValueError("Invalid cash ratio base")
         if self.ratio_scope not in ("all", "local"):
             raise ValueError("Invalid cash ratio scope")
@@ -105,6 +105,11 @@ class CreationRedemptionEngine:
                     row["advance"] = row["reference_amount"] * (1 - self.redeem_discount)
                     event.remote_preliminary += row["advance"]
         event.cash_ratio_amount = amount
+        if self.ratio_denominator == "etf_pre_close" and (creating or self.enforce_redeem_ratio):
+            price = ref_prices.get(pcf.etf_symbol)
+            if price is None or dec(price) <= 0:
+                return "missing_etf_pre_close"
+            nav = dec(price) * event.etf_shares
         if self.ratio_denominator == "basket_reference":
             nav = ZERO
             for component in pcf.components:
